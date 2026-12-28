@@ -1,0 +1,29 @@
+InterfacesWithoutGuid.dpr(45,8) E2232: Interface 'INoGuid' has no interface identification
+InterfacesWithoutGuid.dpr(46,15) E2232: Interface 'INoGuid' has no interface identification
+InterfacesWithoutGuid.dpr(47,31) E2010: Incompatible types: 'TGUID' and 'AnsiString'
+InterfacesWithoutGuid.dpr(48,15) E2010: Incompatible types: 'TGUID' and 'AnsiString'
+InterfacesWithoutGuid.dpr(51,15) E2232: Interface 'INoGuid' has no interface identification
+InterfacesWithoutGuid.dpr(86,13) E2232: Interface 'INoGuid' has no interface identification
+InterfacesWithoutGuid.dpr(100,20) E2232: Interface 'INoGuid' has no interface identification
+InterfacesWithoutGuid.dpr(101,20) E2232: Interface 'INoGuid' has no interface identification
+InterfacesWithoutGuid.dpr(102,20) E2232: Interface 'INoGuid' has no interface identification
+InterfacesWithoutGuid.dpr(103,20) E2232: Interface 'INoGuid' has no interface identification
+InterfacesWithoutGuid.dpr(104,24) E2232: Interface 'INoGuid' has no interface identification
+InterfacesWithoutGuid.dpr(105,23) E2232: Interface 'INoGuid' has no interface identification
+InterfacesWithoutGuid.dpr(106,20) E2232: Interface 'INoGuid' has no interface identification
+InterfacesWithoutGuid.dpr(107,12) E2232: Interface 'INoGuid' has no interface identification
+InterfacesWithoutGuid.dpr(108,17) E2232: Interface 'INoGuid' has no interface identification
+InterfacesWithoutGuid.dpr(109,15) E2232: Interface 'INoGuid' has no interface identification
+InterfacesWithoutGuid.dpr(110,15) E2197: Constant object cannot be passed as var parameter
+InterfacesWithoutGuid.dpr(111,15) E2232: Interface 'INoGuid' has no interface identification
+InterfacesWithoutGuid.dpr(112,12) E2232: Interface 'INoGuid' has no interface identification
+InterfacesWithoutGuid.dpr(113,24) E2232: Interface 'INoGuid' has no interface identification
+InterfacesWithoutGuid.dpr(114,9) E2232: Interface 'INoGuid' has no interface identification
+InterfacesWithoutGuid.dpr(115,8) E2232: Interface 'INoGuid' has no interface identification
+InterfacesWithoutGuid.dpr(116,10) E2232: Interface 'INoGuid' has no interface identification
+InterfacesWithoutGuid.dpr(117,20) E2232: Interface 'INoGuid' has no interface identification
+InterfacesWithoutGuid.dpr(118,20) E2232: Interface 'IChild' has no interface identification
+InterfacesWithoutGuid.dpr(119,20) E2232: Interface 'IGen<Integer>' has no interface identification
+InterfacesWithoutGuid.dpr(120,20) E2232: Interface 'INoGuid' has no interface identification
+InterfacesWithoutGuid.dpr(121,20) E2232: Interface 'INoGuid' has no interface identification
+InterfacesWithoutGuid.dpr(121,45) E2232: Interface 'INoGuid' has no interface identification

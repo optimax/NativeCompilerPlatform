@@ -1,0 +1,7 @@
+GuidConstantValueErrors.dpr(11,15) E2010: Incompatible types: 'Integer' and 'AnsiString'
+GuidConstantValueErrors.dpr(12,15) E2010: Incompatible types: 'Double' and 'AnsiString'
+GuidConstantValueErrors.dpr(13,15) E2010: Incompatible types: 'Boolean' and 'AnsiString'
+GuidConstantValueErrors.dpr(15,15) E2204: Improper GUID syntax
+GuidConstantValueErrors.dpr(16,15) E2010: Incompatible types: 'Pointer' and 'AnsiString'
+GuidConstantValueErrors.dpr(17,15) E2204: Improper GUID syntax
+GuidConstantValueErrors.dpr(20,15) E2010: Incompatible types: 'Integer' and 'AnsiString'

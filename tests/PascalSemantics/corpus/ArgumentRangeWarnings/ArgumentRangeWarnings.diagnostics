@@ -1,0 +1,12 @@
+ArgumentRangeWarnings.dpr(42,18) W1012: Constant expression violates subrange bounds
+ArgumentRangeWarnings.dpr(43,18) W1012: Constant expression violates subrange bounds
+ArgumentRangeWarnings.dpr(44,7) W1012: Constant expression violates subrange bounds
+ArgumentRangeWarnings.dpr(45,7) W1012: Constant expression violates subrange bounds
+ArgumentRangeWarnings.dpr(48,7) W1012: Constant expression violates subrange bounds
+ArgumentRangeWarnings.dpr(49,9) W1012: Constant expression violates subrange bounds
+ArgumentRangeWarnings.dpr(51,7) W1012: Constant expression violates subrange bounds
+ArgumentRangeWarnings.dpr(52,5) W1012: Constant expression violates subrange bounds
+ArgumentRangeWarnings.dpr(53,5) W1012: Constant expression violates subrange bounds
+ArgumentRangeWarnings.dpr(54,5) W1012: Constant expression violates subrange bounds
+ArgumentRangeWarnings.dpr(56,15) W1012: Constant expression violates subrange bounds
+ArgumentRangeWarnings.dpr(57,8) W1012: Constant expression violates subrange bounds

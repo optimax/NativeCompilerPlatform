@@ -1,0 +1,13 @@
+NewDisposeNames.dpr(28,11) E2601: Procedure NEW needs constructor identifier of 'TRec', but undeclared identifier 'I' found
+NewDisposeNames.dpr(29,11) E2601: Procedure NEW needs constructor identifier of 'TObj', but undeclared identifier 'I' found
+NewDisposeNames.dpr(30,15) E2602: Procedure DISPOSE needs destructor identifier of 'TObj', but undeclared identifier 'I' found
+NewDisposeNames.dpr(31,11) E2601: Procedure NEW needs constructor identifier of 'TRec', but undeclared identifier 'Missing' found
+NewDisposeNames.dpr(32,15) E2602: Procedure DISPOSE needs destructor identifier of 'TObj', but undeclared identifier 'Missing' found
+NewDisposeNames.dpr(32,30) E2010: Incompatible types: 'Integer' and 'Char'
+NewDisposeNames.dpr(33,11) E2079: Procedure NEW needs constructor
+NewDisposeNames.dpr(34,11) E2079: Procedure NEW needs constructor
+NewDisposeNames.dpr(35,11) E2079: Procedure NEW needs constructor
+NewDisposeNames.dpr(36,15) E2080: Procedure DISPOSE needs destructor
+NewDisposeNames.dpr(37,8) E2010: Incompatible types: 'Integer' and 'Char'
+NewDisposeNames.dpr(42,11) E2601: Procedure NEW needs constructor identifier of 'TObj', but undeclared identifier 'Missing' found
+NewDisposeNames.dpr(47,11) E2601: Procedure NEW needs constructor identifier of 'TObj', but undeclared identifier 'Missing' found

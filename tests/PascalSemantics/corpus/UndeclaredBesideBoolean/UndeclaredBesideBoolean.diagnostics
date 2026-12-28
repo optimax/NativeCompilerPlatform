@@ -1,0 +1,45 @@
+UndeclaredBesideBoolean.dpr(12,8) E2003: Undeclared identifier: 'Y1'
+UndeclaredBesideBoolean.dpr(13,8) E2003: Undeclared identifier: 'Y2'
+UndeclaredBesideBoolean.dpr(14,8) E2003: Undeclared identifier: 'Y3'
+UndeclaredBesideBoolean.dpr(15,8) E2003: Undeclared identifier: 'Y4'
+UndeclaredBesideBoolean.dpr(15,56) E2015: Operator not applicable to this operand type
+UndeclaredBesideBoolean.dpr(16,15) E2003: Undeclared identifier: 'Y5'
+UndeclaredBesideBoolean.dpr(16,56) E2015: Operator not applicable to this operand type
+UndeclaredBesideBoolean.dpr(17,9) E2003: Undeclared identifier: 'Y6'
+UndeclaredBesideBoolean.dpr(18,8) E2003: Undeclared identifier: 'Y7'
+UndeclaredBesideBoolean.dpr(18,19) E2015: Operator not applicable to this operand type
+UndeclaredBesideBoolean.dpr(18,56) E2015: Operator not applicable to this operand type
+UndeclaredBesideBoolean.dpr(19,16) E2003: Undeclared identifier: 'Y8'
+UndeclaredBesideBoolean.dpr(19,56) E2015: Operator not applicable to this operand type
+UndeclaredBesideBoolean.dpr(20,13) E2003: Undeclared identifier: 'Y9'
+UndeclaredBesideBoolean.dpr(21,18) E2003: Undeclared identifier: 'Y10'
+UndeclaredBesideBoolean.dpr(21,56) E2015: Operator not applicable to this operand type
+UndeclaredBesideBoolean.dpr(22,18) E2003: Undeclared identifier: 'Y11'
+UndeclaredBesideBoolean.dpr(22,56) E2015: Operator not applicable to this operand type
+UndeclaredBesideBoolean.dpr(23,9) E2003: Undeclared identifier: 'Y12'
+UndeclaredBesideBoolean.dpr(23,56) E2015: Operator not applicable to this operand type
+UndeclaredBesideBoolean.dpr(24,9) E2003: Undeclared identifier: 'Y13'
+UndeclaredBesideBoolean.dpr(24,9) E2026: Constant expression expected
+UndeclaredBesideBoolean.dpr(25,17) E2003: Undeclared identifier: 'Y14'
+UndeclaredBesideBoolean.dpr(25,56) E2015: Operator not applicable to this operand type
+UndeclaredBesideBoolean.dpr(26,9) E2003: Undeclared identifier: 'Y15'
+UndeclaredBesideBoolean.dpr(26,24) E2015: Operator not applicable to this operand type
+UndeclaredBesideBoolean.dpr(26,56) E2015: Operator not applicable to this operand type
+UndeclaredBesideBoolean.dpr(27,13) E2003: Undeclared identifier: 'Y16'
+UndeclaredBesideBoolean.dpr(27,24) E2015: Operator not applicable to this operand type
+UndeclaredBesideBoolean.dpr(27,9) E2026: Constant expression expected
+UndeclaredBesideBoolean.dpr(28,9) E2003: Undeclared identifier: 'Y17'
+UndeclaredBesideBoolean.dpr(28,56) E2015: Operator not applicable to this operand type
+UndeclaredBesideBoolean.dpr(30,5) E2003: Undeclared identifier: 'Y18'
+UndeclaredBesideBoolean.dpr(33,5) E2015: Operator not applicable to this operand type
+UndeclaredBesideBoolean.dpr(35,6) E2003: Undeclared identifier: 'Y19'
+UndeclaredBesideBoolean.dpr(35,17) E2015: Operator not applicable to this operand type
+UndeclaredBesideBoolean.dpr(38,5) E2026: Constant expression expected
+UndeclaredBesideBoolean.dpr(40,15) E2003: Undeclared identifier: 'Y20'
+UndeclaredBesideBoolean.dpr(40,56) E2015: Operator not applicable to this operand type
+UndeclaredBesideBoolean.dpr(41,9) E2003: Undeclared identifier: 'Y21'
+UndeclaredBesideBoolean.dpr(41,56) E2015: Operator not applicable to this operand type
+UndeclaredBesideBoolean.dpr(42,9) E2003: Undeclared identifier: 'Y22'
+UndeclaredBesideBoolean.dpr(42,56) E2015: Operator not applicable to this operand type
+UndeclaredBesideBoolean.dpr(45,17) E2003: Undeclared identifier: 'Y23'
+UndeclaredBesideBoolean.dpr(45,56) E2015: Operator not applicable to this operand type

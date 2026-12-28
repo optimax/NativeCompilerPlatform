@@ -1,0 +1,188 @@
+Unit
+  unit
+  QualifiedName(Corpus . Extensions)
+  ;
+  InterfaceSection
+    interface
+    UsesClause(uses UsesItem(QualifiedName(System . SysUtils)) ;)
+    RoutineDeclaration
+      RoutineHeading
+        function
+        Max
+        TypeParameterList(< TypeParameter(T) >)
+        ParameterList(( Parameter(const A , B : T) ))
+        :
+        T
+        ;
+    RoutineDeclaration
+      RoutineHeading
+        procedure
+        Swap
+        TypeParameterList(< TypeParameter(T) >)
+        ParameterList(( Parameter(var A , B : T) ))
+        ;
+    TypeSection
+      type
+      TypeDeclaration
+        TStringHelper1
+        =
+        HelperType
+          record
+          helper
+          for
+          StringType(string)
+          RoutineDeclaration(RoutineHeading(function Twice : StringType(string) ;))
+          end
+        ;
+      TypeDeclaration
+        TStringHelper2
+        =
+        HelperType
+          record
+          helper
+          for
+          StringType(string)
+          RoutineDeclaration(RoutineHeading(function Shout : StringType(string) ;))
+          end
+        ;
+      TypeDeclaration
+        IConverter
+        =
+        InterfaceType
+          interface
+          RoutineDeclaration
+            RoutineHeading
+              function
+              Convert
+              TypeParameterList(< TypeParameter(T) >)
+              ParameterList(( Parameter(const Value : StringType(string)) ))
+              :
+              T
+              ;
+          end
+        ;
+      TypeDeclaration
+        TBase
+        =
+        ClassType
+          class
+          RoutineDeclaration
+            RoutineHeading
+              function
+              Make
+              TypeParameterList(< TypeParameter(T : Constraint(class) , Constraint(constructor)) >)
+              :
+              T
+              ;
+            RoutineDirective(virtual ;)
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading(procedure Handle ParameterList(( Parameter(const Code : StringType(string)) )) ;)
+  ImplementationSection
+    implementation
+    RoutineDeclaration
+      RoutineHeading
+        function
+        Max
+        TypeParameterList(< TypeParameter(T) >)
+        ParameterList(( Parameter(const A , B : T) ))
+        :
+        T
+        ;
+      RoutineBody
+        Compound(begin Assignment(Result := Conditional(if Binary(A > B) then A else B)) ; Empty end)
+        ;
+    RoutineDeclaration
+      RoutineHeading
+        procedure
+        Swap
+        TypeParameterList(< TypeParameter(T) >)
+        ParameterList(( Parameter(var A , B : T) ))
+        ;
+      RoutineBody
+        VarSection(var VarDeclaration(Temp : T ;))
+        Compound(begin Assignment(Temp := A) ; Assignment(A := B) ; Assignment(B := Temp) ; Empty end)
+        ;
+    RoutineDeclaration
+      RoutineHeading(function QualifiedName(TStringHelper1 . Twice) : StringType(string) ;)
+      RoutineBody(Compound(begin Assignment(Result := Binary(Self + Self)) ; Empty end) ;)
+    RoutineDeclaration
+      RoutineHeading(function QualifiedName(TStringHelper2 . Shout) : StringType(string) ;)
+      RoutineBody
+        Compound
+          begin
+          Assignment(Result := Binary(Invocation(UpperCase ArgumentList(( Self ))) + '!'))
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading(function QualifiedName(TBase . Make) TypeParameterList(< TypeParameter(T) >) : T ;)
+      RoutineBody(Compound(begin Assignment(Result := MemberAccess(T . Create)) ; Empty end) ;)
+    RoutineDeclaration
+      RoutineHeading(procedure Handle ParameterList(( Parameter(const Code : StringType(string)) )) ;)
+      RoutineBody
+        Compound
+          begin
+          Try
+            try
+            Case
+              case
+              Code
+              of
+              CaseItem('start' : Expression(Invocation(WriteLn ArgumentList(( 'starting' )))) ;)
+              CaseItem('stop' , 'halt' : Expression(Invocation(WriteLn ArgumentList(( 'stopping' )))) ;)
+              else
+              Raise(raise Invocation(MemberAccess(EArgumentException . Create) ArgumentList(( Code ))))
+              ;
+              Empty
+              end
+            ;
+            Empty
+            ExceptClause
+              except
+              ExceptionHandler
+                on
+                E
+                :
+                EArgumentException
+                when
+                Binary(MemberAccess(E . Message) <> '')
+                do
+                Expression(Invocation(WriteLn ArgumentList(( 'bad: ' , MemberAccess(E . Message) ))))
+                ;
+              ExceptionHandler
+                on
+                E
+                :
+                Exception
+                when
+                Binary
+                  Parenthesized(( Binary(E is EAbort) ))
+                  or
+                  Parenthesized(( Binary(E is EOperationCancelled) ))
+                do
+                Empty
+                ;
+            FinallyClause(finally Expression(Invocation(WriteLn ArgumentList(( 'done' )))) ; Empty)
+            end
+          ;
+          Expression
+            Invocation
+              WriteLn
+              ArgumentList
+                (
+                Invocation(GenericName(Max TypeArgumentList(< Integer >)) ArgumentList(( 1 , 2 )))
+                ,
+                ' '
+                ,
+                MemberAccess(MemberAccess(Code . Twice) . Shout)
+                )
+          ;
+          Empty
+          end
+        ;
+  end
+  .
+  

@@ -1,0 +1,18 @@
+ClassOfAsClass.dpr(14,9) E2058: Class, interface and object types only allowed in type section
+ClassOfAsClass.dpr(14,25) E2029: ',' or ':' expected but ';' found
+ClassOfAsClass.dpr(19,19) E2058: Class, interface and object types only allowed in type section
+ClassOfAsClass.dpr(19,35) E2029: ',' or ':' expected but ';' found
+ClassOfAsClass.dpr(23,9) E2058: Class, interface and object types only allowed in type section
+ClassOfAsClass.dpr(23,25) E2029: ',' or ':' expected but ';' found
+ClassOfAsClass.dpr(24,3) E2029: Type expected but 'END' found
+ClassOfAsClass.dpr(28,7) E2058: Class, interface and object types only allowed in type section
+ClassOfAsClass.dpr(28,23) E2029: ',' or ':' expected but ';' found
+ClassOfAsClass.dpr(35,7) E2058: Class, interface and object types only allowed in type section
+ClassOfAsClass.dpr(35,23) E2029: ',' or ':' expected but ';' found
+ClassOfAsClass.dpr(40,3) E2003: Undeclared identifier: 'L'
+ClassOfAsClass.dpr(41,8) E2010: Incompatible types: 'Integer' and 'Char'
+ClassOfAsClass.dpr(46,11) E2058: Class, interface and object types only allowed in type section
+ClassOfAsClass.dpr(46,27) E2029: ',' or ':' expected but ';' found
+ClassOfAsClass.dpr(47,3) E2029: Type expected but 'END' found
+ClassOfAsClass.dpr(51,3) E2003: Undeclared identifier: 'I'
+ClassOfAsClass.dpr(52,8) E2010: Incompatible types: 'Integer' and 'Char'

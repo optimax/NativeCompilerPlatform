@@ -1,0 +1,24 @@
+NewBareParenthesisGoto.dpr(14,31) E2029: '(' expected but ';' found
+NewBareParenthesisGoto.dpr(15,3) E2029: Identifier expected but '(' found
+NewBareParenthesisGoto.dpr(15,15) E2010: Incompatible types: 'Integer' and 'Char'
+NewBareParenthesisGoto.dpr(16,33) E2029: '(' expected but ';' found
+NewBareParenthesisGoto.dpr(17,3) E2029: Identifier expected but '(' found
+NewBareParenthesisGoto.dpr(17,3) E2064: Left side cannot be assigned to
+NewBareParenthesisGoto.dpr(18,32) E2029: '(' expected but ';' found
+NewBareParenthesisGoto.dpr(19,3) E2029: Identifier expected but '(' found
+NewBareParenthesisGoto.dpr(19,3) E2064: Left side cannot be assigned to
+NewBareParenthesisGoto.dpr(20,27) E2029: '(' expected but ';' found
+NewBareParenthesisGoto.dpr(21,3) E2029: Identifier expected but '(' found
+NewBareParenthesisGoto.dpr(22,30) E2029: '(' expected but ';' found
+NewBareParenthesisGoto.dpr(23,3) E2029: Identifier expected but '(' found
+NewBareParenthesisGoto.dpr(24,25) E2029: '(' expected but ';' found
+NewBareParenthesisGoto.dpr(25,3) E2029: Identifier expected but '(' found
+NewBareParenthesisGoto.dpr(26,27) E2029: '(' expected but ';' found
+NewBareParenthesisGoto.dpr(27,3) E2029: Identifier expected but '(' found
+NewBareParenthesisGoto.dpr(27,27) E2010: Incompatible types: 'Integer' and 'Char'
+NewBareParenthesisGoto.dpr(30,10) E2029: '(' expected but ';' found
+NewBareParenthesisGoto.dpr(31,3) E2029: Identifier expected but 'GOTO' found
+NewBareParenthesisGoto.dpr(31,13) E2010: Incompatible types: 'Integer' and 'Char'
+NewBareParenthesisGoto.dpr(35,10) E2029: '(' expected but ';' found
+NewBareParenthesisGoto.dpr(36,3) E2029: Identifier expected but 'GOTO' found
+NewBareParenthesisGoto.dpr(34,7) E2074: Label declared and referenced, but not set: 'L'

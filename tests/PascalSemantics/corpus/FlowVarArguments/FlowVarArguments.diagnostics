@@ -1,0 +1,11 @@
+FlowVarArguments.dpr(23,3) H2077: Value assigned to 'X' never used
+FlowVarArguments.dpr(28,3) H2077: Value assigned to 'A2' never used
+FlowVarArguments.dpr(43,3) H2077: Value assigned to 'X' never used
+FlowVarArguments.dpr(88,3) H2077: Value assigned to 'X' never used
+FlowVarArguments.dpr(97,3) H2077: Value assigned to 'X' never used
+FlowVarArguments.dpr(104,3) H2077: Value assigned to 'X' never used
+FlowVarArguments.dpr(113,8) H2077: Value assigned to 'X' never used
+FlowVarArguments.dpr(120,13) H2077: Value assigned to 'X' never used
+FlowVarArguments.dpr(153,3) H2077: Value assigned to 'X' never used
+FlowVarArguments.dpr(168,5) H2077: Value assigned to 'X' never used
+FlowVarArguments.dpr(166,3) H2077: Value assigned to 'X' never used

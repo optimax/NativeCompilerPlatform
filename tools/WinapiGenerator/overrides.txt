@@ -1,0 +1,72 @@
+# Delphi's choices of how a routine's parameter is passed, where the metadata's attributes do not give them (Delphi's
+# interface, so that programs written for Delphi compile unchanged): the metadata's function and parameter names, then
+# the mode (var, const, out, or - for a value parameter) and the type (- for an untyped var or const parameter). A COM
+# interface's method is named as a function is. Where Delphi declares a routine twice or more, overloads.txt has the
+# others. A record's field's type too, at the end.
+
+ReadFile.lpBuffer var -
+ReadFile.lpNumberOfBytesRead var Cardinal
+WriteFile.lpBuffer const -
+WriteFile.lpNumberOfBytesWritten var Cardinal
+CreateDIBitmap.pbmih var TBitmapInfoHeader
+CreateDIBitmap.pbmi var TBitmapInfo
+CreatePalette.plpal - PLogPalette
+CreateThread.lpThreadId var Cardinal
+GetCurrentPositionEx.lppt - PPoint
+GetKeyboardLayoutList.lpList var -
+GetKeyboardState.lpKeyState var TKeyboardState
+GetPaletteEntries.pPalEntries var -
+GetSystemPaletteEntries.pPalEntries var -
+MsgWaitForMultipleObjects.pHandles var -
+PolyPolyline.apt const -
+PolyPolyline.asz const -
+SetKeyboardState.lpKeyState var TKeyboardState
+SetWinMetaFileBits.lpMFP const TMetaFilePict
+GetMonitorInfoW.lpmi - PMonitorInfo
+MonitorFromRect.lprc - PRect
+_TrackMouseEvent.lpEventTrack - PTrackMouseEvent
+ImageList_GetIconSize.cx var Integer
+ImageList_GetIconSize.cy var Integer
+ImageList_DrawIndirect.pimldp - PImageListDrawParams
+DrawThemeTextEx.pRect - PRect
+DrawThemeTextEx.pOptions var TDTTOpts
+GetThemeBackgroundContentRect.pContentRect - PRect
+Shell_NotifyIconW.lpData - PNotifyIconDataW
+SHGetPathFromIDListW.pidl - PItemIDList
+SetThumbnailClip.prcClip - PRect
+SetTabActive.dwReserved - Integer
+ThumbBarAddButtons.pButton - PThumbButton
+ThumbBarUpdateButtons.pButton - PThumbButton
+OnShareViolation.pResponse out DWORD
+OnOverwrite.pResponse out DWORD
+ParseDisplayName.pchEaten out Cardinal
+ParseDisplayName.ppidl out PItemIDList
+ImmGetConversionStatus.lpfdwConversion var Cardinal
+ImmGetConversionStatus.lpfdwSentence var Cardinal
+ImmSetCompositionFontW.lplf - PLogFontW
+ImmSetCompositionWindow.lpCompForm - PCompositionForm
+SetInPlaceVisibility.Visible - Integer
+CopyPixels.pbBuffer - PByte
+WriteSource.prc - PWICRect
+GetDefaultPrinterW.pcchBuffer - PCardinal
+# An array Delphi's unit takes as its first element's pointer where the metadata's would be an untyped const parameter (the
+# VCL's GradientFill(DC, @Vertexes[0], …) and SetGestureConfig(…, @Configs[0], …)).
+GradientFill.pVertex - PTriVertex
+SetGestureConfig.pGestureConfig - PGestureConfig
+# IFileDialog.SetFileTypes takes Delphi's dynamic array of filter specs, passed as its first element's address (TO-DO-PAS
+# "Compile VCL: IFileDialog.SetFileTypes Given the VCL's Dynamic Array").
+SetFileTypes.rgFilterSpec - TComdlgFilterSpecArray
+# Winapi.ShellScaling's results, out parameters in Delphi's unit.
+GetDpiForMonitor.dpiX out Cardinal
+GetDpiForMonitor.dpiY out Cardinal
+GetProcessDpiAwareness.value out PROCESS_DPI_AWARENESS
+GetScaleFactorForMonitor.pScale out DEVICE_SCALE_FACTOR
+# A callback callbacks.txt writes as a procedural type, under its own name: Delphi's TEditStreamCallBack takes its buffer
+# as a PByte, as the VCL's StreamLoad and StreamSave do.
+EDITSTREAMCALLBACK.pbBuff - PByte
+# A record's field of the type Delphi's unit gives it, under its outermost struct's name, Struct.field - type, where the
+# metadata's would be another pointer type to the same type, which {$T-} keeps apart (the VCL's LTileInfo.puColumns :=
+# Columns of a PUINT and CurState := prgDayState of a PMonthDayState).
+LVITEMW.puColumns - PUINT
+LVTILEINFO.puColumns - PUINT
+NMDAYSTATE.prgDayState - PMonthDayState

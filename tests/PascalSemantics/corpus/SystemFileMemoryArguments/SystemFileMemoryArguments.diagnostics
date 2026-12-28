@@ -1,0 +1,21 @@
+SystemFileMemoryArguments.dpr(23,14) E2008: Incompatible types
+SystemFileMemoryArguments.dpr(26,17) E2008: Incompatible types
+SystemFileMemoryArguments.dpr(29,8) E2008: Incompatible types
+SystemFileMemoryArguments.dpr(32,11) E2008: Incompatible types
+SystemFileMemoryArguments.dpr(35,13) E2008: Incompatible types
+SystemFileMemoryArguments.dpr(38,19) E2008: Incompatible types
+SystemFileMemoryArguments.dpr(41,10) E2008: Incompatible types
+SystemFileMemoryArguments.dpr(44,14) E2008: Incompatible types
+SystemFileMemoryArguments.dpr(47,17) E2008: Incompatible types
+SystemFileMemoryArguments.dpr(50,10) E2008: Incompatible types
+SystemFileMemoryArguments.dpr(53,13) E2008: Incompatible types
+SystemFileMemoryArguments.dpr(56,15) E2008: Incompatible types
+SystemFileMemoryArguments.dpr(59,18) E2008: Incompatible types
+SystemFileMemoryArguments.dpr(62,8) E2036: Variable required
+SystemFileMemoryArguments.dpr(65,11) E2197: Constant object cannot be passed as var parameter
+SystemFileMemoryArguments.dpr(68,14) E2010: Incompatible types: 'Int64' and 'string'
+SystemFileMemoryArguments.dpr(71,12) E2197: Constant object cannot be passed as var parameter
+SystemFileMemoryArguments.dpr(74,14) E2008: Incompatible types
+SystemFileMemoryArguments.dpr(77,16) E2197: Constant object cannot be passed as var parameter
+SystemFileMemoryArguments.dpr(80,13) E2008: Incompatible types
+SystemFileMemoryArguments.dpr(83,17) E2008: Incompatible types

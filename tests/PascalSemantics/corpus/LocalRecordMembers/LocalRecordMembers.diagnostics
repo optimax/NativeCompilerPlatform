@@ -1,0 +1,26 @@
+LocalRecordMembers.dpr(18,7) E2433: Method declarations not allowed in anonymous record or local record type
+LocalRecordMembers.dpr(28,5) E2433: Method declarations not allowed in anonymous record or local record type
+LocalRecordMembers.dpr(36,5) E2434: Property declarations not allowed in anonymous record or local record type
+LocalRecordMembers.dpr(41,5) E2435: Class member declarations not allowed in anonymous record or local record type
+LocalRecordMembers.dpr(45,5) E2435: Class member declarations not allowed in anonymous record or local record type
+LocalRecordMembers.dpr(50,3) E2437: Constant declarations not allowed in anonymous record or local record type
+LocalRecordMembers.dpr(52,5) E2433: Method declarations not allowed in anonymous record or local record type
+LocalRecordMembers.dpr(53,3) E2436: Type declarations not allowed in anonymous record or local record type
+LocalRecordMembers.dpr(55,3) E2437: Constant declarations not allowed in anonymous record or local record type
+LocalRecordMembers.dpr(74,5) E2433: Method declarations not allowed in anonymous record or local record type
+LocalRecordMembers.dpr(79,5) E2435: Class member declarations not allowed in anonymous record or local record type
+LocalRecordMembers.dpr(80,3) E2436: Type declarations not allowed in anonymous record or local record type
+LocalRecordMembers.dpr(85,5) E2433: Method declarations not allowed in anonymous record or local record type
+LocalRecordMembers.dpr(89,5) E2434: Property declarations not allowed in anonymous record or local record type
+LocalRecordMembers.dpr(74,15) E2065: Unsatisfied forward or external declaration: 'TLR.M'
+LocalRecordMembers.dpr(85,15) E2065: Unsatisfied forward or external declaration: ':1.AM'
+LocalRecordMembers.dpr(97,5) E2433: Method declarations not allowed in anonymous record or local record type
+LocalRecordMembers.dpr(97,15) E2065: Unsatisfied forward or external declaration: 'TMR.MM'
+LocalRecordMembers.dpr(18,17) E2065: Unsatisfied forward or external declaration: ':TG.:1.M'
+LocalRecordMembers.dpr(28,15) E2065: Unsatisfied forward or external declaration: ':2.M'
+LocalRecordMembers.dpr(29,14) E2065: Unsatisfied forward or external declaration: ':2.F'
+LocalRecordMembers.dpr(32,17) E2065: Unsatisfied forward or external declaration: ':2.Create'
+LocalRecordMembers.dpr(37,15) E2065: Unsatisfied forward or external declaration: ':3.M'
+LocalRecordMembers.dpr(45,21) E2065: Unsatisfied forward or external declaration: ':5.CM'
+LocalRecordMembers.dpr(46,15) E2065: Unsatisfied forward or external declaration: ':5.M'
+LocalRecordMembers.dpr(52,15) E2065: Unsatisfied forward or external declaration: ':6.M'

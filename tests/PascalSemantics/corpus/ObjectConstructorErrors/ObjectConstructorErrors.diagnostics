@@ -1,0 +1,11 @@
+ObjectConstructorErrors.dpr(29,21) E2066: Missing operator or semicolon
+ObjectConstructorErrors.dpr(30,6) E2012: Type of expression must be BOOLEAN
+ObjectConstructorErrors.dpr(37,5) E2078: Procedure FAIL only allowed in object constructor
+ObjectConstructorErrors.dpr(45,3) E2078: Procedure FAIL only allowed in object constructor
+ObjectConstructorErrors.dpr(50,3) E2078: Procedure FAIL only allowed in object constructor
+ObjectConstructorErrors.dpr(56,3) E2078: Procedure FAIL only allowed in object constructor
+ObjectConstructorErrors.dpr(61,3) E2078: Procedure FAIL only allowed in object constructor
+ObjectConstructorErrors.dpr(71,9) E2010: Incompatible types: 'Boolean' and 'Pointer'
+ObjectConstructorErrors.dpr(72,8) E2010: Incompatible types: 'Integer' and 'Pointer'
+ObjectConstructorErrors.dpr(73,6) E2012: Type of expression must be BOOLEAN
+ObjectConstructorErrors.dpr(76,3) E2078: Procedure FAIL only allowed in object constructor

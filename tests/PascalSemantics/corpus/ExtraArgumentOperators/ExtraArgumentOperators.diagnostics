@@ -1,0 +1,65 @@
+ExtraArgumentOperators.dpr(18,37) E2029: ')' expected but ',' found
+ExtraArgumentOperators.dpr(18,60) E2029: 'END' expected but ')' found
+ExtraArgumentOperators.dpr(19,36) E2029: ')' expected but ',' found
+ExtraArgumentOperators.dpr(19,59) E2029: 'END' expected but ')' found
+ExtraArgumentOperators.dpr(20,41) E2029: ')' expected but ',' found
+ExtraArgumentOperators.dpr(20,64) E2029: 'END' expected but ')' found
+ExtraArgumentOperators.dpr(21,41) E2029: ')' expected but ',' found
+ExtraArgumentOperators.dpr(21,55) E2029: 'END' expected but ')' found
+ExtraArgumentOperators.dpr(22,47) E2029: ')' expected but ',' found
+ExtraArgumentOperators.dpr(22,70) E2010: Incompatible types: 'string' and 'Integer'
+ExtraArgumentOperators.dpr(23,40) E2029: ')' expected but ',' found
+ExtraArgumentOperators.dpr(23,65) E2008: Incompatible types
+ExtraArgumentOperators.dpr(24,39) E2029: ')' expected but ',' found
+ExtraArgumentOperators.dpr(24,62) E2029: 'END' expected but ')' found
+ExtraArgumentOperators.dpr(25,39) E2029: ')' expected but ',' found
+ExtraArgumentOperators.dpr(25,54) E2029: 'IN' expected but identifier 'B' found
+ExtraArgumentOperators.dpr(25,65) E2015: Operator not applicable to this operand type
+ExtraArgumentOperators.dpr(26,39) E2029: ')' expected but ',' found
+ExtraArgumentOperators.dpr(26,56) E2015: Operator not applicable to this operand type
+ExtraArgumentOperators.dpr(27,38) E2029: ')' expected but ',' found
+ExtraArgumentOperators.dpr(27,53) E2029: 'IN' expected but '[' found
+ExtraArgumentOperators.dpr(28,39) E2029: ')' expected but ',' found
+ExtraArgumentOperators.dpr(28,52) E2016: Array type required
+ExtraArgumentOperators.dpr(28,63) E2029: 'END' expected but ')' found
+ExtraArgumentOperators.dpr(29,43) E2029: ')' expected but ',' found
+ExtraArgumentOperators.dpr(30,49) E2029: ')' expected but ',' found
+ExtraArgumentOperators.dpr(30,73) E2029: 'END' expected but ')' found
+ExtraArgumentOperators.dpr(31,45) E2029: ')' expected but ',' found
+ExtraArgumentOperators.dpr(31,58) E2016: Array type required
+ExtraArgumentOperators.dpr(31,69) E2029: 'END' expected but ')' found
+ExtraArgumentOperators.dpr(32,38) E2029: ')' expected but ',' found
+ExtraArgumentOperators.dpr(32,50) E2066: Missing operator or semicolon
+ExtraArgumentOperators.dpr(32,61) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentOperators.dpr(33,38) E2029: ')' expected but ',' found
+ExtraArgumentOperators.dpr(34,35) E2029: ')' expected but ',' found
+ExtraArgumentOperators.dpr(34,34) W1057: Implicit string cast from 'ShortString' to 'string'
+ExtraArgumentOperators.dpr(34,58) E2015: Operator not applicable to this operand type
+ExtraArgumentOperators.dpr(35,39) E2029: ')' expected but ',' found
+ExtraArgumentOperators.dpr(35,38) W1057: Implicit string cast from 'ShortString' to 'string'
+ExtraArgumentOperators.dpr(35,43) E2015: Operator not applicable to this operand type
+ExtraArgumentOperators.dpr(36,45) E2029: ')' expected but ',' found
+ExtraArgumentOperators.dpr(36,69) E2029: 'END' expected but ')' found
+ExtraArgumentOperators.dpr(40,16) E2029: ')' expected but ',' found
+ExtraArgumentOperators.dpr(42,5) E2029: 'IN' expected but identifier 'B' found
+ExtraArgumentOperators.dpr(43,5) E2015: Operator not applicable to this operand type
+ExtraArgumentOperators.dpr(50,16) E2029: ')' expected but ',' found
+ExtraArgumentOperators.dpr(53,5) E2016: Array type required
+ExtraArgumentOperators.dpr(54,5) E2029: 'END' expected but ')' found
+ExtraArgumentOperators.dpr(61,16) E2029: ')' expected but ',' found
+ExtraArgumentOperators.dpr(63,5) E2066: Missing operator or semicolon
+ExtraArgumentOperators.dpr(64,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentOperators.dpr(71,19) E2029: ')' expected but ',' found
+ExtraArgumentOperators.dpr(73,5) E2029: ',' or ')' expected but identifier 'I' found
+ExtraArgumentOperators.dpr(74,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentOperators.dpr(80,56) E2029: ')' expected but ',' found
+ExtraArgumentOperators.dpr(80,79) E2015: Operator not applicable to this operand type
+ExtraArgumentOperators.dpr(81,40) E2029: ')' expected but ',' found
+ExtraArgumentOperators.dpr(81,63) E2015: Operator not applicable to this operand type
+ExtraArgumentOperators.dpr(85,11) E2029: ')' expected but ',' found
+ExtraArgumentOperators.dpr(85,26) E2029: 'IN' expected but identifier 'B' found
+ExtraArgumentOperators.dpr(85,37) E2015: Operator not applicable to this operand type
+ExtraArgumentOperators.dpr(93,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentOperators.dpr(94,4) E2671: Record, object, class type, or type helper required
+ExtraArgumentOperators.dpr(96,1) E2029: 'END' expected but end of file found
+ExtraArgumentOperators.dpr(96,1) E2029: ';' expected but end of file found

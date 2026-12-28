@@ -1,0 +1,9 @@
+UntypedWriteErrors.dpr(16,11) E2054: Illegal type in Write/Writeln statement
+UntypedWriteErrors.dpr(21,9) E2054: Illegal type in Write/Writeln statement
+UntypedWriteErrors.dpr(26,16) E2054: Illegal type in Write/Writeln statement
+UntypedWriteErrors.dpr(33,14) E2054: Illegal type in Write/Writeln statement
+UntypedWriteErrors.dpr(40,13) E2054: Illegal type in Write/Writeln statement
+UntypedWriteErrors.dpr(49,9) E2054: Illegal type in Write/Writeln statement
+UntypedWriteErrors.dpr(54,22) E2054: Illegal type in Write/Writeln statement
+UntypedWriteErrors.dpr(61,11) E2054: Illegal type in Write/Writeln statement
+UntypedWriteErrors.dpr(62,11) E2054: Illegal type in Write/Writeln statement

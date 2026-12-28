@@ -1,0 +1,4 @@
+BeginMissingAtEnd.dpr(13,3) H2164: Variable 'K' is declared but never used in 'W'
+BeginMissingAtEnd.dpr(22,1) E2029: BEGIN expected but END found
+BeginMissingAtEnd.dpr(22,1) E2029: ';' expected but 'VAR' found
+BeginMissingAtEnd.dpr(37,8) E2010: Incompatible types: 'Integer' and 'Char'

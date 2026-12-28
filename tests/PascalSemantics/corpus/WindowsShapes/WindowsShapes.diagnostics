@@ -1,0 +1,9 @@
+ShapesUnit.pas(10,5) H2219: Private symbol 'State' declared but never used
+WindowsShapes.dpr(37,13) E2026: Constant expression expected
+WindowsShapes.dpr(72,13) E2010: Incompatible types: 'TMethod' and 'Pointer'
+WindowsShapes.dpr(73,15) E2010: Incompatible types: 'TCallback' and 'Pointer'
+WindowsShapes.dpr(74,12) E2010: Incompatible types: 'TPlain' and 'PInteger'
+WindowsShapes.dpr(78,18) E2015: Operator not applicable to this operand type
+WindowsShapes.dpr(87,12) E2010: Incompatible types: 'Integer' and 'TGUID'
+WindowsShapes.dpr(91,12) E2130: Cannot read a write-only property
+WindowsShapes.dpr(93,10) E2361: Cannot access private symbol TCanvas.State

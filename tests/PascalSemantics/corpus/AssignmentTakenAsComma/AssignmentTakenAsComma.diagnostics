@@ -1,0 +1,44 @@
+AssignmentTakenAsComma.dpr(20,11) E2035: Not enough actual parameters
+AssignmentTakenAsComma.dpr(21,5) E2035: Not enough actual parameters
+AssignmentTakenAsComma.dpr(21,21) E2008: Incompatible types
+AssignmentTakenAsComma.dpr(24,8) E2010: Incompatible types: 'Integer' and 'Char'
+AssignmentTakenAsComma.dpr(27,11) E2035: Not enough actual parameters
+AssignmentTakenAsComma.dpr(28,5) E2035: Not enough actual parameters
+AssignmentTakenAsComma.dpr(28,22) E2029: ')' expected but ';' found
+AssignmentTakenAsComma.dpr(31,8) E2010: Incompatible types: 'Integer' and 'Char'
+AssignmentTakenAsComma.dpr(35,5) E2035: Not enough actual parameters
+AssignmentTakenAsComma.dpr(35,21) E2008: Incompatible types
+AssignmentTakenAsComma.dpr(38,8) E2010: Incompatible types: 'Integer' and 'Char'
+AssignmentTakenAsComma.dpr(41,11) E2035: Not enough actual parameters
+AssignmentTakenAsComma.dpr(42,5) E2035: Not enough actual parameters
+AssignmentTakenAsComma.dpr(42,27) E2029: ')' expected but ';' found
+AssignmentTakenAsComma.dpr(43,8) E2010: Incompatible types: 'Integer' and 'Char'
+AssignmentTakenAsComma.dpr(46,8) E2010: Incompatible types: 'Integer' and 'Char'
+AssignmentTakenAsComma.dpr(49,11) E2035: Not enough actual parameters
+AssignmentTakenAsComma.dpr(50,5) E2035: Not enough actual parameters
+AssignmentTakenAsComma.dpr(50,33) E2029: ')' expected but identifier 'J' found
+AssignmentTakenAsComma.dpr(53,8) E2010: Incompatible types: 'Integer' and 'Char'
+AssignmentTakenAsComma.dpr(56,13) E2035: Not enough actual parameters
+AssignmentTakenAsComma.dpr(57,5) E2035: Not enough actual parameters
+AssignmentTakenAsComma.dpr(57,21) E2008: Incompatible types
+AssignmentTakenAsComma.dpr(60,8) E2010: Incompatible types: 'Integer' and 'Char'
+AssignmentTakenAsComma.dpr(63,13) E2035: Not enough actual parameters
+AssignmentTakenAsComma.dpr(64,3) E2008: Incompatible types
+AssignmentTakenAsComma.dpr(64,21) E2008: Incompatible types
+AssignmentTakenAsComma.dpr(67,8) E2010: Incompatible types: 'Integer' and 'Char'
+AssignmentTakenAsComma.dpr(70,13) E2035: Not enough actual parameters
+AssignmentTakenAsComma.dpr(71,5) E2035: Not enough actual parameters
+AssignmentTakenAsComma.dpr(71,24) E2029: ')' expected but ';' found
+AssignmentTakenAsComma.dpr(74,8) E2010: Incompatible types: 'Integer' and 'Char'
+AssignmentTakenAsComma.dpr(77,11) E2035: Not enough actual parameters
+AssignmentTakenAsComma.dpr(78,3) E2008: Incompatible types
+AssignmentTakenAsComma.dpr(78,22) E2029: ')' expected but ';' found
+AssignmentTakenAsComma.dpr(81,8) E2010: Incompatible types: 'Integer' and 'Char'
+AssignmentTakenAsComma.dpr(84,15) E2035: Not enough actual parameters
+AssignmentTakenAsComma.dpr(84,31) E2008: Incompatible types
+AssignmentTakenAsComma.dpr(87,8) E2010: Incompatible types: 'Integer' and 'Char'
+AssignmentTakenAsComma.dpr(90,15) E2035: Not enough actual parameters
+AssignmentTakenAsComma.dpr(93,8) E2010: Incompatible types: 'Integer' and 'Char'
+AssignmentTakenAsComma.dpr(96,12) E2035: Not enough actual parameters
+AssignmentTakenAsComma.dpr(96,28) E2008: Incompatible types
+AssignmentTakenAsComma.dpr(99,8) E2010: Incompatible types: 'Integer' and 'Char'

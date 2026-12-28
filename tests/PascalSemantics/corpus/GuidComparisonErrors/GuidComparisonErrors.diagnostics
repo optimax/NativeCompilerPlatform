@@ -1,0 +1,11 @@
+GuidComparisonErrors.dpr(25,8) E2232: Interface 'INoGuid' has no interface identification
+GuidComparisonErrors.dpr(26,12) E2232: Interface 'INoGuid' has no interface identification
+GuidComparisonErrors.dpr(27,8) E2232: Interface 'INoGuid' has no interface identification
+GuidComparisonErrors.dpr(28,13) E2015: Operator not applicable to this operand type
+GuidComparisonErrors.dpr(29,13) E2015: Operator not applicable to this operand type
+GuidComparisonErrors.dpr(30,13) E2015: Operator not applicable to this operand type
+GuidComparisonErrors.dpr(31,10) E2015: Operator not applicable to this operand type
+GuidComparisonErrors.dpr(32,10) E2015: Operator not applicable to this operand type
+GuidComparisonErrors.dpr(33,13) E2015: Operator not applicable to this operand type
+GuidComparisonErrors.dpr(34,13) E2015: Operator not applicable to this operand type
+GuidComparisonErrors.dpr(35,10) E2015: Operator not applicable to this operand type

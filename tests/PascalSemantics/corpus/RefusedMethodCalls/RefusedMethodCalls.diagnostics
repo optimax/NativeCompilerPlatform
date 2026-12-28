@@ -1,0 +1,48 @@
+RefusedMethodCalls.dpr(15,15) E2252: Method 'C1' with identical parameters already exists
+RefusedMethodCalls.dpr(20,15) E2252: Method 'M' with identical parameters already exists
+RefusedMethodCalls.dpr(22,14) E2252: Method 'F' with identical parameters already exists
+RefusedMethodCalls.dpr(24,15) E2252: Method 'P' with identical parameters already exists
+RefusedMethodCalls.dpr(27,15) E2252: Method 'Q' with identical parameters already exists
+RefusedMethodCalls.dpr(29,15) E2254: Overloaded procedure 'A1' must be marked with the 'overload' directive
+RefusedMethodCalls.dpr(31,15) E2267: Previous declaration of 'A2' was not marked with the 'overload' directive
+RefusedMethodCalls.dpr(33,15) E2254: Overloaded procedure 'A3' must be marked with the 'overload' directive
+RefusedMethodCalls.dpr(34,5) E2252: Method 'A3' with identical parameters already exists
+RefusedMethodCalls.dpr(35,15) E2252: Method 'K' with identical parameters already exists
+RefusedMethodCalls.dpr(69,3) E2251: Ambiguous overloaded call to 'V'
+RefusedMethodCalls.dpr(70,8) E2010: Incompatible types: 'Integer' and 'Char'
+RefusedMethodCalls.dpr(45,15) E2494: Related method: procedure TV.V(string);
+RefusedMethodCalls.dpr(43,15) E2494: Related method: procedure TV.V(Integer);
+RefusedMethodCalls.dpr(84,5) E2251: Ambiguous overloaded call to 'M'
+RefusedMethodCalls.dpr(85,10) E2251: Ambiguous overloaded call to 'F'
+RefusedMethodCalls.dpr(86,10) E2251: Ambiguous overloaded call to 'F'
+RefusedMethodCalls.dpr(86,8) E2010: Incompatible types: 'string' and 'Integer'
+RefusedMethodCalls.dpr(87,5) E2251: Ambiguous overloaded call to 'P'
+RefusedMethodCalls.dpr(89,5) E2251: Ambiguous overloaded call to 'Q'
+RefusedMethodCalls.dpr(90,8) E2034: Too many actual parameters
+RefusedMethodCalls.dpr(91,8) E2010: Incompatible types: 'Integer' and 'Char'
+RefusedMethodCalls.dpr(92,5) E2251: Ambiguous overloaded call to 'A3'
+RefusedMethodCalls.dpr(93,5) E2251: Ambiguous overloaded call to 'K'
+RefusedMethodCalls.dpr(94,6) E2251: Ambiguous overloaded call to 'K'
+RefusedMethodCalls.dpr(95,5) E2251: Ambiguous overloaded call to 'C1'
+RefusedMethodCalls.dpr(96,8) E2010: Incompatible types: 'Integer' and 'Char'
+RefusedMethodCalls.dpr(27,15) E2494: Related method: procedure TC.Q(string);
+RefusedMethodCalls.dpr(26,15) E2494: Related method: procedure TC.Q(string);
+RefusedMethodCalls.dpr(97,8) E2010: Incompatible types: 'Integer' and 'Char'
+RefusedMethodCalls.dpr(19,15) E2494: Related method: procedure TC.M(Integer);
+RefusedMethodCalls.dpr(20,15) E2494: Related method: procedure TC.M(Integer);
+RefusedMethodCalls.dpr(98,8) E2010: Incompatible types: 'Integer' and 'Char'
+RefusedMethodCalls.dpr(36,15) E2494: Related method: procedure TC.W(Integer);
+RefusedMethodCalls.dpr(38,15) E2494: Related method: procedure TC.W(Double);
+RefusedMethodCalls.dpr(37,15) E2494: Related method: procedure TC.W(string);
+RefusedMethodCalls.dpr(99,8) E2010: Incompatible types: 'Integer' and 'Char'
+RefusedMethodCalls.dpr(73,11) E2494: Related method: procedure W(Integer);
+RefusedMethodCalls.dpr(75,11) E2494: Related method: procedure W(Double);
+RefusedMethodCalls.dpr(74,11) E2494: Related method: procedure W(string);
+RefusedMethodCalls.dpr(20,15) E2065: Unsatisfied forward or external declaration: 'TC.M'
+RefusedMethodCalls.dpr(22,14) E2065: Unsatisfied forward or external declaration: 'TC.F'
+RefusedMethodCalls.dpr(24,15) E2065: Unsatisfied forward or external declaration: 'TC.P'
+RefusedMethodCalls.dpr(26,15) E2065: Unsatisfied forward or external declaration: 'TC.Q'
+RefusedMethodCalls.dpr(29,15) E2065: Unsatisfied forward or external declaration: 'TC.A1'
+RefusedMethodCalls.dpr(31,15) E2065: Unsatisfied forward or external declaration: 'TC.A2'
+RefusedMethodCalls.dpr(33,15) E2065: Unsatisfied forward or external declaration: 'TC.A3'
+RefusedMethodCalls.dpr(35,15) E2065: Unsatisfied forward or external declaration: 'TC.K'

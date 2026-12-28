@@ -1,0 +1,8 @@
+// Native Compiler Platform forum text overrides.
+
+export const texts = {
+    "en": {
+        "forum.home": "Forum",
+        "forum.poweredBy": "The forum is powered by Optimax WASP."
+    }
+};

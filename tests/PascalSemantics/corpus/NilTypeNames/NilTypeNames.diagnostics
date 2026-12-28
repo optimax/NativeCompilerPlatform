@@ -1,0 +1,8 @@
+NilTypeNames.dpr(30,8) E2010: Incompatible types: 'string' and 'Pointer'
+NilTypeNames.dpr(31,8) E2010: Incompatible types: 'Integer' and 'Pointer'
+NilTypeNames.dpr(32,8) E2010: Incompatible types: 'Double' and 'Pointer'
+NilTypeNames.dpr(33,8) E2010: Incompatible types: 'TRec' and 'Pointer'
+NilTypeNames.dpr(34,8) E2010: Incompatible types: 'Char' and 'Pointer'
+NilTypeNames.dpr(35,8) E2010: Incompatible types: 'Boolean' and 'Pointer'
+NilTypeNames.dpr(36,11) E2010: Incompatible types: 'Integer' and 'Pointer'
+NilTypeNames.dpr(37,11) E2010: Incompatible types: 'string' and 'Pointer'

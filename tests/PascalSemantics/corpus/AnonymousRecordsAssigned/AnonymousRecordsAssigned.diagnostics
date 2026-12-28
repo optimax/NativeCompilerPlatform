@@ -1,0 +1,23 @@
+AnonymousRecordsAssigned.dpr(34,8) E2010: Incompatible types: ':2' and ':3'
+AnonymousRecordsAssigned.dpr(35,8) E2010: Incompatible types: ':3' and ':2'
+AnonymousRecordsAssigned.dpr(36,8) E2010: Incompatible types: ':6' and ':2'
+AnonymousRecordsAssigned.dpr(37,8) E2010: Incompatible types: ':5' and ':2'
+AnonymousRecordsAssigned.dpr(38,10) E2010: Incompatible types: '::7.:1' and ':2'
+AnonymousRecordsAssigned.dpr(39,8) E2010: Incompatible types: 'Variant' and ':2'
+AnonymousRecordsAssigned.dpr(40,8) E2010: Incompatible types: ':2' and 'Integer'
+AnonymousRecordsAssigned.dpr(41,8) E2010: Incompatible types: 'Integer' and ':2'
+AnonymousRecordsAssigned.dpr(42,8) E2010: Incompatible types: 'TR' and ':2'
+AnonymousRecordsAssigned.dpr(43,8) E2010: Incompatible types: ':2' and 'TR'
+AnonymousRecordsAssigned.dpr(44,8) E2010: Incompatible types: ':2' and 'RecordsUnit.:1'
+AnonymousRecordsAssigned.dpr(45,9) E2010: Incompatible types: 'RecordsUnit.:2' and ':2'
+AnonymousRecordsAssigned.dpr(53,8) E2010: Incompatible types: ':2' and ':1'
+AnonymousRecordsAssigned.dpr(54,8) E2008: Incompatible types
+AnonymousRecordsAssigned.dpr(55,8) E2010: Incompatible types: ':3' and ':2'
+AnonymousRecordsAssigned.dpr(56,9) E2010: Incompatible types: ':1' and ':2'
+AnonymousRecordsAssigned.dpr(64,8) E2008: Incompatible types
+AnonymousRecordsAssigned.dpr(65,8) E2010: Incompatible types: ':5' and ':2'
+AnonymousRecordsAssigned.dpr(66,8) E2010: Incompatible types: ':3' and ':1'
+AnonymousRecordsAssigned.dpr(76,8) E2008: Incompatible types
+AnonymousRecordsAssigned.dpr(77,8) E2008: Incompatible types
+AnonymousRecordsAssigned.dpr(78,9) E2008: Incompatible types
+AnonymousRecordsAssigned.dpr(79,8) E2008: Incompatible types

@@ -1,0 +1,10 @@
+UnitRoutinesAfterSections.dpr(18,11) E2070: Unknown directive: 'P'
+UnitRoutinesAfterSections.dpr(22,8) E2010: Incompatible types: 'Integer' and 'Char'
+UnitRoutinesAfterSections.dpr(23,3) E2003: Undeclared identifier: 'A'
+UnitRoutinesAfterSections.dpr(25,10) E2023: Function needs result type
+UnitRoutinesAfterSections.dpr(28,8) E2003: Undeclared identifier: 'Missing1'
+UnitRoutinesAfterSections.dpr(30,10) E2029: Declaration expected but ';' found
+UnitRoutinesAfterSections.dpr(32,8) E2010: Incompatible types: 'Integer' and 'Char'
+UnitRoutinesAfterSections.dpr(35,8) E2003: Undeclared identifier: 'Missing2'
+UnitRoutinesAfterSections.dpr(36,4) E2671: Record, object, class type, or type helper required
+UnitRoutinesAfterSections.dpr(38,1) E2029: 'END' expected but end of file found

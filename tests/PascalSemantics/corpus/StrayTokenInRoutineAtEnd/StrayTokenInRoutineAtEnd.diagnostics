@@ -1,0 +1,2 @@
+StrayTokenInRoutineAtEnd.dpr(11,1) E2029: Declaration expected but ';' found
+StrayTokenInRoutineAtEnd.dpr(14,1) E2029: ';' expected but end of file found

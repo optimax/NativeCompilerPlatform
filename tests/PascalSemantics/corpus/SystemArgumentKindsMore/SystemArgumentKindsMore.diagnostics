@@ -1,0 +1,16 @@
+SystemArgumentKindsMore.dpr(44,16) E2197: Constant object cannot be passed as var parameter
+SystemArgumentKindsMore.dpr(50,19) E2008: Incompatible types
+SystemArgumentKindsMore.dpr(56,22) E2008: Incompatible types
+SystemArgumentKindsMore.dpr(59,10) E2008: Incompatible types
+SystemArgumentKindsMore.dpr(65,13) E2008: Incompatible types
+SystemArgumentKindsMore.dpr(71,14) E2008: Incompatible types
+SystemArgumentKindsMore.dpr(77,14) E2197: Constant object cannot be passed as var parameter
+SystemArgumentKindsMore.dpr(83,18) E2008: Incompatible types
+SystemArgumentKindsMore.dpr(86,10) E2008: Incompatible types
+SystemArgumentKindsMore.dpr(92,10) E2064: Left side cannot be assigned to
+SystemArgumentKindsMore.dpr(98,14) E2008: Incompatible types
+SystemArgumentKindsMore.dpr(104,12) E2197: Constant object cannot be passed as var parameter
+SystemArgumentKindsMore.dpr(110,15) E2008: Incompatible types
+SystemArgumentKindsMore.dpr(116,18) E2008: Incompatible types
+SystemArgumentKindsMore.dpr(122,8) E2036: Variable required
+SystemArgumentKindsMore.dpr(128,11) E2197: Constant object cannot be passed as var parameter

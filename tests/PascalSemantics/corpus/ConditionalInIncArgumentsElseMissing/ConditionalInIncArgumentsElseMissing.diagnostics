@@ -1,0 +1,6 @@
+ConditionalInIncArgumentsElseMissing.dpr(16,22) E2029: ')' expected but ',' found
+ConditionalInIncArgumentsElseMissing.dpr(17,5) E2029: ')' expected but ']' found
+ConditionalInIncArgumentsElseMissing.dpr(18,5) E2066: Missing operator or semicolon
+ConditionalInIncArgumentsElseMissing.dpr(22,5) E2029: 'ELSE' expected but ':=' found
+ConditionalInIncArgumentsElseMissing.dpr(30,5) E2029: ')' expected but ':=' found
+ConditionalInIncArgumentsElseMissing.dpr(34,10) E2003: Undeclared identifier: 'After'

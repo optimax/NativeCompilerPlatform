@@ -1,0 +1,12 @@
+ManagedRecordDeclarationsUnit.pas(20,10) E2635: Declaring a managed record constant in const section is not allowed
+ManagedRecordDeclarationsUnit.pas(23,10) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarationsUnit.pas(25,10) E2634: Declaring a managed record with absolute directive is not allowed
+ManagedRecordDeclarationsUnit.pas(28,7) E2653: Declaring a managed record threadvar is not allowed
+ManagedRecordDeclarationsUnit.pas(33,11) E2635: Declaring a managed record constant in const section is not allowed
+ManagedRecordDeclarationsUnit.pas(36,25) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarationsUnit.pas(38,11) E2634: Declaring a managed record with absolute directive is not allowed
+ManagedRecordDeclarationsUnit.pas(41,7) E2653: Declaring a managed record threadvar is not allowed
+ManagedRecordDeclarationsUnit.pas(42,17) E2194: Cannot initialize thread local variables
+ManagedRecordDeclarationsUnit.pas(51,10) E2635: Declaring a managed record constant in const section is not allowed
+ManagedRecordDeclarationsUnit.pas(54,10) E2634: Declaring a managed record with absolute directive is not allowed
+ManagedRecordDeclarationsInUnit.dpr(9,3) F2063: Could not compile used unit 'ManagedRecordDeclarationsUnit.pas'

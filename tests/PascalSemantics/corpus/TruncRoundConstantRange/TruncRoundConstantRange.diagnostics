@@ -1,0 +1,9 @@
+TruncRoundConstantRange.dpr(19,17) W1012: Constant expression violates subrange bounds
+TruncRoundConstantRange.dpr(29,8) W1012: Constant expression violates subrange bounds
+TruncRoundConstantRange.dpr(30,8) W1012: Constant expression violates subrange bounds
+TruncRoundConstantRange.dpr(31,8) W1012: Constant expression violates subrange bounds
+TruncRoundConstantRange.dpr(32,8) W1012: Constant expression violates subrange bounds
+TruncRoundConstantRange.dpr(33,8) W1012: Constant expression violates subrange bounds
+TruncRoundConstantRange.dpr(30,3) H2077: Value assigned to 'I' never used
+TruncRoundConstantRange.dpr(29,3) H2077: Value assigned to 'I' never used
+TruncRoundConstantRange.dpr(28,3) H2077: Value assigned to 'L' never used

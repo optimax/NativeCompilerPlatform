@@ -1,0 +1,11 @@
+ClassOfConstant.dpr(13,7) E2058: Class, interface and object types only allowed in type section
+ClassOfConstant.dpr(13,24) E2029: ',' or ':' expected but '=' found
+ClassOfConstant.dpr(14,5) E2029: ',' or ':' expected but '=' found
+ClassOfConstant.dpr(16,6) E2029: '=' expected but ';' found
+ClassOfConstant.dpr(18,7) E2058: Class, interface and object types only allowed in type section
+ClassOfConstant.dpr(18,24) E2029: ',' or ':' expected but '=' found
+ClassOfConstant.dpr(18,36) E2029: '..' expected but ';' found
+ClassOfConstant.dpr(19,6) E2029: '=' expected but ';' found
+ClassOfConstant.dpr(26,8) E2003: Undeclared identifier: 'N'
+ClassOfConstant.dpr(28,12) E2003: Undeclared identifier: 'M'
+ClassOfConstant.dpr(29,12) E2003: Undeclared identifier: 'Z'

@@ -1,0 +1,7 @@
+ClassSpecialSelf.dpr(30,3) E2003: Undeclared identifier: 'Self'
+ClassSpecialSelf.dpr(31,13) E2066: Missing operator or semicolon
+ClassSpecialSelf.dpr(32,16) E2029: ',' or ')' expected but identifier 'ClassName' found
+ClassSpecialSelf.dpr(41,8) E2003: Undeclared identifier: 'Self'
+ClassSpecialSelf.dpr(54,8) E2003: Undeclared identifier: 'Self'
+ClassSpecialSelf.dpr(60,3) E2003: Undeclared identifier: 'Self'
+ClassSpecialSelf.dpr(66,8) E2003: Undeclared identifier: 'Self'

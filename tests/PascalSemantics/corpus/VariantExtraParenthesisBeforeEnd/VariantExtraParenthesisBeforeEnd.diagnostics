@@ -1,0 +1,4 @@
+VariantExtraParenthesisBeforeEnd.dpr(14,22) E2029: ';' expected but '(' found
+VariantExtraParenthesisBeforeEnd.dpr(15,3) E2029: ';' expected but 'END' found
+VariantExtraParenthesisBeforeEnd.dpr(20,6) E2003: Undeclared identifier: 'TQ'
+VariantExtraParenthesisBeforeEnd.dpr(23,8) E2010: Incompatible types: 'Integer' and 'Char'

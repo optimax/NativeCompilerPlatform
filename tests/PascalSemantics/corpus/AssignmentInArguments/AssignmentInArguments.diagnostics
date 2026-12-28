@@ -1,0 +1,25 @@
+AssignmentInArguments.dpr(23,3) E2035: Not enough actual parameters
+AssignmentInArguments.dpr(27,8) E2010: Incompatible types: 'Integer' and 'Char'
+AssignmentInArguments.dpr(30,14) E2029: ')' expected but ':=' found
+AssignmentInArguments.dpr(34,8) E2010: Incompatible types: 'Integer' and 'Char'
+AssignmentInArguments.dpr(38,7) E2035: Not enough actual parameters
+AssignmentInArguments.dpr(42,8) E2010: Incompatible types: 'Integer' and 'Char'
+AssignmentInArguments.dpr(45,18) E2029: ')' expected but ':=' found
+AssignmentInArguments.dpr(49,8) E2010: Incompatible types: 'Integer' and 'Char'
+AssignmentInArguments.dpr(52,18) E2029: ')' expected but ':=' found
+AssignmentInArguments.dpr(56,8) E2010: Incompatible types: 'Integer' and 'Char'
+AssignmentInArguments.dpr(59,11) E2029: ')' expected but ':=' found
+AssignmentInArguments.dpr(59,23) E2015: Operator not applicable to this operand type
+AssignmentInArguments.dpr(63,8) E2010: Incompatible types: 'Integer' and 'Char'
+AssignmentInArguments.dpr(66,18) E2029: ')' expected but ':=' found
+AssignmentInArguments.dpr(66,30) E2066: Missing operator or semicolon
+AssignmentInArguments.dpr(70,8) E2010: Incompatible types: 'Integer' and 'Char'
+AssignmentInArguments.dpr(73,3) E2035: Not enough actual parameters
+AssignmentInArguments.dpr(73,27) E2015: Operator not applicable to this operand type
+AssignmentInArguments.dpr(77,8) E2010: Incompatible types: 'Integer' and 'Char'
+AssignmentInArguments.dpr(80,14) E2029: ')' expected but ':=' found
+AssignmentInArguments.dpr(80,26) E2066: Missing operator or semicolon
+AssignmentInArguments.dpr(84,8) E2010: Incompatible types: 'Integer' and 'Char'
+AssignmentInArguments.dpr(87,17) E2029: ')' expected but ':=' found
+AssignmentInArguments.dpr(87,29) E2015: Operator not applicable to this operand type
+AssignmentInArguments.dpr(91,8) E2010: Incompatible types: 'Integer' and 'Char'

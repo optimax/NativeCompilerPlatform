@@ -1,0 +1,37 @@
+CutInStatementHeaders.dpr(15,3) E2003: Undeclared identifier: 'Lost'
+CutInStatementHeaders.dpr(16,11) E2029: 'THEN' expected but identifier 'Y' found
+CutInStatementHeaders.dpr(20,10) E2010: Incompatible types: 'Integer' and 'Char'
+CutInStatementHeaders.dpr(23,10) E2010: Incompatible types: 'Integer' and 'Char'
+CutInStatementHeaders.dpr(24,8) E2010: Incompatible types: 'Integer' and 'Char'
+CutInStatementHeaders.dpr(30,6) E2003: Undeclared identifier: 'Lost'
+CutInStatementHeaders.dpr(34,10) E2010: Incompatible types: 'Integer' and 'Char'
+CutInStatementHeaders.dpr(35,8) E2010: Incompatible types: 'Integer' and 'Char'
+CutInStatementHeaders.dpr(41,3) E2003: Undeclared identifier: 'Lost'
+CutInStatementHeaders.dpr(42,14) E2029: 'DO' expected but identifier 'Y' found
+CutInStatementHeaders.dpr(49,3) E2003: Undeclared identifier: 'Lost'
+CutInStatementHeaders.dpr(51,18) E2029: 'DO' expected but identifier 'Y' found
+CutInStatementHeaders.dpr(55,8) E2010: Incompatible types: 'Integer' and 'Char'
+CutInStatementHeaders.dpr(62,3) E2003: Undeclared identifier: 'Lost'
+CutInStatementHeaders.dpr(63,22) E2029: 'DO' expected but identifier 'Y' found
+CutInStatementHeaders.dpr(67,10) E2010: Incompatible types: 'Integer' and 'Char'
+CutInStatementHeaders.dpr(76,3) E2003: Undeclared identifier: 'Lost'
+CutInStatementHeaders.dpr(77,17) E2029: 'TO' expected but identifier 'Y' found
+CutInStatementHeaders.dpr(78,5) E2081: Assignment to FOR-Loop variable 'L'
+CutInStatementHeaders.dpr(79,8) E2010: Incompatible types: 'Integer' and 'Char'
+CutInStatementHeaders.dpr(84,3) E2003: Undeclared identifier: 'Lost'
+CutInStatementHeaders.dpr(85,13) E2029: 'OF' expected but identifier 'Y' found
+CutInStatementHeaders.dpr(86,13) E2010: Incompatible types: 'Integer' and 'Char'
+CutInStatementHeaders.dpr(88,8) E2010: Incompatible types: 'Integer' and 'Char'
+CutInStatementHeaders.dpr(94,3) E2003: Undeclared identifier: 'Lost'
+CutInStatementHeaders.dpr(95,9) E2012: Type of expression must be BOOLEAN
+CutInStatementHeaders.dpr(103,3) E2003: Undeclared identifier: 'Lost'
+CutInStatementHeaders.dpr(104,15) E2029: ')' expected but identifier 'Y' found
+CutInStatementHeaders.dpr(116,3) E2003: Undeclared identifier: 'Lost'
+CutInStatementHeaders.dpr(117,13) E2029: 'DO' expected but identifier 'Y' found
+CutInStatementHeaders.dpr(126,3) E2003: Undeclared identifier: 'Lost'
+CutInStatementHeaders.dpr(127,11) E2029: 'THEN' expected but identifier 'Y' found
+CutInStatementHeaders.dpr(136,3) E2003: Undeclared identifier: 'K'
+CutInStatementHeaders.dpr(140,8) E2010: Incompatible types: 'Integer' and 'Char'
+CutInStatementHeaders.dpr(141,4) E2671: Record, object, class type, or type helper required
+CutInStatementHeaders.dpr(143,1) E2029: 'END' expected but end of file found
+CutInStatementHeaders.dpr(143,1) E2029: ';' expected but end of file found

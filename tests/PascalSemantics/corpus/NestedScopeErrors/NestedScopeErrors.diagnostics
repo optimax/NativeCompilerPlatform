@@ -1,0 +1,4 @@
+NestedScopeErrors.dpr(14,12) E2003: Undeclared identifier: 'TKind'
+NestedScopeErrors.dpr(17,23) E2003: Undeclared identifier: 'TMode'
+NestedScopeErrors.dpr(26,28) E2003: Undeclared identifier: 'TSort'
+NestedScopeErrors.dpr(14,5) H2219: Private symbol 'FKind' declared but never used

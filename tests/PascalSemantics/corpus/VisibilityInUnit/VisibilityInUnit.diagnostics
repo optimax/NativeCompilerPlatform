@@ -1,0 +1,3 @@
+VisibilityUnit.pas(44,5) E2361: Cannot access private symbol TBase.FStrict
+VisibilityUnit.pas(46,5) E2362: Cannot access protected symbol TBase.FStrictProtected
+VisibilityInUnit.dpr(10,3) F2063: Could not compile used unit 'VisibilityUnit.pas'

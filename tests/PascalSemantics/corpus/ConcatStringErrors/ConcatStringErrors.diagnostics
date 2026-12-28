@@ -1,0 +1,88 @@
+ConcatStringErrors.dpr(36,20) E2008: Incompatible types
+ConcatStringErrors.dpr(37,20) E2008: Incompatible types
+ConcatStringErrors.dpr(38,18) E2010: Incompatible types: 'string' and 'TInts'
+ConcatStringErrors.dpr(38,18) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+ConcatStringErrors.dpr(39,18) E2010: Incompatible types: 'string' and 'procedure, untyped pointer or untyped parameter'
+ConcatStringErrors.dpr(39,18) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+ConcatStringErrors.dpr(40,20) E2008: Incompatible types
+ConcatStringErrors.dpr(41,18) E2010: Incompatible types: 'string' and 'Integer'
+ConcatStringErrors.dpr(41,18) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+ConcatStringErrors.dpr(42,18) E2010: Incompatible types: 'string' and 'Integer'
+ConcatStringErrors.dpr(42,18) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+ConcatStringErrors.dpr(43,18) E2010: Incompatible types: 'string' and 'Double'
+ConcatStringErrors.dpr(43,18) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+ConcatStringErrors.dpr(44,18) E2010: Incompatible types: 'string' and 'Pointer'
+ConcatStringErrors.dpr(44,18) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+ConcatStringErrors.dpr(46,18) E2010: Incompatible types: 'string' and 'TObject'
+ConcatStringErrors.dpr(46,18) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+ConcatStringErrors.dpr(48,18) E2010: Incompatible types: 'string' and 'TRec'
+ConcatStringErrors.dpr(48,18) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+ConcatStringErrors.dpr(49,18) E2010: Incompatible types: 'string' and 'Boolean'
+ConcatStringErrors.dpr(49,18) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+ConcatStringErrors.dpr(50,18) E2010: Incompatible types: 'string' and 'Pointer'
+ConcatStringErrors.dpr(50,18) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+ConcatStringErrors.dpr(51,18) E2010: Incompatible types: 'string' and 'Integer'
+ConcatStringErrors.dpr(52,18) E2010: Incompatible types: 'string' and 'Integer'
+ConcatStringErrors.dpr(53,18) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+ConcatStringErrors.dpr(53,18) E2008: Incompatible types
+ConcatStringErrors.dpr(54,19) E2008: Incompatible types
+ConcatStringErrors.dpr(55,20) E2010: Incompatible types: 'AnsiString' and 'TInts'
+ConcatStringErrors.dpr(56,21) E2010: Incompatible types: 'string' and 'TInts'
+ConcatStringErrors.dpr(56,21) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+ConcatStringErrors.dpr(57,23) E2010: Incompatible types: 'string' and 'Integer'
+ConcatStringErrors.dpr(57,23) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+ConcatStringErrors.dpr(58,8) E2010: Incompatible types: 'string' and 'Integer'
+ConcatStringErrors.dpr(59,18) E2010: Incompatible types: 'string' and 'procedure, untyped pointer or untyped parameter'
+ConcatStringErrors.dpr(59,18) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+ConcatStringErrors.dpr(60,21) E2010: Incompatible types: 'string' and 'Integer'
+ConcatStringErrors.dpr(61,18) E2008: Incompatible types
+ConcatStringErrors.dpr(62,18) E2008: Incompatible types
+ConcatStringErrors.dpr(63,18) E2008: Incompatible types
+ConcatStringErrors.dpr(64,18) E2008: Incompatible types
+ConcatStringErrors.dpr(65,18) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+ConcatStringErrors.dpr(65,18) E2008: Incompatible types
+ConcatStringErrors.dpr(66,8) E2010: Incompatible types: 'string' and 'Integer'
+ConcatStringErrors.dpr(67,8) E2010: Incompatible types: 'string' and 'Double'
+ConcatStringErrors.dpr(68,8) E2010: Incompatible types: 'string' and 'Pointer'
+ConcatStringErrors.dpr(70,18) E2010: Incompatible types: 'string' and 'Integer'
+ConcatStringErrors.dpr(70,18) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+ConcatStringErrors.dpr(71,18) E2008: Incompatible types
+ConcatStringErrors.dpr(72,19) E2008: Incompatible types
+ConcatStringErrors.dpr(73,19) E2008: Incompatible types
+ConcatStringErrors.dpr(74,8) E2010: Incompatible types: 'string' and 'Boolean'
+ConcatStringErrors.dpr(75,19) E2008: Incompatible types
+ConcatStringErrors.dpr(76,18) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+ConcatStringErrors.dpr(76,18) E2008: Incompatible types
+ConcatStringErrors.dpr(77,24) E2010: Incompatible types: 'string' and 'Integer'
+ConcatStringErrors.dpr(77,24) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+ConcatStringErrors.dpr(78,20) E2010: Incompatible types: 'string' and 'procedure, untyped pointer or untyped parameter'
+ConcatStringErrors.dpr(79,22) E2008: Incompatible types
+ConcatStringErrors.dpr(80,8) E2010: Incompatible types: 'string' and 'TObject'
+ConcatStringErrors.dpr(81,18) E2010: Incompatible types: 'string' and 'TInts'
+ConcatStringErrors.dpr(81,18) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+ConcatStringErrors.dpr(82,18) E2010: Incompatible types: 'WideString' and 'Integer'
+ConcatStringErrors.dpr(82,18) W1058: Implicit string cast with potential data loss from 'WideString' to 'ShortString'
+ConcatStringErrors.dpr(83,21) E2010: Incompatible types: 'string' and 'Integer'
+ConcatStringErrors.dpr(83,21) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+ConcatStringErrors.dpr(84,25) E2010: Incompatible types: 'string' and 'Integer'
+ConcatStringErrors.dpr(85,21) E2010: Incompatible types: 'string' and 'Integer'
+ConcatStringErrors.dpr(85,21) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+ConcatStringErrors.dpr(86,18) E2010: Incompatible types: 'string' and 'procedure, untyped pointer or untyped parameter'
+ConcatStringErrors.dpr(86,18) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+ConcatStringErrors.dpr(87,18) E2010: Incompatible types: 'string' and 'procedure, untyped pointer or untyped parameter'
+ConcatStringErrors.dpr(87,18) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+ConcatStringErrors.dpr(88,21) E2010: Incompatible types: 'string' and 'procedure, untyped pointer or untyped parameter'
+ConcatStringErrors.dpr(89,21) E2010: Incompatible types: 'string' and 'TInts'
+ConcatStringErrors.dpr(90,23) E2010: Incompatible types: 'WideString' and 'Integer'
+ConcatStringErrors.dpr(90,23) W1058: Implicit string cast with potential data loss from 'WideString' to 'ShortString'
+ConcatStringErrors.dpr(91,23) E2010: Incompatible types: 'AnsiString' and 'Integer'
+ConcatStringErrors.dpr(93,18) E2015: Operator not applicable to this operand type
+ConcatStringErrors.dpr(94,18) E2015: Operator not applicable to this operand type
+ConcatStringErrors.dpr(95,18) E2008: Incompatible types
+ConcatStringErrors.dpr(96,18) E2010: Incompatible types: 'string' and 'TObject'
+ConcatStringErrors.dpr(97,18) E2010: Incompatible types: 'string' and 'TInts'
+ConcatStringErrors.dpr(97,18) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+ConcatStringErrors.dpr(99,23) E2010: Incompatible types: 'string' and 'Integer'
+ConcatStringErrors.dpr(99,23) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+ConcatStringErrors.dpr(100,23) E2010: Incompatible types: 'string' and 'Integer'
+ConcatStringErrors.dpr(100,23) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'

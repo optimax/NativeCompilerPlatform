@@ -1,0 +1,11 @@
+ClassOfQualified.dpr(26,28) E2029: ';' expected but '.' found
+ClassOfQualified.dpr(27,28) E2029: ';' expected but '.' found
+ClassOfQualified.dpr(28,28) E2029: ';' expected but '.' found
+ClassOfQualified.dpr(29,36) E2029: ';' expected but '.' found
+ClassOfQualified.dpr(30,3) E2029: '=' expected but ';' found
+ClassOfQualified.dpr(31,30) E2029: ';' expected but '.' found
+ClassOfQualified.dpr(32,9) E2029: '=' expected but ';' found
+ClassOfQualified.dpr(36,33) E2029: ';' expected but '.' found
+ClassOfQualified.dpr(39,27) E2029: ';' expected but '.' found
+ClassOfQualified.dpr(47,11) E2003: Undeclared identifier: 'Missing1'
+ClassOfQualified.dpr(53,11) E2003: Undeclared identifier: 'Missing2'

@@ -1,0 +1,5 @@
+ConditionsAfterEndUnit.pas(22,22) W1011: Text after final 'END.' - ignored by compiler
+ConditionsAfterEndUnit.pas(23,1) E2012: Type of expression must be BOOLEAN
+ConditionsAfterEndUnit.pas(26,11) E2012: Type of expression must be BOOLEAN
+ConditionsAfterEndUnit.pas(13,11) E2065: Unsatisfied forward or external declaration: 'Waiting'
+ConditionsAfterEndInUnit.dpr(10,3) F2063: Could not compile used unit 'ConditionsAfterEndUnit.pas'

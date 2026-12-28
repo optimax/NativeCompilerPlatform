@@ -1,0 +1,41 @@
+WideCharSetWarnings.dpr(14,21) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+WideCharSetWarnings.dpr(15,21) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+WideCharSetWarnings.dpr(16,19) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+WideCharSetWarnings.dpr(17,19) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+WideCharSetWarnings.dpr(18,23) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+WideCharSetWarnings.dpr(19,22) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+WideCharSetWarnings.dpr(20,20) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+WideCharSetWarnings.dpr(21,25) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+WideCharSetWarnings.dpr(36,20) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+WideCharSetWarnings.dpr(41,12) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+WideCharSetWarnings.dpr(42,10) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+WideCharSetWarnings.dpr(43,10) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+WideCharSetWarnings.dpr(44,10) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+WideCharSetWarnings.dpr(45,10) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+WideCharSetWarnings.dpr(46,12) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+WideCharSetWarnings.dpr(47,10) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+WideCharSetWarnings.dpr(48,10) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+WideCharSetWarnings.dpr(49,10) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+WideCharSetWarnings.dpr(50,15) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+WideCharSetWarnings.dpr(51,10) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+WideCharSetWarnings.dpr(52,12) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+WideCharSetWarnings.dpr(53,11) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+WideCharSetWarnings.dpr(54,13) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+WideCharSetWarnings.dpr(57,3) H2077: Value assigned to 'B' never used
+WideCharSetWarnings.dpr(56,3) H2077: Value assigned to 'B' never used
+WideCharSetWarnings.dpr(55,3) H2077: Value assigned to 'B' never used
+WideCharSetWarnings.dpr(54,3) H2077: Value assigned to 'B' never used
+WideCharSetWarnings.dpr(53,3) H2077: Value assigned to 'B' never used
+WideCharSetWarnings.dpr(52,3) H2077: Value assigned to 'B' never used
+WideCharSetWarnings.dpr(51,3) H2077: Value assigned to 'B' never used
+WideCharSetWarnings.dpr(50,3) H2077: Value assigned to 'B' never used
+WideCharSetWarnings.dpr(49,3) H2077: Value assigned to 'B' never used
+WideCharSetWarnings.dpr(48,3) H2077: Value assigned to 'B' never used
+WideCharSetWarnings.dpr(47,3) H2077: Value assigned to 'B' never used
+WideCharSetWarnings.dpr(46,3) H2077: Value assigned to 'B' never used
+WideCharSetWarnings.dpr(45,3) H2077: Value assigned to 'B' never used
+WideCharSetWarnings.dpr(44,3) H2077: Value assigned to 'B' never used
+WideCharSetWarnings.dpr(43,3) H2077: Value assigned to 'B' never used
+WideCharSetWarnings.dpr(42,3) H2077: Value assigned to 'B' never used
+WideCharSetWarnings.dpr(41,3) H2077: Value assigned to 'B' never used
+WideCharSetWarnings.dpr(39,23) H2077: Value assigned to 'Sub' never used

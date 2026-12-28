@@ -1,0 +1,229 @@
+Unit
+  unit
+  QualifiedName(Corpus . Statements)
+  ;
+  InterfaceSection
+    interface
+    RoutineDeclaration
+      RoutineHeading
+        procedure
+        Run
+        ParameterList(( Parameter(const Args : ArrayType(array of StringType(string))) ))
+        ;
+  ImplementationSection
+    implementation
+    UsesClause(uses UsesItem(QualifiedName(System . SysUtils)) , UsesItem(QualifiedName(System . Classes)) ;)
+    RoutineDeclaration
+      RoutineHeading
+        procedure
+        Run
+        ParameterList(( Parameter(const Args : ArrayType(array of StringType(string))) ))
+        ;
+      RoutineBody
+        LabelSection(label Again , 99 ;)
+        VarSection
+          var
+          VarDeclaration(I , Total : Integer ;)
+          VarDeclaration(S : StringType(string) ;)
+          VarDeclaration(List : TStringList ;)
+          VarDeclaration(P : PInteger ;)
+        Compound
+          begin
+          Assignment(Total := 0)
+          ;
+          Assignment(S := '')
+          ;
+          Assignment(P := AddressOf(@ Total))
+          ;
+          Assignment(Dereference(P ^) := 1)
+          ;
+          Expression(WriteLn)
+          ;
+          Expression(Invocation(WriteLn ArgumentList(( 'Total: ' , Total ))))
+          ;
+          Compound
+            begin
+            Expression(Invocation(Inc ArgumentList(( Total ))))
+            ;
+            Expression(Invocation(Dec ArgumentList(( Total , 2 ))))
+            ;
+            Empty
+            end
+          ;
+          If
+            if
+            Binary(Total > 0)
+            then
+            Assignment(S := 'positive')
+            else
+            If(if Binary(Total < 0) then Assignment(S := 'negative') else Assignment(S := 'zero'))
+          ;
+          If(if Binary(Invocation(Length ArgumentList(( Args ))) = 0) then Empty)
+          ;
+          Case
+            case
+            Total
+            of
+            CaseItem(0 : Assignment(S := 'none') ;)
+            CaseItem(1 , 2 : Assignment(S := 'few') ;)
+            CaseItem(Range(3 .. 9) , 11 : Compound(begin Assignment(S := 'some') ; Empty end) ;)
+            else
+            Assignment(S := 'many')
+            ;
+            Expression(Invocation(Inc ArgumentList(( Total ))))
+            ;
+            Empty
+            end
+          ;
+          Case
+            case
+            Index(S [ 1 ])
+            of
+            CaseItem(Range('a' .. 'z') : Empty ;)
+            CaseItem(Range('A' .. 'Z') : Assignment(S := Invocation(LowerCase ArgumentList(( S )))) ;)
+            CaseItem(ControlCharacter(^ H) , ControlCharacter(^ m) : Assignment(S := ControlCharacter(^ I)))
+            end
+          ;
+          For
+            for
+            I
+            :=
+            0
+            to
+            Invocation(High ArgumentList(( Args )))
+            do
+            Assignment(Total := Binary(Total + Invocation(Length ArgumentList(( Index(Args [ I ]) )))))
+          ;
+          For
+            for
+            I
+            :=
+            10
+            downto
+            1
+            do
+            If(if Invocation(Odd ArgumentList(( I ))) then Expression(Continue) else Expression(Break))
+          ;
+          For(for var J := 1 to 3 do Expression(Invocation(Inc ArgumentList(( Total , J )))))
+          ;
+          For(for var K : Integer := 3 downto 1 do Expression(Invocation(Dec ArgumentList(( Total , K )))))
+          ;
+          ForIn(for S in Args do Expression(Invocation(WriteLn ArgumentList(( S )))))
+          ;
+          ForIn
+            for
+            var
+            Arg
+            :
+            StringType(string)
+            in
+            Args
+            do
+            Expression(Invocation(WriteLn ArgumentList(( Arg ))))
+          ;
+          While(while Binary(Total > 100) do Assignment(Total := Binary(Total div 2)))
+          ;
+          Repeat
+            repeat
+            Expression(Invocation(Dec ArgumentList(( Total ))))
+            ;
+            If(if Binary(Total < Unary(- 5)) then Expression(Break))
+            ;
+            Empty
+            until
+            Binary(Total <= 0)
+          ;
+          Assignment(List := MemberAccess(TStringList . Create))
+          ;
+          Try
+            try
+            With
+              with
+              List
+              do
+              Compound
+                begin
+                Expression(Invocation(Add ArgumentList(( 'one' ))))
+                ;
+                Assignment(Sorted := True)
+                ;
+                Empty
+                end
+            ;
+            With(with List , Index(MemberAccess(List . Strings) [ 0 ]) do Empty)
+            ;
+            Try
+              try
+              Expression
+                Invocation
+                  MemberAccess(List . Add)
+                  ArgumentList(( Invocation(IntToStr ArgumentList(( Total ))) ))
+              ;
+              Empty
+              ExceptClause
+                except
+                ExceptionHandler
+                  on
+                  E
+                  :
+                  EConvertError
+                  do
+                  Expression(Invocation(WriteLn ArgumentList(( MemberAccess(E . Message) ))))
+                  ;
+                ExceptionHandler(on EOutOfMemory do Raise(raise) ;)
+                else
+                Raise
+                  raise
+                  Invocation(MemberAccess(Exception . Create) ArgumentList(( 'unexpected' )))
+                  at
+                  ReturnAddress
+                ;
+                Empty
+              end
+            ;
+            Try
+              try
+              Assignment(Total := Binary(Total div Parenthesized(( Binary(Total - Total) ))))
+              ;
+              Empty
+              ExceptClause(except Assignment(Total := 0) ; Empty)
+              end
+            ;
+            Empty
+            FinallyClause(finally Expression(MemberAccess(List . Free)) ; Empty)
+            end
+          ;
+          InlineVar(var Count := Invocation(Length ArgumentList(( Args ))))
+          ;
+          InlineVar(var Name : StringType(string) := 'x')
+          ;
+          InlineVar(var A , B : Integer)
+          ;
+          InlineConst(const Limit = 10)
+          ;
+          InlineConst(const Factor : Double = 2.5)
+          ;
+          Assignment(A := Binary(Count + Limit))
+          ;
+          Assignment(B := Invocation(Round ArgumentList(( Binary(A * Factor) ))))
+          ;
+          Expression(Invocation(WriteLn ArgumentList(( Name , B ))))
+          ;
+          Labeled(Again : Expression(Invocation(Inc ArgumentList(( Total )))))
+          ;
+          If(if Binary(Total < 3) then Goto(goto Again))
+          ;
+          Goto(goto 99)
+          ;
+          Labeled(99 : Empty)
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading(procedure Fast ;)
+      RoutineDirective(assembler ;)
+      RoutineBody(Asm(asm MOV EAX , 1 @@ Loop : DEC EAX JNZ @@ Loop end) ;)
+  end
+  .
+  

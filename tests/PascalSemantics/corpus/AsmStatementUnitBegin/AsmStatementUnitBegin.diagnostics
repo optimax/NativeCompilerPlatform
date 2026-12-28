@@ -1,0 +1,3 @@
+AsmBeginUnit.pas(13,3) E1025: Unsupported language feature: 'ASM'
+AsmBeginUnit.pas(15,6) W1011: Text after final 'END.' - ignored by compiler
+AsmStatementUnitBegin.dpr(9,3) F2063: Could not compile used unit 'AsmBeginUnit.pas'

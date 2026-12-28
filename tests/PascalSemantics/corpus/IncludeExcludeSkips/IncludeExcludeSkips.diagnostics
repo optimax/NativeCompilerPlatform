@@ -1,0 +1,10 @@
+IncludeExcludeSkips.dpr(21,11) E2029: Expression expected but ')' found
+IncludeExcludeSkips.dpr(27,11) E2029: Expression expected but ')' found
+IncludeExcludeSkips.dpr(33,13) E2029: Expression expected but ')' found
+IncludeExcludeSkips.dpr(39,15) E2029: ')' expected but ',' found
+IncludeExcludeSkips.dpr(45,15) E2029: ')' expected but ',' found
+IncludeExcludeSkips.dpr(50,15) E2029: ')' expected but ',' found
+IncludeExcludeSkips.dpr(55,3) E2035: Not enough actual parameters
+IncludeExcludeSkips.dpr(56,11) E2003: Undeclared identifier: 'Missing4'
+IncludeExcludeSkips.dpr(62,13) E2029: Expression expected but ')' found
+IncludeExcludeSkips.dpr(63,6) E2029: '.' expected but ';' found

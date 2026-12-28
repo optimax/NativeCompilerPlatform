@@ -1,0 +1,35 @@
+LowHighMoreArguments.dpr(40,13) E2198: High cannot be applied to a long string
+LowHighMoreArguments.dpr(41,13) E2198: High cannot be applied to a long string
+LowHighMoreArguments.dpr(42,13) E2198: High cannot be applied to a long string
+LowHighMoreArguments.dpr(43,13) E2198: High cannot be applied to a long string
+LowHighMoreArguments.dpr(44,13) E2198: High cannot be applied to a long string
+LowHighMoreArguments.dpr(45,8) E2010: Incompatible types: 'TRec' and 'Integer'
+LowHighMoreArguments.dpr(46,8) E2010: Incompatible types: 'TRec' and 'Integer'
+LowHighMoreArguments.dpr(47,8) E2010: Incompatible types: 'TRec' and 'Integer'
+LowHighMoreArguments.dpr(48,8) E2010: Incompatible types: 'TRec' and 'Integer'
+LowHighMoreArguments.dpr(49,13) E2008: Incompatible types
+LowHighMoreArguments.dpr(50,13) E2008: Incompatible types
+LowHighMoreArguments.dpr(51,13) E2008: Incompatible types
+LowHighMoreArguments.dpr(52,13) E2008: Incompatible types
+LowHighMoreArguments.dpr(53,13) E2008: Incompatible types
+LowHighMoreArguments.dpr(54,13) E2008: Incompatible types
+LowHighMoreArguments.dpr(55,13) E2008: Incompatible types
+LowHighMoreArguments.dpr(56,13) E2008: Incompatible types
+LowHighMoreArguments.dpr(57,13) E2008: Incompatible types
+LowHighMoreArguments.dpr(58,8) E2010: Incompatible types: 'TRec' and 'Int64'
+LowHighMoreArguments.dpr(59,8) E2010: Incompatible types: 'TRec' and 'Integer'
+LowHighMoreArguments.dpr(60,8) E2010: Incompatible types: 'TRec' and 'Boolean'
+LowHighMoreArguments.dpr(61,8) E2010: Incompatible types: 'TRec' and 'Boolean'
+LowHighMoreArguments.dpr(62,8) E2010: Incompatible types: 'TRec' and 'Integer'
+LowHighMoreArguments.dpr(63,8) E2010: Incompatible types: 'TRec' and 'Integer'
+LowHighMoreArguments.dpr(64,8) E2010: Incompatible types: 'TRec' and 'TColor'
+LowHighMoreArguments.dpr(65,8) E2010: Incompatible types: 'TRec' and 'Char'
+LowHighMoreArguments.dpr(66,8) E2010: Incompatible types: 'TRec' and 'Integer'
+LowHighMoreArguments.dpr(67,8) E2010: Incompatible types: 'TRec' and 'Integer'
+LowHighMoreArguments.dpr(68,8) E2010: Incompatible types: 'TRec' and 'Integer'
+LowHighMoreArguments.dpr(69,8) E2010: Incompatible types: 'TRec' and 'Boolean'
+LowHighMoreArguments.dpr(70,8) E2010: Incompatible types: 'TRec' and 'Int64'
+LowHighMoreArguments.dpr(71,13) E2008: Incompatible types
+LowHighMoreArguments.dpr(72,13) E2008: Incompatible types
+LowHighMoreArguments.dpr(73,13) E2008: Incompatible types
+LowHighMoreArguments.dpr(74,13) E2008: Incompatible types

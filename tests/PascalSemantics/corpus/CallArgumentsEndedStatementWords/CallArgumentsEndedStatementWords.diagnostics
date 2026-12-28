@@ -1,0 +1,32 @@
+CallArgumentsEndedStatementWords.dpr(18,14) E2035: Not enough actual parameters
+CallArgumentsEndedStatementWords.dpr(19,24) E2008: Incompatible types
+CallArgumentsEndedStatementWords.dpr(20,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedStatementWords.dpr(23,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedStatementWords.dpr(26,14) E2035: Not enough actual parameters
+CallArgumentsEndedStatementWords.dpr(27,11) E2008: Incompatible types
+CallArgumentsEndedStatementWords.dpr(27,25) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedStatementWords.dpr(28,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedStatementWords.dpr(31,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedStatementWords.dpr(34,14) E2035: Not enough actual parameters
+CallArgumentsEndedStatementWords.dpr(35,15) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedStatementWords.dpr(36,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedStatementWords.dpr(39,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedStatementWords.dpr(42,14) E2035: Not enough actual parameters
+CallArgumentsEndedStatementWords.dpr(43,3) E2029: Expression expected but 'BEGIN' found
+CallArgumentsEndedStatementWords.dpr(43,14) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedStatementWords.dpr(44,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedStatementWords.dpr(47,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedStatementWords.dpr(50,14) E2035: Not enough actual parameters
+CallArgumentsEndedStatementWords.dpr(51,9) W1019: For loop control variable must be simple local variable
+CallArgumentsEndedStatementWords.dpr(51,22) E2081: Assignment to FOR-Loop variable 'J'
+CallArgumentsEndedStatementWords.dpr(52,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedStatementWords.dpr(55,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedStatementWords.dpr(58,14) E2035: Not enough actual parameters
+CallArgumentsEndedStatementWords.dpr(59,21) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedStatementWords.dpr(60,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedStatementWords.dpr(63,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedStatementWords.dpr(66,14) E2035: Not enough actual parameters
+CallArgumentsEndedStatementWords.dpr(67,8) E2018: Record, object or class type required
+CallArgumentsEndedStatementWords.dpr(67,18) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedStatementWords.dpr(68,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedStatementWords.dpr(71,8) E2010: Incompatible types: 'Integer' and 'Char'

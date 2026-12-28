@@ -1,0 +1,56 @@
+ForVariableScopesUnit.pas(31,10) W1019: For loop control variable must be simple local variable
+ForVariableScopesUnit.pas(32,14) W1019: For loop control variable must be simple local variable
+ForVariableScopesUnit.pas(33,10) W1019: For loop control variable must be simple local variable
+ForVariableScopesUnit.pas(40,10) W1019: For loop control variable must be simple local variable
+ForVariableScopesUnit.pas(41,14) W1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(49,10) E1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(50,10) E1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(51,12) E1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(52,10) E1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(57,10) E1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(62,10) E1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(70,12) E1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(75,10) E1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(76,10) E1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(77,10) E1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(78,10) E1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(79,10) E1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(88,11) W1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(89,11) E1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(94,9) W1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(95,9) W1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(96,10) E1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(97,10) E1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(98,12) E1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(99,9) E1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(107,11) E1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(108,11) E1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(114,9) E1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(115,9) E1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(118,10) E1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(119,10) E1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(125,3) E2064: Left side cannot be assigned to
+ForVariableScopes.dpr(126,9) E2064: Left side cannot be assigned to
+ForVariableScopes.dpr(127,9) E2064: Left side cannot be assigned to
+ForVariableScopes.dpr(130,7) E2032: For loop control variable must have ordinal type
+ForVariableScopes.dpr(136,9) E1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(148,13) E1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(149,13) W1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(157,10) E1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(157,20) E2010: Incompatible types: 'Integer' and 'Char'
+ForVariableScopes.dpr(158,10) E1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(158,18) E2010: Incompatible types: 'Integer' and 'Char'
+ForVariableScopes.dpr(159,10) E1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(160,9) W1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(160,12) E2010: Incompatible types: 'Integer' and 'string'
+ForVariableScopes.dpr(161,10) W1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(161,13) E2010: Incompatible types: 'string' and 'Integer'
+ForVariableScopes.dpr(164,5) E1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(173,10) E1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(174,10) E1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(175,10) E1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(176,10) E1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(177,12) E1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(182,14) W1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(183,13) W1019: For loop control variable must be simple local variable
+ForVariableScopes.dpr(185,10) E1019: For loop control variable must be simple local variable

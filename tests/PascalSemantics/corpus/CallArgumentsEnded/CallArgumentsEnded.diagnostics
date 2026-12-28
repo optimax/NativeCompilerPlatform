@@ -1,0 +1,30 @@
+CallArgumentsEnded.dpr(31,8) E2035: Not enough actual parameters
+CallArgumentsEnded.dpr(32,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEnded.dpr(33,3) E2035: Not enough actual parameters
+CallArgumentsEnded.dpr(34,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEnded.dpr(35,7) E2029: ')' expected but ';' found
+CallArgumentsEnded.dpr(36,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEnded.dpr(37,8) E2029: ')' expected but ';' found
+CallArgumentsEnded.dpr(38,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEnded.dpr(39,7) E2029: ')' expected but ';' found
+CallArgumentsEnded.dpr(40,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEnded.dpr(41,17) E2029: ')' expected but ';' found
+CallArgumentsEnded.dpr(42,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEnded.dpr(43,15) E2029: ',' or ')' expected but ';' found
+CallArgumentsEnded.dpr(44,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEnded.dpr(45,9) E2029: ')' expected but ';' found
+CallArgumentsEnded.dpr(46,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEnded.dpr(47,14) E2029: ')' expected but ';' found
+CallArgumentsEnded.dpr(48,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEnded.dpr(49,13) E2029: ')' expected but ';' found
+CallArgumentsEnded.dpr(50,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEnded.dpr(51,8) E2034: Too many actual parameters
+CallArgumentsEnded.dpr(52,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEnded.dpr(53,18) E2034: Too many actual parameters
+CallArgumentsEnded.dpr(54,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEnded.dpr(55,3) E2003: Undeclared identifier: 'Gone'
+CallArgumentsEnded.dpr(56,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEnded.dpr(57,8) E2029: ')' expected but ';' found
+CallArgumentsEnded.dpr(58,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEnded.dpr(59,3) E2250: There is no overloaded version of 'Ov3' that can be called with these arguments
+CallArgumentsEnded.dpr(60,8) E2010: Incompatible types: 'Integer' and 'Char'

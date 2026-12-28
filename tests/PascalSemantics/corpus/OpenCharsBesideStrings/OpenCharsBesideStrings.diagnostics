@@ -1,0 +1,35 @@
+OpenCharsBesideStrings.dpr(40,8) W1058: Implicit string cast with potential data loss from 'Char' to 'AnsiString'
+OpenCharsBesideStrings.dpr(41,8) W1058: Implicit string cast with potential data loss from 'Char' to 'AnsiString'
+OpenCharsBesideStrings.dpr(41,8) W1057: Implicit string cast from 'AnsiString' to 'string'
+OpenCharsBesideStrings.dpr(42,13) W1058: Implicit string cast with potential data loss from 'Char' to 'AnsiString'
+OpenCharsBesideStrings.dpr(42,8) W1057: Implicit string cast from 'RawByteString' to 'string'
+OpenCharsBesideStrings.dpr(43,8) W1058: Implicit string cast with potential data loss from 'Char' to 'AnsiString'
+OpenCharsBesideStrings.dpr(43,8) W1057: Implicit string cast from 'AnsiString' to 'string'
+OpenCharsBesideStrings.dpr(43,12) W1057: Implicit string cast from 'UTF8String' to 'string'
+OpenCharsBesideStrings.dpr(47,10) E2008: Incompatible types
+OpenCharsBesideStrings.dpr(48,10) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+OpenCharsBesideStrings.dpr(48,10) E2008: Incompatible types
+OpenCharsBesideStrings.dpr(49,10) E2008: Incompatible types
+OpenCharsBesideStrings.dpr(50,10) E2008: Incompatible types
+OpenCharsBesideStrings.dpr(51,10) E2008: Incompatible types
+OpenCharsBesideStrings.dpr(52,10) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+OpenCharsBesideStrings.dpr(52,10) E2008: Incompatible types
+OpenCharsBesideStrings.dpr(53,10) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+OpenCharsBesideStrings.dpr(53,10) E2008: Incompatible types
+OpenCharsBesideStrings.dpr(58,8) W1057: Implicit string cast from 'AnsiChar' to 'string'
+OpenCharsBesideStrings.dpr(59,12) W1057: Implicit string cast from 'AnsiChar' to 'string'
+OpenCharsBesideStrings.dpr(61,8) W1057: Implicit string cast from 'AnsiString' to 'string'
+OpenCharsBesideStrings.dpr(62,8) W1057: Implicit string cast from 'AnsiString' to 'string'
+OpenCharsBesideStrings.dpr(64,13) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+OpenCharsBesideStrings.dpr(65,10) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+OpenCharsBesideStrings.dpr(66,8) W1057: Implicit string cast from 'AnsiString' to 'string'
+OpenCharsBesideStrings.dpr(67,8) W1057: Implicit string cast from 'AnsiString' to 'string'
+OpenCharsBesideStrings.dpr(69,8) W1057: Implicit string cast from 'AnsiChar' to 'WideString'
+OpenCharsBesideStrings.dpr(70,8) W1057: Implicit string cast from 'AnsiString' to 'string'
+OpenCharsBesideStrings.dpr(71,8) W1057: Implicit string cast from 'AnsiString' to 'string'
+OpenCharsBesideStrings.dpr(74,8) W1057: Implicit string cast from 'AnsiString' to 'string'
+OpenCharsBesideStrings.dpr(75,8) W1057: Implicit string cast from 'AnsiString' to 'string'
+OpenCharsBesideStrings.dpr(76,8) W1057: Implicit string cast from 'AnsiString' to 'string'
+OpenCharsBesideStrings.dpr(77,13) W1062: Narrowing given wide string constant lost information
+OpenCharsBesideStrings.dpr(78,13) W1062: Narrowing given wide string constant lost information
+OpenCharsBesideStrings.dpr(79,8) W1062: Narrowing given wide string constant lost information

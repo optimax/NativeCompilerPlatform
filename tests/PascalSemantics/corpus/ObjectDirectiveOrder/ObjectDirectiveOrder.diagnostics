@@ -1,0 +1,19 @@
+ObjectDirectiveOrder.dpr(17,28) E2169: Field definition not allowed after methods or properties
+ObjectDirectiveOrder.dpr(19,28) E2169: Field definition not allowed after methods or properties
+ObjectDirectiveOrder.dpr(19,39) E2029: ',' or ':' expected but ';' found
+ObjectDirectiveOrder.dpr(21,35) E2169: Field definition not allowed after methods or properties
+ObjectDirectiveOrder.dpr(23,28) E2169: Field definition not allowed after methods or properties
+ObjectDirectiveOrder.dpr(25,30) E2169: Field definition not allowed after methods or properties
+ObjectDirectiveOrder.dpr(27,28) E2169: Field definition not allowed after methods or properties
+ObjectDirectiveOrder.dpr(29,31) E2169: Field definition not allowed after methods or properties
+ObjectDirectiveOrder.dpr(31,27) E2169: Field definition not allowed after methods or properties
+ObjectDirectiveOrder.dpr(35,7) E2169: Field definition not allowed after methods or properties
+ObjectDirectiveOrder.dpr(37,15) E2376: STATIC can only be used on non-virtual class methods
+ObjectDirectiveOrder.dpr(37,28) E2169: Field definition not allowed after methods or properties
+ObjectDirectiveOrder.dpr(39,30) E2169: Field definition not allowed after methods or properties
+ObjectDirectiveOrder.dpr(39,41) E2029: ',' or ':' expected but ';' found
+ObjectDirectiveOrder.dpr(41,33) E2169: Field definition not allowed after methods or properties
+ObjectDirectiveOrder.dpr(41,44) E2029: ',' or ':' expected but ';' found
+ObjectDirectiveOrder.dpr(43,39) E2169: Field definition not allowed after methods or properties
+ObjectDirectiveOrder.dpr(45,36) E2169: Field definition not allowed after methods or properties
+ObjectDirectiveOrder.dpr(37,15) E2065: Unsatisfied forward or external declaration: 'TOrder.M10'

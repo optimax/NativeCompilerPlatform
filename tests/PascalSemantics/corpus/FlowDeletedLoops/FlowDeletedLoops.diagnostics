@@ -1,0 +1,19 @@
+FlowDeletedLoops.dpr(10,37) H2135: FOR or WHILE loop executes zero times - deleted
+FlowDeletedLoops.dpr(10,19) H2164: Variable 'I' is declared but never used in 'Z1'
+FlowDeletedLoops.dpr(11,54) H2135: FOR or WHILE loop executes zero times - deleted
+FlowDeletedLoops.dpr(11,19) H2164: Variable 'I' is declared but never used in 'Z2'
+FlowDeletedLoops.dpr(12,48) W1012: Constant expression violates subrange bounds
+FlowDeletedLoops.dpr(12,34) H2135: FOR or WHILE loop executes zero times - deleted
+FlowDeletedLoops.dpr(12,19) H2164: Variable 'B' is declared but never used in 'Z3'
+FlowDeletedLoops.dpr(13,45) H2135: FOR or WHILE loop executes zero times - deleted
+FlowDeletedLoops.dpr(14,45) H2135: FOR or WHILE loop executes zero times - deleted
+FlowDeletedLoops.dpr(14,37) H2077: Value assigned to 'I' never used
+FlowDeletedLoops.dpr(15,48) H2135: FOR or WHILE loop executes zero times - deleted
+FlowDeletedLoops.dpr(15,19) H2164: Variable 'I' is declared but never used in 'Z6'
+FlowDeletedLoops.dpr(18,48) W1012: Constant expression violates subrange bounds
+FlowDeletedLoops.dpr(19,37) H2135: FOR or WHILE loop executes zero times - deleted
+FlowDeletedLoops.dpr(19,19) H2164: Variable 'I' is declared but never used in 'Z8'
+FlowDeletedLoops.dpr(20,43) W1012: Constant expression violates subrange bounds
+FlowDeletedLoops.dpr(23,44) W1012: Constant expression violates subrange bounds
+FlowDeletedLoops.dpr(23,35) H2135: FOR or WHILE loop executes zero times - deleted
+FlowDeletedLoops.dpr(23,20) H2164: Variable 'B' is declared but never used in 'Z10'

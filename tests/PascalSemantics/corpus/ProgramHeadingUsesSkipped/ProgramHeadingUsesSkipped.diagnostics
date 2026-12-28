@@ -1,0 +1,3 @@
+ProgramHeadingUsesSkipped.dpr(10,1) E2029: ';' expected but 'USES' found
+ProgramHeadingUsesSkipped.dpr(17,8) E2010: Incompatible types: 'Integer' and 'Char'
+ProgramHeadingUsesSkipped.dpr(18,8) E2003: Undeclared identifier: 'StrToInt'

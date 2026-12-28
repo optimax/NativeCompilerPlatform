@@ -1,0 +1,9 @@
+FlowAfterExit.dpr(26,3) H2077: Value assigned to 'I' never used
+FlowAfterExit.dpr(35,11) W1036: Variable 'I' might not have been initialized
+FlowAfterExit.dpr(41,3) H2077: Value assigned to 'I' never used
+FlowAfterExit.dpr(63,3) H2077: Value assigned to 'I' never used
+FlowAfterExit.dpr(61,3) H2077: Value assigned to 'I' never used
+FlowAfterExit.dpr(59,3) H2077: Value assigned to 'I' never used
+FlowAfterExit.dpr(70,3) H2077: Value assigned to 'FuncExit' never used
+FlowAfterExit.dpr(148,1) W1036: Variable 'D' might not have been initialized
+FlowAfterExit.dpr(185,13) W1036: Variable 'D' might not have been initialized

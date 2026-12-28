@@ -1,0 +1,39 @@
+CaseLabelTypecasts.dpr(37,5) W1018: Case label outside of range of case expression
+CaseLabelTypecasts.dpr(40,5) W1018: Case label outside of range of case expression
+CaseLabelTypecasts.dpr(42,5) W1018: Case label outside of range of case expression
+CaseLabelTypecasts.dpr(43,5) W1018: Case label outside of range of case expression
+CaseLabelTypecasts.dpr(47,5) W1018: Case label outside of range of case expression
+CaseLabelTypecasts.dpr(50,5) W1018: Case label outside of range of case expression
+CaseLabelTypecasts.dpr(51,5) W1018: Case label outside of range of case expression
+CaseLabelTypecasts.dpr(52,5) W1018: Case label outside of range of case expression
+CaseLabelTypecasts.dpr(56,5) E2030: Duplicate case label
+CaseLabelTypecasts.dpr(60,5) E2030: Duplicate case label
+CaseLabelTypecasts.dpr(64,5) E2030: Duplicate case label
+CaseLabelTypecasts.dpr(68,5) E2030: Duplicate case label
+CaseLabelTypecasts.dpr(71,5) W1018: Case label outside of range of case expression
+CaseLabelTypecasts.dpr(72,5) W1018: Case label outside of range of case expression
+CaseLabelTypecasts.dpr(75,5) W1018: Case label outside of range of case expression
+CaseLabelTypecasts.dpr(79,5) E2030: Duplicate case label
+CaseLabelTypecasts.dpr(82,5) W1018: Case label outside of range of case expression
+CaseLabelTypecasts.dpr(82,17) W1018: Case label outside of range of case expression
+CaseLabelTypecasts.dpr(82,17) E2030: Duplicate case label
+CaseLabelTypecasts.dpr(85,12) W1018: Case label outside of range of case expression
+CaseLabelTypecasts.dpr(88,5) W1018: Case label outside of range of case expression
+CaseLabelTypecasts.dpr(88,5) E2011: Low bound exceeds high bound
+CaseLabelTypecasts.dpr(92,5) E2030: Duplicate case label
+CaseLabelTypecasts.dpr(98,5) W1018: Case label outside of range of case expression
+CaseLabelTypecasts.dpr(99,5) W1012: Constant expression violates subrange bounds
+CaseLabelTypecasts.dpr(99,5) E2030: Duplicate case label
+CaseLabelTypecasts.dpr(102,5) W1018: Case label outside of range of case expression
+CaseLabelTypecasts.dpr(103,5) W1012: Constant expression violates subrange bounds
+CaseLabelTypecasts.dpr(103,5) E2030: Duplicate case label
+CaseLabelTypecasts.dpr(106,5) W1018: Case label outside of range of case expression
+CaseLabelTypecasts.dpr(109,5) W1012: Constant expression violates subrange bounds
+CaseLabelTypecasts.dpr(112,5) W1012: Constant expression violates subrange bounds
+CaseLabelTypecasts.dpr(115,5) W1018: Case label outside of range of case expression
+CaseLabelTypecasts.dpr(115,16) W1018: Case label outside of range of case expression
+CaseLabelTypecasts.dpr(118,5) W1018: Case label outside of range of case expression
+CaseLabelTypecasts.dpr(118,5) E2011: Low bound exceeds high bound
+CaseLabelTypecasts.dpr(121,5) W1018: Case label outside of range of case expression
+CaseLabelTypecasts.dpr(124,5) W1018: Case label outside of range of case expression
+CaseLabelTypecasts.dpr(127,5) W1018: Case label outside of range of case expression

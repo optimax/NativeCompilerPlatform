@@ -1,0 +1,28 @@
+NamedShortStringNames.dpr(38,8) E2010: Incompatible types: 'TRec' and 'TS20'
+NamedShortStringNames.dpr(39,8) E2010: Incompatible types: 'TRec' and 'TS5'
+NamedShortStringNames.dpr(58,8) E2010: Incompatible types: 'TRec' and 'TS20'
+NamedShortStringNames.dpr(59,8) E2010: Incompatible types: 'TRec' and 'TS20'
+NamedShortStringNames.dpr(60,8) E2010: Incompatible types: 'TRec' and 'TS20T'
+NamedShortStringNames.dpr(61,8) E2010: Incompatible types: 'TRec' and 'ShortString'
+NamedShortStringNames.dpr(62,8) E2010: Incompatible types: 'TRec' and 'TSST'
+NamedShortStringNames.dpr(63,8) E2010: Incompatible types: 'TRec' and 'TS255'
+NamedShortStringNames.dpr(64,8) E2010: Incompatible types: 'TRec' and 'ShortString'
+NamedShortStringNames.dpr(65,8) E2010: Incompatible types: 'TRec' and 'TArr'
+NamedShortStringNames.dpr(66,8) E2010: Incompatible types: 'TRec' and 'TDyn'
+NamedShortStringNames.dpr(67,8) E2010: Incompatible types: 'TRec' and 'array[0..1] of TS20'
+NamedShortStringNames.dpr(68,8) E2010: Incompatible types: 'TRec' and 'array of TS20'
+NamedShortStringNames.dpr(69,8) E2010: Incompatible types: 'TRec' and 'TS20'
+NamedShortStringNames.dpr(70,8) E2010: Incompatible types: 'TRec' and 'TS20'
+NamedShortStringNames.dpr(71,8) E2010: Incompatible types: 'TRec' and 'TS20'
+NamedShortStringNames.dpr(72,8) E2010: Incompatible types: 'TRec' and 'TS20'
+NamedShortStringNames.dpr(73,8) E2010: Incompatible types: 'TRec' and 'TS20'
+NamedShortStringNames.dpr(74,8) E2010: Incompatible types: 'TRec' and 'TS20'
+NamedShortStringNames.dpr(75,8) E2010: Incompatible types: 'TRec' and 'TS20'
+NamedShortStringNames.dpr(76,11) E2010: Incompatible types: 'TRec' and 'TS20'
+NamedShortStringNames.dpr(77,11) E2010: Incompatible types: 'TRec' and 'TS20T'
+NamedShortStringNames.dpr(78,8) E2010: Incompatible types: 'TRec' and 'AnsiChar'
+NamedShortStringNames.dpr(79,3) E2014: Statement expected, but expression of type 'TS20' found
+NamedShortStringNames.dpr(80,3) E2014: Statement expected, but expression of type 'TS20T' found
+NamedShortStringNames.dpr(81,3) E2014: Statement expected, but expression of type 'TSST' found
+NamedShortStringNames.dpr(82,3) E2014: Statement expected, but expression of type 'array[0..1] of TS20' found
+NamedShortStringNames.dpr(83,3) E2014: Statement expected, but expression of type 'array of TS20' found

@@ -1,0 +1,71 @@
+OperandKindErrors.dpr(41,12) E2008: Incompatible types
+OperandKindErrors.dpr(42,10) E2008: Incompatible types
+OperandKindErrors.dpr(43,10) E2008: Incompatible types
+OperandKindErrors.dpr(44,10) E2008: Incompatible types
+OperandKindErrors.dpr(45,11) E2008: Incompatible types
+OperandKindErrors.dpr(46,10) E2015: Operator not applicable to this operand type
+OperandKindErrors.dpr(47,10) E2015: Operator not applicable to this operand type
+OperandKindErrors.dpr(48,10) E2015: Operator not applicable to this operand type
+OperandKindErrors.dpr(49,10) E2015: Operator not applicable to this operand type
+OperandKindErrors.dpr(50,10) E2015: Operator not applicable to this operand type
+OperandKindErrors.dpr(51,10) E2015: Operator not applicable to this operand type
+OperandKindErrors.dpr(52,12) E2015: Operator not applicable to this operand type
+OperandKindErrors.dpr(53,12) E2008: Incompatible types
+OperandKindErrors.dpr(54,10) E2008: Incompatible types
+OperandKindErrors.dpr(55,12) E2008: Incompatible types
+OperandKindErrors.dpr(56,10) E2015: Operator not applicable to this operand type
+OperandKindErrors.dpr(57,12) E2015: Operator not applicable to this operand type
+OperandKindErrors.dpr(58,11) E2008: Incompatible types
+OperandKindErrors.dpr(59,13) E2008: Incompatible types
+OperandKindErrors.dpr(60,11) E2015: Operator not applicable to this operand type
+OperandKindErrors.dpr(61,11) E2008: Incompatible types
+OperandKindErrors.dpr(62,10) E2008: Incompatible types
+OperandKindErrors.dpr(63,13) E2008: Incompatible types
+OperandKindErrors.dpr(64,12) E2008: Incompatible types
+OperandKindErrors.dpr(65,10) E2008: Incompatible types
+OperandKindErrors.dpr(66,10) E2015: Operator not applicable to this operand type
+OperandKindErrors.dpr(67,11) E2008: Incompatible types
+OperandKindErrors.dpr(68,10) E2008: Incompatible types
+OperandKindErrors.dpr(69,11) E2015: Operator not applicable to this operand type
+OperandKindErrors.dpr(70,12) E2008: Incompatible types
+OperandKindErrors.dpr(71,10) E2008: Incompatible types
+OperandKindErrors.dpr(72,10) E2015: Operator not applicable to this operand type
+OperandKindErrors.dpr(73,10) E2015: Operator not applicable to this operand type
+OperandKindErrors.dpr(74,11) E2008: Incompatible types
+OperandKindErrors.dpr(75,11) E2015: Operator not applicable to this operand type
+OperandKindErrors.dpr(76,10) E2008: Incompatible types
+OperandKindErrors.dpr(77,11) E2008: Incompatible types
+OperandKindErrors.dpr(78,10) E2010: Incompatible types: 'string' and 'Integer'
+OperandKindErrors.dpr(78,10) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+OperandKindErrors.dpr(79,10) E2010: Incompatible types: 'string' and 'Integer'
+OperandKindErrors.dpr(80,10) E2010: Incompatible types: 'AnsiString' and 'Integer'
+OperandKindErrors.dpr(81,10) E2010: Incompatible types: 'string' and 'Integer'
+OperandKindErrors.dpr(82,10) E2010: Incompatible types: 'string' and 'Double'
+OperandKindErrors.dpr(82,10) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+OperandKindErrors.dpr(83,10) E2010: Incompatible types: 'string' and 'TObject'
+OperandKindErrors.dpr(83,10) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+OperandKindErrors.dpr(84,14) E2010: Incompatible types: 'string' and 'Integer'
+OperandKindErrors.dpr(85,18) E2010: Incompatible types: 'string' and 'Integer'
+OperandKindErrors.dpr(86,8) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+OperandKindErrors.dpr(86,8) E2008: Incompatible types
+OperandKindErrors.dpr(87,8) E2008: Incompatible types
+OperandKindErrors.dpr(88,8) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+OperandKindErrors.dpr(88,8) E2008: Incompatible types
+OperandKindErrors.dpr(89,8) E2008: Incompatible types
+OperandKindErrors.dpr(90,9) E2008: Incompatible types
+OperandKindErrors.dpr(91,11) E2008: Incompatible types
+OperandKindErrors.dpr(92,8) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+OperandKindErrors.dpr(92,8) E2008: Incompatible types
+OperandKindErrors.dpr(93,9) E2008: Incompatible types
+OperandKindErrors.dpr(94,8) E2008: Incompatible types
+OperandKindErrors.dpr(95,8) E2008: Incompatible types
+OperandKindErrors.dpr(96,8) E2015: Operator not applicable to this operand type
+OperandKindErrors.dpr(97,8) E2015: Operator not applicable to this operand type
+OperandKindErrors.dpr(98,9) E2008: Incompatible types
+OperandKindErrors.dpr(99,8) E2008: Incompatible types
+OperandKindErrors.dpr(100,8) E2010: Incompatible types: 'string' and 'Integer'
+OperandKindErrors.dpr(100,8) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+OperandKindErrors.dpr(101,8) E2010: Incompatible types: 'string' and 'Integer'
+OperandKindErrors.dpr(102,8) E2010: Incompatible types: 'string' and 'Double'
+OperandKindErrors.dpr(102,8) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+OperandKindErrors.dpr(103,12) E2010: Incompatible types: 'string' and 'Integer'

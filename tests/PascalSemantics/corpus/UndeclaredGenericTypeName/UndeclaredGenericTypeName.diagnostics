@@ -1,0 +1,5 @@
+UndeclaredGenericTypeName.dpr(8,8) E2003: Undeclared identifier: 'Foo<>'
+UndeclaredGenericTypeName.dpr(9,8) E2003: Undeclared identifier: 'Bar<,>'
+UndeclaredGenericTypeName.dpr(12,6) E2003: Undeclared identifier: 'Baz<>'
+UndeclaredGenericTypeName.dpr(13,6) E2003: Undeclared identifier: 'Qux<,,>'
+UndeclaredGenericTypeName.dpr(17,8) E2010: Incompatible types: 'Integer' and 'Char'

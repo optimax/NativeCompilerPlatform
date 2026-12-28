@@ -1,0 +1,5 @@
+AnonymousTypeNamesUnit.pas(28,8) E2010: Incompatible types: 'Integer' and ':1'
+AnonymousTypeNamesUnit.pas(29,8) E2010: Incompatible types: 'Integer' and ':2'
+AnonymousTypeNamesUnit.pas(30,8) E2010: Incompatible types: 'Integer' and ':3'
+AnonymousTypeNamesUnit.pas(31,8) E2010: Incompatible types: 'Integer' and ':5'
+AnonymousTypeNamesInUnit.dpr(10,3) F2063: Could not compile used unit 'AnonymousTypeNamesUnit.pas'

@@ -1,0 +1,43 @@
+DeprecatedUnit.pas(16,30) W1000: Symbol 'F' is deprecated
+DeprecatedUnit.pas(61,13) W1000: Symbol 'F' is deprecated
+DeprecatedUnit.pas(93,6) W1000: Symbol 'TOld' is deprecated
+DeprecatedUnit.pas(93,6) W1000: Symbol 'TOld' is deprecated
+DeprecatedUnit.pas(96,3) W1000: Symbol 'R' is deprecated
+DeprecatedUnit.pas(97,8) W1000: Symbol 'K' is deprecated
+DeprecatedUnit.pas(99,5) W1000: Symbol 'M' is deprecated
+DeprecatedUnit.pas(102,5) W1002: Symbol 'RP' is specific to a platform
+DeprecatedSymbols.dpr(16,6) W1000: Symbol 'TOld' is deprecated
+DeprecatedSymbols.dpr(16,6) W1000: Symbol 'TOld' is deprecated
+DeprecatedSymbols.dpr(17,6) W1000: Symbol 'TOldMsg' is deprecated: 'use TNew'
+DeprecatedSymbols.dpr(17,6) W1000: Symbol 'TOldMsg' is deprecated: 'use TNew'
+DeprecatedSymbols.dpr(23,5) W1000: Symbol 'M' is deprecated
+DeprecatedSymbols.dpr(24,5) W1000: Symbol 'M2' is deprecated: 'use M3'
+DeprecatedSymbols.dpr(27,8) W1000: Symbol 'K' is deprecated
+DeprecatedSymbols.dpr(28,8) W1000: Symbol 'K2' is deprecated: 'use K3'
+DeprecatedSymbols.dpr(29,8) W1000: Symbol 'KT' is deprecated
+DeprecatedSymbols.dpr(30,8) W1000: Symbol 'V' is deprecated
+DeprecatedSymbols.dpr(31,8) W1000: Symbol 'V2' is deprecated: 'use V3'
+DeprecatedSymbols.dpr(32,3) W1000: Symbol 'R' is deprecated
+DeprecatedSymbols.dpr(33,3) W1000: Symbol 'R2' is deprecated: 'use R3'
+DeprecatedSymbols.dpr(34,8) W1000: Symbol 'RF' is deprecated
+DeprecatedSymbols.dpr(35,3) W1002: Symbol 'RP' is specific to a platform
+DeprecatedSymbols.dpr(36,3) W1003: Symbol 'RE' is experimental
+DeprecatedSymbols.dpr(37,3) W1000: Symbol 'RA' is deprecated
+DeprecatedSymbols.dpr(37,3) W1002: Symbol 'RA' is specific to a platform
+DeprecatedSymbols.dpr(38,6) W1000: Symbol 'X' is deprecated
+DeprecatedSymbols.dpr(39,11) W1000: Symbol 'X' is deprecated
+DeprecatedSymbols.dpr(40,12) W1002: Symbol 'W' is specific to a platform
+DeprecatedSymbols.dpr(40,16) W1003: Symbol 'X' is experimental
+DeprecatedSymbols.dpr(40,20) W1001: Symbol 'Y' is specific to a library
+DeprecatedSymbols.dpr(41,12) W1000: Symbol 'Z' is deprecated: 'all four'
+DeprecatedSymbols.dpr(41,12) W1001: Symbol 'Z' is specific to a library
+DeprecatedSymbols.dpr(41,12) W1002: Symbol 'Z' is specific to a platform
+DeprecatedSymbols.dpr(41,12) W1003: Symbol 'Z' is experimental
+DeprecatedSymbols.dpr(34,3) H2077: Value assigned to 'I' never used
+DeprecatedSymbols.dpr(31,3) H2077: Value assigned to 'I' never used
+DeprecatedSymbols.dpr(30,3) H2077: Value assigned to 'I' never used
+DeprecatedSymbols.dpr(29,3) H2077: Value assigned to 'I' never used
+DeprecatedSymbols.dpr(28,3) H2077: Value assigned to 'I' never used
+DeprecatedSymbols.dpr(27,3) H2077: Value assigned to 'I' never used
+DeprecatedSymbols.dpr(26,3) H2077: Value assigned to 'I' never used
+DeprecatedSymbols.dpr(25,3) H2077: Value assigned to 'I' never used

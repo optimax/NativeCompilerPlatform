@@ -1,0 +1,79 @@
+SystemRefusalCounts.dpr(21,8) E2250: There is no overloaded version of 'StringOfChar' that can be called with these arguments
+SystemRefusalCounts.dpr(24,8) E2250: There is no overloaded version of 'StringOfChar' that can be called with these arguments
+SystemRefusalCounts.dpr(27,8) E2250: There is no overloaded version of 'F' that can be called with these arguments
+SystemRefusalCounts.dpr(30,8) E2250: There is no overloaded version of 'F' that can be called with these arguments
+SystemRefusalCounts.dpr(33,18) E2008: Incompatible types
+SystemRefusalCounts.dpr(33,11) E2054: Illegal type in Write/Writeln statement
+SystemRefusalCounts.dpr(36,19) E2008: Incompatible types
+SystemRefusalCounts.dpr(36,12) E2054: Illegal type in Write/Writeln statement
+SystemRefusalCounts.dpr(39,29) E2008: Incompatible types
+SystemRefusalCounts.dpr(39,22) E2008: Incompatible types
+SystemRefusalCounts.dpr(39,15) E2008: Incompatible types
+SystemRefusalCounts.dpr(39,8) E2010: Incompatible types: 'Integer' and 'Length'
+SystemRefusalCounts.dpr(42,13) E2008: Incompatible types
+SystemRefusalCounts.dpr(45,13) E2008: Incompatible types
+SystemRefusalCounts.dpr(48,16) E2008: Incompatible types
+SystemRefusalCounts.dpr(48,16) W1057: Implicit string cast from 'AnsiString' to 'string'
+SystemRefusalCounts.dpr(51,13) E2008: Incompatible types
+SystemRefusalCounts.dpr(54,8) E2250: There is no overloaded version of 'StringOfChar' that can be called with these arguments
+SystemRefusalCounts.dpr(57,8) E2250: There is no overloaded version of 'StringOfChar' that can be called with these arguments
+SystemRefusalCounts.dpr(60,8) E2250: There is no overloaded version of 'F' that can be called with these arguments
+SystemRefusalCounts.dpr(63,8) E2250: There is no overloaded version of 'F' that can be called with these arguments
+SystemRefusalCounts.dpr(66,18) E2008: Incompatible types
+SystemRefusalCounts.dpr(66,11) E2054: Illegal type in Write/Writeln statement
+SystemRefusalCounts.dpr(69,19) E2008: Incompatible types
+SystemRefusalCounts.dpr(69,12) E2054: Illegal type in Write/Writeln statement
+SystemRefusalCounts.dpr(72,29) E2008: Incompatible types
+SystemRefusalCounts.dpr(72,22) E2008: Incompatible types
+SystemRefusalCounts.dpr(72,15) E2008: Incompatible types
+SystemRefusalCounts.dpr(72,8) E2010: Incompatible types: 'Integer' and 'Length'
+SystemRefusalCounts.dpr(75,13) E2008: Incompatible types
+SystemRefusalCounts.dpr(78,13) E2008: Incompatible types
+SystemRefusalCounts.dpr(81,16) E2008: Incompatible types
+SystemRefusalCounts.dpr(81,16) W1057: Implicit string cast from 'AnsiString' to 'string'
+SystemRefusalCounts.dpr(84,13) E2008: Incompatible types
+SystemRefusalCounts.dpr(87,8) E2250: There is no overloaded version of 'StringOfChar' that can be called with these arguments
+SystemRefusalCounts.dpr(90,8) E2250: There is no overloaded version of 'StringOfChar' that can be called with these arguments
+SystemRefusalCounts.dpr(93,8) E2250: There is no overloaded version of 'F' that can be called with these arguments
+SystemRefusalCounts.dpr(96,8) E2250: There is no overloaded version of 'F' that can be called with these arguments
+SystemRefusalCounts.dpr(99,18) E2008: Incompatible types
+SystemRefusalCounts.dpr(99,11) E2054: Illegal type in Write/Writeln statement
+SystemRefusalCounts.dpr(102,19) E2008: Incompatible types
+SystemRefusalCounts.dpr(102,12) E2054: Illegal type in Write/Writeln statement
+SystemRefusalCounts.dpr(105,29) E2008: Incompatible types
+SystemRefusalCounts.dpr(105,22) E2008: Incompatible types
+SystemRefusalCounts.dpr(105,15) E2008: Incompatible types
+SystemRefusalCounts.dpr(105,8) E2010: Incompatible types: 'Integer' and 'Length'
+SystemRefusalCounts.dpr(108,13) E2008: Incompatible types
+SystemRefusalCounts.dpr(111,13) E2008: Incompatible types
+SystemRefusalCounts.dpr(114,16) E2008: Incompatible types
+SystemRefusalCounts.dpr(114,16) W1057: Implicit string cast from 'AnsiString' to 'string'
+SystemRefusalCounts.dpr(117,13) E2008: Incompatible types
+SystemRefusalCounts.dpr(120,8) E2250: There is no overloaded version of 'StringOfChar' that can be called with these arguments
+SystemRefusalCounts.dpr(123,8) E2250: There is no overloaded version of 'StringOfChar' that can be called with these arguments
+SystemRefusalCounts.dpr(126,8) E2250: There is no overloaded version of 'F' that can be called with these arguments
+SystemRefusalCounts.dpr(129,8) E2250: There is no overloaded version of 'F' that can be called with these arguments
+SystemRefusalCounts.dpr(132,18) E2008: Incompatible types
+SystemRefusalCounts.dpr(132,11) E2054: Illegal type in Write/Writeln statement
+SystemRefusalCounts.dpr(135,19) E2008: Incompatible types
+SystemRefusalCounts.dpr(135,12) E2054: Illegal type in Write/Writeln statement
+SystemRefusalCounts.dpr(138,29) E2008: Incompatible types
+SystemRefusalCounts.dpr(138,22) E2008: Incompatible types
+SystemRefusalCounts.dpr(138,15) E2008: Incompatible types
+SystemRefusalCounts.dpr(138,8) E2010: Incompatible types: 'Integer' and 'Length'
+SystemRefusalCounts.dpr(141,13) E2008: Incompatible types
+SystemRefusalCounts.dpr(144,13) E2008: Incompatible types
+SystemRefusalCounts.dpr(147,16) E2008: Incompatible types
+SystemRefusalCounts.dpr(147,16) W1057: Implicit string cast from 'AnsiString' to 'string'
+SystemRefusalCounts.dpr(150,13) E2008: Incompatible types
+SystemRefusalCounts.dpr(153,8) E2250: There is no overloaded version of 'StringOfChar' that can be called with these arguments
+SystemRefusalCounts.dpr(156,8) E2250: There is no overloaded version of 'StringOfChar' that can be called with these arguments
+SystemRefusalCounts.dpr(159,8) E2250: There is no overloaded version of 'F' that can be called with these arguments
+SystemRefusalCounts.dpr(162,8) E2250: There is no overloaded version of 'F' that can be called with these arguments
+SystemRefusalCounts.dpr(165,18) E2008: Incompatible types
+SystemRefusalCounts.dpr(165,11) E2054: Illegal type in Write/Writeln statement
+SystemRefusalCounts.dpr(168,19) E2008: Incompatible types
+SystemRefusalCounts.dpr(168,12) E2054: Illegal type in Write/Writeln statement
+SystemRefusalCounts.dpr(171,29) E2008: Incompatible types
+SystemRefusalCounts.dpr(171,22) E2008: Incompatible types
+SystemRefusalCounts.dpr(171,15) E2226: Compilation terminated; too many errors

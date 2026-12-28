@@ -1,0 +1,13 @@
+DispinterfaceTypes.dpr(16,22) E2176: Illegal type in OLE automation section: 'procedure, untyped pointer or untyped parameter'
+DispinterfaceTypes.dpr(17,24) E2176: Illegal type in OLE automation section: 'procedure, untyped pointer or untyped parameter'
+DispinterfaceTypes.dpr(18,34) E2176: Illegal type in OLE automation section: 'procedure, untyped pointer or untyped parameter'
+DispinterfaceTypes.dpr(19,21) E2176: Illegal type in OLE automation section: 'procedure, untyped pointer or untyped parameter'
+DispinterfaceTypes.dpr(20,27) E2176: Illegal type in OLE automation section: 'TObject'
+DispinterfaceTypes.dpr(21,27) E2176: Illegal type in OLE automation section: 'Boolean'
+DispinterfaceTypes.dpr(22,24) E2176: Illegal type in OLE automation section: 'Pointer'
+DispinterfaceTypes.dpr(23,25) E2176: Illegal type in OLE automation section: 'TObject'
+DispinterfaceTypes.dpr(27,21) E2228: A dispinterface type cannot have an ancestor interface
+DispinterfaceTypes.dpr(29,5) E2229: A dispinterface type requires an interface identification
+DispinterfaceTypes.dpr(31,21) E2228: A dispinterface type cannot have an ancestor interface
+DispinterfaceTypes.dpr(32,5) E2229: A dispinterface type requires an interface identification
+DispinterfaceTypes.dpr(34,21) E2228: A dispinterface type cannot have an ancestor interface

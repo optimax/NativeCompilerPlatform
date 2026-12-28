@@ -1,0 +1,56 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The Native Compiler Platform's driver: frontend, HNIR, backend, linker. Language-neutral: the frontend is passed in (invariant 11). -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <!-- The Optimax build number: local time yyyy.M.d.Hmm with no leading zeros (e.g. 2026.1.2.134), overridable via -p:BuildStamp=... -->
+  <PropertyGroup Condition="'$(BuildStamp)' == ''">
+    <BuildTime>$([System.DateTime]::Now.ToString("s"))</BuildTime>
+    <BuildYear>$([System.Int32]::Parse('$(BuildTime.Substring(0, 4))'))</BuildYear>
+    <BuildMonth>$([System.Int32]::Parse('$(BuildTime.Substring(5, 2))'))</BuildMonth>
+    <BuildDay>$([System.Int32]::Parse('$(BuildTime.Substring(8, 2))'))</BuildDay>
+    <BuildHourMinute>$([System.Int32]::Parse('$(BuildTime.Substring(11, 2))$(BuildTime.Substring(14, 2))'))</BuildHourMinute>
+    <BuildStamp>$(BuildYear).$(BuildMonth).$(BuildDay).$(BuildHourMinute)</BuildStamp>
+  </PropertyGroup>
+  <PropertyGroup>
+    <FileVersion>$(BuildStamp)</FileVersion>
+  </PropertyGroup>
+  <Target Name="GeneratePlatformBuildInfo" BeforeTargets="CoreCompile"
+          DependsOnTargets="InitializeSourceControlInformation">
+    <PropertyGroup>
+      <_BuildCommit Condition="'$(BuildCommit)' != '' and $(BuildCommit.Length) &gt;= 7">$(BuildCommit.Substring(0, 7))</_BuildCommit>
+      <_BuildCommit Condition="'$(BuildCommit)' != '' and $(BuildCommit.Length) &lt; 7">$(BuildCommit)</_BuildCommit>
+      <_BuildCommit Condition="'$(_BuildCommit)' == '' and '$(SourceRevisionId)' != '' and $(SourceRevisionId.Length) &gt;= 7">$(SourceRevisionId.Substring(0, 7))</_BuildCommit>
+      <_BuildCommit Condition="'$(_BuildCommit)' == '' and '$(SourceRevisionId)' != '' and $(SourceRevisionId.Length) &lt; 7">$(SourceRevisionId)</_BuildCommit>
+      <_PlatformBuildInfoFile>$(IntermediateOutputPath)PlatformBuildInfo.g.cs</_PlatformBuildInfoFile>
+    </PropertyGroup>
+    <ItemGroup>
+      <_PlatformBuildInfoLines Include="// &lt;auto-generated/&gt;" />
+      <_PlatformBuildInfoLines Include="namespace NativeCompiler.Platform%3B" />
+      <_PlatformBuildInfoLines Include="internal static class PlatformBuildInfo" />
+      <_PlatformBuildInfoLines Include="{" />
+      <_PlatformBuildInfoLines Include="    public const string BuildStamp = &quot;$(BuildStamp)&quot;%3B" />
+      <_PlatformBuildInfoLines Include="    public const string Commit = &quot;$(_BuildCommit)&quot;%3B" />
+      <_PlatformBuildInfoLines Include="}" />
+    </ItemGroup>
+    <WriteLinesToFile File="$(_PlatformBuildInfoFile)" Lines="@(_PlatformBuildInfoLines)" Overwrite="true" WriteOnlyWhenDifferent="true" />
+    <ItemGroup>
+      <Compile Include="$(_PlatformBuildInfoFile)" />
+      <FileWrites Include="$(_PlatformBuildInfoFile)" />
+    </ItemGroup>
+  </Target>
+  <ItemGroup>
+    <ProjectReference Include="..\NativeCompiler.FrontendContract\NativeCompiler.FrontendContract.csproj" />
+    <ProjectReference Include="..\NativeCompiler.LNIR\NativeCompiler.LNIR.csproj" />
+    <ProjectReference Include="..\NativeCompiler.Generics\NativeCompiler.Generics.csproj" />
+    <ProjectReference Include="..\NativeCompiler.LLVM\NativeCompiler.LLVM.csproj" />
+    <ProjectReference Include="..\NativeCompiler.Linker\NativeCompiler.Linker.csproj" />
+    <!-- The command line (Tool) reads .nlib files itself, to show one. -->
+    <ProjectReference Include="..\NativeCompiler.Modules\NativeCompiler.Modules.csproj" />
+    <!-- Regions (NativeRegions, NativeDiagnostics) for the command line's stages: the platform's helper library, which references
+         nothing beyond the class library. A native build binds it, not compiles it: SelfHost and PascalNative leave its source out. -->
+    <ProjectReference Include="..\NativeCompiler.Helpers\NativeCompiler.Helpers.csproj" />
+  </ItemGroup>
+</Project>

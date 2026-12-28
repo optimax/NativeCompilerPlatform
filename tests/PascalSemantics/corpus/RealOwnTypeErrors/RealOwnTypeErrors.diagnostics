@@ -1,0 +1,24 @@
+RealOwnTypeErrors.dpr(35,6) E2033: Types of actual and formal var parameters must be identical: Double and Real
+RealOwnTypeErrors.dpr(36,5) E2033: Types of actual and formal var parameters must be identical: Real and Double
+RealOwnTypeErrors.dpr(37,15) E2033: Types of actual and formal var parameters must be identical: Real and Double
+RealOwnTypeErrors.dpr(38,17) E2033: Types of actual and formal var parameters must be identical: Double and Real
+RealOwnTypeErrors.dpr(45,8) E2010: Incompatible types: 'string' and 'Real'
+RealOwnTypeErrors.dpr(46,8) E2010: Incompatible types: 'Real' and 'string'
+RealOwnTypeErrors.dpr(55,3) E2251: Ambiguous overloaded call to 'F'
+RealOwnTypeErrors.dpr(56,3) E2251: Ambiguous overloaded call to 'F'
+RealOwnTypeErrors.dpr(57,3) E2251: Ambiguous overloaded call to 'F'
+RealOwnTypeErrors.dpr(58,3) E2251: Ambiguous overloaded call to 'F'
+RealOwnTypeErrors.dpr(70,9) E2010: Incompatible types: 'array of Real' and 'array of Double'
+RealOwnTypeErrors.dpr(71,9) E2010: Incompatible types: 'array of Double' and 'array of Real'
+RealOwnTypeErrors.dpr(72,9) E2010: Incompatible types: 'TAR' and 'array of Real'
+RealOwnTypeErrors.dpr(73,9) E2010: Incompatible types: 'TPR' and 'TPD'
+RealOwnTypeErrors.dpr(74,9) E2010: Incompatible types: 'TPD' and 'TPR'
+RealOwnTypeErrors.dpr(75,9) E2010: Incompatible types: 'TFR' and 'TFD'
+RealOwnTypeErrors.dpr(76,10) E2010: Incompatible types: 'PR' and 'PDouble'
+RealOwnTypeErrors.dpr(77,9) E2010: Incompatible types: 'PDouble' and 'PR'
+RealOwnTypeErrors.dpr(78,6) E2033: Types of actual and formal var parameters must be identical: Double and Real
+RealOwnTypeErrors.dpr(79,6) E2033: Types of actual and formal var parameters must be identical: Real and Double
+RealOwnTypeErrors.dpr(80,6) E2033: Types of actual and formal var parameters must be identical: Real and Extended
+RealOwnTypeErrors.dpr(81,8) E2010: Incompatible types: 'Real' and 'Char'
+RealOwnTypeErrors.dpr(82,8) E2010: Incompatible types: 'Integer' and 'Real'
+RealOwnTypeErrors.dpr(83,13) E2008: Incompatible types

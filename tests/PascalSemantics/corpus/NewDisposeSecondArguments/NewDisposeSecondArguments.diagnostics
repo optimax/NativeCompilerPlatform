@@ -1,0 +1,18 @@
+NewDisposeSecondArguments.dpr(29,10) E2029: Identifier expected but number found
+NewDisposeSecondArguments.dpr(35,14) E2029: ')' expected but number found
+NewDisposeSecondArguments.dpr(41,10) E2029: Identifier expected but string constant found
+NewDisposeSecondArguments.dpr(45,37) E2029: Identifier expected but '-' found
+NewDisposeSecondArguments.dpr(46,32) E2029: Identifier expected but 'NIL' found
+NewDisposeSecondArguments.dpr(47,36) E2029: Identifier expected but '@' found
+NewDisposeSecondArguments.dpr(48,40) E2029: ')' expected but '[' found
+NewDisposeSecondArguments.dpr(49,50) E2029: ')' expected but '(' found
+NewDisposeSecondArguments.dpr(50,34) E2029: Identifier expected but number found
+NewDisposeSecondArguments.dpr(51,42) E2029: Identifier expected but number found
+NewDisposeSecondArguments.dpr(52,50) E2029: ')' expected but number found
+NewDisposeSecondArguments.dpr(56,10) E2467: Record or object type required
+NewDisposeSecondArguments.dpr(62,10) E2467: Record or object type required
+NewDisposeSecondArguments.dpr(68,10) E2467: Record or object type required
+NewDisposeSecondArguments.dpr(74,17) E2467: Record or object type required
+NewDisposeSecondArguments.dpr(80,12) E2467: Record or object type required
+NewDisposeSecondArguments.dpr(86,14) E2019: Object type required
+NewDisposeSecondArguments.dpr(92,15) E2019: Object type required

@@ -1,0 +1,27 @@
+NotAType.dpr(19,9) E2007: Constant or type identifier expected
+NotAType.dpr(20,9) E2026: Constant expression expected
+NotAType.dpr(21,7) E2029: '..' expected but ';' found
+NotAType.dpr(22,8) E2029: '..' expected but ';' found
+NotAType.dpr(23,6) E2007: Constant or type identifier expected
+NotAType.dpr(24,6) E2007: Constant or type identifier expected
+NotAType.dpr(25,6) E2007: Constant or type identifier expected
+NotAType.dpr(26,12) E2029: '(' expected but ';' found
+NotAType.dpr(27,6) E2026: Constant expression expected
+NotAType.dpr(28,6) E2097: BREAK or CONTINUE outside of loop
+NotAType.dpr(29,16) E2029: '..' expected but ';' found
+NotAType.dpr(30,12) E2029: '..' expected but ';' found
+NotAType.dpr(34,8) E2007: Constant or type identifier expected
+NotAType.dpr(35,14) E2029: '(' expected but ';' found
+NotAType.dpr(37,23) E2007: Constant or type identifier expected
+NotAType.dpr(38,17) E2029: '..' expected but ';' found
+NotAType.dpr(39,18) E2005: 'Count' is not a type identifier
+NotAType.dpr(44,17) E2005: 'TC' is not a type identifier
+NotAType.dpr(40,9) E2005: 'C' is not a type identifier
+NotAType.dpr(41,17) E2005: 'Count' is not a type identifier
+NotAType.dpr(47,19) E2005: 'Count' is not a type identifier
+NotAType.dpr(47,44) E2005: 'Writeln' is not a type identifier
+NotAType.dpr(49,6) E2007: Constant or type identifier expected
+NotAType.dpr(53,16) E2005: 'C' is not a type identifier
+NotAType.dpr(62,6) E2007: Constant or type identifier expected
+NotAType.dpr(65,10) E2622: Type identifier expected
+NotAType.dpr(66,10) E2622: Type identifier expected

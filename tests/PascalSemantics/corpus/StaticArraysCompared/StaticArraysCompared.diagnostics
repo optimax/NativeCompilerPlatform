@@ -1,0 +1,62 @@
+StaticArraysCompared.dpr(34,15) E2015: Operator not applicable to this operand type
+StaticArraysCompared.dpr(35,15) E2008: Incompatible types
+StaticArraysCompared.dpr(36,15) E2015: Operator not applicable to this operand type
+StaticArraysCompared.dpr(37,15) E2008: Incompatible types
+StaticArraysCompared.dpr(38,15) E2015: Operator not applicable to this operand type
+StaticArraysCompared.dpr(43,11) E2015: Operator not applicable to this operand type
+StaticArraysCompared.dpr(44,11) E2015: Operator not applicable to this operand type
+StaticArraysCompared.dpr(45,11) E2015: Operator not applicable to this operand type
+StaticArraysCompared.dpr(46,12) E2015: Operator not applicable to this operand type
+StaticArraysCompared.dpr(47,12) E2015: Operator not applicable to this operand type
+StaticArraysCompared.dpr(48,11) E2015: Operator not applicable to this operand type
+StaticArraysCompared.dpr(49,11) E2015: Operator not applicable to this operand type
+StaticArraysCompared.dpr(50,10) E2008: Incompatible types
+StaticArraysCompared.dpr(51,10) E2008: Incompatible types
+StaticArraysCompared.dpr(52,12) E2008: Incompatible types
+StaticArraysCompared.dpr(53,10) E2008: Incompatible types
+StaticArraysCompared.dpr(54,10) E2015: Operator not applicable to this operand type
+StaticArraysCompared.dpr(55,10) E2015: Operator not applicable to this operand type
+StaticArraysCompared.dpr(56,10) E2015: Operator not applicable to this operand type
+StaticArraysCompared.dpr(62,11) E2008: Incompatible types
+StaticArraysCompared.dpr(63,11) E2008: Incompatible types
+StaticArraysCompared.dpr(64,10) E2008: Incompatible types
+StaticArraysCompared.dpr(65,10) E2008: Incompatible types
+StaticArraysCompared.dpr(66,10) E2015: Operator not applicable to this operand type
+StaticArraysCompared.dpr(67,10) E2015: Operator not applicable to this operand type
+StaticArraysCompared.dpr(68,11) E2008: Incompatible types
+StaticArraysCompared.dpr(69,11) E2008: Incompatible types
+StaticArraysCompared.dpr(70,11) E2008: Incompatible types
+StaticArraysCompared.dpr(71,11) E2008: Incompatible types
+StaticArraysCompared.dpr(72,11) E2008: Incompatible types
+StaticArraysCompared.dpr(73,11) E2008: Incompatible types
+StaticArraysCompared.dpr(74,11) E2008: Incompatible types
+StaticArraysCompared.dpr(75,11) E2008: Incompatible types
+StaticArraysCompared.dpr(76,11) E2008: Incompatible types
+StaticArraysCompared.dpr(77,11) E2008: Incompatible types
+StaticArraysCompared.dpr(78,11) E2008: Incompatible types
+StaticArraysCompared.dpr(79,11) E2008: Incompatible types
+StaticArraysCompared.dpr(80,11) E2015: Operator not applicable to this operand type
+StaticArraysCompared.dpr(81,11) E2008: Incompatible types
+StaticArraysCompared.dpr(82,11) E2015: Operator not applicable to this operand type
+StaticArraysCompared.dpr(83,11) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+StaticArraysCompared.dpr(83,11) E2008: Incompatible types
+StaticArraysCompared.dpr(84,12) W1058: Implicit string cast with potential data loss from 'OleVariant' to 'ShortString'
+StaticArraysCompared.dpr(84,12) E2008: Incompatible types
+StaticArraysCompared.dpr(85,11) E2010: Incompatible types: 'string' and 'array[0..1] of Integer'
+StaticArraysCompared.dpr(86,11) E2010: Incompatible types: 'string' and 'array[0..1] of Integer'
+StaticArraysCompared.dpr(86,11) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+StaticArraysCompared.dpr(87,12) E2008: Incompatible types
+StaticArraysCompared.dpr(92,12) E2015: Operator not applicable to this operand type
+StaticArraysCompared.dpr(93,11) E2015: Operator not applicable to this operand type
+StaticArraysCompared.dpr(94,12) E2008: Incompatible types
+StaticArraysCompared.dpr(95,12) E2008: Incompatible types
+StaticArraysCompared.dpr(96,12) E2008: Incompatible types
+StaticArraysCompared.dpr(97,12) E2008: Incompatible types
+StaticArraysCompared.dpr(98,11) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+StaticArraysCompared.dpr(98,11) E2008: Incompatible types
+StaticArraysCompared.dpr(99,12) E2015: Operator not applicable to this operand type
+StaticArraysCompared.dpr(100,12) E2015: Operator not applicable to this operand type
+StaticArraysCompared.dpr(101,12) E2008: Incompatible types
+StaticArraysCompared.dpr(102,12) E2015: Operator not applicable to this operand type
+StaticArraysCompared.dpr(109,11) E2015: Operator not applicable to this operand type
+StaticArraysCompared.dpr(110,10) E2008: Incompatible types

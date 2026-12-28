@@ -1,0 +1,27 @@
+ForcedErrorsInUnitU.pas(10,8) E2003: Undeclared identifier: 'FieldLongUnitName'
+ForcedErrorsInUnitU.pas(10,25) E2029: ';' expected but '.' found
+ForcedErrorsInUnitU.pas(18,7) E2003: Undeclared identifier: 'AFourthLongUnitName'
+ForcedErrorsInUnitU.pas(18,26) E2029: ';' expected but '.' found
+ForcedErrorsInUnitU.pas(20,7) E2003: Undeclared identifier: 'Nope'
+ForcedErrorsInUnitU.pas(20,20) E2029: ',' or ':' expected but ';' found
+ForcedErrorsInUnitU.pas(21,1) E2029: Type expected but 'CONST' found
+ForcedErrorsInUnitU.pas(25,7) E2007: Constant or type identifier expected
+ForcedErrorsInUnitU.pas(25,20) E2029: ',' or ':' expected but ';' found
+ForcedErrorsInUnitU.pas(26,1) E2029: Type expected but 'TYPE' found
+ForcedErrorsInUnitU.pas(30,7) E2007: Constant or type identifier expected
+ForcedErrorsInUnitU.pas(30,20) E2029: ',' or ':' expected but ';' found
+ForcedErrorsInUnitU.pas(31,5) E2029: ',' or ':' expected but ';' found
+ForcedErrorsInUnitU.pas(33,7) E2007: Constant or type identifier expected
+ForcedErrorsInUnitU.pas(33,20) E2029: ',' or ':' expected but ';' found
+ForcedErrorsInUnitU.pas(43,16) E2029: ';' expected but '.' found
+ForcedErrorsInUnitU.pas(47,8) E2010: Incompatible types: 'Integer' and 'Char'
+ForcedErrorsInUnitU.pas(48,3) E2003: Undeclared identifier: 'Self'
+ForcedErrorsInUnitU.pas(51,10) E2023: Function needs result type
+ForcedErrorsInUnitU.pas(54,3) E2003: Undeclared identifier: 'X'
+ForcedErrorsInUnitU.pas(59,26) E2007: Constant or type identifier expected
+ForcedErrorsInUnitU.pas(60,6) E2007: Constant or type identifier expected
+ForcedErrorsInUnitU.pas(60,19) E2029: ',' or ':' expected but ';' found
+ForcedErrorsInUnitU.pas(61,1) E2029: Type expected but 'BEGIN' found
+ForcedErrorsInUnitU.pas(67,9) E2010: Incompatible types: 'Integer' and 'Char'
+ForcedErrorsInUnitU.pas(68,9) E2010: Incompatible types: 'Integer' and 'Char'
+ForcedErrorsInUnit.dpr(11,3) F2063: Could not compile used unit 'ForcedErrorsInUnitU.pas'

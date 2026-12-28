@@ -1,0 +1,12 @@
+FailedSetConstantOperations.dpr(12,15) E2001: Ordinal type required
+FailedSetConstantOperations.dpr(13,9) E2001: Ordinal type required
+FailedSetConstantOperations.dpr(14,15) W1012: Constant expression violates subrange bounds
+FailedSetConstantOperations.dpr(14,15) E1012: Constant expression violates subrange bounds
+FailedSetConstantOperations.dpr(15,9) E2001: Ordinal type required
+FailedSetConstantOperations.dpr(16,9) E2001: Ordinal type required
+FailedSetConstantOperations.dpr(17,9) E2001: Ordinal type required
+FailedSetConstantOperations.dpr(21,8) E2010: Incompatible types: 'string' and 'Set'
+FailedSetConstantOperations.dpr(22,8) E2010: Incompatible types: 'string' and 'Set'
+FailedSetConstantOperations.dpr(23,8) E2010: Incompatible types: 'string' and 'Set'
+FailedSetConstantOperations.dpr(24,8) E2010: Incompatible types: 'string' and 'Boolean'
+FailedSetConstantOperations.dpr(26,8) E2010: Incompatible types: 'string' and 'Set'

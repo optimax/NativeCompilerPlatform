@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- TO-DO-PAS "Compile VCL: Microsoft's Windows Metadata and the Winapi Units Generated From It": writes Native Pascal's
+       Windows units, with Delphi's names, from Microsoft's Windows metadata (Windows.Win32.winmd). Outside DevTools.slnx
+       and the checks. See README.md. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+</Project>

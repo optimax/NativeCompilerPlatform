@@ -1,0 +1,52 @@
+NewBeforeStatement.dpr(28,8) E2035: Not enough actual parameters
+NewBeforeStatement.dpr(29,3) E2467: Record or object type required
+NewBeforeStatement.dpr(30,8) E2010: Incompatible types: 'Integer' and 'Char'
+NewBeforeStatement.dpr(35,22) E2035: Not enough actual parameters
+NewBeforeStatement.dpr(36,3) E2467: Record or object type required
+NewBeforeStatement.dpr(36,21) E2010: Incompatible types: 'Integer' and 'Char'
+NewBeforeStatement.dpr(37,8) E2010: Incompatible types: 'Integer' and 'Char'
+NewBeforeStatement.dpr(42,22) E2008: Incompatible types
+NewBeforeStatement.dpr(43,3) E2467: Record or object type required
+NewBeforeStatement.dpr(44,8) E2010: Incompatible types: 'Integer' and 'Char'
+NewBeforeStatement.dpr(49,8) E2035: Not enough actual parameters
+NewBeforeStatement.dpr(50,3) E2601: Procedure NEW needs constructor identifier of 'TRec', but undeclared identifier 'I' found
+NewBeforeStatement.dpr(50,18) E2029: ')' expected but ':=' found
+NewBeforeStatement.dpr(51,8) E2010: Incompatible types: 'Integer' and 'Char'
+NewBeforeStatement.dpr(57,26) E2008: Incompatible types
+NewBeforeStatement.dpr(58,3) E2467: Record or object type required
+NewBeforeStatement.dpr(63,7) E2003: Undeclared identifier: 'Gone'
+NewBeforeStatement.dpr(64,3) E2467: Record or object type required
+NewBeforeStatement.dpr(65,8) E2010: Incompatible types: 'Integer' and 'Char'
+NewBeforeStatement.dpr(70,8) E2010: Incompatible types: 'Integer' and 'Char'
+NewBeforeStatement.dpr(71,8) E2035: Not enough actual parameters
+NewBeforeStatement.dpr(72,1) E2029: Identifier expected but 'END' found
+NewBeforeStatement.dpr(76,8) E2035: Not enough actual parameters
+NewBeforeStatement.dpr(77,3) E2029: Identifier expected but 'BEGIN' found
+NewBeforeStatement.dpr(77,27) E2010: Incompatible types: 'Integer' and 'Char'
+NewBeforeStatement.dpr(78,8) E2010: Incompatible types: 'Integer' and 'Char'
+NewBeforeStatement.dpr(83,8) E2035: Not enough actual parameters
+NewBeforeStatement.dpr(84,3) E2029: Identifier expected but 'IF' found
+NewBeforeStatement.dpr(84,35) E2010: Incompatible types: 'Integer' and 'Char'
+NewBeforeStatement.dpr(85,8) E2010: Incompatible types: 'Integer' and 'Char'
+NewBeforeStatement.dpr(90,8) E2035: Not enough actual parameters
+NewBeforeStatement.dpr(91,3) E2079: Procedure NEW needs constructor
+NewBeforeStatement.dpr(91,18) E2029: ')' expected but ':=' found
+NewBeforeStatement.dpr(92,8) E2010: Incompatible types: 'Integer' and 'Char'
+NewBeforeStatement.dpr(97,8) E2035: Not enough actual parameters
+NewBeforeStatement.dpr(98,12) E2029: ')' expected but ';' found
+NewBeforeStatement.dpr(99,8) E2010: Incompatible types: 'Integer' and 'Char'
+NewBeforeStatement.dpr(104,9) E2035: Not enough actual parameters
+NewBeforeStatement.dpr(105,3) E2467: Record or object type required
+NewBeforeStatement.dpr(105,29) E2008: Incompatible types
+NewBeforeStatement.dpr(106,8) E2010: Incompatible types: 'Integer' and 'Char'
+NewBeforeStatement.dpr(111,12) E2029: ')' expected but ';' found
+NewBeforeStatement.dpr(112,21) E2010: Incompatible types: 'Integer' and 'Char'
+NewBeforeStatement.dpr(113,8) E2010: Incompatible types: 'Integer' and 'Char'
+NewBeforeStatement.dpr(118,10) E2029: Identifier expected but 'BEGIN' found
+NewBeforeStatement.dpr(119,8) E2010: Incompatible types: 'Integer' and 'Char'
+NewBeforeStatement.dpr(121,8) E2010: Incompatible types: 'Integer' and 'Char'
+NewBeforeStatement.dpr(126,10) E2029: Identifier expected but 'IF' found
+NewBeforeStatement.dpr(126,42) E2010: Incompatible types: 'Integer' and 'Char'
+NewBeforeStatement.dpr(127,8) E2010: Incompatible types: 'Integer' and 'Char'
+NewBeforeStatement.dpr(133,1) E2029: Identifier expected but 'END' found
+NewBeforeStatement.dpr(136,8) E2010: Incompatible types: 'Integer' and 'Char'

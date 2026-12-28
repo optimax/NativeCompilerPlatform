@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Aster, the Native Pascal parser: Delphi source to a full-fidelity syntax tree (TO-DO-PAS "Start the Project").
+       It references nothing of the platform, as Roslyn does not: the frontend, tools and checks use it. See implementation.md. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>NativePascal.Aster</RootNamespace>
+  </PropertyGroup>
+</Project>

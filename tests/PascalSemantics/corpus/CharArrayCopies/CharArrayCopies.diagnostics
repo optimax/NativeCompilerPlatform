@@ -1,0 +1,14 @@
+CharArrayCopies.dpr(64,8) E2010: Incompatible types: 'Integer' and 'string'
+CharArrayCopies.dpr(65,8) E2010: Incompatible types: 'Integer' and 'string'
+CharArrayCopies.dpr(66,8) E2010: Incompatible types: 'Integer' and 'string'
+CharArrayCopies.dpr(67,8) E2010: Incompatible types: 'Integer' and 'AnsiString'
+CharArrayCopies.dpr(68,8) E2010: Incompatible types: 'Integer' and 'AnsiString'
+CharArrayCopies.dpr(69,8) E2010: Incompatible types: 'Integer' and 'AnsiString'
+CharArrayCopies.dpr(70,8) E2010: Incompatible types: 'PWideChar' and 'string'
+CharArrayCopies.dpr(71,8) E2035: Not enough actual parameters
+CharArrayCopies.dpr(72,11) E2035: Not enough actual parameters
+CharArrayCopies.dpr(73,13) E2008: Incompatible types
+CharArrayCopies.dpr(74,13) E2008: Incompatible types
+CharArrayCopies.dpr(75,13) E2008: Incompatible types
+CharArrayCopies.dpr(76,17) E2008: Incompatible types
+CharArrayCopies.dpr(77,23) E2008: Incompatible types

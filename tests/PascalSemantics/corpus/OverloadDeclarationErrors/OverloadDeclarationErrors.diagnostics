@@ -1,0 +1,39 @@
+OverloadDeclarationErrors.dpr(11,14) E2252: Method 'R' with identical parameters already exists
+OverloadDeclarationErrors.dpr(13,14) E2252: Method 'Q' with identical parameters already exists
+OverloadDeclarationErrors.dpr(19,20) E2252: Method 'Add' with identical parameters already exists
+OverloadDeclarationErrors.dpr(21,20) E2301: Method 'Implicit' with identical parameters and result type already exists
+OverloadDeclarationErrors.dpr(28,14) E2252: Method 'Go' with identical parameters already exists
+OverloadDeclarationErrors.dpr(39,5) E2169: Field definition not allowed after methods or properties
+OverloadDeclarationErrors.dpr(40,15) E2004: Identifier redeclared: 'F'
+OverloadDeclarationErrors.dpr(46,14) E2252: Method 'M' with identical parameters already exists
+OverloadDeclarationErrors.dpr(54,10) E2004: Identifier redeclared: 'F'
+OverloadDeclarationErrors.dpr(60,10) E2037: Declaration of 'G' differs from previous declaration
+OverloadDeclarationErrors.dpr(60,10) E2004: Identifier redeclared: 'G'
+OverloadDeclarationErrors.dpr(63,9) E2037: Declaration of 'G2' differs from previous declaration
+OverloadDeclarationErrors.dpr(64,13) E2004: Identifier redeclared: 'G2'
+OverloadDeclarationErrors.dpr(68,3) E2004: Identifier redeclared: 'P'
+OverloadDeclarationErrors.dpr(72,7) E2037: Declaration of 'H' differs from previous declaration
+OverloadDeclarationErrors.dpr(111,1) E2004: Identifier redeclared: 'TOps.&op_Implicit'
+OverloadDeclarationErrors.dpr(117,21) E2037: Declaration of 'Explicit' differs from previous declaration
+OverloadDeclarationErrors.dpr(127,1) E2004: Identifier redeclared: 'TAgain.M'
+OverloadDeclarationErrors.dpr(130,18) E2037: Declaration of 'M' differs from previous declaration
+OverloadDeclarationErrors.dpr(139,1) E2004: Identifier redeclared: 'TAgain.N'
+OverloadDeclarationErrors.dpr(147,1) E2004: Identifier redeclared: 'TAgain.N'
+OverloadDeclarationErrors.dpr(155,13) E2037: Declaration of 'S' differs from previous declaration
+OverloadDeclarationErrors.dpr(159,17) E2037: Declaration of 'P' differs from previous declaration
+OverloadDeclarationErrors.dpr(169,17) E2037: Declaration of 'R' differs from previous declaration
+OverloadDeclarationErrors.dpr(170,1) E2004: Identifier redeclared: 'TAgain.R'
+OverloadDeclarationErrors.dpr(176,17) E2037: Declaration of 'T' differs from previous declaration
+OverloadDeclarationErrors.dpr(178,18) E2037: Declaration of 'F' differs from previous declaration
+OverloadDeclarationErrors.dpr(182,18) E2037: Declaration of 'M' differs from previous declaration
+OverloadDeclarationErrors.dpr(11,14) E2065: Unsatisfied forward or external declaration: 'TResults.R'
+OverloadDeclarationErrors.dpr(13,14) E2065: Unsatisfied forward or external declaration: 'TResults.Q'
+OverloadDeclarationErrors.dpr(19,20) E2065: Unsatisfied forward or external declaration: 'TOps.Add'
+OverloadDeclarationErrors.dpr(21,20) E2065: Unsatisfied forward or external declaration: 'TOps.Implicit'
+OverloadDeclarationErrors.dpr(22,20) E2065: Unsatisfied forward or external declaration: 'TOps.Implicit'
+OverloadDeclarationErrors.dpr(23,20) E2065: Unsatisfied forward or external declaration: 'TOps.Explicit'
+OverloadDeclarationErrors.dpr(33,15) E2065: Unsatisfied forward or external declaration: 'TAgain.M'
+OverloadDeclarationErrors.dpr(40,15) E2065: Unsatisfied forward or external declaration: 'TAgain.F'
+OverloadDeclarationErrors.dpr(44,15) E2065: Unsatisfied forward or external declaration: 'TOrder.M'
+OverloadDeclarationErrors.dpr(45,15) E2065: Unsatisfied forward or external declaration: 'TOrder.M'
+OverloadDeclarationErrors.dpr(46,14) E2065: Unsatisfied forward or external declaration: 'TOrder.M'

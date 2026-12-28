@@ -1,0 +1,44 @@
+ExtraArgumentWithinValue.dpr(21,20) E2029: ')' expected but ',' found
+ExtraArgumentWithinValue.dpr(22,5) E2066: Missing operator or semicolon
+ExtraArgumentWithinValue.dpr(23,5) E2008: Incompatible types
+ExtraArgumentWithinValue.dpr(30,20) E2029: ')' expected but ',' found
+ExtraArgumentWithinValue.dpr(31,5) E2066: Missing operator or semicolon
+ExtraArgumentWithinValue.dpr(32,5) E2029: 'END' expected but ')' found
+ExtraArgumentWithinValue.dpr(39,20) E2029: ')' expected but ',' found
+ExtraArgumentWithinValue.dpr(40,5) E2066: Missing operator or semicolon
+ExtraArgumentWithinValue.dpr(41,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentWithinValue.dpr(48,20) E2029: ')' expected but ',' found
+ExtraArgumentWithinValue.dpr(50,5) E2029: 'END' expected but ')' found
+ExtraArgumentWithinValue.dpr(57,22) E2029: ')' expected but ',' found
+ExtraArgumentWithinValue.dpr(58,5) E2066: Missing operator or semicolon
+ExtraArgumentWithinValue.dpr(59,5) E2029: 'END' expected but ')' found
+ExtraArgumentWithinValue.dpr(64,50) E2029: ')' expected but ',' found
+ExtraArgumentWithinValue.dpr(64,61) E2066: Missing operator or semicolon
+ExtraArgumentWithinValue.dpr(64,72) E2029: 'END' expected but ')' found
+ExtraArgumentWithinValue.dpr(65,47) E2029: ')' expected but ',' found
+ExtraArgumentWithinValue.dpr(65,58) E2066: Missing operator or semicolon
+ExtraArgumentWithinValue.dpr(65,71) E2008: Incompatible types
+ExtraArgumentWithinValue.dpr(66,51) E2029: ')' expected but ',' found
+ExtraArgumentWithinValue.dpr(66,62) E2029: ',' or ')' expected but identifier 'I' found
+ExtraArgumentWithinValue.dpr(66,73) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentWithinValue.dpr(67,60) E2029: ')' expected but ',' found
+ExtraArgumentWithinValue.dpr(67,71) E2066: Missing operator or semicolon
+ExtraArgumentWithinValue.dpr(67,82) E2015: Operator not applicable to this operand type
+ExtraArgumentWithinValue.dpr(68,44) E2029: ')' expected but ',' found
+ExtraArgumentWithinValue.dpr(68,55) E2066: Missing operator or semicolon
+ExtraArgumentWithinValue.dpr(68,66) E2015: Operator not applicable to this operand type
+ExtraArgumentWithinValue.dpr(72,17) E2029: ')' expected but ',' found
+ExtraArgumentWithinValue.dpr(73,5) E2066: Missing operator or semicolon
+ExtraArgumentWithinValue.dpr(74,5) E2015: Operator not applicable to this operand type
+ExtraArgumentWithinValue.dpr(82,18) E2029: ')' expected but ',' found
+ExtraArgumentWithinValue.dpr(83,5) E2066: Missing operator or semicolon
+ExtraArgumentWithinValue.dpr(84,6) E2029: 'THEN' expected but ')' found
+ExtraArgumentWithinValue.dpr(92,21) E2029: ')' expected but ',' found
+ExtraArgumentWithinValue.dpr(93,5) E2066: Missing operator or semicolon
+ExtraArgumentWithinValue.dpr(94,7) E2015: Operator not applicable to this operand type
+ExtraArgumentWithinValue.dpr(102,17) E2029: ')' expected but ',' found
+ExtraArgumentWithinValue.dpr(103,5) E2029: 'THEN' expected but identifier 'I' found
+ExtraArgumentWithinValue.dpr(113,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentWithinValue.dpr(114,4) E2671: Record, object, class type, or type helper required
+ExtraArgumentWithinValue.dpr(116,1) E2029: 'END' expected but end of file found
+ExtraArgumentWithinValue.dpr(116,1) E2029: ';' expected but end of file found

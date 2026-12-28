@@ -1,0 +1,13 @@
+NewRecordConstructorCalls.dpr(32,48) E2010: Incompatible types: 'Integer' and 'Char'
+NewRecordConstructorCalls.dpr(33,61) E2010: Incompatible types: 'Integer' and 'Char'
+NewRecordConstructorCalls.dpr(34,37) E2035: Not enough actual parameters
+NewRecordConstructorCalls.dpr(34,51) E2010: Incompatible types: 'Integer' and 'Char'
+NewRecordConstructorCalls.dpr(35,46) E2010: Incompatible types: 'Integer' and 'Char'
+NewRecordConstructorCalls.dpr(35,58) E2010: Incompatible types: 'Integer' and 'Char'
+NewRecordConstructorCalls.dpr(36,39) E2079: Procedure NEW needs constructor
+NewRecordConstructorCalls.dpr(36,51) E2010: Incompatible types: 'Integer' and 'Char'
+NewRecordConstructorCalls.dpr(37,34) E2601: Procedure NEW needs constructor identifier of 'TC', but undeclared identifier 'Lost' found
+NewRecordConstructorCalls.dpr(37,46) E2010: Incompatible types: 'Integer' and 'Char'
+NewRecordConstructorCalls.dpr(38,48) E2029: ')' expected but ',' found
+NewRecordConstructorCalls.dpr(39,53) E2010: Incompatible types: 'Integer' and 'Char'
+NewRecordConstructorCalls.dpr(43,8) E2010: Incompatible types: 'Integer' and 'Char'

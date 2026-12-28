@@ -1,0 +1,2 @@
+BeginMissingAtEndU.pas(13,4) E2029: BEGIN expected but END found
+BeginMissingAtEndInUnit.dpr(11,3) F2063: Could not compile used unit 'BeginMissingAtEndU.pas'

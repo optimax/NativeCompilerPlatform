@@ -1,0 +1,4 @@
+TypeParameterOverloadErrors.dpr(45,3) E2250: There is no overloaded version of 'F' that can be called with these arguments
+TypeParameterOverloadErrors.dpr(50,3) E2250: There is no overloaded version of 'F' that can be called with these arguments
+TypeParameterOverloadErrors.dpr(55,3) E2250: There is no overloaded version of 'F' that can be called with these arguments
+TypeParameterOverloadErrors.dpr(60,3) E2250: There is no overloaded version of 'N' that can be called with these arguments

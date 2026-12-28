@@ -1,0 +1,12 @@
+ConcatListErrors.dpr(22,20) E2010: Incompatible types: 'Integer' and 'Char'
+ConcatListErrors.dpr(23,15) E2010: Incompatible types: 'Integer' and 'Char'
+ConcatListErrors.dpr(24,15) E2010: Incompatible types: 'Integer' and 'Pointer'
+ConcatListErrors.dpr(25,15) E2008: Incompatible types
+ConcatListErrors.dpr(26,20) E2008: Incompatible types
+ConcatListErrors.dpr(27,18) E2008: Incompatible types
+ConcatListErrors.dpr(28,15) E2008: Incompatible types
+ConcatListErrors.dpr(29,20) E2008: Incompatible types
+ConcatListErrors.dpr(30,19) E2015: Operator not applicable to this operand type
+ConcatListErrors.dpr(31,22) E2015: Operator not applicable to this operand type
+ConcatListErrors.dpr(32,18) E2008: Incompatible types
+ConcatListErrors.dpr(33,20) E2010: Incompatible types: 'Integer' and 'Char'

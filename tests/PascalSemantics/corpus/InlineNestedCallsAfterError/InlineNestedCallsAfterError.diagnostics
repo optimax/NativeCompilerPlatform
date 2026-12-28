@@ -1,0 +1,3 @@
+InlineNestedCallsAfterError.dpr(13,53) E2439: Inline function must not have open array argument
+InlineNestedCallsAfterError.dpr(25,3) E2003: Undeclared identifier: 'Undeclared1'
+InlineNestedCallsAfterError.dpr(38,3) E2003: Undeclared identifier: 'Undeclared2'

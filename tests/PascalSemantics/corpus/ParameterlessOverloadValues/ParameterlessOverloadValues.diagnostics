@@ -1,0 +1,39 @@
+ParameterlessOverloadValues.dpr(48,9) E2251: Ambiguous overloaded call to 'G'
+ParameterlessOverloadValues.dpr(49,9) E2251: Ambiguous overloaded call to 'G'
+ParameterlessOverloadValues.dpr(50,10) E2251: Ambiguous overloaded call to 'G'
+ParameterlessOverloadValues.dpr(51,10) E2251: Ambiguous overloaded call to 'G'
+ParameterlessOverloadValues.dpr(52,10) E2251: Ambiguous overloaded call to 'G'
+ParameterlessOverloadValues.dpr(53,12) E2251: Ambiguous overloaded call to 'G'
+ParameterlessOverloadValues.dpr(54,12) E2251: Ambiguous overloaded call to 'G'
+ParameterlessOverloadValues.dpr(55,13) E2251: Ambiguous overloaded call to 'G'
+ParameterlessOverloadValues.dpr(56,11) E2251: Ambiguous overloaded call to 'F'
+ParameterlessOverloadValues.dpr(57,12) E2251: Ambiguous overloaded call to 'G'
+ParameterlessOverloadValues.dpr(58,9) E2250: There is no overloaded version of 'H' that can be called with these arguments
+ParameterlessOverloadValues.dpr(59,9) E2250: There is no overloaded version of 'H' that can be called with these arguments
+ParameterlessOverloadValues.dpr(60,10) E2250: There is no overloaded version of 'H' that can be called with these arguments
+ParameterlessOverloadValues.dpr(61,10) E2250: There is no overloaded version of 'H' that can be called with these arguments
+ParameterlessOverloadValues.dpr(62,10) E2250: There is no overloaded version of 'H' that can be called with these arguments
+ParameterlessOverloadValues.dpr(63,9) E2035: Not enough actual parameters
+ParameterlessOverloadValues.dpr(64,9) E2035: Not enough actual parameters
+ParameterlessOverloadValues.dpr(74,8) E2251: Ambiguous overloaded call to 'P'
+ParameterlessOverloadValues.dpr(74,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+ParameterlessOverloadValues.dpr(75,16) E2251: Ambiguous overloaded call to 'P'
+ParameterlessOverloadValues.dpr(75,8) E2089: Invalid typecast
+ParameterlessOverloadValues.dpr(76,11) E2251: Ambiguous overloaded call to 'P'
+ParameterlessOverloadValues.dpr(76,11) E2054: Illegal type in Write/Writeln statement
+ParameterlessOverloadValues.dpr(77,9) E2251: Ambiguous overloaded call to 'P'
+ParameterlessOverloadValues.dpr(77,9) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+ParameterlessOverloadValues.dpr(78,8) E2251: Ambiguous overloaded call to 'P'
+ParameterlessOverloadValues.dpr(78,10) E2008: Incompatible types
+ParameterlessOverloadValues.dpr(79,6) E2251: Ambiguous overloaded call to 'P'
+ParameterlessOverloadValues.dpr(79,6) E2012: Type of expression must be BOOLEAN
+ParameterlessOverloadValues.dpr(80,8) E2251: Ambiguous overloaded call to 'P'
+ParameterlessOverloadValues.dpr(80,8) E2001: Ordinal type required
+ParameterlessOverloadValues.dpr(83,10) E2251: Ambiguous overloaded call to 'Q'
+ParameterlessOverloadValues.dpr(83,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+ParameterlessOverloadValues.dpr(84,8) E2251: Ambiguous overloaded call to 'P'
+ParameterlessOverloadValues.dpr(84,8) E2010: Incompatible types: 'Double' and 'procedure, untyped pointer or untyped parameter'
+ParameterlessOverloadValues.dpr(85,3) E2251: Ambiguous overloaded call to 'Amb'
+ParameterlessOverloadValues.dpr(85,18) E2010: Incompatible types: 'Integer' and 'Char'
+ParameterlessOverloadValues.dpr(86,3) E2251: Ambiguous overloaded call to 'P'
+ParameterlessOverloadValues.dpr(86,10) E2010: Incompatible types: 'Integer' and 'Char'

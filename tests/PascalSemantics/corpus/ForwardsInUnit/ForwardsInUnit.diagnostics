@@ -1,0 +1,5 @@
+Tools.pas(22,10) E2267: Previous declaration of 'Differs' was not marked with the 'overload' directive
+Tools.pas(23,10) E2023: Function needs result type
+Tools.pas(9,11) E2065: Unsatisfied forward or external declaration: 'Helper'
+Tools.pas(12,10) E2065: Unsatisfied forward or external declaration: 'Differs'
+ForwardsInUnit.dpr(10,3) F2063: Could not compile used unit 'Tools.pas'

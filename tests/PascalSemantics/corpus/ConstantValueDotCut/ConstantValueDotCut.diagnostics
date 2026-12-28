@@ -1,0 +1,34 @@
+ConstantValueDotCut.dpr(17,17) E2003: Undeclared identifier: 'Lost1'
+ConstantValueDotCut.dpr(17,48) E2029: ';' expected but identifier 'X1' found
+ConstantValueDotCut.dpr(18,3) E2003: Undeclared identifier: 'J1'
+ConstantValueDotCut.dpr(20,17) E2003: Undeclared identifier: 'Lost2'
+ConstantValueDotCut.dpr(22,25) E2003: Undeclared identifier: 'Lost3'
+ConstantValueDotCut.dpr(22,51) E2029: ']' expected but identifier 'X3' found
+ConstantValueDotCut.dpr(23,3) E2003: Undeclared identifier: 'J3'
+ConstantValueDotCut.dpr(25,16) E2003: Undeclared identifier: 'Lost4'
+ConstantValueDotCut.dpr(25,47) E2029: ')' expected but identifier 'X4' found
+ConstantValueDotCut.dpr(27,33) E2003: Undeclared identifier: 'Lost5'
+ConstantValueDotCut.dpr(27,59) E2029: ')' expected but identifier 'X5' found
+ConstantValueDotCut.dpr(29,21) E2003: Undeclared identifier: 'Lost6'
+ConstantValueDotCut.dpr(29,51) E2029: ')' expected but identifier 'X6' found
+ConstantValueDotCut.dpr(31,8) E2003: Undeclared identifier: 'Lost7'
+ConstantValueDotCut.dpr(31,36) E2029: ';' expected but identifier 'X7' found
+ConstantValueDotCut.dpr(34,17) E2003: Undeclared identifier: 'Lost8'
+ConstantValueDotCut.dpr(34,45) E2029: ']' expected but identifier 'X8' found
+ConstantValueDotCut.dpr(35,3) E2003: Undeclared identifier: 'J8'
+ConstantValueDotCut.dpr(37,18) E2003: Undeclared identifier: 'Lost9'
+ConstantValueDotCut.dpr(37,47) E2029: ';' expected but identifier 'X9' found
+ConstantValueDotCut.dpr(39,8) E2003: Undeclared identifier: 'TMissing10'
+ConstantValueDotCut.dpr(40,44) E2029: ';' expected but identifier 'X10' found
+ConstantValueDotCut.dpr(42,35) E2003: Undeclared identifier: 'Lost15'
+ConstantValueDotCut.dpr(42,62) E2029: ')' expected but identifier 'X15' found
+ConstantValueDotCut.dpr(44,18) E2003: Undeclared identifier: 'Lost16'
+ConstantValueDotCut.dpr(44,29) E2029: '=' expected but '+' found
+ConstantValueDotCut.dpr(46,27) E2003: Undeclared identifier: 'Lost17'
+ConstantValueDotCut.dpr(47,3) E2003: Undeclared identifier: 'J17'
+ConstantValueDotCut.dpr(50,18) E2003: Undeclared identifier: 'Lost11'
+ConstantValueDotCut.dpr(50,47) E2029: ';' expected but identifier 'X11' found
+ConstantValueDotCut.dpr(55,11) E2003: Undeclared identifier: 'Lost14'
+ConstantValueDotCut.dpr(55,40) E2029: ';' expected but identifier 'X14' found
+ConstantValueDotCut.dpr(62,18) E2003: Undeclared identifier: 'Lost13'
+ConstantValueDotCut.dpr(62,47) E2029: ';' expected but identifier 'X13' found

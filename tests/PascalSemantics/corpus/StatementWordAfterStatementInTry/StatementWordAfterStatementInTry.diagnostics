@@ -1,0 +1,4 @@
+StatementWordAfterStatementInTry.dpr(18,5) E2125: EXCEPT or FINALLY expected
+StatementWordAfterStatementInTry.dpr(18,5) E2029: ';' expected but 'TRY' found
+StatementWordAfterStatementInTry.dpr(18,28) E2029: '.' expected but ';' found
+StatementWordAfterStatementInTry.dpr(21,6) W1011: Text after final 'END.' - ignored by compiler

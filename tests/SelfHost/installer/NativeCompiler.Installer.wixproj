@@ -1,0 +1,67 @@
+<Project Sdk="WixToolset.Sdk/5.0.2">
+  <!-- The MSI of the package (TO-DO "Distribution: An Installer Made From the Package's Folder"; tests\SelfHost\implementation.md,
+       "The installer"): the folder tests\SelfHost\layout.sh laid out, LayoutFolder, installed whole into Program Files, its bin
+       on the system PATH, its License.txt shown for acceptance. layout.sh builds it with dotnet build, which restores WiX's
+       SDK and UI extension from NuGet: no WiX installed. WiX is 5.0.2, the last version without the Open Source Maintenance
+       Fee, pinned here, in the Sdk attribute above alone: the UI extension takes the SDK's version, WixToolsetVersion (the
+       user's answer, 2026-11-17). Its pages: Package.wxs. -->
+  <PropertyGroup>
+    <!-- From layout.sh: the layout's folder, the MSI's name (the zip's) and its version, 0.1.<commits of the checkout>. -->
+    <LayoutFolder Condition="'$(LayoutFolder)' == ''">$(MSBuildProjectDirectory)\..\..\..\artifacts\ncs-layout</LayoutFolder>
+    <OutputName Condition="'$(PackageName)' != ''">$(PackageName)</OutputName>
+    <ProductVersion Condition="'$(ProductVersion)' == ''">0.1.0</ProductVersion>
+    <InstallerPlatform Condition="'$(InstallerPlatform)' == ''">x64</InstallerPlatform>
+    <!-- The license page shows License.txt of the layout, made into RTF in each build (MakeLicenseRtf below). -->
+    <LicenseRtf>$(MSBuildProjectDirectory)\obj\License.rtf</LicenseRtf>
+    <DefineConstants>LayoutFolder=$(LayoutFolder);ProductVersion=$(ProductVersion);LicenseRtf=$(LicenseRtf)</DefineConstants>
+    <!-- ICE61 warns that the package replaces an installed build of its own version: it does on purpose, so that an MSI
+         built again of the same commit replaces the one installed instead of going beside it (Package.wxs, MajorUpgrade). -->
+    <SuppressIces>ICE61</SuppressIces>
+    <!-- Signing, off by default: -p:SignOutput=true with SignToolArguments, signtool's options naming the certificate
+         (for example /n "Optimax Technologies Inc." /fd sha256 /tr <timestamp URL> /td sha256); no secret is kept here. -->
+    <SignToolPath Condition="'$(SignToolPath)' == ''">signtool.exe</SignToolPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="WixToolset.UI.wixext" Version="$(WixToolsetVersion)" />
+  </ItemGroup>
+  <!-- License.txt in RTF, as WiX's license page needs it: each paragraph (lines between blank lines) joined into one, so that
+       the page wraps it. An inline task, so that it needs nothing beyond MSBuild. -->
+  <UsingTask TaskName="TextToRtf" TaskFactory="RoslynCodeTaskFactory"
+             AssemblyFile="$(MSBuildToolsPath)\Microsoft.Build.Tasks.Core.dll">
+    <ParameterGroup>
+      <Source ParameterType="System.String" Required="true" />
+      <Destination ParameterType="System.String" Required="true" />
+    </ParameterGroup>
+    <Task>
+      <Code Type="Fragment" Language="cs"><![CDATA[
+var rtf = new StringBuilder(@"{\rtf1\ansi\ansicpg1252\deff0{\fonttbl{\f0\fswiss Segoe UI;}}\uc1\pard\sa120\f0\fs17 ");
+foreach (var paragraph in File.ReadAllText(Source).Replace("\r\n", "\n").Split(new[] { "\n\n" }, StringSplitOptions.None))
+{
+    var text = string.Join(" ", paragraph.Split('\n').Select(line => line.Trim()).Where(line => line.Length > 0));
+    if (text.Length == 0) continue;
+    foreach (var c in text)
+    {
+        if (c == '\\' || c == '{' || c == '}') rtf.Append('\\').Append(c);
+        else if (c > 127) rtf.Append(@"\u").Append((int)(short)c).Append('?');
+        else rtf.Append(c);
+    }
+    rtf.Append(@"\par ");
+}
+rtf.Append('}');
+Directory.CreateDirectory(Path.GetDirectoryName(Destination));
+File.WriteAllText(Destination, rtf.ToString(), Encoding.ASCII);
+]]></Code>
+    </Task>
+  </UsingTask>
+  <Target Name="MakeLicenseRtf" BeforeTargets="CoreCompile">
+    <Error Condition="!Exists('$(LayoutFolder)\License.txt')" Text="No License.txt in $(LayoutFolder): run tests\SelfHost\layout.sh" />
+    <TextToRtf Source="$(LayoutFolder)\License.txt" Destination="$(LicenseRtf)" />
+    <ItemGroup>
+      <FileWrites Include="$(LicenseRtf)" />
+    </ItemGroup>
+  </Target>
+  <!-- WiX's own signing step (SignOutput), here signtool on the MSI. -->
+  <Target Name="SignMsi">
+    <Exec Command="&quot;$(SignToolPath)&quot; sign $(SignToolArguments) &quot;%(SignMsi.FullPath)&quot;" />
+  </Target>
+</Project>

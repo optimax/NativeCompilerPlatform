@@ -1,0 +1,6 @@
+CharArrayErrors.dpr(17,8) E2010: Incompatible types: 'PWideChar' and 'array[1..8] of Char'
+CharArrayErrors.dpr(19,11) E2054: Illegal type in Write/Writeln statement
+CharArrayErrors.dpr(20,8) E2010: Incompatible types: 'PWideChar' and 'array[0..3] of array[0..3] of Char'
+CharArrayErrors.dpr(21,8) E2010: Incompatible types: 'PAnsiChar' and 'array[0..7] of Char'
+CharArrayErrors.dpr(22,8) E2010: Incompatible types: 'PWideChar' and 'array[0..7] of AnsiChar'
+CharArrayErrors.dpr(26,8) W1057: Implicit string cast from 'AnsiChar' to 'string'

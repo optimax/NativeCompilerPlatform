@@ -1,0 +1,3 @@
+ProcedureResultTypeU.pas(5,14) E2025: Procedure cannot have a result type
+ProcedureResultTypeU.pas(9,14) E2025: Procedure cannot have a result type
+ProcedureResultTypeInUnit.dpr(8,3) F2063: Could not compile used unit 'ProcedureResultTypeU.pas'

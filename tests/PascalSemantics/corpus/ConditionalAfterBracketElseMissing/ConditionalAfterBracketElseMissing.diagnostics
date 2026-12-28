@@ -1,0 +1,12 @@
+ConditionalAfterBracketElseMissing.dpr(18,5) E2029: ')' expected but ']' found
+ConditionalAfterBracketElseMissing.dpr(19,5) E2066: Missing operator or semicolon
+ConditionalAfterBracketElseMissing.dpr(29,5) E2010: Incompatible types: 'Integer' and 'Char'
+ConditionalAfterBracketElseMissing.dpr(30,8) E2010: Incompatible types: 'Integer' and 'Char'
+ConditionalAfterBracketElseMissing.dpr(35,20) E2029: ')' expected but ',' found
+ConditionalAfterBracketElseMissing.dpr(36,5) E2029: ')' expected but ']' found
+ConditionalAfterBracketElseMissing.dpr(37,5) E2066: Missing operator or semicolon
+ConditionalAfterBracketElseMissing.dpr(41,5) E2029: 'ELSE' expected but ':=' found
+ConditionalAfterBracketElseMissing.dpr(48,3) E2010: Incompatible types: 'Integer' and 'Procedure'
+ConditionalAfterBracketElseMissing.dpr(49,8) E2010: Incompatible types: 'Integer' and 'Char'
+ConditionalAfterBracketElseMissing.dpr(50,4) E2029: ';' expected but '.' found
+ConditionalAfterBracketElseMissing.dpr(52,1) E2029: Declaration expected but end of file found

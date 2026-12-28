@@ -1,0 +1,6 @@
+GetDpiForMonitor
+GetProcessDpiAwareness
+GetScaleFactorForMonitor
+PROCESS_DPI_AWARENESS
+TMonitorDpiType
+TProcessDpiAwareness

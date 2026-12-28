@@ -1,0 +1,3 @@
+InterfaceAtEndOfFile.pas(8,1) E2029: Identifier expected but end of file found
+InterfaceAtEndOfFile.pas(9,1) E2029: Declaration expected but end of file found
+EndOfFileInterface.dpr(9,3) F2063: Could not compile used unit 'InterfaceAtEndOfFile.pas'

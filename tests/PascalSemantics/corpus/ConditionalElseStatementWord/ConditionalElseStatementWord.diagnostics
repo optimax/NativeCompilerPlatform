@@ -1,0 +1,14 @@
+ConditionalElseStatementWord.dpr(19,21) E2029: 'ELSE' expected but ':=' found
+ConditionalElseStatementWord.dpr(27,10) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+ConditionalElseStatementWord.dpr(28,8) E2010: Incompatible types: 'Integer' and 'Char'
+ConditionalElseStatementWord.dpr(33,8) E2010: Incompatible types: 'Integer' and 'Char'
+ConditionalElseStatementWord.dpr(40,21) E2029: 'ELSE' expected but ':=' found
+ConditionalElseStatementWord.dpr(46,5) E2012: Type of expression must be BOOLEAN
+ConditionalElseStatementWord.dpr(47,8) E2010: Incompatible types: 'Integer' and 'Char'
+ConditionalElseStatementWord.dpr(52,16) E2029: ')' expected but ',' found
+ConditionalElseStatementWord.dpr(53,3) E2029: ';' expected but 'IF' found
+ConditionalElseStatementWord.dpr(55,4) E2029: '.' expected but ';' found
+ConditionalElseStatementWord.dpr(62,8) E2010: Incompatible types: 'Integer' and 'Char'
+ConditionalElseStatementWord.dpr(66,7) E2003: Undeclared identifier: 'L2'
+ConditionalElseStatementWord.dpr(66,19) E2003: Undeclared identifier: 'L5'
+ConditionalElseStatementWord.dpr(67,8) E2010: Incompatible types: 'Integer' and 'Char'

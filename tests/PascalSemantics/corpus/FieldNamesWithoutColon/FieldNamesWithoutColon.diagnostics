@@ -1,0 +1,8 @@
+FieldNamesWithoutColon.dpr(15,7) E2029: ',' or ':' expected but identifier 'W' found
+FieldNamesWithoutColon.dpr(15,21) E2029: ';' expected but ':' found
+FieldNamesWithoutColon.dpr(19,7) E2029: ',' or ':' expected but identifier 'W' found
+FieldNamesWithoutColon.dpr(19,25) E1030: Invalid compiler directive: 'TF'
+FieldNamesWithoutColon.dpr(20,3) E2029: Type expected but 'END' found
+FieldNamesWithoutColon.dpr(23,5) E2029: ',' or ':' expected but identifier 'B' found
+FieldNamesWithoutColon.dpr(23,25) E2029: ';' expected but ':' found
+FieldNamesWithoutColon.dpr(27,8) E2010: Incompatible types: 'Integer' and 'Char'

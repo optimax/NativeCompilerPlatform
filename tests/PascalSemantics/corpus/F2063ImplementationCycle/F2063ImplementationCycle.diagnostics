@@ -1,0 +1,2 @@
+F2063ImplementationCycleB.pas(17,11) E2003: Undeclared identifier: 'MissingR'
+F2063ImplementationCycleA.pas(13,3) F2063: Could not compile used unit 'F2063ImplementationCycleB.pas'

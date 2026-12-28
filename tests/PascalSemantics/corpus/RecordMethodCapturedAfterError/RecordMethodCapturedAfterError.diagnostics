@@ -1,0 +1,1 @@
+RecordMethodCapturedAfterError.dpr(29,8) E2010: Incompatible types: 'Integer' and 'Char'

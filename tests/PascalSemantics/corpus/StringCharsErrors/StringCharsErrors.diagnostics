@@ -1,0 +1,12 @@
+StringCharsErrors.dpr(19,14) E2008: Incompatible types
+StringCharsErrors.dpr(20,14) E2008: Incompatible types
+StringCharsErrors.dpr(21,13) E2008: Incompatible types
+StringCharsErrors.dpr(22,13) E2008: Incompatible types
+StringCharsErrors.dpr(23,13) E2008: Incompatible types
+StringCharsErrors.dpr(24,12) E2008: Incompatible types
+StringCharsErrors.dpr(25,10) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+StringCharsErrors.dpr(25,10) E2008: Incompatible types
+StringCharsErrors.dpr(26,10) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+StringCharsErrors.dpr(26,10) E2008: Incompatible types
+StringCharsErrors.dpr(27,11) E2008: Incompatible types
+StringCharsErrors.dpr(28,13) E2008: Incompatible types

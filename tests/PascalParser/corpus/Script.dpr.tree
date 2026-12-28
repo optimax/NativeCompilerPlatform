@@ -1,0 +1,7 @@
+! 12,1 W1011: Text after final 'END.' - ignored by compiler
+Program
+  UsesClause(uses UsesItem(QualifiedName(System . SysUtils)) ;)
+  VarSection(var VarDeclaration(I : Integer ;))
+  Compound(begin For(for I := 1 to 3 do Expression(Invocation(WriteLn ArgumentList(( I ))))) ; Empty end)
+  .
+  

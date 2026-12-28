@@ -1,0 +1,11 @@
+OverloadAfterConvention.dpr(14,39) E2169: Field definition not allowed after methods or properties
+OverloadAfterConvention.dpr(17,15) E2267: Previous declaration of 'M' was not marked with the 'overload' directive
+OverloadAfterConvention.dpr(23,37) E2169: Field definition not allowed after methods or properties
+OverloadAfterConvention.dpr(26,15) E2267: Previous declaration of 'M' was not marked with the 'overload' directive
+OverloadAfterConvention.dpr(32,40) E2169: Field definition not allowed after methods or properties
+OverloadAfterConvention.dpr(35,15) E2267: Previous declaration of 'M' was not marked with the 'overload' directive
+OverloadAfterConvention.dpr(39,40) E2599: Field definition not allowed in helper type
+OverloadAfterConvention.dpr(40,15) E2267: Previous declaration of 'H' was not marked with the 'overload' directive
+OverloadAfterConvention.dpr(44,38) E2169: Field definition not allowed after methods or properties
+OverloadAfterConvention.dpr(50,15) E2254: Overloaded procedure 'M' must be marked with the 'overload' directive
+OverloadAfterConvention.dpr(50,38) E2169: Field definition not allowed after methods or properties

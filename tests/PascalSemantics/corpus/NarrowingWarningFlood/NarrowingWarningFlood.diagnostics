@@ -1,0 +1,70 @@
+NarrowingWarningFlood.dpr(16,21) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(16,21) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(17,17) E2010: Incompatible types: 'Integer' and 'Char'
+NarrowingWarningFlood.dpr(17,40) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(18,21) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(19,17) E2010: Incompatible types: 'Integer' and 'Char'
+NarrowingWarningFlood.dpr(19,40) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(32,30) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(36,8) E2010: Incompatible types: 'Integer' and 'Char'
+NarrowingWarningFlood.dpr(36,23) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(41,8) E2010: Incompatible types: 'Integer' and 'Char'
+NarrowingWarningFlood.dpr(41,18) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(45,8) E2010: Incompatible types: 'Integer' and 'Char'
+NarrowingWarningFlood.dpr(45,19) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(46,8) E2010: Incompatible types: 'Integer' and 'Char'
+NarrowingWarningFlood.dpr(46,18) W1058: Implicit string cast with potential data loss from 'Char' to 'AnsiString'
+NarrowingWarningFlood.dpr(47,8) E2010: Incompatible types: 'Integer' and 'Char'
+NarrowingWarningFlood.dpr(47,18) W1058: Implicit string cast with potential data loss from 'string' to 'AnsiString'
+NarrowingWarningFlood.dpr(48,8) E2010: Incompatible types: 'Integer' and 'Char'
+NarrowingWarningFlood.dpr(48,19) W1058: Implicit string cast with potential data loss from 'Char' to 'AnsiString'
+NarrowingWarningFlood.dpr(49,8) E2010: Incompatible types: 'Integer' and 'Char'
+NarrowingWarningFlood.dpr(49,20) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(50,8) E2010: Incompatible types: 'Integer' and 'Char'
+NarrowingWarningFlood.dpr(50,20) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(51,8) E2010: Incompatible types: 'Integer' and 'Char'
+NarrowingWarningFlood.dpr(51,21) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(52,8) E2010: Incompatible types: 'Integer' and 'Char'
+NarrowingWarningFlood.dpr(52,22) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(53,8) E2010: Incompatible types: 'Integer' and 'Char'
+NarrowingWarningFlood.dpr(53,24) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(54,9) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(54,20) E2010: Incompatible types: 'Integer' and 'Char'
+NarrowingWarningFlood.dpr(55,9) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(56,8) W1058: Implicit string cast with potential data loss from 'Char' to 'AnsiString'
+NarrowingWarningFlood.dpr(56,19) W1058: Implicit string cast with potential data loss from 'Char' to 'AnsiString'
+NarrowingWarningFlood.dpr(57,8) E2010: Incompatible types: 'Integer' and 'Char'
+NarrowingWarningFlood.dpr(57,18) W1058: Implicit string cast with potential data loss from 'Char' to 'AnsiString'
+NarrowingWarningFlood.dpr(57,29) W1058: Implicit string cast with potential data loss from 'Char' to 'AnsiString'
+NarrowingWarningFlood.dpr(58,14) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(59,9) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(60,14) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(61,22) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(62,15) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(63,8) E2010: Incompatible types: 'Integer' and 'Char'
+NarrowingWarningFlood.dpr(63,24) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(64,8) E2010: Incompatible types: 'Integer' and 'Char'
+NarrowingWarningFlood.dpr(64,28) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(65,14) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(65,31) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(66,8) E2010: Incompatible types: 'Integer' and 'Char'
+NarrowingWarningFlood.dpr(66,20) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(67,8) E2010: Incompatible types: 'Integer' and 'Char'
+NarrowingWarningFlood.dpr(67,23) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(68,8) E2010: Incompatible types: 'Integer' and 'Char'
+NarrowingWarningFlood.dpr(68,28) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(69,8) E2010: Incompatible types: 'Integer' and 'Char'
+NarrowingWarningFlood.dpr(69,19) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(70,8) E2010: Incompatible types: 'Integer' and 'Char'
+NarrowingWarningFlood.dpr(70,19) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(71,8) E2010: Incompatible types: 'Integer' and 'Char'
+NarrowingWarningFlood.dpr(71,23) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(72,8) E2010: Incompatible types: 'Integer' and 'Char'
+NarrowingWarningFlood.dpr(72,16) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(73,8) E2010: Incompatible types: 'Integer' and 'Char'
+NarrowingWarningFlood.dpr(73,32) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(74,8) E2010: Incompatible types: 'Integer' and 'Char'
+NarrowingWarningFlood.dpr(74,26) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(74,37) W1062: Narrowing given wide string constant lost information
+NarrowingWarningFlood.dpr(75,8) E2010: Incompatible types: 'Integer' and 'Char'
+NarrowingWarningFlood.dpr(75,19) W1062: Narrowing given wide string constant lost information

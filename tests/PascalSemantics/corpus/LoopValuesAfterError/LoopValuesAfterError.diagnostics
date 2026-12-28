@@ -1,0 +1,2 @@
+LoopValuesAfterError.dpr(15,3) H2077: Value assigned to 'I' never used
+LoopValuesAfterError.dpr(25,3) E2003: Undeclared identifier: 'Undeclared1'

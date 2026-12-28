@@ -1,0 +1,18 @@
+ProceduralInitializerErrors.dpr(59,17) E2026: Constant expression expected
+ProceduralInitializerErrors.dpr(60,17) E2026: Constant expression expected
+ProceduralInitializerErrors.dpr(89,16) E2026: Constant expression expected
+ProceduralInitializerErrors.dpr(90,14) E2026: Constant expression expected
+ProceduralInitializerErrors.dpr(91,15) E2010: Incompatible types: 'TRef2' and 'Pointer'
+ProceduralInitializerErrors.dpr(92,17) E2026: Constant expression expected
+ProceduralInitializerErrors.dpr(93,17) E2026: Constant expression expected
+ProceduralInitializerErrors.dpr(94,15) E2035: Not enough actual parameters
+ProceduralInitializerErrors.dpr(95,16) E2010: Incompatible types: 'TRefFn' and 'Integer'
+ProceduralInitializerErrors.dpr(96,18) E2010: Incompatible types: 'TRefProc' and 'procedure, untyped pointer or untyped parameter'
+ProceduralInitializerErrors.dpr(97,18) E2010: Incompatible types: 'TRefProc' and 'procedure, untyped pointer or untyped parameter'
+ProceduralInitializerErrors.dpr(98,17) E2035: Not enough actual parameters
+ProceduralInitializerErrors.dpr(99,17) E2010: Incompatible types: 'Pointer' and 'Integer'
+ProceduralInitializerErrors.dpr(100,17) E2010: Incompatible types: 'Pointer' and 'procedure, untyped pointer or untyped parameter'
+ProceduralInitializerErrors.dpr(110,16) E2026: Constant expression expected
+ProceduralInitializerErrors.dpr(111,15) E2035: Not enough actual parameters
+ProceduralInitializerErrors.dpr(112,32) E2026: Constant expression expected
+ProceduralInitializerErrors.dpr(113,18) E2026: Constant expression expected

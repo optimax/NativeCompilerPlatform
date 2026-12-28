@@ -1,0 +1,3 @@
+MissingBeginTry.dpr(12,3) E2029: Declaration expected but 'TRY' found
+MissingBeginTry.dpr(17,3) E2029: Declaration expected but identifier 'WriteLn' found
+MissingBeginTry.dpr(18,4) E2029: '.' expected but ';' found

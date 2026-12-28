@@ -1,0 +1,7 @@
+Forwards.dpr(13,3) E2086: Type 'TTree' is not yet completely defined
+Forwards.dpr(35,17) E2136: No definition for abstract method 'Check' allowed
+Forwards.dpr(44,11) E2267: Previous declaration of 'Later' was not marked with the 'overload' directive
+Forwards.dpr(48,10) E2023: Function needs result type
+Forwards.dpr(18,15) E2065: Unsatisfied forward or external declaration: 'TNode.Leave'
+Forwards.dpr(23,11) E2065: Unsatisfied forward or external declaration: 'Later'
+Forwards.dpr(24,11) E2065: Unsatisfied forward or external declaration: 'Never'

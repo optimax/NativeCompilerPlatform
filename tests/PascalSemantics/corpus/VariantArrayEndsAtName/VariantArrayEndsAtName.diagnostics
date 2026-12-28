@@ -1,0 +1,17 @@
+VariantArrayEndsAtName.dpr(17,33) E2071: This type cannot be initialized
+VariantArrayEndsAtName.dpr(18,3) E2003: Undeclared identifier: 'W1'
+VariantArrayEndsAtName.dpr(17,33) E2004: Identifier redeclared: 'K'
+VariantArrayEndsAtName.dpr(19,33) E2071: This type cannot be initialized
+VariantArrayEndsAtName.dpr(20,3) E2003: Undeclared identifier: 'W2'
+VariantArrayEndsAtName.dpr(19,36) E2004: Identifier redeclared: 'K'
+VariantArrayEndsAtName.dpr(21,40) E2071: This type cannot be initialized
+VariantArrayEndsAtName.dpr(22,3) E2003: Undeclared identifier: 'W3'
+VariantArrayEndsAtName.dpr(21,40) E2004: Identifier redeclared: 'K'
+VariantArrayEndsAtName.dpr(23,33) E2071: This type cannot be initialized
+VariantArrayEndsAtName.dpr(25,33) E2071: This type cannot be initialized
+VariantArrayEndsAtName.dpr(27,28) E2071: This type cannot be initialized
+VariantArrayEndsAtName.dpr(28,3) E2003: Undeclared identifier: 'W6'
+VariantArrayEndsAtName.dpr(27,28) E2004: Identifier redeclared: 'K'
+VariantArrayEndsAtName.dpr(33,38) E2071: This type cannot be initialized
+VariantArrayEndsAtName.dpr(34,5) E2003: Undeclared identifier: 'W7'
+VariantArrayEndsAtName.dpr(43,14) E2003: Undeclared identifier: 'W7'

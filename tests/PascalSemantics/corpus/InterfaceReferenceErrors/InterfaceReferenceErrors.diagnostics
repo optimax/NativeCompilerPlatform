@@ -1,0 +1,20 @@
+InterfaceReferenceErrors.dpr(84,8) E2010: Incompatible types: 'IInterface' and 'Integer'
+InterfaceReferenceErrors.dpr(85,8) E2089: Invalid typecast
+InterfaceReferenceErrors.dpr(86,10) E2010: Incompatible types: 'IFoo' and 'TRI'
+InterfaceReferenceErrors.dpr(87,8) E2010: Incompatible types: 'TRI' and 'IInterface'
+InterfaceReferenceErrors.dpr(88,8) E2010: Incompatible types: 'IInterface' and 'Integer'
+InterfaceReferenceErrors.dpr(89,8) E2010: Incompatible types: 'IInterface' and 'procedure, untyped pointer or untyped parameter'
+InterfaceReferenceErrors.dpr(90,5) E2010: Incompatible types: 'IInterface' and 'Integer'
+InterfaceReferenceErrors.dpr(91,5) E2010: Incompatible types: 'IInterface' and 'Integer'
+InterfaceReferenceErrors.dpr(92,5) E2010: Incompatible types: 'IInterface' and 'Integer'
+InterfaceReferenceErrors.dpr(93,5) E2010: Incompatible types: 'IInterface' and 'Integer'
+InterfaceReferenceErrors.dpr(94,5) E2035: Not enough actual parameters
+InterfaceReferenceErrors.dpr(95,5) E2010: Incompatible types: 'IInterface' and 'procedure, untyped pointer or untyped parameter'
+InterfaceReferenceErrors.dpr(96,7) E2010: Incompatible types: 'IInterface' and 'Integer'
+InterfaceReferenceErrors.dpr(97,5) E2010: Incompatible types: 'IInterface' and 'Integer'
+InterfaceReferenceErrors.dpr(98,5) E2010: Incompatible types: 'IInterface' and 'Integer'
+InterfaceReferenceErrors.dpr(99,3) E2250: There is no overloaded version of 'G' that can be called with these arguments
+InterfaceReferenceErrors.dpr(100,3) E2250: There is no overloaded version of 'A' that can be called with these arguments
+InterfaceReferenceErrors.dpr(101,9) E2010: Incompatible types: 'string' and 'Integer'
+InterfaceReferenceErrors.dpr(102,9) E2010: Incompatible types: 'string' and 'Integer'
+InterfaceReferenceErrors.dpr(103,9) E2010: Incompatible types: 'TObject' and 'Integer'

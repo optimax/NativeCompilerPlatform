@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- npas, the Native Pascal compiler's command line (TO-DO-PAS "Start the Project"): Delphi sources in, a native Windows x64
+       executable out, through the Native Pascal frontend and the platform's driver, as ncs is for Native C#. See implementation.md. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>npas</AssemblyName>
+    <RootNamespace>NativePascal.Compiler</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\core\NativeCompiler.Platform\NativeCompiler.Platform.csproj" />
+    <ProjectReference Include="..\NativePascal.Frontend\NativePascal.Frontend.csproj" />
+  </ItemGroup>
+  <!-- The run-time library's units written as .nlib files beside their sources in rtl/ by the npas just built (TO-DO-PAS
+       "Native Pascal: The Run-Time Library as .nlib Files"), which npas then takes in place of compiling them; again only
+       where a unit's source or the compiler is newer than System.nlib. -->
+  <Target Name="RuntimeLibrarySources">
+    <ItemGroup>
+      <RuntimeLibrarySource Include="$(OutDir)rtl\*.pas" />
+    </ItemGroup>
+  </Target>
+  <Target Name="BuildRuntimeLibraryNlibs" AfterTargets="Build" DependsOnTargets="RuntimeLibrarySources" Condition="'$(OS)' == 'Windows_NT'"
+          Inputs="@(IntermediateAssembly);@(RuntimeLibrarySource);$(OutDir)NativePascal.Frontend.dll" Outputs="$(OutDir)rtl\System.nlib">
+    <Exec Command="&quot;$(OutDir)npas.exe&quot; --build-rtl --rtl &quot;$(OutDir)rtl&quot;" />
+  </Target>
+</Project>

@@ -1,0 +1,30 @@
+FieldOrUndeclaredAsType.dpr(15,18) E2003: Undeclared identifier: 'Gone'
+FieldOrUndeclaredAsType.dpr(18,18) E2005: 'Gone' is not a type identifier
+FieldOrUndeclaredAsType.dpr(19,21) E2005: 'Gone' is not a type identifier
+FieldOrUndeclaredAsType.dpr(20,30) E2005: 'Gone' is not a type identifier
+FieldOrUndeclaredAsType.dpr(21,8) E2007: Constant or type identifier expected
+FieldOrUndeclaredAsType.dpr(22,17) E2007: Constant or type identifier expected
+FieldOrUndeclaredAsType.dpr(23,9) E2005: 'Gone' is not a type identifier
+FieldOrUndeclaredAsType.dpr(25,25) E2005: 'Gone' is not a type identifier
+FieldOrUndeclaredAsType.dpr(26,32) E2005: 'Gone' is not a type identifier
+FieldOrUndeclaredAsType.dpr(29,8) E2003: Undeclared identifier: 'N'
+FieldOrUndeclaredAsType.dpr(30,8) E2007: Constant or type identifier expected
+FieldOrUndeclaredAsType.dpr(34,8) E2003: Undeclared identifier: 'N1'
+FieldOrUndeclaredAsType.dpr(38,20) E2003: Undeclared identifier: 'N2'
+FieldOrUndeclaredAsType.dpr(42,8) E2003: Undeclared identifier: 'C'
+FieldOrUndeclaredAsType.dpr(46,17) E2003: Undeclared identifier: 'N3'
+FieldOrUndeclaredAsType.dpr(51,10) E2124: Instance member 'TBar' inaccessible here
+FieldOrUndeclaredAsType.dpr(52,19) E2124: Instance member 'TBar' inaccessible here
+FieldOrUndeclaredAsType.dpr(53,11) E2124: Instance member 'TBar' inaccessible here
+FieldOrUndeclaredAsType.dpr(54,20) E2124: Instance member 'TBar' inaccessible here
+FieldOrUndeclaredAsType.dpr(57,12) E2124: Instance member 'TBar' inaccessible here
+FieldOrUndeclaredAsType.dpr(62,12) E2124: Instance member 'TBar' inaccessible here
+FieldOrUndeclaredAsType.dpr(66,10) E2124: Instance member 'TBar' inaccessible here
+FieldOrUndeclaredAsType.dpr(72,10) E2124: Instance member 'N4' inaccessible here
+FieldOrUndeclaredAsType.dpr(76,10) E2124: Instance member 'N4' inaccessible here
+FieldOrUndeclaredAsType.dpr(82,7) E2007: Constant or type identifier expected
+FieldOrUndeclaredAsType.dpr(83,17) E2005: 'Gone' is not a type identifier
+FieldOrUndeclaredAsType.dpr(85,14) E2005: 'Gone' is not a type identifier
+FieldOrUndeclaredAsType.dpr(89,17) E2005: 'Gone' is not a type identifier
+FieldOrUndeclaredAsType.dpr(93,27) E2005: 'N2' is not a type identifier
+FieldOrUndeclaredAsType.dpr(98,8) E2010: Incompatible types: 'Integer' and 'Char'

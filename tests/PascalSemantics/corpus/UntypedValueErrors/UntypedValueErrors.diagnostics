@@ -1,0 +1,78 @@
+UntypedValueErrors.dpr(49,8) E2010: Incompatible types: 'string' and 'procedure, untyped pointer or untyped parameter'
+UntypedValueErrors.dpr(50,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+UntypedValueErrors.dpr(51,8) E2010: Incompatible types: 'Variant' and 'procedure, untyped pointer or untyped parameter'
+UntypedValueErrors.dpr(52,8) E2010: Incompatible types: 'TEn' and 'procedure, untyped pointer or untyped parameter'
+UntypedValueErrors.dpr(53,8) E2010: Incompatible types: 'TRec' and 'procedure, untyped pointer or untyped parameter'
+UntypedValueErrors.dpr(54,9) E2010: Incompatible types: 'TSet' and 'Set'
+UntypedValueErrors.dpr(55,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+UntypedValueErrors.dpr(56,8) E2015: Operator not applicable to this operand type
+UntypedValueErrors.dpr(57,8) E2015: Operator not applicable to this operand type
+UntypedValueErrors.dpr(58,8) E2015: Operator not applicable to this operand type
+UntypedValueErrors.dpr(59,8) E2015: Operator not applicable to this operand type
+UntypedValueErrors.dpr(64,10) E2008: Incompatible types
+UntypedValueErrors.dpr(65,10) E2015: Operator not applicable to this operand type
+UntypedValueErrors.dpr(66,10) E2008: Incompatible types
+UntypedValueErrors.dpr(67,10) E2008: Incompatible types
+UntypedValueErrors.dpr(68,10) E2008: Incompatible types
+UntypedValueErrors.dpr(69,10) E2008: Incompatible types
+UntypedValueErrors.dpr(70,10) E2008: Incompatible types
+UntypedValueErrors.dpr(71,10) E2015: Operator not applicable to this operand type
+UntypedValueErrors.dpr(72,10) E2015: Operator not applicable to this operand type
+UntypedValueErrors.dpr(73,10) E2015: Operator not applicable to this operand type
+UntypedValueErrors.dpr(74,8) E2015: Operator not applicable to this operand type
+UntypedValueErrors.dpr(75,8) E2015: Operator not applicable to this operand type
+UntypedValueErrors.dpr(76,10) E2015: Operator not applicable to this operand type
+UntypedValueErrors.dpr(77,10) E2010: Incompatible types: 'procedure, untyped pointer or untyped parameter' and 'Integer'
+UntypedValueErrors.dpr(78,12) E2008: Incompatible types
+UntypedValueErrors.dpr(79,13) E2015: Operator not applicable to this operand type
+UntypedValueErrors.dpr(80,13) E2015: Operator not applicable to this operand type
+UntypedValueErrors.dpr(81,12) E2008: Incompatible types
+UntypedValueErrors.dpr(82,19) E2008: Incompatible types
+UntypedValueErrors.dpr(89,6) E2012: Type of expression must be BOOLEAN
+UntypedValueErrors.dpr(90,9) E2012: Type of expression must be BOOLEAN
+UntypedValueErrors.dpr(91,6) E2012: Type of expression must be BOOLEAN
+UntypedValueErrors.dpr(92,8) E2001: Ordinal type required
+UntypedValueErrors.dpr(95,12) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+UntypedValueErrors.dpr(96,8) E2018: Record, object or class type required
+UntypedValueErrors.dpr(97,9) E2021: Class type required
+UntypedValueErrors.dpr(98,3) E2014: Statement expected, but expression of type 'procedure, untyped pointer or untyped parameter' found
+UntypedValueErrors.dpr(99,4) E2014: Statement expected, but expression of type 'procedure, untyped pointer or untyped parameter' found
+UntypedValueErrors.dpr(100,9) E2671: Record, object, class type, or type helper required
+UntypedValueErrors.dpr(101,8) E2016: Array type required
+UntypedValueErrors.dpr(102,8) E2017: Pointer type required
+UntypedValueErrors.dpr(107,4) E2066: Missing operator or semicolon
+UntypedValueErrors.dpr(112,11) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+UntypedValueErrors.dpr(113,14) E2033: Types of actual and formal var parameters must be identical: Integer and procedure, untyped pointer or untyped parameter
+UntypedValueErrors.dpr(114,14) E2033: Types of actual and formal var parameters must be identical: Integer and procedure, untyped pointer or untyped parameter
+UntypedValueErrors.dpr(115,11) E2010: Incompatible types: 'TRec' and 'procedure, untyped pointer or untyped parameter'
+UntypedValueErrors.dpr(116,14) E2033: Types of actual and formal var parameters must be identical: TRec and procedure, untyped pointer or untyped parameter
+UntypedValueErrors.dpr(117,12) E2010: Incompatible types: 'array of Integer' and 'procedure, untyped pointer or untyped parameter'
+UntypedValueErrors.dpr(118,15) E2010: Incompatible types: 'array of Integer' and 'procedure, untyped pointer or untyped parameter'
+UntypedValueErrors.dpr(119,12) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+UntypedValueErrors.dpr(120,14) E2010: Incompatible types: 'array of TVarRec' and 'procedure, untyped pointer or untyped parameter'
+UntypedValueErrors.dpr(121,15) E2150: Bad argument type in variable type array constructor
+UntypedValueErrors.dpr(122,11) E2010: Incompatible types: 'TDyn' and 'procedure, untyped pointer or untyped parameter'
+UntypedValueErrors.dpr(123,11) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+UntypedValueErrors.dpr(124,11) E2010: Incompatible types: 'TSet' and 'Set'
+UntypedValueErrors.dpr(125,15) E2010: Incompatible types: 'Variant' and 'procedure, untyped pointer or untyped parameter'
+UntypedValueErrors.dpr(126,11) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+UntypedValueErrors.dpr(127,15) E2197: Constant object cannot be passed as var parameter
+UntypedValueErrors.dpr(144,3) E2064: Left side cannot be assigned to
+UntypedValueErrors.dpr(145,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+UntypedValueErrors.dpr(146,10) E2008: Incompatible types
+UntypedValueErrors.dpr(147,14) E2197: Constant object cannot be passed as var parameter
+UntypedValueErrors.dpr(152,8) E2015: Operator not applicable to this operand type
+UntypedValueErrors.dpr(153,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+UntypedValueErrors.dpr(154,10) E2008: Incompatible types
+UntypedValueErrors.dpr(161,10) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+UntypedValueErrors.dpr(162,12) E2008: Incompatible types
+UntypedValueErrors.dpr(174,5) E2010: Incompatible types: 'string' and 'procedure, untyped pointer or untyped parameter'
+UntypedValueErrors.dpr(177,5) E2015: Operator not applicable to this operand type
+UntypedValueErrors.dpr(178,5) E2014: Statement expected, but expression of type 'Integer' found
+UntypedValueErrors.dpr(183,5) E2010: Incompatible types: 'string' and 'procedure, untyped pointer or untyped parameter'
+UntypedValueErrors.dpr(188,5) E2150: Bad argument type in variable type array constructor
+UntypedValueErrors.dpr(194,5) E2015: Operator not applicable to this operand type
+UntypedValueErrors.dpr(196,5) E2671: Record, object, class type, or type helper required
+UntypedValueErrors.dpr(197,5) E2066: Missing operator or semicolon
+UntypedValueErrors.dpr(202,5) E2016: Array type required
+UntypedValueErrors.dpr(206,5) E2017: Pointer type required

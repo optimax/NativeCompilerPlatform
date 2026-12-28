@@ -1,0 +1,4 @@
+UnitInterfaceFinalization.dpr(13,1) E2029: Declaration expected but 'FINALIZATION' found
+UnitInterfaceFinalization.dpr(14,8) E2003: Undeclared identifier: 'Missing1'
+UnitInterfaceFinalization.dpr(16,1) E2029: Statement expected but 'IMPLEMENTATION' found
+UnitInterfaceFinalization.dpr(20,8) E2003: Undeclared identifier: 'Missing2'

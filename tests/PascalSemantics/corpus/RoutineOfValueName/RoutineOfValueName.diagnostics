@@ -1,0 +1,5 @@
+RoutineOfValueName.dpr(17,11) E2004: Identifier redeclared: 'C'
+RoutineOfValueName.dpr(18,11) E2004: Identifier redeclared: 'V'
+RoutineOfValueName.dpr(19,11) E2004: Identifier redeclared: 'EA'
+RoutineOfValueName.dpr(20,10) E2004: Identifier redeclared: 'EA'
+RoutineOfValueName.dpr(25,8) E2003: Undeclared identifier: 'Gone'

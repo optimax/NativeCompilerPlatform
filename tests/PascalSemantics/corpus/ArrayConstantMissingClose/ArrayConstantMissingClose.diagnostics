@@ -1,0 +1,20 @@
+ArrayConstantMissingClose.dpr(13,34) E2029: ')' expected but ';' found
+ArrayConstantMissingClose.dpr(14,3) E2072: Number of elements (1) differs from declaration (2)
+ArrayConstantMissingClose.dpr(15,40) E2029: ')' expected but ';' found
+ArrayConstantMissingClose.dpr(16,3) E2072: Number of elements (3) differs from declaration (2)
+ArrayConstantMissingClose.dpr(17,37) E2029: ')' expected but ';' found
+ArrayConstantMissingClose.dpr(18,3) E2029: ';' expected but identifier 'Y3' found
+ArrayConstantMissingClose.dpr(20,5) E2029: ')' expected but ';' found
+ArrayConstantMissingClose.dpr(21,3) E2029: ';' expected but identifier 'Y4' found
+ArrayConstantMissingClose.dpr(22,36) E2003: Undeclared identifier: 'Lost5'
+ArrayConstantMissingClose.dpr(23,3) E2029: ';' expected but identifier 'Y5' found
+ArrayConstantMissingClose.dpr(24,35) E2066: Missing operator or semicolon
+ArrayConstantMissingClose.dpr(28,5) E2003: Undeclared identifier: 'Lost7'
+ArrayConstantMissingClose.dpr(30,5) E2003: Undeclared identifier: 'Lost8'
+ArrayConstantMissingClose.dpr(32,5) E2003: Undeclared identifier: 'Lost9'
+ArrayConstantMissingClose.dpr(34,5) E2072: Number of elements (3) differs from declaration (2)
+ArrayConstantMissingClose.dpr(37,5) E2003: Undeclared identifier: 'Lost10'
+ArrayConstantMissingClose.dpr(39,5) E2072: Number of elements (1) differs from declaration (2)
+ArrayConstantMissingClose.dpr(40,50) E2072: Number of elements (1) differs from declaration (2)
+ArrayConstantMissingClose.dpr(41,36) E2029: ')' expected but identifier 'X10' found
+ArrayConstantMissingClose.dpr(43,1) E2029: Expression expected but 'BEGIN' found

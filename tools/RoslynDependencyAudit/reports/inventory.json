@@ -1,0 +1,354 @@
+{
+  "repository": "C:\\PROJECTS\\DevTools\\upstream\\roslyn",
+  "revision": "35d9211b841e7613c1d2f8f5af6d628ace696c4c",
+  "dirty": false,
+  "targets": [
+    "src/Compilers/Core/Portable",
+    "src/Compilers/CSharp/Portable"
+  ],
+  "project_files": [
+    "src\\Compilers\\Core\\Portable\\Microsoft.CodeAnalysis.csproj",
+    "src\\Compilers\\CSharp\\Portable\\Microsoft.CodeAnalysis.CSharp.csproj"
+  ],
+  "package_references": [
+    {
+      "project": "src\\Compilers\\Core\\Portable\\Microsoft.CodeAnalysis.csproj",
+      "name": "Microsoft.CodeAnalysis.Analyzers",
+      "version": null,
+      "condition": "'$(DotNetBuildSourceOnly)' != 'true'"
+    },
+    {
+      "project": "src\\Compilers\\Core\\Portable\\Microsoft.CodeAnalysis.csproj",
+      "name": "System.Collections.Immutable",
+      "version": null,
+      "condition": null
+    },
+    {
+      "project": "src\\Compilers\\Core\\Portable\\Microsoft.CodeAnalysis.csproj",
+      "name": "System.Memory",
+      "version": null,
+      "condition": "'$(TargetFramework)' == 'netstandard2.0'"
+    },
+    {
+      "project": "src\\Compilers\\Core\\Portable\\Microsoft.CodeAnalysis.csproj",
+      "name": "System.Reflection.Metadata",
+      "version": null,
+      "condition": null
+    },
+    {
+      "project": "src\\Compilers\\Core\\Portable\\Microsoft.CodeAnalysis.csproj",
+      "name": "System.Runtime.CompilerServices.Unsafe",
+      "version": null,
+      "condition": "'$(TargetFrameworkIdentifier)' != '.NETCoreApp'"
+    },
+    {
+      "project": "src\\Compilers\\Core\\Portable\\Microsoft.CodeAnalysis.csproj",
+      "name": "System.Threading.Tasks.Extensions",
+      "version": null,
+      "condition": "'$(TargetFramework)' == 'netstandard2.0'"
+    },
+    {
+      "project": "src\\Compilers\\Core\\Portable\\Microsoft.CodeAnalysis.csproj",
+      "name": "System.Text.Encoding.CodePages",
+      "version": null,
+      "condition": "'$(TargetFramework)' == 'netstandard2.0'"
+    }
+  ],
+  "project_references": [
+    {
+      "project": "src\\Compilers\\CSharp\\Portable\\Microsoft.CodeAnalysis.CSharp.csproj",
+      "path": "..\\..\\Core\\Portable\\Microsoft.CodeAnalysis.csproj"
+    },
+    {
+      "project": "src\\Compilers\\CSharp\\Portable\\Microsoft.CodeAnalysis.CSharp.csproj",
+      "path": "..\\..\\..\\Tools\\CompilerGeneratorTools\\Source\\CSharpSyntaxGenerator\\CSharpSyntaxGenerator.csproj"
+    }
+  ],
+  "imports": [
+    {
+      "project": "src\\Compilers\\Core\\Portable\\Microsoft.CodeAnalysis.csproj",
+      "path": "..\\AnalyzerDriver\\AnalyzerDriver.projitems",
+      "condition": null
+    },
+    {
+      "project": "src\\Compilers\\Core\\Portable\\Microsoft.CodeAnalysis.csproj",
+      "path": "..\\..\\..\\Dependencies\\CodeAnalysis.Debugging\\Microsoft.CodeAnalysis.Debugging.projitems",
+      "condition": null
+    },
+    {
+      "project": "src\\Compilers\\Core\\Portable\\Microsoft.CodeAnalysis.csproj",
+      "path": "..\\..\\..\\Dependencies\\PooledObjects\\Microsoft.CodeAnalysis.PooledObjects.projitems",
+      "condition": null
+    },
+    {
+      "project": "src\\Compilers\\Core\\Portable\\Microsoft.CodeAnalysis.csproj",
+      "path": "..\\..\\..\\Dependencies\\Collections\\Microsoft.CodeAnalysis.Collections.projitems",
+      "condition": null
+    },
+    {
+      "project": "src\\Compilers\\Core\\Portable\\Microsoft.CodeAnalysis.csproj",
+      "path": "..\\..\\..\\Dependencies\\Contracts\\Microsoft.CodeAnalysis.Contracts.projitems",
+      "condition": null
+    },
+    {
+      "project": "src\\Compilers\\CSharp\\Portable\\Microsoft.CodeAnalysis.CSharp.csproj",
+      "path": "..\\CSharpAnalyzerDriver\\CSharpAnalyzerDriver.projitems",
+      "condition": null
+    }
+  ],
+  "generated_inputs": [
+    {
+      "project": "src\\Compilers\\Core\\Portable\\Microsoft.CodeAnalysis.csproj",
+      "path": "Operations\\OperationInterfaces.xml"
+    },
+    {
+      "project": "src\\Compilers\\Core\\Portable\\Microsoft.CodeAnalysis.csproj",
+      "path": "RuleSet\\RuleSetSchema.xsd"
+    },
+    {
+      "project": "src\\Compilers\\CSharp\\Portable\\Microsoft.CodeAnalysis.CSharp.csproj",
+      "path": "BoundTree\\BoundNodes.xml"
+    },
+    {
+      "project": "src\\Compilers\\CSharp\\Portable\\Microsoft.CodeAnalysis.CSharp.csproj",
+      "path": "BoundTree\\BoundNodes.xsd"
+    },
+    {
+      "project": "src\\Compilers\\CSharp\\Portable\\Microsoft.CodeAnalysis.CSharp.csproj",
+      "path": "Generated\\CSharp.Generated.g4"
+    },
+    {
+      "project": "src\\Compilers\\CSharp\\Portable\\Microsoft.CodeAnalysis.CSharp.csproj",
+      "path": "Syntax\\Syntax.xml"
+    },
+    {
+      "project": "src\\Compilers\\CSharp\\Portable\\Microsoft.CodeAnalysis.CSharp.csproj",
+      "path": "Syntax\\Syntax.xsd"
+    }
+  ],
+  "external_dependencies": [],
+  "source_count": 2087,
+  "source_bytes": 35507209,
+  "namespaces": {
+    "System.Diagnostics": 1165,
+    "System.Collections.Immutable": 976,
+    "System": 958,
+    "Roslyn.Utilities": 894,
+    "System.Collections.Generic": 726,
+    "Microsoft.CodeAnalysis.PooledObjects": 575,
+    "Microsoft.CodeAnalysis.CSharp.Symbols": 515,
+    "System.Linq": 398,
+    "Microsoft.CodeAnalysis.CSharp.Syntax": 398,
+    "Microsoft.CodeAnalysis.Text": 330,
+    "System.Threading": 314,
+    "Microsoft.CodeAnalysis.Collections": 243,
+    "System.Diagnostics.CodeAnalysis": 240,
+    "System.Reflection.Metadata": 132,
+    "System.Text": 119,
+    "Microsoft.CodeAnalysis.CSharp.Emit": 112,
+    "Microsoft.CodeAnalysis.Symbols": 110,
+    "System.IO": 106,
+    "System.Runtime.InteropServices": 106,
+    "Microsoft.CodeAnalysis.Emit": 104,
+    "System.Reflection": 93,
+    "Microsoft.CodeAnalysis.CodeGen": 86,
+    "System.Globalization": 81,
+    "System.Runtime.CompilerServices": 81,
+    "Microsoft.CodeAnalysis": 54,
+    "System.Collections.Concurrent": 48,
+    "Microsoft.Cci": 38,
+    "System.Collections": 37,
+    "Microsoft.CodeAnalysis.Diagnostics": 28,
+    "Microsoft.CodeAnalysis.Operations": 28,
+    "System.ComponentModel": 27,
+    "System.Reflection.PortableExecutable": 24,
+    "System.Reflection.Metadata.Ecma335": 24,
+    "BinaryOperatorKind": 23,
+    "System.Threading.Tasks": 21,
+    "Microsoft.CodeAnalysis.CSharp.Symbols.Metadata.PE": 19,
+    "Microsoft.CodeAnalysis.Syntax.InternalSyntax": 18,
+    "System.Security.Cryptography": 17,
+    "Microsoft.CodeAnalysis.Debugging": 12,
+    "Microsoft.CodeAnalysis.ErrorReporting": 11,
+    "Microsoft.CodeAnalysis.RuntimeMembers": 10,
+    "Microsoft.CodeAnalysis.Syntax": 10,
+    "System.Buffers.Binary": 9,
+    "System.Xml": 9,
+    "Microsoft.CodeAnalysis.SourceGeneration": 9,
+    "System.Xml.Linq": 8,
+    "Microsoft.CodeAnalysis.FlowAnalysis": 8,
+    "System.Security": 8,
+    "Microsoft.CodeAnalysis.CSharp.CodeGen": 8,
+    "Microsoft.DiaSymReader": 7,
+    "Microsoft.CodeAnalysis.CSharp": 7,
+    "System.Runtime.Serialization": 6,
+    "System.Text.RegularExpressions": 5,
+    "Microsoft.CodeAnalysis.CSharp.Symbols.Retargeting": 5,
+    "Microsoft.CodeAnalysis.CSharp.DocumentationComments": 5,
+    "System.Numerics": 4,
+    "Microsoft.CodeAnalysis.Diagnostics.Telemetry": 4,
+    "System.Diagnostics.Tracing": 3,
+    "System.IO.Hashing": 3,
+    "System.Runtime.Versioning": 3,
+    "Microsoft.CodeAnalysis.Emit.EditAndContinue": 3,
+    "System.Collections.ObjectModel": 3,
+    "Microsoft.CodeAnalysis.Interop": 2,
+    "System.Resources": 2,
+    "System.Runtime.Loader": 2,
+    "System.Runtime.InteropServices.ComTypes": 2,
+    "Microsoft.CodeAnalysis.Emit.NoPia": 2,
+    "System.Buffers": 2,
+    "System.IO.Hashing.XxHashShared": 2,
+    "System.Reflection.Emit": 2,
+    "System.Linq.ImmutableArrayExtensions": 2,
+    "Microsoft.CodeAnalysis.CSharp.Binder": 2,
+    "Microsoft.CodeAnalysis.SymbolDisplay": 2,
+    "System.IO.Compression": 1,
+    "Microsoft.CodeAnalysis.AnalyzerConfig": 1,
+    "System.CodeDom.Compiler": 1,
+    "Microsoft.CodeAnalysis.InternalUtilities": 1,
+    "Microsoft.CodeAnalysis.Diagnostics.AnalyzerDriver": 1,
+    "System.Collections.Frozen": 1,
+    "System.Diagnostics.Contracts": 1,
+    "Microsoft.CodeAnalysis.Collections.Internal": 1,
+    "System.Runtime.Intrinsics": 1,
+    "System.Runtime.Intrinsics.Arm": 1,
+    "System.Runtime.Intrinsics.X86": 1,
+    "System.Buffers.Binary.BinaryPrimitives": 1,
+    "System.Runtime.ExceptionServices": 1,
+    "Microsoft.CodeAnalysis.SigningUtilities": 1,
+    "Microsoft.CodeAnalysis.CodeAnalysisEventSource": 1,
+    "Microsoft.CodeAnalysis.CSharp.Symbols.ParameterHelpers": 1,
+    "Microsoft.CodeAnalysis.CSharp.ConversionKind": 1,
+    "System.Linq.Expressions": 1,
+    "Microsoft.CodeAnalysis.CSharp.SyntheticBoundNodeFactory": 1,
+    "Microsoft.CodeAnalysis.CSharp.SyntaxKind": 1
+  },
+  "api_indicators": {
+    "immutable": {
+      "occurrences": 11098,
+      "example_files": [
+        "src\\Compilers\\Core\\Portable\\AssemblyUtilities.cs",
+        "src\\Compilers\\Core\\Portable\\CryptographicHashProvider.cs",
+        "src\\Compilers\\Core\\Portable\\DocumentationCommentId.cs",
+        "src\\Compilers\\Core\\Portable\\EmbeddedText.cs",
+        "src\\Compilers\\Core\\Portable\\GlobalSuppressions.cs",
+        "src\\Compilers\\Core\\Portable\\IVTConclusion.cs",
+        "src\\Compilers\\Core\\Portable\\MemberDescriptor.cs",
+        "src\\Compilers\\Core\\Portable\\ResourceDescription.cs",
+        "src\\Compilers\\Core\\Portable\\SignatureComparer.cs",
+        "src\\Compilers\\Core\\Portable\\SourceFileResolver.cs",
+        "src\\Compilers\\Core\\Portable\\SpecialMembers.cs",
+        "src\\Compilers\\Core\\Portable\\TreeDumper.cs"
+      ]
+    },
+    "threading": {
+      "occurrences": 2695,
+      "example_files": [
+        "src\\Compilers\\Core\\Portable\\AdditionalTextFile.cs",
+        "src\\Compilers\\Core\\Portable\\CryptographicHashProvider.cs",
+        "src\\Compilers\\Core\\Portable\\EmbeddedText.cs",
+        "src\\Compilers\\Core\\Portable\\FileSystemExtensions.cs",
+        "src\\Compilers\\Core\\Portable\\InternalSpecialType.cs",
+        "src\\Compilers\\Core\\Portable\\SpecialTypes.cs",
+        "src\\Compilers\\Core\\Portable\\SynthesizedLocalKind.cs",
+        "src\\Compilers\\Core\\Portable\\WellKnownMember.cs",
+        "src\\Compilers\\Core\\Portable\\WellKnownMembers.cs",
+        "src\\Compilers\\Core\\Portable\\WellKnownTypes.cs",
+        "src\\Compilers\\Core\\Portable\\Binding\\UseSiteInfo.cs",
+        "src\\Compilers\\Core\\Portable\\CodeGen\\CompilationTestData.cs"
+      ]
+    },
+    "reflection": {
+      "occurrences": 609,
+      "example_files": [
+        "src\\Compilers\\Core\\Portable\\AssemblyUtilities.cs",
+        "src\\Compilers\\Core\\Portable\\AssemblyUtilitiesCore.cs",
+        "src\\Compilers\\Core\\Portable\\Compilation.EmitStream.cs",
+        "src\\Compilers\\Core\\Portable\\ConstantValue.cs",
+        "src\\Compilers\\Core\\Portable\\CryptographicHashProvider.cs",
+        "src\\Compilers\\Core\\Portable\\CvtRes.cs",
+        "src\\Compilers\\Core\\Portable\\EmbeddedText.cs",
+        "src\\Compilers\\Core\\Portable\\InternalSpecialType.cs",
+        "src\\Compilers\\Core\\Portable\\MemberDescriptor.cs",
+        "src\\Compilers\\Core\\Portable\\MethodImplExtensions.cs",
+        "src\\Compilers\\Core\\Portable\\ResourceDescription.cs",
+        "src\\Compilers\\Core\\Portable\\SignatureComparer.cs"
+      ]
+    },
+    "linq": {
+      "occurrences": 573,
+      "example_files": [
+        "src\\Compilers\\Core\\Portable\\CryptographicHashProvider.cs",
+        "src\\Compilers\\Core\\Portable\\CvtRes.cs",
+        "src\\Compilers\\Core\\Portable\\DocumentationCommentId.cs",
+        "src\\Compilers\\Core\\Portable\\EmbeddedText.cs",
+        "src\\Compilers\\Core\\Portable\\SourceFileResolver.cs",
+        "src\\Compilers\\Core\\Portable\\TreeDumper.cs",
+        "src\\Compilers\\Core\\Portable\\WellKnownTypes.cs",
+        "src\\Compilers\\Core\\Portable\\Binding\\AbstractLookupSymbolsInfo.cs",
+        "src\\Compilers\\Core\\Portable\\Binding\\UseSiteInfo.cs",
+        "src\\Compilers\\Core\\Portable\\CodeGen\\BasicBlock.cs",
+        "src\\Compilers\\Core\\Portable\\CodeGen\\CompilationTestData.cs",
+        "src\\Compilers\\Core\\Portable\\CodeGen\\ILBuilder.cs"
+      ]
+    },
+    "metadata": {
+      "occurrences": 400,
+      "example_files": [
+        "src\\Compilers\\Core\\Portable\\AssemblyUtilities.cs",
+        "src\\Compilers\\Core\\Portable\\AssemblyUtilitiesCore.cs",
+        "src\\Compilers\\Core\\Portable\\ConstantValue.cs",
+        "src\\Compilers\\Core\\Portable\\CryptographicHashProvider.cs",
+        "src\\Compilers\\Core\\Portable\\EmbeddedText.cs",
+        "src\\Compilers\\Core\\Portable\\MemberDescriptor.cs",
+        "src\\Compilers\\Core\\Portable\\SignatureComparer.cs",
+        "src\\Compilers\\Core\\Portable\\SpecialMembers.cs",
+        "src\\Compilers\\Core\\Portable\\SynthesizedLocalKind.cs",
+        "src\\Compilers\\Core\\Portable\\WellKnownMembers.cs",
+        "src\\Compilers\\Core\\Portable\\CodeGen\\BasicBlock.cs",
+        "src\\Compilers\\Core\\Portable\\CodeGen\\ILBuilder.cs"
+      ]
+    },
+    "unsafe": {
+      "occurrences": 263,
+      "example_files": [
+        "src\\Compilers\\Core\\Portable\\CodeAnalysisEventSource.Common.cs",
+        "src\\Compilers\\Core\\Portable\\CodeGen\\PrivateImplementationDetails.cs",
+        "src\\Compilers\\Core\\Portable\\Collections\\Boxes.cs",
+        "src\\Compilers\\Core\\Portable\\DiaSymReader\\Metadata\\IMetadataEmit.cs",
+        "src\\Compilers\\Core\\Portable\\DiaSymReader\\Metadata\\IMetadataImport.cs",
+        "src\\Compilers\\Core\\Portable\\DiaSymReader\\Metadata\\MetadataAdapterBase.cs",
+        "src\\Compilers\\Core\\Portable\\DiaSymReader\\Metadata\\SymWriterMetadataAdapter.cs",
+        "src\\Compilers\\Core\\Portable\\DiaSymReader\\Utilities\\ComMemoryStream.cs",
+        "src\\Compilers\\Core\\Portable\\DiaSymReader\\Utilities\\InteropUtilities.cs",
+        "src\\Compilers\\Core\\Portable\\DiaSymReader\\Utilities\\IUnsafeComStream.cs",
+        "src\\Compilers\\Core\\Portable\\DiaSymReader\\Writer\\ISymUnmanagedAsyncMethodPropertiesWriter.cs",
+        "src\\Compilers\\Core\\Portable\\DiaSymReader\\Writer\\ISymUnmanagedDocumentWriter.cs"
+      ]
+    },
+    "filesystem": {
+      "occurrences": 172,
+      "example_files": [
+        "src\\Compilers\\Core\\Portable\\AssemblyUtilities.cs",
+        "src\\Compilers\\Core\\Portable\\Compilation.EmitStream.cs",
+        "src\\Compilers\\Core\\Portable\\EncodedStringText.cs",
+        "src\\Compilers\\Core\\Portable\\FileSystemExtensions.cs",
+        "src\\Compilers\\Core\\Portable\\SourceFileResolver.cs",
+        "src\\Compilers\\Core\\Portable\\XmlFileResolver.cs",
+        "src\\Compilers\\Core\\Portable\\CommandLine\\AnalyzerConfig.cs",
+        "src\\Compilers\\Core\\Portable\\CommandLine\\AnalyzerConfig.SectionNameMatching.cs",
+        "src\\Compilers\\Core\\Portable\\CommandLine\\CommandLineArguments.cs",
+        "src\\Compilers\\Core\\Portable\\CommandLine\\CommandLineParser.cs",
+        "src\\Compilers\\Core\\Portable\\CommandLine\\CommandLineResource.cs",
+        "src\\Compilers\\Core\\Portable\\CommandLine\\CommonCompiler.CompilerEmitStreamProvider.cs"
+      ]
+    }
+  },
+  "missing_paths": [],
+  "notes": [
+    "Source counts are directory census, NOT closed transitive compilation graph.",
+    "MSBuild conditions, Directory.Build.*, imported projitems, generated sources, global package versions and SDK implicit references require evaluated MSBuild graph.",
+    "Regex API indicators are leads for manual review, not confirmed hard dependencies."
+  ]
+}

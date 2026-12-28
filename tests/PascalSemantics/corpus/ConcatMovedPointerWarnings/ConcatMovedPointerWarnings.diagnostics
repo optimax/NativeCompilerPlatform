@@ -1,0 +1,49 @@
+ConcatMovedPointerWarnings.dpr(53,19) W1062: Narrowing given wide string constant lost information
+ConcatMovedPointerWarnings.dpr(53,19) W1062: Narrowing given wide string constant lost information
+ConcatMovedPointerWarnings.dpr(57,16) W1057: Implicit string cast from 'PAnsiChar' to 'string'
+ConcatMovedPointerWarnings.dpr(61,19) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+ConcatMovedPointerWarnings.dpr(62,16) W1057: Implicit string cast from 'PAnsiChar' to 'WideString'
+ConcatMovedPointerWarnings.dpr(63,16) W1057: Implicit string cast from 'AnsiString' to 'string'
+ConcatMovedPointerWarnings.dpr(63,19) W1057: Implicit string cast from 'UTF8String' to 'string'
+ConcatMovedPointerWarnings.dpr(65,19) W1057: Implicit string cast from 'AnsiString' to 'string'
+ConcatMovedPointerWarnings.dpr(66,19) W1062: Narrowing given wide string constant lost information
+ConcatMovedPointerWarnings.dpr(66,19) W1062: Narrowing given wide string constant lost information
+ConcatMovedPointerWarnings.dpr(66,19) W1057: Implicit string cast from 'AnsiString' to 'string'
+ConcatMovedPointerWarnings.dpr(69,19) W1057: Implicit string cast from 'AnsiString' to 'string'
+ConcatMovedPointerWarnings.dpr(70,16) W1062: Narrowing given wide string constant lost information
+ConcatMovedPointerWarnings.dpr(70,16) W1062: Narrowing given wide string constant lost information
+ConcatMovedPointerWarnings.dpr(71,15) W1062: Narrowing given wide string constant lost information
+ConcatMovedPointerWarnings.dpr(60,19) W1036: Variable 'AC' might not have been initialized
+ConcatMovedPointerWarnings.dpr(61,19) W1036: Variable 'C' might not have been initialized
+ConcatMovedPointerWarnings.dpr(82,20) W1062: Narrowing given wide string constant lost information
+ConcatMovedPointerWarnings.dpr(82,20) W1062: Narrowing given wide string constant lost information
+ConcatMovedPointerWarnings.dpr(84,20) W1057: Implicit string cast from 'AnsiString' to 'string'
+ConcatMovedPointerWarnings.dpr(85,17) W1062: Narrowing given wide string constant lost information
+ConcatMovedPointerWarnings.dpr(85,17) W1062: Narrowing given wide string constant lost information
+ConcatMovedPointerWarnings.dpr(97,15) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+ConcatMovedPointerWarnings.dpr(98,15) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+ConcatMovedPointerWarnings.dpr(99,15) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+ConcatMovedPointerWarnings.dpr(99,19) W1062: Narrowing given wide string constant lost information
+ConcatMovedPointerWarnings.dpr(100,15) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+ConcatMovedPointerWarnings.dpr(100,19) W1062: Narrowing given wide string constant lost information
+ConcatMovedPointerWarnings.dpr(101,15) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+ConcatMovedPointerWarnings.dpr(102,16) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+ConcatMovedPointerWarnings.dpr(103,15) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+ConcatMovedPointerWarnings.dpr(103,15) W1058: Implicit string cast with potential data loss from 'string' to 'AnsiString'
+ConcatMovedPointerWarnings.dpr(104,15) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+ConcatMovedPointerWarnings.dpr(104,15) W1057: Implicit string cast from 'AnsiString' to 'string'
+ConcatMovedPointerWarnings.dpr(105,15) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+ConcatMovedPointerWarnings.dpr(105,15) W1057: Implicit string cast from 'AnsiString' to 'string'
+ConcatMovedPointerWarnings.dpr(106,15) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+ConcatMovedPointerWarnings.dpr(106,15) W1057: Implicit string cast from 'AnsiString' to 'WideString'
+ConcatMovedPointerWarnings.dpr(107,15) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+ConcatMovedPointerWarnings.dpr(107,15) W1057: Implicit string cast from 'AnsiString' to 'string'
+ConcatMovedPointerWarnings.dpr(107,19) W1057: Implicit string cast from 'UTF8String' to 'string'
+ConcatMovedPointerWarnings.dpr(108,15) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+ConcatMovedPointerWarnings.dpr(109,15) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+ConcatMovedPointerWarnings.dpr(109,19) W1057: Implicit string cast from 'AnsiString' to 'string'
+ConcatMovedPointerWarnings.dpr(110,15) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+ConcatMovedPointerWarnings.dpr(111,19) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+ConcatMovedPointerWarnings.dpr(111,19) W1058: Implicit string cast with potential data loss from 'string' to 'AnsiString'
+ConcatMovedPointerWarnings.dpr(112,19) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+ConcatMovedPointerWarnings.dpr(105,19) W1036: Variable 'C' might not have been initialized

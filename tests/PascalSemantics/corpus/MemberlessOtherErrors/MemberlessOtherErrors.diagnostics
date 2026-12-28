@@ -1,0 +1,22 @@
+MemberlessOtherErrors.dpr(44,11) E2671: Record, object, class type, or type helper required
+MemberlessOtherErrors.dpr(49,10) E2671: Record, object, class type, or type helper required
+MemberlessOtherErrors.dpr(50,10) E2671: Record, object, class type, or type helper required
+MemberlessOtherErrors.dpr(51,11) E2671: Record, object, class type, or type helper required
+MemberlessOtherErrors.dpr(52,10) E2671: Record, object, class type, or type helper required
+MemberlessOtherErrors.dpr(53,10) E2671: Record, object, class type, or type helper required
+MemberlessOtherErrors.dpr(54,10) E2671: Record, object, class type, or type helper required
+MemberlessOtherErrors.dpr(55,11) E2671: Record, object, class type, or type helper required
+MemberlessOtherErrors.dpr(56,11) E2671: Record, object, class type, or type helper required
+MemberlessOtherErrors.dpr(57,11) E2671: Record, object, class type, or type helper required
+MemberlessOtherErrors.dpr(58,10) E2671: Record, object, class type, or type helper required
+MemberlessOtherErrors.dpr(59,10) E2671: Record, object, class type, or type helper required
+MemberlessOtherErrors.dpr(60,10) E2671: Record, object, class type, or type helper required
+MemberlessOtherErrors.dpr(61,10) E2671: Record, object, class type, or type helper required
+MemberlessOtherErrors.dpr(62,11) E2671: Record, object, class type, or type helper required
+MemberlessOtherErrors.dpr(63,16) E2671: Record, object, class type, or type helper required
+MemberlessOtherErrors.dpr(64,14) E2671: Record, object, class type, or type helper required
+MemberlessOtherErrors.dpr(65,10) E2671: Record, object, class type, or type helper required
+MemberlessOtherErrors.dpr(66,16) E2671: Record, object, class type, or type helper required
+MemberlessOtherErrors.dpr(67,13) E2671: Record, object, class type, or type helper required
+MemberlessOtherErrors.dpr(69,11) E2003: Undeclared identifier: 'X'
+MemberlessOtherErrors.dpr(70,8) E2018: Record, object or class type required

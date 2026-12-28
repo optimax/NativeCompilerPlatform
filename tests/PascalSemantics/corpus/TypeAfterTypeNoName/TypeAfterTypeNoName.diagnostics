@@ -1,0 +1,16 @@
+TypeAfterTypeNoName.dpr(10,13) E2029: Identifier expected but '(' found
+TypeAfterTypeNoName.dpr(11,13) E2029: Identifier expected but number found
+TypeAfterTypeNoName.dpr(12,13) E2029: Identifier expected but 'SET' found
+TypeAfterTypeNoName.dpr(13,13) E2029: Identifier expected but '^' found
+TypeAfterTypeNoName.dpr(14,13) E2029: Identifier expected but 'ARRAY' found
+TypeAfterTypeNoName.dpr(15,13) E2029: Identifier expected but string constant found
+TypeAfterTypeNoName.dpr(16,13) E2029: Identifier expected but 'ARRAY' found
+TypeAfterTypeNoName.dpr(17,13) E2029: Identifier expected but number found
+TypeAfterTypeNoName.dpr(18,13) E2029: Identifier expected but '-' found
+TypeAfterTypeNoName.dpr(19,13) E2029: Identifier expected but ';' found
+TypeAfterTypeNoName.dpr(21,5) E2029: Identifier expected but '(' found
+TypeAfterTypeNoName.dpr(22,7) E2029: '=' expected but ')' found
+TypeAfterTypeNoName.dpr(25,5) E2029: Identifier expected but 'SET' found
+TypeAfterTypeNoName.dpr(30,5) E2029: Identifier expected but number found
+TypeAfterTypeNoName.dpr(41,8) E2010: Incompatible types: 'Integer' and 'Char'
+TypeAfterTypeNoName.dpr(42,8) E2010: Incompatible types: 'Integer' and 'Char'

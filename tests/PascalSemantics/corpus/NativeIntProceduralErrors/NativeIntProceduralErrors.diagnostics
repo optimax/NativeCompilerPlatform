@@ -1,0 +1,8 @@
+NativeIntProceduralErrors.dpr(68,11) E2033: Types of actual and formal var parameters must be identical: TFI and TFN
+NativeIntProceduralErrors.dpr(69,11) E2033: Types of actual and formal var parameters must be identical: TFI and TFN
+NativeIntProceduralErrors.dpr(70,12) E2033: Types of actual and formal var parameters must be identical: TFI2 and TFI
+NativeIntProceduralErrors.dpr(71,12) E2033: Types of actual and formal var parameters must be identical: TMI and TMN
+NativeIntProceduralErrors.dpr(72,12) E2033: Types of actual and formal var parameters must be identical: TRI and TRN
+NativeIntProceduralErrors.dpr(73,17) E2010: Incompatible types: 'TRI' and 'TRN'
+NativeIntProceduralErrors.dpr(74,17) E2010: Incompatible types: 'TRN' and 'TRI'
+NativeIntProceduralErrors.dpr(75,17) E2010: Incompatible types: 'TRI' and 'TRI2'

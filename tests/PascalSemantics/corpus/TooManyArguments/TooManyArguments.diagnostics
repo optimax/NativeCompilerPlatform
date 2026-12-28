@@ -1,0 +1,26 @@
+TooManyArguments.dpr(49,5) E2034: Too many actual parameters
+TooManyArguments.dpr(70,13) E2034: Too many actual parameters
+TooManyArguments.dpr(71,18) E2034: Too many actual parameters
+TooManyArguments.dpr(72,12) E2034: Too many actual parameters
+TooManyArguments.dpr(75,5) E2034: Too many actual parameters
+TooManyArguments.dpr(76,5) E2034: Too many actual parameters
+TooManyArguments.dpr(77,3) E2250: There is no overloaded version of 'Mix' that can be called with these arguments
+TooManyArguments.dpr(78,16) E2034: Too many actual parameters
+TooManyArguments.dpr(79,13) E2034: Too many actual parameters
+TooManyArguments.dpr(80,13) E2034: Too many actual parameters
+TooManyArguments.dpr(82,5) E2034: Too many actual parameters
+TooManyArguments.dpr(84,10) E2034: Too many actual parameters
+TooManyArguments.dpr(85,10) E2034: Too many actual parameters
+TooManyArguments.dpr(86,23) E2034: Too many actual parameters
+TooManyArguments.dpr(87,14) E2034: Too many actual parameters
+TooManyArguments.dpr(88,10) E2034: Too many actual parameters
+TooManyArguments.dpr(89,10) E2034: Too many actual parameters
+TooManyArguments.dpr(90,8) E2034: Too many actual parameters
+TooManyArguments.dpr(91,9) E2034: Too many actual parameters
+TooManyArguments.dpr(92,8) E2034: Too many actual parameters
+TooManyArguments.dpr(93,12) E2034: Too many actual parameters
+TooManyArguments.dpr(94,6) E2003: Undeclared identifier: 'Missing2'
+TooManyArguments.dpr(96,5) E2034: Too many actual parameters
+TooManyArguments.dpr(99,5) E2010: Incompatible types: 'Integer' and 'Char'
+TooManyArguments.dpr(100,5) E2034: Too many actual parameters
+TooManyArguments.dpr(101,8) E2010: Incompatible types: 'Integer' and 'Char'

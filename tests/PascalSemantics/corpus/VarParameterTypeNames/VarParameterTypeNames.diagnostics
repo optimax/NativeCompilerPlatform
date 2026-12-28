@@ -1,0 +1,81 @@
+VarParameterTypeNames.dpr(85,6) E2033: Types of actual and formal var parameters must be identical: TRec and TC.Meth.TML
+VarParameterTypeNames.dpr(86,6) E2033: Types of actual and formal var parameters must be identical: TRec and :TC.:1
+VarParameterTypeNames.dpr(97,6) E2033: Types of actual and formal var parameters must be identical: TRec and VarParameterTypeNames.Local.TLR
+VarParameterTypeNames.dpr(98,6) E2033: Types of actual and formal var parameters must be identical: TRec and VarParameterTypeNames.Local.:1
+VarParameterTypeNames.dpr(99,6) E2033: Types of actual and formal var parameters must be identical: TRec and array[1..3] of VarParameterTypeNames.Local.:2
+VarParameterTypeNames.dpr(108,6) E2033: Types of actual and formal var parameters must be identical: TRec and VarParameterTypeNames.Ov(Integer).TOR
+VarParameterTypeNames.dpr(126,6) E2033: Types of actual and formal var parameters must be identical: Integer and Byte
+VarParameterTypeNames.dpr(127,6) E2033: Types of actual and formal var parameters must be identical: Byte and Integer
+VarParameterTypeNames.dpr(128,6) E2033: Types of actual and formal var parameters must be identical: Integer and Byte
+VarParameterTypeNames.dpr(129,6) E2033: Types of actual and formal var parameters must be identical: Integer and Word
+VarParameterTypeNames.dpr(130,6) E2033: Types of actual and formal var parameters must be identical: Integer and Cardinal
+VarParameterTypeNames.dpr(131,6) E2033: Types of actual and formal var parameters must be identical: Integer and Int64
+VarParameterTypeNames.dpr(132,6) E2033: Types of actual and formal var parameters must be identical: Integer and TMyByte
+VarParameterTypeNames.dpr(133,11) E2033: Types of actual and formal var parameters must be identical: TMyByte and Byte
+VarParameterTypeNames.dpr(134,6) E2033: Types of actual and formal var parameters must be identical: Integer and Double
+VarParameterTypeNames.dpr(135,6) E2033: Types of actual and formal var parameters must be identical: Double and Single
+VarParameterTypeNames.dpr(136,6) E2033: Types of actual and formal var parameters must be identical: Double and Extended
+VarParameterTypeNames.dpr(137,6) E2033: Types of actual and formal var parameters must be identical: Double and Currency
+VarParameterTypeNames.dpr(138,6) E2033: Types of actual and formal var parameters must be identical: Double and TMyReal
+VarParameterTypeNames.dpr(139,11) E2033: Types of actual and formal var parameters must be identical: TMyReal and Double
+VarParameterTypeNames.dpr(140,6) E2033: Types of actual and formal var parameters must be identical: string and AnsiString
+VarParameterTypeNames.dpr(141,6) E2033: Types of actual and formal var parameters must be identical: string and WideString
+VarParameterTypeNames.dpr(142,6) E2033: Types of actual and formal var parameters must be identical: string and ShortString
+VarParameterTypeNames.dpr(143,6) E2033: Types of actual and formal var parameters must be identical: string and TStr10
+VarParameterTypeNames.dpr(144,6) E2033: Types of actual and formal var parameters must be identical: string and ShortString
+VarParameterTypeNames.dpr(145,6) E2033: Types of actual and formal var parameters must be identical: string and TMyStr
+VarParameterTypeNames.dpr(146,10) E2033: Types of actual and formal var parameters must be identical: TMyStr and string
+VarParameterTypeNames.dpr(147,7) E2033: Types of actual and formal var parameters must be identical: AnsiString and string
+VarParameterTypeNames.dpr(148,10) E2033: Types of actual and formal var parameters must be identical: TStr10 and ShortString
+VarParameterTypeNames.dpr(149,6) E2033: Types of actual and formal var parameters must be identical: TRec and TRec2
+VarParameterTypeNames.dpr(150,6) E2033: Types of actual and formal var parameters must be identical: TRec and :4
+VarParameterTypeNames.dpr(151,6) E2033: Types of actual and formal var parameters must be identical: TC and TD
+VarParameterTypeNames.dpr(152,6) E2033: Types of actual and formal var parameters must be identical: TC and TObject
+VarParameterTypeNames.dpr(153,7) E2033: Types of actual and formal var parameters must be identical: TCK and TDK
+VarParameterTypeNames.dpr(154,7) E2033: Types of actual and formal var parameters must be identical: TCK and TClass
+VarParameterTypeNames.dpr(155,6) E2033: Types of actual and formal var parameters must be identical: PInt and PByte2
+VarParameterTypeNames.dpr(156,6) E2033: Types of actual and formal var parameters must be identical: PInt and Pointer
+VarParameterTypeNames.dpr(157,8) E2033: Types of actual and formal var parameters must be identical: Pointer and PInt
+VarParameterTypeNames.dpr(158,6) E2033: Types of actual and formal var parameters must be identical: PInt and Pointer
+VarParameterTypeNames.dpr(159,7) E2033: Types of actual and formal var parameters must be identical: TProcA and TProcB
+VarParameterTypeNames.dpr(160,7) E2033: Types of actual and formal var parameters must be identical: TProcA and TFuncA
+VarParameterTypeNames.dpr(161,7) E2033: Types of actual and formal var parameters must be identical: TFuncA and TProcA
+VarParameterTypeNames.dpr(162,7) E2033: Types of actual and formal var parameters must be identical: TMethA and TProcA
+VarParameterTypeNames.dpr(163,6) E2033: Types of actual and formal var parameters must be identical: TRec and Procedure
+VarParameterTypeNames.dpr(164,6) E2033: Types of actual and formal var parameters must be identical: TRec and Procedure of object
+VarParameterTypeNames.dpr(165,6) E2033: Types of actual and formal var parameters must be identical: TEnum and :5
+VarParameterTypeNames.dpr(166,6) E2033: Types of actual and formal var parameters must be identical: TEnum and Integer
+VarParameterTypeNames.dpr(167,8) E2033: Types of actual and formal var parameters must be identical: TSet and Set
+VarParameterTypeNames.dpr(168,8) E2033: Types of actual and formal var parameters must be identical: TArr and array[0..2] of Integer
+VarParameterTypeNames.dpr(169,8) E2033: Types of actual and formal var parameters must be identical: TDyn and array of Integer
+VarParameterTypeNames.dpr(170,7) E2033: Types of actual and formal var parameters must be identical: Char and AnsiChar
+VarParameterTypeNames.dpr(171,8) E2033: Types of actual and formal var parameters must be identical: TSub and Integer
+VarParameterTypeNames.dpr(172,6) E2033: Types of actual and formal var parameters must be identical: Integer and TSub
+VarParameterTypeNames.dpr(173,8) E2033: Types of actual and formal var parameters must be identical: Variant and Integer
+VarParameterTypeNames.dpr(174,9) E2033: Types of actual and formal var parameters must be identical: IInterface and TC
+VarParameterTypeNames.dpr(175,6) E2033: Types of actual and formal var parameters must be identical: Integer and Char
+VarParameterTypeNames.dpr(176,6) E2033: Types of actual and formal var parameters must be identical: TC and IInterface
+VarParameterTypeNames.dpr(178,6) E2033: Types of actual and formal var parameters must be identical: Integer and Int64
+VarParameterTypeNames.dpr(179,6) E2033: Types of actual and formal var parameters must be identical: Integer and UInt64
+VarParameterTypeNames.dpr(180,8) E2033: Types of actual and formal var parameters must be identical: PAnsiChar and PWideChar
+VarParameterTypeNames.dpr(181,6) E2033: Types of actual and formal var parameters must be identical: TRec and TC.TN
+VarParameterTypeNames.dpr(182,6) E2033: Types of actual and formal var parameters must be identical: TC.TN and TURec
+VarParameterTypeNames.dpr(183,6) E2033: Types of actual and formal var parameters must be identical: TG<Integer> and TG<Byte>
+VarParameterTypeNames.dpr(184,6) E2033: Types of actual and formal var parameters must be identical: TG<Integer> and TG<Int64>
+VarParameterTypeNames.dpr(185,6) E2033: Types of actual and formal var parameters must be identical: TList<Integer> and TList<Byte>
+VarParameterTypeNames.dpr(186,7) E2033: Types of actual and formal var parameters must be identical: Int64 and Integer
+VarParameterTypeNames.dpr(187,6) E2033: Types of actual and formal var parameters must be identical: TRec and TURec
+VarParameterTypeNames.dpr(188,6) E2033: Types of actual and formal var parameters must be identical: TRec and :2
+VarParameterTypeNames.dpr(189,7) E2033: Types of actual and formal var parameters must be identical: TUC.TUN and TC.TN
+VarParameterTypeNames.dpr(190,6) E2033: Types of actual and formal var parameters must be identical: TRec and array[1..3] of TURec
+VarParameterTypeNames.dpr(191,7) E2033: Types of actual and formal var parameters must be identical: TRec and 1..5
+VarParameterTypeNames.dpr(192,7) E2033: Types of actual and formal var parameters must be identical: TRec and unsigned 8-bit integer
+VarParameterTypeNames.dpr(193,7) E2033: Types of actual and formal var parameters must be identical: TRec and signed 8-bit integer
+VarParameterTypeNames.dpr(194,7) E2033: Types of actual and formal var parameters must be identical: TRec and unsigned 16-bit integer
+VarParameterTypeNames.dpr(195,7) E2033: Types of actual and formal var parameters must be identical: TRec and signed 8-bit integer
+VarParameterTypeNames.dpr(196,7) E2033: Types of actual and formal var parameters must be identical: TRec and signed 32-bit integer
+VarParameterTypeNames.dpr(197,7) E2033: Types of actual and formal var parameters must be identical: TRec and eB..eB of TEnum
+VarParameterTypeNames.dpr(198,7) E2033: Types of actual and formal var parameters must be identical: TRec and 97..122 of AnsiChar
+VarParameterTypeNames.dpr(199,7) E2033: Types of actual and formal var parameters must be identical: TRec and 128..300 of Char
+VarParameterTypeNames.dpr(200,7) E2033: Types of actual and formal var parameters must be identical: TRec and 1..1 of Boolean
+VarParameterTypeNames.dpr(201,7) E2033: Types of actual and formal var parameters must be identical: TRec and Boolean

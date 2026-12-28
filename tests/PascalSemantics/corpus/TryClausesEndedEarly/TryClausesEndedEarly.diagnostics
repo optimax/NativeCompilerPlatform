@@ -1,0 +1,6 @@
+TryClausesEndedEarly.dpr(19,12) E2029: 'END' expected but 'THEN' found
+TryClausesEndedEarly.dpr(29,5) E2029: 'END' expected but 'ELSE' found
+TryClausesEndedEarly.dpr(40,5) E2125: EXCEPT or FINALLY expected
+TryClausesEndedEarly.dpr(45,3) E2029: Declaration expected but identifier 'I' found
+TryClausesEndedEarly.dpr(46,4) E2029: '.' expected but ';' found
+TryClausesEndedEarly.dpr(49,8) E2010: Incompatible types: 'Integer' and 'Char'

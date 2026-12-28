@@ -1,0 +1,17 @@
+RecordClassMethodNotStatic.dpr(16,21) E2398: Class methods in record types must be static
+RecordClassMethodNotStatic.dpr(17,20) E2398: Class methods in record types must be static
+RecordClassMethodNotStatic.dpr(19,21) E2398: Class methods in record types must be static
+RecordClassMethodNotStatic.dpr(20,21) E2398: Class methods in record types must be static
+RecordClassMethodNotStatic.dpr(21,21) E2398: Class methods in record types must be static
+RecordClassMethodNotStatic.dpr(27,27) E2003: Undeclared identifier: 'Missing1'
+RecordClassMethodNotStatic.dpr(28,21) E2398: Class methods in record types must be static
+RecordClassMethodNotStatic.dpr(29,21) E2398: Class methods in record types must be static
+RecordClassMethodNotStatic.dpr(29,48) E2003: Undeclared identifier: 'Missing2'
+RecordClassMethodNotStatic.dpr(31,7) E2398: Class methods in record types must be static
+RecordClassMethodNotStatic.dpr(34,21) E2398: Class methods in record types must be static
+RecordClassMethodNotStatic.dpr(35,57) E2398: Class methods in record types must be static
+RecordClassMethodNotStatic.dpr(37,26) E2379: Virtual methods not allowed in record types
+RecordClassMethodNotStatic.dpr(41,21) E2398: Class methods in record types must be static
+RecordClassMethodNotStatic.dpr(46,20) E2398: Class methods in record types must be static
+RecordClassMethodNotStatic.dpr(27,21) E2065: Unsatisfied forward or external declaration: 'TR.C6'
+RecordClassMethodNotStatic.dpr(29,41) E2065: Unsatisfied forward or external declaration: 'TR.C10'

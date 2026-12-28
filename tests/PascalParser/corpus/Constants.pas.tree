@@ -1,0 +1,130 @@
+Unit
+  unit
+  QualifiedName(Corpus . Constants)
+  HintDirective(platform)
+  ;
+  InterfaceSection
+    interface
+    TypeSection
+      type
+      TypeDeclaration(TPoint = RecordType(record VarDeclaration(X , Y : Integer ;) end) ;)
+      TypeDeclaration(TLine = RecordType(record VarDeclaration(A , B : TPoint ;) end) ;)
+      TypeDeclaration
+        TDay
+        =
+        EnumType
+          (
+          EnumMember(Mon)
+          ,
+          EnumMember(Tue)
+          ,
+          EnumMember(Wed)
+          ,
+          EnumMember(Thu)
+          ,
+          EnumMember(Fri)
+          ,
+          EnumMember(Sat)
+          ,
+          EnumMember(Sun)
+          )
+        ;
+    ConstSection
+      const
+      ConstDeclaration(Version = 3 ;)
+      ConstDeclaration(Next = Binary(Version + 1) ;)
+      ConstDeclaration(Name = 'Corpus' ;)
+      ConstDeclaration(Pi2 = Binary(2 * 3.14159) ;)
+      ConstDeclaration(Days = SetConstructor([ Range(Mon .. Fri) ]) ;)
+      ConstDeclaration
+        Origin
+        :
+        TPoint
+        =
+        RecordConstant(( RecordFieldConstant(X : 0) ; RecordFieldConstant(Y : 0) ))
+        ;
+      ConstDeclaration
+        Diagonal
+        :
+        TLine
+        =
+        RecordConstant
+          (
+          RecordFieldConstant(A : RecordConstant(( RecordFieldConstant(X : 0) ; RecordFieldConstant(Y : 0) )))
+          ;
+          RecordFieldConstant(B : RecordConstant(( RecordFieldConstant(X : 1) ; RecordFieldConstant(Y : 1) )))
+          )
+        ;
+      ConstDeclaration
+        Primes
+        :
+        ArrayType(array [ SubrangeType(0 .. 4) ] of Integer)
+        =
+        ArrayConstant(( 2 , 3 , 5 , 7 , 11 ))
+        ;
+      ConstDeclaration
+        Grid
+        :
+        ArrayType(array [ SubrangeType(0 .. 1) , SubrangeType(0 .. 1) ] of Byte)
+        =
+        ArrayConstant(( ArrayConstant(( 1 , 2 )) , ArrayConstant(( 3 , 4 )) ))
+        ;
+      ConstDeclaration
+        Corners
+        :
+        ArrayType(array [ SubrangeType(0 .. 1) ] of TPoint)
+        =
+        ArrayConstant
+          (
+          RecordConstant(( RecordFieldConstant(X : 0) ; RecordFieldConstant(Y : 0) ))
+          ,
+          RecordConstant(( RecordFieldConstant(X : 9) ; RecordFieldConstant(Y : 9) ))
+          )
+        ;
+      ConstDeclaration(Names : ArrayType(array of StringType(string)) = SetConstructor([ 'a' , 'b' ]) ;)
+      ConstDeclaration
+        DayNames
+        :
+        ArrayType(array [ TDay ] of StringType(string))
+        =
+        ArrayConstant(( 'Mon' , 'Tue' , 'Wed' , 'Thu' , 'Fri' , 'Sat' , 'Sun' ))
+        ;
+      ConstDeclaration
+        Single
+        :
+        ArrayType(array [ SubrangeType(0 .. 0) ] of Integer)
+        =
+        Parenthesized(( 42 ))
+        ;
+      ConstDeclaration(Computed = Binary(Parenthesized(( Binary(Version + 1) )) * 2) ;)
+      ConstDeclaration(Old = 1 HintDirective(deprecated 'Use Version') ;)
+      ConstDeclaration(Legacy = 2 HintDirective(platform) ;)
+      ConstDeclaration(Trial = 3 HintDirective(experimental) ;)
+      ConstDeclaration(Lib = 4 HintDirective(library) ;)
+    ConstSection(const ConstDeclaration(Supported = True ;))
+    ConstSection(resourcestring ConstDeclaration(SHello = 'Hello' ;) ConstDeclaration(SBye = 'Bye' ;))
+    VarSection
+      var
+      VarDeclaration(Counter : Integer = 0 ;)
+      VarDeclaration
+        Start
+        :
+        TPoint
+        =
+        RecordConstant(( RecordFieldConstant(X : 1) ; RecordFieldConstant(Y : 2) ))
+        ;
+      VarDeclaration(Alias : Integer absolute Counter ;)
+      VarDeclaration(Shared : StringType(string) HintDirective(deprecated) ;)
+    VarSection(threadvar VarDeclaration(PerThread : Integer ;))
+  ImplementationSection(implementation VarSection(var VarDeclaration(Initialized : Boolean ;)))
+  InitializationSection
+    initialization
+    Assignment(Initialized := True)
+    ;
+    Assignment(Counter := Version)
+    ;
+    Empty
+  FinalizationSection(finalization Assignment(Counter := 0) ; Empty)
+  end
+  .
+  

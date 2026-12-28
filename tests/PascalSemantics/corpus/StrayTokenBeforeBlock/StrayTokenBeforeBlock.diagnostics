@@ -1,0 +1,4 @@
+StrayTokenBeforeBlock.dpr(10,1) E2029: Declaration expected but ';' found
+StrayTokenBeforeBlock.dpr(12,8) E2029: Expression expected but ';' found
+StrayTokenBeforeBlock.dpr(13,8) E2010: Incompatible types: 'Integer' and 'Char'
+StrayTokenBeforeBlock.dpr(16,1) E2029: '.' expected but end of file found

@@ -1,0 +1,14 @@
+StringLengthReadOtherwise.dpr(24,26) W1074: Unknown custom attribute
+StringLengthReadOtherwise.dpr(27,8) E2010: Incompatible types: 'TFS' and 'Procedure'
+StringLengthReadOtherwise.dpr(34,11) E2032: For loop control variable must have ordinal type
+StringLengthReadOtherwise.dpr(37,1) E2029: Expression expected but 'END' found
+StringLengthReadOtherwise.dpr(40,25) W1074: Unknown custom attribute
+StringLengthReadOtherwise.dpr(44,25) W1074: Unknown custom attribute
+StringLengthReadOtherwise.dpr(52,13) E2032: For loop control variable must have ordinal type
+StringLengthReadOtherwise.dpr(55,3) E2029: Expression expected but 'END' found
+StringLengthReadOtherwise.dpr(57,13) E2032: For loop control variable must have ordinal type
+StringLengthReadOtherwise.dpr(57,34) E2029: Expression expected but 'BEGIN' found
+StringLengthReadOtherwise.dpr(58,12) E2010: Incompatible types: 'Integer' and 'Char'
+StringLengthReadOtherwise.dpr(60,10) E2010: Incompatible types: 'Integer' and 'Char'
+StringLengthReadOtherwise.dpr(63,13) E2032: For loop control variable must have ordinal type
+StringLengthReadOtherwise.dpr(65,1) E2029: Expression expected but 'END' found

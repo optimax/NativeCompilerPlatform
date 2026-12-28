@@ -1,0 +1,2 @@
+FlowGlobalsRoutinesName.dpr(31,3) H2077: Value assigned to 'H' never used
+FlowGlobalsRoutinesName.dpr(39,6) W1036: Variable 'C' might not have been initialized

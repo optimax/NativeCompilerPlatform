@@ -1,0 +1,26 @@
+InterfaceFieldsJoined.dpr(15,36) E2209: Field declarations not allowed in interface type
+InterfaceFieldsJoined.dpr(15,49) E2029: ',' or ':' expected but ';' found
+InterfaceFieldsJoined.dpr(19,36) E2209: Field declarations not allowed in interface type
+InterfaceFieldsJoined.dpr(20,6) E2029: ',' or ':' expected but ';' found
+InterfaceFieldsJoined.dpr(21,5) E2004: Identifier redeclared: 'GetP'
+InterfaceFieldsJoined.dpr(22,6) E2029: ',' or ':' expected but ';' found
+InterfaceFieldsJoined.dpr(27,36) E2209: Field declarations not allowed in interface type
+InterfaceFieldsJoined.dpr(27,48) E2004: Identifier redeclared: 'GetP'
+InterfaceFieldsJoined.dpr(27,61) E2029: ',' or ':' expected but ';' found
+InterfaceFieldsJoined.dpr(28,3) E2029: Type expected but 'END' found
+InterfaceFieldsJoined.dpr(15,36) H2219: Private symbol 'deprecated' declared but never used
+InterfaceFieldsJoined.dpr(15,48) H2219: Private symbol 'A' declared but never used
+InterfaceFieldsJoined.dpr(15,51) H2219: Private symbol 'B' declared but never used
+InterfaceFieldsJoined.dpr(15,54) H2219: Private symbol 'A' declared but never used
+InterfaceFieldsJoined.dpr(15,57) H2219: Private symbol 'C' declared but never used
+InterfaceFieldsJoined.dpr(15,60) H2219: Private symbol 'D' declared but never used
+InterfaceFieldsJoined.dpr(19,36) H2219: Private symbol 'deprecated' declared but never used
+InterfaceFieldsJoined.dpr(20,5) H2219: Private symbol 'A' declared but never used
+InterfaceFieldsJoined.dpr(21,5) H2219: Private symbol 'GetP' declared but never used
+InterfaceFieldsJoined.dpr(22,5) H2219: Private symbol 'B' declared but never used
+InterfaceFieldsJoined.dpr(23,5) H2219: Private symbol 'C' declared but never used
+InterfaceFieldsJoined.dpr(27,36) H2219: Private symbol 'deprecated' declared but never used
+InterfaceFieldsJoined.dpr(27,48) H2219: Private symbol 'GetP' declared but never used
+InterfaceFieldsJoined.dpr(27,54) H2219: Private symbol 'A' declared but never used
+InterfaceFieldsJoined.dpr(27,57) H2219: Private symbol 'B' declared but never used
+InterfaceFieldsJoined.dpr(27,60) H2219: Private symbol 'C' declared but never used

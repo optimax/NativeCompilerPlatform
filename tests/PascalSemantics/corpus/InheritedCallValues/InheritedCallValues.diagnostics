@@ -1,0 +1,31 @@
+InheritedCallValues.dpr(60,8) E2010: Incompatible types: 'TProc0' and 'procedure, untyped pointer or untyped parameter'
+InheritedCallValues.dpr(61,8) E2010: Incompatible types: 'TProc0' and 'procedure, untyped pointer or untyped parameter'
+InheritedCallValues.dpr(62,8) E2010: Incompatible types: 'TProc0' and 'procedure, untyped pointer or untyped parameter'
+InheritedCallValues.dpr(63,8) E2010: Incompatible types: 'TProc0' and 'procedure, untyped pointer or untyped parameter'
+InheritedCallValues.dpr(64,8) E2010: Incompatible types: 'TProc0' and 'procedure, untyped pointer or untyped parameter'
+InheritedCallValues.dpr(65,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+InheritedCallValues.dpr(66,9) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+InheritedCallValues.dpr(67,11) E2010: Incompatible types: 'Pointer' and 'procedure, untyped pointer or untyped parameter'
+InheritedCallValues.dpr(68,8) E2010: Incompatible types: 'Pointer' and 'procedure, untyped pointer or untyped parameter'
+InheritedCallValues.dpr(69,3) E2250: There is no overloaded version of 'Either' that can be called with these arguments
+InheritedCallValues.dpr(70,6) E2012: Type of expression must be BOOLEAN
+InheritedCallValues.dpr(71,11) E2054: Illegal type in Write/Writeln statement
+InheritedCallValues.dpr(72,20) E2008: Incompatible types
+InheritedCallValues.dpr(73,17) E2008: Incompatible types
+InheritedCallValues.dpr(74,8) E2089: Invalid typecast
+InheritedCallValues.dpr(76,9) E2036: Variable required
+InheritedCallValues.dpr(77,9) E2036: Variable required
+InheritedCallValues.dpr(78,9) E2036: Variable required
+InheritedCallValues.dpr(79,9) E2036: Variable required
+InheritedCallValues.dpr(80,10) E2036: Variable required
+InheritedCallValues.dpr(82,9) E2010: Incompatible types: 'TFunc0' and 'Integer'
+InheritedCallValues.dpr(83,9) E2010: Incompatible types: 'TFunc0' and 'Integer'
+InheritedCallValues.dpr(89,19) E2035: Not enough actual parameters
+InheritedCallValues.dpr(90,19) E2035: Not enough actual parameters
+InheritedCallValues.dpr(98,8) E2010: Incompatible types: 'TProc0' and 'procedure, untyped pointer or untyped parameter'
+InheritedCallValues.dpr(99,8) E2010: Incompatible types: 'TProc0' and 'procedure, untyped pointer or untyped parameter'
+InheritedCallValues.dpr(100,8) E2010: Incompatible types: 'TProc0' and 'procedure, untyped pointer or untyped parameter'
+InheritedCallValues.dpr(101,9) E2036: Variable required
+InheritedCallValues.dpr(105,9) E2036: Variable required
+InheritedCallValues.dpr(123,13) E2010: Incompatible types: 'TProc0' and 'procedure, untyped pointer or untyped parameter'
+InheritedCallValues.dpr(130,8) E2076: This form of method call only allowed for class methods or constructor

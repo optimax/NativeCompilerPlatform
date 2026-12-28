@@ -1,0 +1,60 @@
+InlineDeclarationValue.dpr(14,6) E2029: '=' expected but 'VAR' found
+InlineDeclarationValue.dpr(14,21) E2026: Constant expression expected
+InlineDeclarationValue.dpr(15,6) E2029: '=' expected but 'VAR' found
+InlineDeclarationValue.dpr(15,20) E2026: Constant expression expected
+InlineDeclarationValue.dpr(16,6) E2029: '=' expected but 'VAR' found
+InlineDeclarationValue.dpr(16,25) E2026: Constant expression expected
+InlineDeclarationValue.dpr(17,6) E2029: '=' expected but 'CONST' found
+InlineDeclarationValue.dpr(17,18) E2026: Constant expression expected
+InlineDeclarationValue.dpr(18,6) E2029: '=' expected but 'CONST' found
+InlineDeclarationValue.dpr(18,27) E2026: Constant expression expected
+InlineDeclarationValue.dpr(19,6) E2029: '=' expected but 'VAR' found
+InlineDeclarationValue.dpr(19,17) E2026: Constant expression expected
+InlineDeclarationValue.dpr(21,3) E2029: '=' expected but 'VAR' found
+InlineDeclarationValue.dpr(21,18) E2026: Constant expression expected
+InlineDeclarationValue.dpr(22,6) E2029: '=' expected but 'VAR' found
+InlineDeclarationValue.dpr(26,5) E2008: Incompatible types
+InlineDeclarationValue.dpr(27,6) E2029: '=' expected but 'VAR' found
+InlineDeclarationValue.dpr(29,5) E2003: Undeclared identifier: 'TMissing9'
+InlineDeclarationValue.dpr(30,5) E2622: Type identifier expected
+InlineDeclarationValue.dpr(31,7) E2029: '=' expected but 'CONST' found
+InlineDeclarationValue.dpr(33,5) E2003: Undeclared identifier: 'Lost10'
+InlineDeclarationValue.dpr(36,5) E2026: Constant expression expected
+InlineDeclarationValue.dpr(37,7) E2029: '=' expected but 'CONST' found
+InlineDeclarationValue.dpr(39,5) E2003: Undeclared identifier: 'Lost11'
+InlineDeclarationValue.dpr(41,7) E2029: '=' expected but 'VAR' found
+InlineDeclarationValue.dpr(44,5) E2010: Incompatible types: 'Integer' and 'Char'
+InlineDeclarationValue.dpr(45,7) E2029: '=' expected but 'VAR' found
+InlineDeclarationValue.dpr(48,5) E2003: Undeclared identifier: 'Lost13'
+InlineDeclarationValue.dpr(49,5) E2008: Incompatible types
+InlineDeclarationValue.dpr(50,7) E2029: '=' expected but 'CONST' found
+InlineDeclarationValue.dpr(52,5) E2003: Undeclared identifier: 'TMissing14'
+InlineDeclarationValue.dpr(53,5) E2622: Type identifier expected
+InlineDeclarationValue.dpr(55,5) E2026: Constant expression expected
+InlineDeclarationValue.dpr(56,15) E2029: '=' expected but 'VAR' found
+InlineDeclarationValue.dpr(56,31) E2010: Incompatible types: 'string' and 'procedure, untyped pointer or untyped parameter'
+InlineDeclarationValue.dpr(57,16) E2029: '=' expected but 'VAR' found
+InlineDeclarationValue.dpr(57,32) E2010: Incompatible types: 'Pointer' and 'procedure, untyped pointer or untyped parameter'
+InlineDeclarationValue.dpr(58,16) E2029: '=' expected but 'VAR' found
+InlineDeclarationValue.dpr(58,32) E2026: Constant expression expected
+InlineDeclarationValue.dpr(62,7) E2029: '=' expected but 'VAR' found
+InlineDeclarationValue.dpr(62,23) E2026: Constant expression expected
+InlineDeclarationValue.dpr(63,7) E2029: '=' expected but 'CONST' found
+InlineDeclarationValue.dpr(63,29) E2026: Constant expression expected
+InlineDeclarationValue.dpr(65,10) E2010: Incompatible types: 'Integer' and 'Char'
+InlineDeclarationValue.dpr(66,3) E2064: Left side cannot be assigned to
+InlineDeclarationValue.dpr(69,5) E2003: Undeclared identifier: 'TMissing20'
+InlineDeclarationValue.dpr(70,5) E2622: Type identifier expected
+InlineDeclarationValue.dpr(75,9) E2010: Incompatible types: 'string' and 'Integer'
+InlineDeclarationValue.dpr(76,9) E2010: Incompatible types: 'Integer' and 'Char'
+InlineDeclarationValue.dpr(77,9) E2010: Incompatible types: 'Integer' and 'Char'
+InlineDeclarationValue.dpr(79,3) E2064: Left side cannot be assigned to
+InlineDeclarationValue.dpr(81,3) E2064: Left side cannot be assigned to
+InlineDeclarationValue.dpr(82,9) E2010: Incompatible types: 'Integer' and 'Char'
+InlineDeclarationValue.dpr(84,9) E2010: Incompatible types: 'Integer' and 'Char'
+InlineDeclarationValue.dpr(85,9) E2010: Incompatible types: 'Integer' and 'Char'
+InlineDeclarationValue.dpr(86,10) E2010: Incompatible types: 'Integer' and 'Char'
+InlineDeclarationValue.dpr(87,10) E2010: Incompatible types: 'Integer' and 'Char'
+InlineDeclarationValue.dpr(88,10) E2010: Incompatible types: 'Integer' and 'Char'
+InlineDeclarationValue.dpr(89,3) E2003: Undeclared identifier: 'V18'
+InlineDeclarationValue.dpr(90,16) E2054: Illegal type in Write/Writeln statement

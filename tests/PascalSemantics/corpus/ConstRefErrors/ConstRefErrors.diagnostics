@@ -1,0 +1,7 @@
+ConstRefErrors.dpr(16,15) E2555: Cannot capture symbol 'X'
+ConstRefErrors.dpr(17,15) E2555: Cannot capture symbol 'Y'
+ConstRefErrors.dpr(29,26) E2239: Default parameter 'X' must be by-value or const
+ConstRefErrors.dpr(33,26) E2239: Default parameter 'X' must be by-value or const
+ConstRefErrors.dpr(37,39) E2239: Default parameter 'X' must be by-value or const
+ConstRefErrors.dpr(41,33) E2239: Default parameter 'X' must be by-value or const
+ConstRefErrors.dpr(45,39) E2239: Default parameter 'X' must be by-value or const

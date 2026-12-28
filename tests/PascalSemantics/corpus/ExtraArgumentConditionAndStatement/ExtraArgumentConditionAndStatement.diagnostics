@@ -1,0 +1,63 @@
+ExtraArgumentConditionAndStatement.dpr(21,5) E2029: ')' expected but ',' found
+ExtraArgumentConditionAndStatement.dpr(22,5) E2008: Incompatible types
+ExtraArgumentConditionAndStatement.dpr(24,5) E2029: 'THEN' expected but ',' found
+ExtraArgumentConditionAndStatement.dpr(40,5) E2029: ')' expected but ',' found
+ExtraArgumentConditionAndStatement.dpr(41,5) E2008: Incompatible types
+ExtraArgumentConditionAndStatement.dpr(43,5) E2029: 'DO' expected but ',' found
+ExtraArgumentConditionAndStatement.dpr(56,11) E2070: Unknown directive: 'CopyTwoNames'
+ExtraArgumentConditionAndStatement.dpr(56,23) E2029: Declaration expected but ';' found
+ExtraArgumentConditionAndStatement.dpr(59,5) E2029: ')' expected but ',' found
+ExtraArgumentConditionAndStatement.dpr(60,5) E2008: Incompatible types
+ExtraArgumentConditionAndStatement.dpr(61,5) E2029: ')' expected but identifier 'J' found
+ExtraArgumentConditionAndStatement.dpr(62,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentConditionAndStatement.dpr(73,5) E2029: ')' expected but ']' found
+ExtraArgumentConditionAndStatement.dpr(78,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentConditionAndStatement.dpr(84,5) E2029: ')' expected but ']' found
+ExtraArgumentConditionAndStatement.dpr(86,5) E2066: Missing operator or semicolon
+ExtraArgumentConditionAndStatement.dpr(87,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentConditionAndStatement.dpr(95,5) E2029: ',' or ')' expected but 'THEN' found
+ExtraArgumentConditionAndStatement.dpr(96,5) E2066: Missing operator or semicolon
+ExtraArgumentConditionAndStatement.dpr(97,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentConditionAndStatement.dpr(98,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentConditionAndStatement.dpr(104,5) E2029: ',' or ')' expected but 'THEN' found
+ExtraArgumentConditionAndStatement.dpr(105,5) E2066: Missing operator or semicolon
+ExtraArgumentConditionAndStatement.dpr(106,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentConditionAndStatement.dpr(114,5) E2029: ',' or ')' expected but 'THEN' found
+ExtraArgumentConditionAndStatement.dpr(115,5) E2066: Missing operator or semicolon
+ExtraArgumentConditionAndStatement.dpr(116,5) E2029: ':=' expected but '=' found
+ExtraArgumentConditionAndStatement.dpr(119,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentConditionAndStatement.dpr(125,5) E2029: ',' or ')' expected but ']' found
+ExtraArgumentConditionAndStatement.dpr(126,5) E2066: Missing operator or semicolon
+ExtraArgumentConditionAndStatement.dpr(127,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentConditionAndStatement.dpr(128,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentConditionAndStatement.dpr(134,5) E2029: ')' expected but ']' found
+ExtraArgumentConditionAndStatement.dpr(135,5) E2066: Missing operator or semicolon
+ExtraArgumentConditionAndStatement.dpr(136,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentConditionAndStatement.dpr(137,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentConditionAndStatement.dpr(143,5) E2029: ')' expected but ']' found
+ExtraArgumentConditionAndStatement.dpr(144,5) E2066: Missing operator or semicolon
+ExtraArgumentConditionAndStatement.dpr(145,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentConditionAndStatement.dpr(146,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentConditionAndStatement.dpr(152,5) E2029: ',' or ')' expected but 'THEN' found
+ExtraArgumentConditionAndStatement.dpr(153,5) E2066: Missing operator or semicolon
+ExtraArgumentConditionAndStatement.dpr(156,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentConditionAndStatement.dpr(157,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentConditionAndStatement.dpr(163,5) E2029: ',' or ')' expected but 'THEN' found
+ExtraArgumentConditionAndStatement.dpr(164,5) E2066: Missing operator or semicolon
+ExtraArgumentConditionAndStatement.dpr(165,5) E2014: Statement expected, but expression of type 'Char' found
+ExtraArgumentConditionAndStatement.dpr(166,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentConditionAndStatement.dpr(172,5) E2029: ')' expected but 'THEN' found
+ExtraArgumentConditionAndStatement.dpr(173,5) E2066: Missing operator or semicolon
+ExtraArgumentConditionAndStatement.dpr(174,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentConditionAndStatement.dpr(175,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentConditionAndStatement.dpr(181,5) E2029: ',' or ')' expected but ']' found
+ExtraArgumentConditionAndStatement.dpr(183,5) E2066: Missing operator or semicolon
+ExtraArgumentConditionAndStatement.dpr(184,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentConditionAndStatement.dpr(185,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentConditionAndStatement.dpr(190,13) E2029: ',' or ')' expected but 'THEN' found
+ExtraArgumentConditionAndStatement.dpr(191,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentConditionAndStatement.dpr(196,13) E2029: ',' or ')' expected but 'THEN' found
+ExtraArgumentConditionAndStatement.dpr(197,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentConditionAndStatement.dpr(201,11) E2003: Undeclared identifier: 'WhileCopy'
+ExtraArgumentConditionAndStatement.dpr(201,22) E2003: Undeclared identifier: 'CopyTwoNames'
+ExtraArgumentConditionAndStatement.dpr(202,8) E2010: Incompatible types: 'Integer' and 'Char'

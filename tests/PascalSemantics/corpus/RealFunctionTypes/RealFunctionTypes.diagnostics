@@ -1,0 +1,24 @@
+RealFunctionTypes.dpr(14,3) E2014: Statement expected, but expression of type 'Single' found
+RealFunctionTypes.dpr(15,3) E2014: Statement expected, but expression of type 'Extended' found
+RealFunctionTypes.dpr(17,3) E2014: Statement expected, but expression of type 'Extended' found
+RealFunctionTypes.dpr(19,3) E2014: Statement expected, but expression of type 'Extended' found
+RealFunctionTypes.dpr(28,3) E2014: Statement expected, but expression of type 'Single' found
+RealFunctionTypes.dpr(29,3) E2014: Statement expected, but expression of type 'Single' found
+RealFunctionTypes.dpr(30,3) E2014: Statement expected, but expression of type 'Single' found
+RealFunctionTypes.dpr(32,3) E2014: Statement expected, but expression of type 'Currency' found
+RealFunctionTypes.dpr(36,3) E2014: Statement expected, but expression of type 'Extended' found
+RealFunctionTypes.dpr(40,3) E2014: Statement expected, but expression of type 'Double' found
+RealFunctionTypes.dpr(41,8) E2010: Incompatible types: 'TRec' and 'Double'
+RealFunctionTypes.dpr(42,8) E2010: Incompatible types: 'TRec' and 'Double'
+RealFunctionTypes.dpr(43,8) E2010: Incompatible types: 'TRec' and 'Double'
+RealFunctionTypes.dpr(44,8) E2010: Incompatible types: 'TRec' and 'Double'
+RealFunctionTypes.dpr(45,8) E2010: Incompatible types: 'TRec' and 'Double'
+RealFunctionTypes.dpr(46,8) E2010: Incompatible types: 'TRec' and 'Double'
+RealFunctionTypes.dpr(47,8) E2010: Incompatible types: 'TRec' and 'Double'
+RealFunctionTypes.dpr(48,8) E2010: Incompatible types: 'TRec' and 'Double'
+RealFunctionTypes.dpr(49,8) E2010: Incompatible types: 'TRec' and 'Double'
+RealFunctionTypes.dpr(50,8) E2010: Incompatible types: 'TRec' and 'Double'
+RealFunctionTypes.dpr(51,8) E2010: Incompatible types: 'TRec' and 'Double'
+RealFunctionTypes.dpr(52,8) E2010: Incompatible types: 'TRec' and 'Double'
+RealFunctionTypes.dpr(53,8) E2010: Incompatible types: 'TRec' and 'Double'
+RealFunctionTypes.dpr(54,8) E2010: Incompatible types: 'TRec' and 'Double'

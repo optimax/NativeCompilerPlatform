@@ -1,0 +1,38 @@
+OpenCharArrayOperators.dpr(44,11) E2008: Incompatible types
+OpenCharArrayOperators.dpr(52,10) E2015: Operator not applicable to this operand type
+OpenCharArrayOperators.dpr(53,10) E2015: Operator not applicable to this operand type
+OpenCharArrayOperators.dpr(54,9) E2010: Incompatible types: 'PAnsiChar' and 'PWideChar'
+OpenCharArrayOperators.dpr(58,8) E2010: Incompatible types: 'Pointer' and 'array of Char'
+OpenCharArrayOperators.dpr(66,11) E2015: Operator not applicable to this operand type
+OpenCharArrayOperators.dpr(67,11) E2008: Incompatible types
+OpenCharArrayOperators.dpr(68,11) E2015: Operator not applicable to this operand type
+OpenCharArrayOperators.dpr(69,11) E2015: Operator not applicable to this operand type
+OpenCharArrayOperators.dpr(70,11) E2008: Incompatible types
+OpenCharArrayOperators.dpr(71,11) E2015: Operator not applicable to this operand type
+OpenCharArrayOperators.dpr(72,11) E2008: Incompatible types
+OpenCharArrayOperators.dpr(73,10) E2015: Operator not applicable to this operand type
+OpenCharArrayOperators.dpr(74,10) E2015: Operator not applicable to this operand type
+OpenCharArrayOperators.dpr(75,10) E2015: Operator not applicable to this operand type
+OpenCharArrayOperators.dpr(76,11) E2015: Operator not applicable to this operand type
+OpenCharArrayOperators.dpr(77,11) E2015: Operator not applicable to this operand type
+OpenCharArrayOperators.dpr(78,10) E2015: Operator not applicable to this operand type
+OpenCharArrayOperators.dpr(79,10) E2015: Operator not applicable to this operand type
+OpenCharArrayOperators.dpr(80,11) E2008: Incompatible types
+OpenCharArrayOperators.dpr(81,11) E2015: Operator not applicable to this operand type
+OpenCharArrayOperators.dpr(82,11) E2015: Operator not applicable to this operand type
+OpenCharArrayOperators.dpr(83,10) E2015: Operator not applicable to this operand type
+OpenCharArrayOperators.dpr(84,11) E2008: Incompatible types
+OpenCharArrayOperators.dpr(85,11) E2008: Incompatible types
+OpenCharArrayOperators.dpr(86,11) E2008: Incompatible types
+OpenCharArrayOperators.dpr(97,9) E2010: Incompatible types: 'PWideChar' and 'PAnsiChar'
+OpenCharArrayOperators.dpr(100,9) E2010: Incompatible types: 'PWideChar' and 'array of AnsiChar'
+OpenCharArrayOperators.dpr(119,10) E2008: Incompatible types
+OpenCharArrayOperators.dpr(120,11) E2008: Incompatible types
+OpenCharArrayOperators.dpr(121,10) E2015: Operator not applicable to this operand type
+OpenCharArrayOperators.dpr(122,10) E2015: Operator not applicable to this operand type
+OpenCharArrayOperators.dpr(123,11) E2008: Incompatible types
+OpenCharArrayOperators.dpr(124,11) E2008: Incompatible types
+OpenCharArrayOperators.dpr(125,11) E2008: Incompatible types
+OpenCharArrayOperators.dpr(126,11) E2015: Operator not applicable to this operand type
+OpenCharArrayOperators.dpr(127,12) E2015: Operator not applicable to this operand type
+OpenCharArrayOperators.dpr(135,11) E2015: Operator not applicable to this operand type

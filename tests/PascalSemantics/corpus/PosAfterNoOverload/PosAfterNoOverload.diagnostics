@@ -1,0 +1,35 @@
+PosAfterNoOverload.dpr(17,26) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+PosAfterNoOverload.dpr(17,33) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+PosAfterNoOverload.dpr(18,26) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+PosAfterNoOverload.dpr(18,30) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+PosAfterNoOverload.dpr(18,33) E2008: Incompatible types
+PosAfterNoOverload.dpr(19,26) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+PosAfterNoOverload.dpr(19,30) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+PosAfterNoOverload.dpr(19,36) E2010: Incompatible types: 'Integer' and 'Char'
+PosAfterNoOverload.dpr(20,26) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+PosAfterNoOverload.dpr(20,30) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+PosAfterNoOverload.dpr(20,36) E2010: Incompatible types: 'Integer' and 'Double'
+PosAfterNoOverload.dpr(21,26) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+PosAfterNoOverload.dpr(22,26) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+PosAfterNoOverload.dpr(22,30) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+PosAfterNoOverload.dpr(22,26) E2035: Not enough actual parameters
+PosAfterNoOverload.dpr(23,26) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+PosAfterNoOverload.dpr(24,26) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+PosAfterNoOverload.dpr(24,30) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+PosAfterNoOverload.dpr(24,36) E2010: Incompatible types: 'Integer' and 'Char'
+PosAfterNoOverload.dpr(25,26) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+PosAfterNoOverload.dpr(25,30) W1058: Implicit string cast with potential data loss from 'WideString' to 'ShortString'
+PosAfterNoOverload.dpr(25,37) E2010: Incompatible types: 'Integer' and 'Char'
+PosAfterNoOverload.dpr(26,27) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+PosAfterNoOverload.dpr(26,31) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+PosAfterNoOverload.dpr(26,34) E2008: Incompatible types
+PosAfterNoOverload.dpr(27,27) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+PosAfterNoOverload.dpr(27,31) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+PosAfterNoOverload.dpr(27,34) E2008: Incompatible types
+PosAfterNoOverload.dpr(28,27) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+PosAfterNoOverload.dpr(29,27) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+PosAfterNoOverload.dpr(29,31) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+PosAfterNoOverload.dpr(29,34) E2008: Incompatible types
+PosAfterNoOverload.dpr(30,27) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+PosAfterNoOverload.dpr(30,31) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+PosAfterNoOverload.dpr(30,66) E2010: Incompatible types: 'Integer' and 'Char'

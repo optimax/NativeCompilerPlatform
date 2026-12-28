@@ -1,0 +1,35 @@
+ErrorOnNextTokenLine.dpr(49,3) E2015: Operator not applicable to this operand type
+ErrorOnNextTokenLine.dpr(54,3) E2010: Incompatible types: 'Integer' and 'string'
+ErrorOnNextTokenLine.dpr(57,3) E2010: Incompatible types: 'Integer' and 'string'
+ErrorOnNextTokenLine.dpr(60,5) E2010: Incompatible types: 'string' and 'Integer'
+ErrorOnNextTokenLine.dpr(62,5) E2010: Incompatible types: 'Char' and 'Integer'
+ErrorOnNextTokenLine.dpr(64,5) W1012: Constant expression violates subrange bounds
+ErrorOnNextTokenLine.dpr(65,8) E2003: Undeclared identifier: 'Missing1'
+ErrorOnNextTokenLine.dpr(73,5) E2015: Operator not applicable to this operand type
+ErrorOnNextTokenLine.dpr(76,5) E2015: Operator not applicable to this operand type
+ErrorOnNextTokenLine.dpr(78,5) E2015: Operator not applicable to this operand type
+ErrorOnNextTokenLine.dpr(80,5) E2010: Incompatible types: 'string' and 'Integer'
+ErrorOnNextTokenLine.dpr(82,5) W1023: Comparing signed and unsigned types - widened both operands
+ErrorOnNextTokenLine.dpr(84,5) W1024: Combining signed and unsigned types - widened both operands
+ErrorOnNextTokenLine.dpr(86,5) W1022: Comparison always evaluates to True
+ErrorOnNextTokenLine.dpr(94,5) E2012: Type of expression must be BOOLEAN
+ErrorOnNextTokenLine.dpr(96,5) E2012: Type of expression must be BOOLEAN
+ErrorOnNextTokenLine.dpr(100,3) E2012: Type of expression must be BOOLEAN
+ErrorOnNextTokenLine.dpr(102,5) E2010: Incompatible types: 'Integer' and 'Char'
+ErrorOnNextTokenLine.dpr(104,5) E2010: Incompatible types: 'Integer' and 'Char'
+ErrorOnNextTokenLine.dpr(106,5) E2001: Ordinal type required
+ErrorOnNextTokenLine.dpr(111,7) E2010: Incompatible types: 'Integer' and 'Char'
+ErrorOnNextTokenLine.dpr(114,5) E2018: Record, object or class type required
+ErrorOnNextTokenLine.dpr(116,5) E2021: Class type required
+ErrorOnNextTokenLine.dpr(122,5) E2010: Incompatible types: 'Int64' and 'Char'
+ErrorOnNextTokenLine.dpr(124,5) W1012: Constant expression violates subrange bounds
+ErrorOnNextTokenLine.dpr(126,6) E2017: Pointer type required
+ErrorOnNextTokenLine.dpr(128,5) E2149: Class does not have a default property
+ErrorOnNextTokenLine.dpr(130,5) E2089: Invalid typecast
+ErrorOnNextTokenLine.dpr(132,5) E2089: Invalid typecast
+ErrorOnNextTokenLine.dpr(133,8) E2035: Not enough actual parameters
+ErrorOnNextTokenLine.dpr(140,5) E2014: Statement expected, but expression of type 'Integer' found
+ErrorOnNextTokenLine.dpr(142,5) E2076: This form of method call only allowed for class methods or constructor
+ErrorOnNextTokenLine.dpr(144,5) E2035: Not enough actual parameters
+ErrorOnNextTokenLine.dpr(146,5) E2129: Cannot assign to a read-only property
+ErrorOnNextTokenLine.dpr(148,5) E2064: Left side cannot be assigned to

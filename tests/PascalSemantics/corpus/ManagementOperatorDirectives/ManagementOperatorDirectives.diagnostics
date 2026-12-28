@@ -1,0 +1,37 @@
+ManagementOperatorDirectives.dpr(17,20) E2648: Initialize operator for record type must have REGISTER calling convention
+ManagementOperatorDirectives.dpr(24,20) E2649: Finalize operator for record type must have REGISTER calling convention
+ManagementOperatorDirectives.dpr(31,20) E2580: Assign operator for managed record must have REGISTER calling convention
+ManagementOperatorDirectives.dpr(38,20) E2648: Initialize operator for record type must have REGISTER calling convention
+ManagementOperatorDirectives.dpr(48,20) E2649: Finalize operator for record type must have REGISTER calling convention
+ManagementOperatorDirectives.dpr(55,20) E2648: Initialize operator for record type must have REGISTER calling convention
+ManagementOperatorDirectives.dpr(57,20) E2649: Finalize operator for record type must have REGISTER calling convention
+ManagementOperatorDirectives.dpr(63,20) E2648: Initialize operator for record type must have REGISTER calling convention
+ManagementOperatorDirectives.dpr(66,5) E2442: Inline directive not allowed in constructor or destructor
+ManagementOperatorDirectives.dpr(73,20) E2442: Inline directive not allowed in constructor or destructor
+ManagementOperatorDirectives.dpr(76,5) E2649: Finalize operator for record type must have REGISTER calling convention
+ManagementOperatorDirectives.dpr(83,20) E2648: Initialize operator for record type must have REGISTER calling convention
+ManagementOperatorDirectives.dpr(84,14) E2648: Initialize operator for record type must have REGISTER calling convention
+ManagementOperatorDirectives.dpr(90,5) E1030: Invalid compiler directive: 'VIRTUAL'
+ManagementOperatorDirectives.dpr(92,5) E1030: Invalid compiler directive: 'dynamic'
+ManagementOperatorDirectives.dpr(94,5) E1030: Invalid compiler directive: 'override'
+ManagementOperatorDirectives.dpr(96,5) E1030: Invalid compiler directive: 'virtual'
+ManagementOperatorDirectives.dpr(98,5) E1030: Invalid compiler directive: 'Virtual'
+ManagementOperatorDirectives.dpr(124,18) E2167: Abstract methods must be virtual or dynamic
+ManagementOperatorDirectives.dpr(125,59) E2167: Abstract methods must be virtual or dynamic
+ManagementOperatorDirectives.dpr(126,50) E2167: Abstract methods must be virtual or dynamic
+ManagementOperatorDirectives.dpr(202,1) E1030: Invalid compiler directive: 'INLINE'
+ManagementOperatorDirectives.dpr(207,1) E1030: Invalid compiler directive: 'INLINE'
+ManagementOperatorDirectives.dpr(212,1) E1030: Invalid compiler directive: 'INLINE'
+ManagementOperatorDirectives.dpr(217,1) E1030: Invalid compiler directive: 'INLINE'
+ManagementOperatorDirectives.dpr(223,1) E1030: Invalid compiler directive: 'INLINE'
+ManagementOperatorDirectives.dpr(228,1) E1030: Invalid compiler directive: 'INLINE'
+ManagementOperatorDirectives.dpr(233,1) E1030: Invalid compiler directive: 'INLINE'
+ManagementOperatorDirectives.dpr(238,1) E1030: Invalid compiler directive: 'INLINE'
+ManagementOperatorDirectives.dpr(243,1) E1030: Invalid compiler directive: 'INLINE'
+ManagementOperatorDirectives.dpr(248,1) E1030: Invalid compiler directive: 'INLINE'
+ManagementOperatorDirectives.dpr(252,21) E2136: No definition for abstract method 'M' allowed
+ManagementOperatorDirectives.dpr(256,26) E2136: No definition for abstract method 'TAbstract.Add' allowed
+ManagementOperatorDirectives.dpr(260,26) E2136: No definition for abstract method 'TAbstract.Initialize' allowed
+ManagementOperatorDirectives.dpr(124,15) E2065: Unsatisfied forward or external declaration: 'TAbstract.M'
+ManagementOperatorDirectives.dpr(125,20) E2065: Unsatisfied forward or external declaration: 'TAbstract.Add'
+ManagementOperatorDirectives.dpr(126,20) E2065: Unsatisfied forward or external declaration: 'TAbstract.Initialize'

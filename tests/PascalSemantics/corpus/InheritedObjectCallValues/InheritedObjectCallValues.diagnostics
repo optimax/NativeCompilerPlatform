@@ -1,0 +1,20 @@
+InheritedObjectCallValues.dpr(56,8) E2010: Incompatible types: 'TProc0' and 'procedure, untyped pointer or untyped parameter'
+InheritedObjectCallValues.dpr(57,8) E2010: Incompatible types: 'TProc0' and 'procedure, untyped pointer or untyped parameter'
+InheritedObjectCallValues.dpr(58,8) E2010: Incompatible types: 'TProc0' and 'procedure, untyped pointer or untyped parameter'
+InheritedObjectCallValues.dpr(59,9) E2036: Variable required
+InheritedObjectCallValues.dpr(63,8) E2010: Incompatible types: 'TProc0' and 'procedure, untyped pointer or untyped parameter'
+InheritedObjectCallValues.dpr(64,9) E2036: Variable required
+InheritedObjectCallValues.dpr(65,9) E2010: Incompatible types: 'TFunc0' and 'Integer'
+InheritedObjectCallValues.dpr(66,9) E2010: Incompatible types: 'TFunc0' and 'Integer'
+InheritedObjectCallValues.dpr(67,9) E2036: Variable required
+InheritedObjectCallValues.dpr(69,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+InheritedObjectCallValues.dpr(70,9) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+InheritedObjectCallValues.dpr(71,8) E2010: Incompatible types: 'Pointer' and 'procedure, untyped pointer or untyped parameter'
+InheritedObjectCallValues.dpr(72,19) E2035: Not enough actual parameters
+InheritedObjectCallValues.dpr(73,19) E2035: Not enough actual parameters
+InheritedObjectCallValues.dpr(74,9) E2036: Variable required
+InheritedObjectCallValues.dpr(75,6) E2012: Type of expression must be BOOLEAN
+InheritedObjectCallValues.dpr(76,20) E2008: Incompatible types
+InheritedObjectCallValues.dpr(79,8) E2010: Incompatible types: 'TProc0' and 'Procedure'
+InheritedObjectCallValues.dpr(97,8) E2010: Incompatible types: 'Boolean' and 'Pointer'
+InheritedObjectCallValues.dpr(106,8) E2010: Incompatible types: 'TProc0' and 'procedure, untyped pointer or untyped parameter'

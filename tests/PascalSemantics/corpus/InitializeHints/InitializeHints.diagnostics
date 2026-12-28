@@ -1,0 +1,36 @@
+InitializeHints.dpr(41,15) H2243: Expression needs no Initialize/Finalize
+InitializeHints.dpr(42,16) H2243: Expression needs no Initialize/Finalize
+InitializeHints.dpr(49,15) H2243: Expression needs no Initialize/Finalize
+InitializeHints.dpr(50,13) H2243: Expression needs no Initialize/Finalize
+InitializeHints.dpr(47,3) H2164: Variable 'L' is declared but never used in 'Local'
+InitializeHints.dpr(60,3) E2197: Constant object cannot be passed as var parameter
+InitializeHints.dpr(60,16) H2243: Expression needs no Initialize/Finalize
+InitializeHints.dpr(61,15) H2243: Expression needs no Initialize/Finalize
+InitializeHints.dpr(62,3) E2197: Constant object cannot be passed as var parameter
+InitializeHints.dpr(63,3) E2197: Constant object cannot be passed as var parameter
+InitializeHints.dpr(63,17) H2243: Expression needs no Initialize/Finalize
+InitializeHints.dpr(64,3) E2197: Constant object cannot be passed as var parameter
+InitializeHints.dpr(64,19) H2243: Expression needs no Initialize/Finalize
+InitializeHints.dpr(65,3) E2197: Constant object cannot be passed as var parameter
+InitializeHints.dpr(65,17) H2244: Pointer expression needs no Initialize/Finalize - need ^ operator?
+InitializeHints.dpr(66,14) E2003: Undeclared identifier: 'Missing'
+InitializeHints.dpr(66,21) H2243: Expression needs no Initialize/Finalize
+InitializeHints.dpr(71,15) H2243: Expression needs no Initialize/Finalize
+InitializeHints.dpr(72,13) H2243: Expression needs no Initialize/Finalize
+InitializeHints.dpr(75,15) H2243: Expression needs no Initialize/Finalize
+InitializeHints.dpr(78,15) H2243: Expression needs no Initialize/Finalize
+InitializeHints.dpr(80,15) H2244: Pointer expression needs no Initialize/Finalize - need ^ operator?
+InitializeHints.dpr(81,16) H2244: Pointer expression needs no Initialize/Finalize - need ^ operator?
+InitializeHints.dpr(82,16) H2244: Pointer expression needs no Initialize/Finalize - need ^ operator?
+InitializeHints.dpr(83,17) H2243: Expression needs no Initialize/Finalize
+InitializeHints.dpr(84,15) H2243: Expression needs no Initialize/Finalize
+InitializeHints.dpr(85,15) H2243: Expression needs no Initialize/Finalize
+InitializeHints.dpr(86,16) H2243: Expression needs no Initialize/Finalize
+InitializeHints.dpr(89,15) H2243: Expression needs no Initialize/Finalize
+InitializeHints.dpr(91,15) H2243: Expression needs no Initialize/Finalize
+InitializeHints.dpr(92,15) H2243: Expression needs no Initialize/Finalize
+InitializeHints.dpr(94,15) H2243: Expression needs no Initialize/Finalize
+InitializeHints.dpr(95,15) H2243: Expression needs no Initialize/Finalize
+InitializeHints.dpr(97,18) H2243: Expression needs no Initialize/Finalize
+InitializeHints.dpr(99,18) H2243: Expression needs no Initialize/Finalize
+InitializeHints.dpr(100,17) H2243: Expression needs no Initialize/Finalize

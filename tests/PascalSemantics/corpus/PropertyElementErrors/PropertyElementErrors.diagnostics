@@ -1,0 +1,5 @@
+PropertyElementErrors.dpr(47,3) E2064: Left side cannot be assigned to
+PropertyElementErrors.dpr(48,3) E2064: Left side cannot be assigned to
+PropertyElementErrors.dpr(50,11) E2197: Constant object cannot be passed as var parameter
+PropertyElementErrors.dpr(55,3) E2064: Left side cannot be assigned to
+PropertyElementErrors.dpr(56,3) E2064: Left side cannot be assigned to

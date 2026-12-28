@@ -1,0 +1,3 @@
+ProgramRestInitialization.dpr(8,4) E2029: '.' expected but ';' found
+ProgramRestInitialization.dpr(10,1) E2029: 'BEGIN' expected but 'INITIALIZATION' found
+ProgramRestInitialization.dpr(11,3) E2003: Undeclared identifier: 'Z'

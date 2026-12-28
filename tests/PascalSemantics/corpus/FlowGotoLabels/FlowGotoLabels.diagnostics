@@ -1,0 +1,28 @@
+FlowGotoLabelsUnit.pas(27,1) W1036: Variable 'G' might not have been initialized
+FlowGotoLabelsUnit.pas(26,11) W1036: Variable 'H' might not have been initialized
+FlowGotoLabels.dpr(26,3) H2077: Value assigned to 'J' never used
+FlowGotoLabels.dpr(24,3) H2077: Value assigned to 'I' never used
+FlowGotoLabels.dpr(22,3) H2077: Value assigned to 'I' never used
+FlowGotoLabels.dpr(48,1) W1036: Variable 'I' might not have been initialized
+FlowGotoLabels.dpr(56,3) H2077: Value assigned to 'I' never used
+FlowGotoLabels.dpr(70,3) H2077: Value assigned to 'J' never used
+FlowGotoLabels.dpr(68,3) H2077: Value assigned to 'J' never used
+FlowGotoLabels.dpr(67,11) W1036: Variable 'I' might not have been initialized
+FlowGotoLabels.dpr(79,11) W1036: Variable 'J' might not have been initialized
+FlowGotoLabels.dpr(109,1) W1036: Variable 'I' might not have been initialized
+FlowGotoLabels.dpr(121,3) H2077: Value assigned to 'I' never used
+FlowGotoLabels.dpr(116,14) H2077: Value assigned to 'J' never used
+FlowGotoLabels.dpr(119,11) W1036: Variable 'J' might not have been initialized
+FlowGotoLabels.dpr(134,1) W1036: Variable 'I' might not have been initialized
+FlowGotoLabels.dpr(145,1) W1036: Variable 'I' might not have been initialized
+FlowGotoLabels.dpr(158,1) W1036: Variable 'I' might not have been initialized
+FlowGotoLabels.dpr(171,11) W1036: Variable 'I' might not have been initialized
+FlowGotoLabels.dpr(179,11) W1036: Variable 'I' might not have been initialized
+FlowGotoLabels.dpr(189,11) W1036: Variable 'I' might not have been initialized
+FlowGotoLabels.dpr(203,1) W1036: Variable 'I' might not have been initialized
+FlowGotoLabels.dpr(201,11) W1036: Variable 'J' might not have been initialized
+FlowGotoLabels.dpr(213,1) W1036: Variable 'I' might not have been initialized
+FlowGotoLabels.dpr(221,11) W1036: Variable 'I' might not have been initialized
+FlowGotoLabels.dpr(217,8) H2164: Variable 'J' is declared but never used in 'NextLabel'
+FlowGotoLabels.dpr(232,11) W1036: Variable 'I' might not have been initialized
+FlowGotoLabels.dpr(256,1) W1036: Variable 'K' might not have been initialized

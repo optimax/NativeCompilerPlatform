@@ -1,0 +1,33 @@
+PropertyAccessorOutOfStepClose.dpr(30,31) E2168: Field or method identifier expected
+PropertyAccessorOutOfStepClose.dpr(30,60) E2029: ',' or ':' expected but ';' found
+PropertyAccessorOutOfStepClose.dpr(31,5) E2029: Type expected but 'PROPERTY' found
+PropertyAccessorOutOfStepClose.dpr(31,16) E2029: ';' expected but ':' found
+PropertyAccessorOutOfStepClose.dpr(31,31) E2029: ',' or ':' expected but identifier 'FI' found
+PropertyAccessorOutOfStepClose.dpr(32,3) E2029: Type expected but 'END' found
+PropertyAccessorOutOfStepClose.dpr(34,31) E2008: Incompatible types
+PropertyAccessorOutOfStepClose.dpr(34,57) E2029: ',' or ':' expected but ';' found
+PropertyAccessorOutOfStepClose.dpr(35,3) E2029: Type expected but 'END' found
+PropertyAccessorOutOfStepClose.dpr(37,31) E2356: Property accessor must be an instance field or method
+PropertyAccessorOutOfStepClose.dpr(37,31) E2008: Incompatible types
+PropertyAccessorOutOfStepClose.dpr(38,3) E2029: Type expected but 'END' found
+PropertyAccessorOutOfStepClose.dpr(40,31) E2008: Incompatible types
+PropertyAccessorOutOfStepClose.dpr(40,56) E2169: Field definition not allowed after methods or properties
+PropertyAccessorOutOfStepClose.dpr(40,67) E2029: ',' or ':' expected but ';' found
+PropertyAccessorOutOfStepClose.dpr(41,3) E2029: Type expected but 'END' found
+PropertyAccessorOutOfStepClose.dpr(43,31) E2168: Field or method identifier expected
+PropertyAccessorOutOfStepClose.dpr(43,52) E2168: Field or method identifier expected
+PropertyAccessorOutOfStepClose.dpr(44,31) E2168: Field or method identifier expected
+PropertyAccessorOutOfStepClose.dpr(45,31) E2168: Field or method identifier expected
+PropertyAccessorOutOfStepClose.dpr(46,31) E2008: Incompatible types
+PropertyAccessorOutOfStepClose.dpr(49,37) E2355: Class property accessor must be a class field or class static method
+PropertyAccessorOutOfStepClose.dpr(49,37) E2008: Incompatible types
+PropertyAccessorOutOfStepClose.dpr(50,36) E2355: Class property accessor must be a class field or class static method
+PropertyAccessorOutOfStepClose.dpr(50,36) E2010: Incompatible types: 'string' and 'Integer'
+PropertyAccessorOutOfStepClose.dpr(51,31) E2356: Property accessor must be an instance field or method
+PropertyAccessorOutOfStepClose.dpr(51,31) E2008: Incompatible types
+PropertyAccessorOutOfStepClose.dpr(52,38) E2355: Class property accessor must be a class field or class static method
+PropertyAccessorOutOfStepClose.dpr(52,38) E2010: Incompatible types: 'Integer' and 'TR'
+PropertyAccessorOutOfStepClose.dpr(53,31) E2356: Property accessor must be an instance field or method
+PropertyAccessorOutOfStepClose.dpr(54,31) E2356: Property accessor must be an instance field or method
+PropertyAccessorOutOfStepClose.dpr(55,31) E2356: Property accessor must be an instance field or method
+PropertyAccessorOutOfStepClose.dpr(55,31) E2010: Incompatible types: 'Integer' and 'TR'

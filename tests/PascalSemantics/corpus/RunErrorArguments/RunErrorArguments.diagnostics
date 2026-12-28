@@ -1,0 +1,9 @@
+RunErrorArguments.dpr(17,12) W1012: Constant expression violates subrange bounds
+RunErrorArguments.dpr(18,12) W1012: Constant expression violates subrange bounds
+RunErrorArguments.dpr(29,12) E2008: Incompatible types
+RunErrorArguments.dpr(30,12) E2008: Incompatible types
+RunErrorArguments.dpr(31,12) E2008: Incompatible types
+RunErrorArguments.dpr(32,12) E2003: Undeclared identifier: 'Nope'
+RunErrorArguments.dpr(33,11) E2003: Undeclared identifier: 'Missing1'
+RunErrorArguments.dpr(38,13) E2029: ')' expected but ',' found
+RunErrorArguments.dpr(43,11) E2003: Undeclared identifier: 'Missing3'

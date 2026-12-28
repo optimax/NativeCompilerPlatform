@@ -1,0 +1,5 @@
+AnsiPointerNarrowedConstants.dpr(17,19) W1062: Narrowing given wide string constant lost information
+AnsiPointerNarrowedConstants.dpr(22,9) W1062: Narrowing given wide string constant lost information
+AnsiPointerNarrowedConstants.dpr(23,9) W1062: Narrowing given wide string constant lost information
+AnsiPointerNarrowedConstants.dpr(24,9) W1062: Narrowing given wide string constant lost information
+AnsiPointerNarrowedConstants.dpr(26,9) W1062: Narrowing given wide string constant lost information

@@ -1,0 +1,29 @@
+BareSystemProcedureArguments.dpr(28,12) E2029: '(' expected but ';' found
+BareSystemProcedureArguments.dpr(29,5) E2008: Incompatible types
+BareSystemProcedureArguments.dpr(30,8) E2010: Incompatible types: 'Integer' and 'Char'
+BareSystemProcedureArguments.dpr(35,12) E2029: '(' expected but ';' found
+BareSystemProcedureArguments.dpr(35,24) E2008: Incompatible types
+BareSystemProcedureArguments.dpr(41,12) E2029: '(' expected but ';' found
+BareSystemProcedureArguments.dpr(42,5) E2029: ')' expected but ':=' found
+BareSystemProcedureArguments.dpr(43,8) E2010: Incompatible types: 'Integer' and 'Char'
+BareSystemProcedureArguments.dpr(48,12) E2029: '(' expected but ';' found
+BareSystemProcedureArguments.dpr(49,8) E2008: Incompatible types
+BareSystemProcedureArguments.dpr(50,8) E2010: Incompatible types: 'Integer' and 'Char'
+BareSystemProcedureArguments.dpr(55,6) E2029: '(' expected but ';' found
+BareSystemProcedureArguments.dpr(58,8) E2010: Incompatible types: 'Integer' and 'Char'
+BareSystemProcedureArguments.dpr(63,6) E2029: '(' expected but ';' found
+BareSystemProcedureArguments.dpr(65,8) E2010: Incompatible types: 'Integer' and 'Char'
+BareSystemProcedureArguments.dpr(70,6) E2029: '(' expected but ';' found
+BareSystemProcedureArguments.dpr(71,3) E2003: Undeclared identifier: 'Missing'
+BareSystemProcedureArguments.dpr(72,8) E2010: Incompatible types: 'Integer' and 'Char'
+BareSystemProcedureArguments.dpr(77,6) E2029: '(' expected but ';' found
+BareSystemProcedureArguments.dpr(78,26) E2010: Incompatible types: 'Integer' and 'Char'
+BareSystemProcedureArguments.dpr(83,12) E2029: '(' expected but ';' found
+BareSystemProcedureArguments.dpr(84,3) E2029: Expression expected but 'BEGIN' found
+BareSystemProcedureArguments.dpr(85,10) E2010: Incompatible types: 'Integer' and 'Char'
+BareSystemProcedureArguments.dpr(87,8) E2010: Incompatible types: 'Integer' and 'Char'
+BareSystemProcedureArguments.dpr(92,9) E2029: '(' expected but ';' found
+BareSystemProcedureArguments.dpr(93,10) E2029: '(' expected but ';' found
+BareSystemProcedureArguments.dpr(94,6) E2029: '(' expected but ';' found
+BareSystemProcedureArguments.dpr(98,12) E2029: '(' expected but ';' found
+BareSystemProcedureArguments.dpr(99,8) E2010: Incompatible types: 'Integer' and 'Char'

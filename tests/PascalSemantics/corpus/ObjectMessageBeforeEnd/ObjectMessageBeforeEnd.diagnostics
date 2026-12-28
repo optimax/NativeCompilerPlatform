@@ -1,0 +1,5 @@
+ObjectMessageBeforeEnd.dpr(16,1) E2029: 'END' expected but 'BEGIN' found
+ObjectMessageBeforeEnd.dpr(17,4) E2029: '.' expected but ';' found
+ObjectMessageBeforeEnd.dpr(22,8) E2003: Undeclared identifier: 'Gone'
+ObjectMessageBeforeEnd.dpr(13,15) E2065: Unsatisfied forward or external declaration: 'TO1.A'
+ObjectMessageBeforeEnd.dpr(15,11) E2065: Unsatisfied forward or external declaration: 'TO1.X'

@@ -1,0 +1,27 @@
+CharacterSizesApart.dpr(37,13) E2010: Incompatible types: 'AnsiChar' and 'Char'
+CharacterSizesApart.dpr(42,8) E2010: Incompatible types: 'AnsiChar' and 'Char'
+CharacterSizesApart.dpr(88,8) E2010: Incompatible types: 'AnsiChar' and 'Char'
+CharacterSizesApart.dpr(89,8) E2010: Incompatible types: 'AnsiChar' and 'Char'
+CharacterSizesApart.dpr(90,8) E2010: Incompatible types: 'AnsiChar' and 'Char'
+CharacterSizesApart.dpr(91,8) E2010: Incompatible types: 'AnsiChar' and 'TChars'
+CharacterSizesApart.dpr(92,8) E2010: Incompatible types: 'AnsiChar' and 'Char'
+CharacterSizesApart.dpr(93,8) E2010: Incompatible types: 'AnsiChar' and 'Char'
+CharacterSizesApart.dpr(94,8) E2010: Incompatible types: 'AnsiChar' and 'Char'
+CharacterSizesApart.dpr(95,8) E2010: Incompatible types: 'AnsiChar' and 'Char'
+CharacterSizesApart.dpr(96,8) E2010: Incompatible types: 'AnsiChar' and 'Char'
+CharacterSizesApart.dpr(97,8) E2010: Incompatible types: 'AnsiChar' and 'Char'
+CharacterSizesApart.dpr(98,8) E2010: Incompatible types: 'AnsiChar' and 'Char'
+CharacterSizesApart.dpr(99,8) E2010: Incompatible types: 'Char' and 'AnsiChar'
+CharacterSizesApart.dpr(100,8) E2010: Incompatible types: 'Char' and 'AnsiChar'
+CharacterSizesApart.dpr(101,8) E2010: Incompatible types: 'Char' and 'AnsiChar'
+CharacterSizesApart.dpr(102,11) E2010: Incompatible types: 'TAnsiChars' and 'Char'
+CharacterSizesApart.dpr(103,9) E2010: Incompatible types: 'AnsiChar' and 'Char'
+CharacterSizesApart.dpr(104,9) E2010: Incompatible types: 'AnsiChar' and 'Char'
+CharacterSizesApart.dpr(105,3) E2250: There is no overloaded version of 'O1' that can be called with these arguments
+CharacterSizesApart.dpr(107,10) E2010: Incompatible types: 'AnsiChar' and 'Char'
+CharacterSizesApart.dpr(108,12) E2010: Incompatible types: 'AnsiChar' and 'Char'
+CharacterSizesApart.dpr(109,8) E2010: Incompatible types: 'AnsiChar' and 'Char'
+CharacterSizesApart.dpr(111,12) E2010: Incompatible types: 'AnsiChar' and 'Char'
+CharacterSizesApart.dpr(113,10) E2015: Operator not applicable to this operand type
+CharacterSizesApart.dpr(114,10) E2015: Operator not applicable to this operand type
+CharacterSizesApart.dpr(115,10) E2015: Operator not applicable to this operand type

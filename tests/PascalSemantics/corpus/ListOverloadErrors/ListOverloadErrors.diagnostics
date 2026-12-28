@@ -1,0 +1,13 @@
+ListOverloadErrors.dpr(48,3) E2251: Ambiguous overloaded call to 'Take'
+ListOverloadErrors.dpr(49,3) E2251: Ambiguous overloaded call to 'TakeE'
+ListOverloadErrors.dpr(50,3) E2251: Ambiguous overloaded call to 'TakeE'
+ListOverloadErrors.dpr(51,3) E2251: Ambiguous overloaded call to 'TakeE'
+ListOverloadErrors.dpr(52,3) E2251: Ambiguous overloaded call to 'TakeB'
+ListOverloadErrors.dpr(53,3) E2251: Ambiguous overloaded call to 'TakeA'
+ListOverloadErrors.dpr(54,3) E2250: There is no overloaded version of 'TakeA' that can be called with these arguments
+ListOverloadErrors.dpr(55,3) E2251: Ambiguous overloaded call to 'TakeO'
+ListOverloadErrors.dpr(56,3) E2251: Ambiguous overloaded call to 'TakeK'
+ListOverloadErrors.dpr(57,3) E2251: Ambiguous overloaded call to 'TakeD'
+ListOverloadErrors.dpr(58,3) E2251: Ambiguous overloaded call to 'TakeOK'
+ListOverloadErrors.dpr(59,3) E2251: Ambiguous overloaded call to 'TakeOK'
+ListOverloadErrors.dpr(60,3) E2250: There is no overloaded version of 'TakeOI' that can be called with these arguments

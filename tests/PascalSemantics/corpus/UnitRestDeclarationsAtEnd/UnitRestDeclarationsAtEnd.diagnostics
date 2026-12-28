@@ -1,0 +1,3 @@
+RestDeclarationsUnit.pas(11,4) E2029: '.' expected but ';' found
+RestDeclarationsUnit.pas(17,1) E2029: Declaration expected but end of file found
+UnitRestDeclarationsAtEnd.dpr(8,3) F2063: Could not compile used unit 'RestDeclarationsUnit.pas'

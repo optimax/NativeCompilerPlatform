@@ -1,0 +1,24 @@
+EmptyParenthesesOfSystemRoutines.dpr(23,8) E2029: Expression expected but ')' found
+EmptyParenthesesOfSystemRoutines.dpr(28,12) E2029: Expression expected but ')' found
+EmptyParenthesesOfSystemRoutines.dpr(37,7) E2029: Expression expected but ')' found
+EmptyParenthesesOfSystemRoutines.dpr(38,13) E2029: Expression expected but ')' found
+EmptyParenthesesOfSystemRoutines.dpr(39,10) E2029: Expression expected but ')' found
+EmptyParenthesesOfSystemRoutines.dpr(40,9) E2029: Expression expected but ')' found
+EmptyParenthesesOfSystemRoutines.dpr(41,7) E2029: Expression expected but ')' found
+EmptyParenthesesOfSystemRoutines.dpr(42,14) E2029: Expression expected but ')' found
+EmptyParenthesesOfSystemRoutines.dpr(42,14) H2243: Expression needs no Initialize/Finalize
+EmptyParenthesesOfSystemRoutines.dpr(43,3) E2250: There is no overloaded version of 'UniqueString' that can be called with these arguments
+EmptyParenthesesOfSystemRoutines.dpr(44,3) E2035: Not enough actual parameters
+EmptyParenthesesOfSystemRoutines.dpr(46,10) E2066: Missing operator or semicolon
+EmptyParenthesesOfSystemRoutines.dpr(47,15) E2029: Expression expected but ')' found
+EmptyParenthesesOfSystemRoutines.dpr(48,12) E2029: Expression expected but ')' found
+EmptyParenthesesOfSystemRoutines.dpr(49,13) E2029: Expression expected but ')' found
+EmptyParenthesesOfSystemRoutines.dpr(50,15) E2029: Expression expected but ')' found
+EmptyParenthesesOfSystemRoutines.dpr(51,13) E2029: Expression expected but ')' found
+EmptyParenthesesOfSystemRoutines.dpr(52,16) E2029: Expression expected but ')' found
+EmptyParenthesesOfSystemRoutines.dpr(53,17) E2029: Expression expected but ')' found
+EmptyParenthesesOfSystemRoutines.dpr(54,12) E2029: Expression expected but ')' found
+EmptyParenthesesOfSystemRoutines.dpr(55,13) E2029: Expression expected but ')' found
+EmptyParenthesesOfSystemRoutines.dpr(56,8) E2250: There is no overloaded version of 'Sin' that can be called with these arguments
+EmptyParenthesesOfSystemRoutines.dpr(57,8) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+EmptyParenthesesOfSystemRoutines.dpr(58,8) E2035: Not enough actual parameters

@@ -1,0 +1,17 @@
+GenericTypeParametersRefused.dpr(10,11) E2508: Type parameters not allowed on this type
+GenericTypeParametersRefused.dpr(13,11) E2508: Type parameters not allowed on this type
+GenericTypeParametersRefused.dpr(13,22) E2029: Declaration expected but ';' found
+GenericTypeParametersRefused.dpr(17,5) E2508: Type parameters not allowed on this type
+GenericTypeParametersRefused.dpr(19,5) E2029: Declaration expected but ';' found
+GenericTypeParametersRefused.dpr(21,11) E2508: Type parameters not allowed on this type
+GenericTypeParametersRefused.dpr(21,22) E2029: Declaration expected but ';' found
+GenericTypeParametersRefused.dpr(24,11) E2508: Type parameters not allowed on this type
+GenericTypeParametersRefused.dpr(24,27) E2029: Declaration expected but ';' found
+GenericTypeParametersRefused.dpr(26,11) E2508: Type parameters not allowed on this type
+GenericTypeParametersRefused.dpr(26,25) E2029: Declaration expected but ';' found
+GenericTypeParametersRefused.dpr(28,11) E2508: Type parameters not allowed on this type
+GenericTypeParametersRefused.dpr(28,22) E2029: Declaration expected but ';' found
+GenericTypeParametersRefused.dpr(30,20) E2508: Type parameters not allowed on this type
+GenericTypeParametersRefused.dpr(33,11) E2508: Type parameters not allowed on this type
+GenericTypeParametersRefused.dpr(45,8) E2010: Incompatible types: 'Integer' and 'Char'
+GenericTypeParametersRefused.dpr(46,8) E2010: Incompatible types: 'Integer' and 'Char'

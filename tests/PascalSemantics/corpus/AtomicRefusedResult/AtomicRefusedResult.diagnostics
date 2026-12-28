@@ -1,0 +1,38 @@
+AtomicRefusedResult.dpr(23,21) E2008: Incompatible types
+AtomicRefusedResult.dpr(23,29) E2015: Operator not applicable to this operand type
+AtomicRefusedResult.dpr(25,21) E2008: Incompatible types
+AtomicRefusedResult.dpr(25,29) E2015: Operator not applicable to this operand type
+AtomicRefusedResult.dpr(27,27) E2008: Incompatible types
+AtomicRefusedResult.dpr(27,10) E2015: Operator not applicable to this operand type
+AtomicRefusedResult.dpr(29,21) E2008: Incompatible types
+AtomicRefusedResult.dpr(29,29) E2015: Operator not applicable to this operand type
+AtomicRefusedResult.dpr(31,21) E2008: Incompatible types
+AtomicRefusedResult.dpr(31,29) E2015: Operator not applicable to this operand type
+AtomicRefusedResult.dpr(33,23) E2008: Incompatible types
+AtomicRefusedResult.dpr(33,31) E2015: Operator not applicable to this operand type
+AtomicRefusedResult.dpr(34,21) E2008: Incompatible types
+AtomicRefusedResult.dpr(36,23) E2008: Incompatible types
+AtomicRefusedResult.dpr(37,21) E2008: Incompatible types
+AtomicRefusedResult.dpr(39,23) E2008: Incompatible types
+AtomicRefusedResult.dpr(40,32) E2008: Incompatible types
+AtomicRefusedResult.dpr(40,17) E2008: Incompatible types
+AtomicRefusedResult.dpr(41,23) E2008: Incompatible types
+AtomicRefusedResult.dpr(41,8) E2017: Pointer type required
+AtomicRefusedResult.dpr(42,23) E2008: Incompatible types
+AtomicRefusedResult.dpr(43,27) E2008: Incompatible types
+AtomicRefusedResult.dpr(44,18) E2008: Incompatible types
+AtomicRefusedResult.dpr(44,40) E2066: Missing operator or semicolon
+AtomicRefusedResult.dpr(45,23) E2008: Incompatible types
+AtomicRefusedResult.dpr(45,45) E2066: Missing operator or semicolon
+AtomicRefusedResult.dpr(46,21) E2008: Incompatible types
+AtomicRefusedResult.dpr(46,31) E2015: Operator not applicable to this operand type
+AtomicRefusedResult.dpr(48,22) E2008: Incompatible types
+AtomicRefusedResult.dpr(48,25) E2015: Operator not applicable to this operand type
+AtomicRefusedResult.dpr(50,26) E2008: Incompatible types
+AtomicRefusedResult.dpr(51,21) E2010: Incompatible types: 'Int64' and 'Pointer'
+AtomicRefusedResult.dpr(52,21) E2010: Incompatible types: 'Integer' and 'Pointer'
+AtomicRefusedResult.dpr(53,21) E2010: Incompatible types: 'Int64' and 'PInteger'
+AtomicRefusedResult.dpr(54,24) E2010: Incompatible types: 'Int64' and 'Pointer'
+AtomicRefusedResult.dpr(55,21) E2008: Incompatible types
+AtomicRefusedResult.dpr(55,43) E2029: 'THEN' expected but identifier 'Y' found
+AtomicRefusedResult.dpr(59,1) E2029: Statement expected but end of file found

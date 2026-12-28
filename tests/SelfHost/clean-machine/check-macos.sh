@@ -1,0 +1,119 @@
+#!/usr/bin/env bash
+# check-macos.sh [RESULTS] - clean-machine check of the relocatable macOS native ncs and npas laid out by
+# tests/SelfHost/layout-macos.sh (Documents/architecture/macos-target-v1-draft.md, section 12):
+# builds each C# program of programs/ with bin/ncs and each Pascal program of programs/pascal/ with bin/npas
+# at -O0 and -O2, runs them natively (verifying output and exit code against .expected with LF normalization),
+# verifies shared-platform dylibs and NC0003 refusal for unknown symbols, and writes PASS or FAIL to result.txt.
+set -euo pipefail
+
+unset NATIVE_PASCAL_RTL || true
+unset NATIVE_COMPILER_LLVM || true
+
+HERE=$(cd "$(dirname "$0")" && pwd)
+RESULTS=${1:-"$HERE/results"}
+mkdir -p "$RESULTS"
+rm -f "$RESULTS/summary.txt" "$RESULTS/result.txt"
+
+BUILD=$(mktemp -d "${TMPDIR:-/tmp}/ncs-clean-machine.XXXXXX")
+trap 'rm -rf "$BUILD"' EXIT
+mkdir -p "$BUILD/no-core"
+export NATIVE_COMPILER_CORE="$BUILD/no-core"
+
+{
+  date
+  uname -a
+  sw_vers 2>/dev/null || true
+  which dotnet 2>&1 || echo ".NET: not on PATH"
+} > "$RESULTS/machine.txt"
+
+fails=0
+checks=0
+
+for d in libNativeCore.dylib libNativeCompiler.Platform.dylib libLLVM.dylib; do
+  checks=$((checks + 1))
+  if [ -f "$HERE/bin/$d" ]; then
+    echo "ok: shared-platform binary bin/$d present" >> "$RESULTS/summary.txt"
+  else
+    fails=$((fails + 1))
+    echo "FAILED: missing bin/$d" >> "$RESULTS/summary.txt"
+  fi
+done
+
+for p in "$HERE"/programs/*.cs; do
+  [ -f "$p" ] || continue
+  base=$(basename "$p" .cs)
+  for o in O0 O2; do
+    checks=$((checks + 1))
+    name="${base}-${o}"
+    mkdir -p "$BUILD/$name"
+    if ! "$HERE/bin/ncs" "$p" "-$o" -o "$BUILD/$name/$base" > "$RESULTS/${name}-build.txt" 2>&1; then
+      fails=$((fails + 1))
+      echo "FAILED: $name: ncs failed, see ${name}-build.txt" >> "$RESULTS/summary.txt"
+    else
+      set +e
+      "$BUILD/$name/$base" > "$RESULTS/${name}.txt" 2>&1
+      rc=$?
+      set -e
+      echo "exit $rc" >> "$RESULTS/${name}.txt"
+      tr -d '\r' < "$HERE/programs/${base}.expected" > "$BUILD/$name/expected.lf"
+      tr -d '\r' < "$RESULTS/${name}.txt" > "$BUILD/$name/actual.lf"
+      if cmp -s "$BUILD/$name/actual.lf" "$BUILD/$name/expected.lf"; then
+        echo "ok: $name" >> "$RESULTS/summary.txt"
+      else
+        fails=$((fails + 1))
+        echo "FAILED: $name: output/exit differs from ${base}.expected, see ${name}.txt" >> "$RESULTS/summary.txt"
+      fi
+    fi
+  done
+done
+
+for p in "$HERE"/programs/pascal/*.dpr; do
+  [ -f "$p" ] || continue
+  base=$(basename "$p" .dpr)
+  for o in O0 O2; do
+    checks=$((checks + 1))
+    name="pascal-${base}-${o}"
+    mkdir -p "$BUILD/$name"
+    if ! "$HERE/bin/npas" "$p" "-$o" -o "$BUILD/$name/$base" > "$RESULTS/${name}-build.txt" 2>&1; then
+      fails=$((fails + 1))
+      echo "FAILED: $name: npas failed, see ${name}-build.txt" >> "$RESULTS/summary.txt"
+    else
+      set +e
+      "$BUILD/$name/$base" > "$RESULTS/${name}.txt" 2> "$RESULTS/${name}-error.txt"
+      rc=$?
+      set -e
+      echo "exit $rc" >> "$RESULTS/${name}.txt"
+      tr -d '\r' < "$HERE/programs/pascal/${base}.expected" > "$BUILD/$name/expected.lf"
+      tr -d '\r' < "$RESULTS/${name}.txt" > "$BUILD/$name/actual.lf"
+      if cmp -s "$BUILD/$name/actual.lf" "$BUILD/$name/expected.lf"; then
+        echo "ok: $name" >> "$RESULTS/summary.txt"
+      else
+        fails=$((fails + 1))
+        echo "FAILED: $name: output/exit differs from pascal/${base}.expected, see ${name}.txt" >> "$RESULTS/summary.txt"
+      fi
+    fi
+  done
+done
+
+checks=$((checks + 1))
+mkdir -p "$BUILD/refused"
+set +e
+"$HERE/bin/ncs" "$HERE/programs/words.cs" -d OTHER -o "$BUILD/refused/words" > "$RESULTS/refused-build.txt" 2>&1
+ref_rc=$?
+set -e
+if [ "$ref_rc" -ne 0 ] && grep -q "NC0003" "$RESULTS/refused-build.txt"; then
+  echo "ok: refused: a build for other symbols, without the core's source, is NC0003" >> "$RESULTS/summary.txt"
+else
+  fails=$((fails + 1))
+  echo "FAILED: refused: expected NC0003 for other symbols (exit $ref_rc), see refused-build.txt" >> "$RESULTS/summary.txt"
+fi
+
+if [ "$fails" -eq 0 ]; then
+  verdict="PASS: all $checks checks of this macOS layout's ncs and npas passed"
+else
+  verdict="FAIL: $fails of $checks checks failed"
+fi
+echo "$verdict" >> "$RESULTS/summary.txt"
+echo "$verdict" > "$RESULTS/result.txt"
+cat "$RESULTS/summary.txt"
+exit "$fails"

@@ -1,0 +1,10 @@
+ClassRoutineOutsideClassDirectives.dpr(12,17) E2003: Undeclared identifier: 'V1'
+ClassRoutineOutsideClassDirectives.dpr(16,17) E2003: Undeclared identifier: 'V2'
+ClassRoutineOutsideClassDirectives.dpr(20,17) E2003: Undeclared identifier: 'V3'
+ClassRoutineOutsideClassDirectives.dpr(24,17) E2003: Undeclared identifier: 'V4'
+ClassRoutineOutsideClassDirectives.dpr(26,17) E2037: Declaration of 'V4' differs from previous declaration
+ClassRoutineOutsideClassDirectives.dpr(30,17) E2003: Undeclared identifier: 'V5'
+ClassRoutineOutsideClassDirectives.dpr(34,19) E2003: Undeclared identifier: 'Make'
+ClassRoutineOutsideClassDirectives.dpr(38,16) E2003: Undeclared identifier: 'Add'
+ClassRoutineOutsideClassDirectives.dpr(42,7) E2357: PROCEDURE, FUNCTION, or CONSTRUCTOR expected
+ClassRoutineOutsideClassDirectives.dpr(47,8) E2010: Incompatible types: 'Integer' and 'Char'

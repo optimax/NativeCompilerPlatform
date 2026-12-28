@@ -1,0 +1,4 @@
+RecordClassVarAfterVirtual.dpr(13,18) E2379: Virtual methods not allowed in record types
+RecordClassVarAfterVirtual.dpr(14,11) E2029: 'END' expected but 'VAR' found
+RecordClassVarAfterVirtual.dpr(15,6) E2029: '.' expected but ';' found
+RecordClassVarAfterVirtual.dpr(22,8) E2003: Undeclared identifier: 'Gone'

@@ -1,0 +1,67 @@
+Program
+  library
+  Corpus
+  ;
+  UsesClause(uses UsesItem(QualifiedName(System . SysUtils)) ;)
+  RoutineDeclaration
+    RoutineHeading(function Add ParameterList(( Parameter(A , B : Integer) )) : Integer ;)
+    RoutineDirective(stdcall ;)
+    RoutineBody(Compound(begin Assignment(Result := Binary(A + B)) ; Empty end) ;)
+  RoutineDeclaration
+    RoutineHeading
+      function
+      AddEx
+      ParameterList(( Parameter(A , B : Integer) ; Parameter(C : Integer = 0) ))
+      :
+      Integer
+      ;
+    RoutineDirective(overload ;)
+    RoutineDirective(stdcall ;)
+    RoutineBody(Compound(begin Assignment(Result := Binary(Binary(A + B) + C)) ; Empty end) ;)
+  RoutineDeclaration
+    RoutineHeading(procedure Version ParameterList(( Parameter(out Major , Minor : Integer) )) ;)
+    RoutineDirective(cdecl ;)
+    RoutineDirective(export ;)
+    RoutineBody(Compound(begin Assignment(Major := 1) ; Assignment(Minor := 0) ; Empty end) ;)
+  RoutineDeclaration
+    RoutineHeading
+      function
+      MessageBoxW
+      ParameterList
+        (
+        Parameter(Wnd : NativeUInt)
+        ;
+        Parameter(Text , Caption : PWideChar)
+        ;
+        Parameter(Flags : Cardinal)
+        )
+      :
+      Integer
+      ;
+    RoutineDirective(stdcall ;)
+    RoutineDirective
+      external
+      'user32.dll'
+      DirectiveSpecifier(name 'MessageBoxW')
+      DirectiveSpecifier(delayed)
+      ;
+  RoutineDeclaration
+    RoutineHeading(function Beep ParameterList(( Parameter(Frequency , Duration : Cardinal) )) : LongBool ;)
+    RoutineDirective(stdcall ;)
+    RoutineDirective(external 'kernel32.dll' ;)
+  ExportsSection
+    exports
+    ExportItem(Add)
+    ,
+    ExportItem
+      AddEx
+      ParameterList(( Parameter(A , B : Integer) ; Parameter(C : Integer) ))
+      DirectiveSpecifier(name 'AddThree')
+    ,
+    ExportItem(Version DirectiveSpecifier(index 3) DirectiveSpecifier(name 'GetVersion'))
+    ,
+    ExportItem(Add DirectiveSpecifier(name 'Plus') DirectiveSpecifier(resident))
+    ;
+  Compound(begin Assignment(IsMultiThread := True) ; Empty end)
+  .
+  

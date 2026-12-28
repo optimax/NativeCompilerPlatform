@@ -1,0 +1,26 @@
+RoutineAsStatementHeading.dpr(19,14) E2029: ')' expected but ',' found
+RoutineAsStatementHeading.dpr(19,25) E2012: Type of expression must be BOOLEAN
+RoutineAsStatementHeading.dpr(27,3) E2003: Undeclared identifier: 'J'
+RoutineAsStatementHeading.dpr(30,11) E2070: Unknown directive: 'Short'
+RoutineAsStatementHeading.dpr(32,8) E2010: Incompatible types: 'Integer' and 'Char'
+RoutineAsStatementHeading.dpr(35,11) E2070: Unknown directive: 'LongerName'
+RoutineAsStatementHeading.dpr(37,8) E2010: Incompatible types: 'Integer' and 'Char'
+RoutineAsStatementHeading.dpr(40,11) E2070: Unknown directive: 'LongerNames'
+RoutineAsStatementHeading.dpr(40,22) E2029: Declaration expected but ';' found
+RoutineAsStatementHeading.dpr(42,8) E2010: Incompatible types: 'Integer' and 'Char'
+RoutineAsStatementHeading.dpr(45,11) E2070: Unknown directive: 'LongerNamesP'
+RoutineAsStatementHeading.dpr(45,23) E2029: Declaration expected but '(' found
+RoutineAsStatementHeading.dpr(47,8) E2010: Incompatible types: 'Integer' and 'Char'
+RoutineAsStatementHeading.dpr(50,10) E2023: Function needs result type
+RoutineAsStatementHeading.dpr(50,24) E2029: Declaration expected but ':' found
+RoutineAsStatementHeading.dpr(52,8) E2010: Incompatible types: 'Integer' and 'Char'
+RoutineAsStatementHeading.dpr(55,11) E2070: Unknown directive: 'LongerNamesQ'
+RoutineAsStatementHeading.dpr(55,27) E2029: Declaration expected but '(' found
+RoutineAsStatementHeading.dpr(57,8) E2010: Incompatible types: 'Integer' and 'Char'
+RoutineAsStatementHeading.dpr(60,11) E2070: Unknown directive: 'LongerNamesR'
+RoutineAsStatementHeading.dpr(60,23) E2029: Declaration expected but ';' found
+RoutineAsStatementHeading.dpr(62,8) E2010: Incompatible types: 'Integer' and 'Char'
+RoutineAsStatementHeading.dpr(66,8) E2010: Incompatible types: 'Integer' and 'Char'
+RoutineAsStatementHeading.dpr(67,4) E2671: Record, object, class type, or type helper required
+RoutineAsStatementHeading.dpr(69,1) E2029: 'END' expected but end of file found
+RoutineAsStatementHeading.dpr(69,1) E2029: ';' expected but end of file found

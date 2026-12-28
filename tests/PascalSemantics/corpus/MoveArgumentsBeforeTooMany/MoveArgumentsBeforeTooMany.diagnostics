@@ -1,0 +1,17 @@
+MoveArgumentsBeforeTooMany.dpr(15,11) E2197: Constant object cannot be passed as var parameter
+MoveArgumentsBeforeTooMany.dpr(18,8) E2010: Incompatible types: 'Integer' and 'Char'
+MoveArgumentsBeforeTooMany.dpr(21,11) E2197: Constant object cannot be passed as var parameter
+MoveArgumentsBeforeTooMany.dpr(21,29) E2034: Too many actual parameters
+MoveArgumentsBeforeTooMany.dpr(24,8) E2010: Incompatible types: 'Integer' and 'Char'
+MoveArgumentsBeforeTooMany.dpr(27,8) E2036: Variable required
+MoveArgumentsBeforeTooMany.dpr(30,8) E2010: Incompatible types: 'Integer' and 'Char'
+MoveArgumentsBeforeTooMany.dpr(33,8) E2036: Variable required
+MoveArgumentsBeforeTooMany.dpr(33,29) E2034: Too many actual parameters
+MoveArgumentsBeforeTooMany.dpr(36,8) E2010: Incompatible types: 'Integer' and 'Char'
+MoveArgumentsBeforeTooMany.dpr(39,17) E2034: Too many actual parameters
+MoveArgumentsBeforeTooMany.dpr(42,8) E2010: Incompatible types: 'Integer' and 'Char'
+MoveArgumentsBeforeTooMany.dpr(45,11) E2197: Constant object cannot be passed as var parameter
+MoveArgumentsBeforeTooMany.dpr(45,27) E2034: Too many actual parameters
+MoveArgumentsBeforeTooMany.dpr(48,8) E2010: Incompatible types: 'Integer' and 'Char'
+MoveArgumentsBeforeTooMany.dpr(51,20) E2197: Constant object cannot be passed as var parameter
+MoveArgumentsBeforeTooMany.dpr(54,8) E2010: Incompatible types: 'Integer' and 'Char'

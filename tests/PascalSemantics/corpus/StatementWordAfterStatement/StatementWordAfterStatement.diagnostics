@@ -1,0 +1,7 @@
+StatementWordAfterStatement.dpr(30,3) E2029: 'END' expected but 'INHERITED' found
+StatementWordAfterStatement.dpr(30,3) E2029: ';' expected but 'INHERITED' found
+StatementWordAfterStatement.dpr(32,4) E2029: '.' expected but ';' found
+StatementWordAfterStatement.dpr(36,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementWordAfterStatement.dpr(43,5) E2029: 'END' expected but 'TRY' found
+StatementWordAfterStatement.dpr(43,5) E2029: ';' expected but 'TRY' found
+StatementWordAfterStatement.dpr(43,28) W1011: Text after final 'END.' - ignored by compiler

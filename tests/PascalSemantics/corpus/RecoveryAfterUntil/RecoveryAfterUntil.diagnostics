@@ -1,0 +1,9 @@
+RecoveryAfterUntil.dpr(14,8) E2003: Undeclared identifier: 'Missing1'
+RecoveryAfterUntil.dpr(20,3) E2029: 'END' expected but 'UNTIL' found
+RecoveryAfterUntil.dpr(27,3) E2029: 'END' expected but 'EXCEPT' found
+RecoveryAfterUntil.dpr(34,3) E2029: 'END' expected but 'FINALLY' found
+RecoveryAfterUntil.dpr(43,5) E2029: 'UNTIL' expected but 'FINALLY' found
+RecoveryAfterUntil.dpr(46,3) E2029: 'END' expected but 'UNTIL' found
+RecoveryAfterUntil.dpr(54,3) E2125: EXCEPT or FINALLY expected
+RecoveryAfterUntil.dpr(59,8) E2003: Undeclared identifier: 'Missing3'
+RecoveryAfterUntil.dpr(64,3) E2029: 'END' expected but 'UNTIL' found

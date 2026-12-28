@@ -1,0 +1,5 @@
+NativeIntSignatureErrors.dpr(28,3) E2291: Missing implementation of interface method IFoo.Run
+NativeIntSignatureErrors.dpr(75,16) E2037: Declaration of 'N' differs from previous declaration
+NativeIntSignatureErrors.dpr(101,8) E2010: Incompatible types: 'TProc64' and 'Procedure'
+NativeIntSignatureErrors.dpr(102,8) E2010: Incompatible types: 'TRef64' and 'Procedure'
+NativeIntSignatureErrors.dpr(35,15) E2065: Unsatisfied forward or external declaration: 'TFoo.N'

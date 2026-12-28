@@ -1,0 +1,5 @@
+BeginFinalizationUnit.pas(9,3) E2003: Undeclared identifier: 'X'
+BeginFinalizationUnit.pas(10,1) E2029: 'END' expected but 'FINALIZATION' found
+BeginFinalizationUnit.pas(11,3) E2003: Undeclared identifier: 'Y'
+BeginFinalizationUnit.pas(13,1) E2029: Statement expected but end of file found
+UnitBeginFinalizationAtEndOfFile.dpr(9,3) F2063: Could not compile used unit 'BeginFinalizationUnit.pas'

@@ -1,0 +1,5 @@
+TypeAmongMembers.dpr(12,6) E2029: ',' or ':' expected but '=' found
+TypeAmongMembers.dpr(15,6) E2029: ',' or ':' expected but '=' found
+TypeAmongMembers.dpr(17,6) E2029: ',' or ':' expected but '=' found
+TypeAmongMembers.dpr(23,1) E2029: 'END' expected but 'BEGIN' found
+TypeAmongMembers.dpr(24,3) E2003: Undeclared identifier: 'Z'

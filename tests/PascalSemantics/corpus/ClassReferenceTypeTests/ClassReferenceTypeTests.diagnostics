@@ -1,0 +1,22 @@
+ClassReferenceTypeTests.dpr(54,11) E2010: Incompatible types: 'TA' and 'TU'
+ClassReferenceTypeTests.dpr(56,10) E2010: Incompatible types: 'TA' and 'TU'
+ClassReferenceTypeTests.dpr(71,11) E2010: Incompatible types: 'TA' and 'TU'
+ClassReferenceTypeTests.dpr(72,11) E2010: Incompatible types: 'TA' and 'ClassReferenceTypeUnit.TOtherBase'
+ClassReferenceTypeTests.dpr(79,11) E2010: Incompatible types: 'TU' and 'TA'
+ClassReferenceTypeTests.dpr(80,11) E2010: Incompatible types: 'TA' and 'TU'
+ClassReferenceTypeTests.dpr(83,11) E2015: Operator not applicable to this operand type
+ClassReferenceTypeTests.dpr(84,13) E2015: Operator not applicable to this operand type
+ClassReferenceTypeTests.dpr(88,10) E2010: Incompatible types: 'TA' and 'TU'
+ClassReferenceTypeTests.dpr(89,12) E2015: Operator not applicable to this operand type
+ClassReferenceTypeTests.dpr(90,9) E2010: Incompatible types: 'TA' and 'TU'
+ClassReferenceTypeTests.dpr(90,27) E2010: Incompatible types: 'TU' and 'TB'
+ClassReferenceTypeTests.dpr(92,11) E2010: Incompatible types: 'TA' and 'ClassReferenceTypeUnit.TOtherBase'
+ClassReferenceTypeTests.dpr(93,11) E2010: Incompatible types: 'TA' and 'ClassReferenceTypeUnit.TOtherBase'
+ClassReferenceTypeTests.dpr(94,14) E2010: Incompatible types: 'TA' and 'ClassReferenceTypeUnit.TOtherBase'
+ClassReferenceTypeTests.dpr(95,12) E2010: Incompatible types: 'TDistinct' and 'TA'
+ClassReferenceTypeTests.dpr(96,11) E2010: Incompatible types: 'TA' and 'TDistinct'
+ClassReferenceTypeTests.dpr(97,11) E2010: Incompatible types: 'TA' and 'TDistinct'
+ClassReferenceTypeTests.dpr(98,11) E2010: Incompatible types: 'TB' and 'TDistinct'
+ClassReferenceTypeTests.dpr(99,12) E2010: Incompatible types: 'TDD' and 'TA'
+ClassReferenceTypeTests.dpr(100,11) E2010: Incompatible types: 'TDistinct' and 'TA'
+ClassReferenceTypeTests.dpr(101,10) E2010: Incompatible types: 'TA' and 'TDistinct'

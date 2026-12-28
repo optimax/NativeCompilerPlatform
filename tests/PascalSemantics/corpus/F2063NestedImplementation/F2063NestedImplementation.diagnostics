@@ -1,0 +1,2 @@
+F2063NestedImplementationC.pas(14,11) E2003: Undeclared identifier: 'MissingM'
+F2063NestedImplementationB.pas(13,3) F2063: Could not compile used unit 'F2063NestedImplementationC.pas'

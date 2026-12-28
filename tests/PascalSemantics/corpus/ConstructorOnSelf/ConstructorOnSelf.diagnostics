@@ -1,0 +1,11 @@
+ConstructorOnSelf.dpr(64,5) E2382: Cannot call constructors using instance variables
+ConstructorOnSelf.dpr(73,3) E2382: Cannot call constructors using instance variables
+ConstructorOnSelf.dpr(79,3) E2382: Cannot call constructors using instance variables
+ConstructorOnSelf.dpr(84,3) E2382: Cannot call constructors using instance variables
+ConstructorOnSelf.dpr(89,16) E2382: Cannot call constructors using instance variables
+ConstructorOnSelf.dpr(94,13) E2382: Cannot call constructors using instance variables
+ConstructorOnSelf.dpr(106,5) E2382: Cannot call constructors using instance variables
+ConstructorOnSelf.dpr(115,3) E2382: Cannot call constructors using instance variables
+ConstructorOnSelf.dpr(136,13) E2382: Cannot call constructors using instance variables
+ConstructorOnSelf.dpr(151,3) E2382: Cannot call constructors using instance variables
+ConstructorOnSelf.dpr(156,13) E2382: Cannot call constructors using instance variables

@@ -1,0 +1,32 @@
+NewNoPointerArgument.dpr(19,33) E2008: Incompatible types
+NewNoPointerArgument.dpr(19,41) E2010: Incompatible types: 'Integer' and 'Char'
+NewNoPointerArgument.dpr(20,32) E2008: Incompatible types
+NewNoPointerArgument.dpr(20,40) E2010: Incompatible types: 'Integer' and 'Char'
+NewNoPointerArgument.dpr(21,34) E2008: Incompatible types
+NewNoPointerArgument.dpr(21,42) E2010: Incompatible types: 'Integer' and 'Char'
+NewNoPointerArgument.dpr(22,38) E2008: Incompatible types
+NewNoPointerArgument.dpr(22,46) E2010: Incompatible types: 'Integer' and 'Char'
+NewNoPointerArgument.dpr(23,41) E2008: Incompatible types
+NewNoPointerArgument.dpr(23,49) E2010: Incompatible types: 'Integer' and 'Char'
+NewNoPointerArgument.dpr(24,37) E2008: Incompatible types
+NewNoPointerArgument.dpr(24,45) E2010: Incompatible types: 'Integer' and 'Char'
+NewNoPointerArgument.dpr(25,32) E2064: Left side cannot be assigned to
+NewNoPointerArgument.dpr(26,36) E2008: Incompatible types
+NewNoPointerArgument.dpr(26,44) E2010: Incompatible types: 'Integer' and 'Char'
+NewNoPointerArgument.dpr(27,54) E2010: Incompatible types: 'Integer' and 'Char'
+NewNoPointerArgument.dpr(28,28) E2008: Incompatible types
+NewNoPointerArgument.dpr(29,32) E2008: Incompatible types
+NewNoPointerArgument.dpr(30,35) E2035: Not enough actual parameters
+NewNoPointerArgument.dpr(34,8) E2008: Incompatible types
+NewNoPointerArgument.dpr(35,8) E2008: Incompatible types
+NewNoPointerArgument.dpr(36,8) E2010: Incompatible types: 'Integer' and 'Char'
+NewNoPointerArgument.dpr(39,27) E2003: Undeclared identifier: 'Lost'
+NewNoPointerArgument.dpr(39,47) E2008: Incompatible types
+NewNoPointerArgument.dpr(39,55) E2010: Incompatible types: 'Integer' and 'Char'
+NewNoPointerArgument.dpr(40,26) E2003: Undeclared identifier: 'Lost'
+NewNoPointerArgument.dpr(40,46) E2008: Incompatible types
+NewNoPointerArgument.dpr(41,30) E2003: Undeclared identifier: 'Lost'
+NewNoPointerArgument.dpr(41,53) E2064: Left side cannot be assigned to
+NewNoPointerArgument.dpr(47,5) E2008: Incompatible types
+NewNoPointerArgument.dpr(48,8) E2010: Incompatible types: 'Integer' and 'Char'
+NewNoPointerArgument.dpr(54,8) E2010: Incompatible types: 'Integer' and 'Char'

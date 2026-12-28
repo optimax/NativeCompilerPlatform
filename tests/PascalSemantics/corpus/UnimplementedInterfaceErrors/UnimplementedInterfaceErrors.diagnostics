@@ -1,0 +1,6 @@
+UnimplementedInterfaceErrors.dpr(120,8) E2010: Incompatible types: 'IInterface' and 'TPlain'
+UnimplementedInterfaceErrors.dpr(127,13) E2015: Operator not applicable to this operand type
+UnimplementedInterfaceErrors.dpr(128,14) E2015: Operator not applicable to this operand type
+UnimplementedInterfaceErrors.dpr(130,3) E2250: There is no overloaded version of 'Over2' that can be called with these arguments
+UnimplementedInterfaceErrors.dpr(131,7) E2514: Type parameter 'T' must support interface 'IInterface'
+UnimplementedInterfaceErrors.dpr(132,7) E2514: Type parameter 'T' must support interface 'ICounted'

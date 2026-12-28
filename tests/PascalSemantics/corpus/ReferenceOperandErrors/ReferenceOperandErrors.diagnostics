@@ -1,0 +1,22 @@
+ReferenceOperandErrors.dpr(92,10) E2010: Incompatible types: 'IFoo' and 'TRI'
+ReferenceOperandErrors.dpr(93,12) E2010: Incompatible types: 'TRI' and 'IFoo'
+ReferenceOperandErrors.dpr(94,14) E2010: Incompatible types: 'TRI' and 'IFoo'
+ReferenceOperandErrors.dpr(95,10) E2008: Incompatible types
+ReferenceOperandErrors.dpr(96,10) E2008: Incompatible types
+ReferenceOperandErrors.dpr(97,10) E2008: Incompatible types
+ReferenceOperandErrors.dpr(98,12) E2008: Incompatible types
+ReferenceOperandErrors.dpr(99,12) E2008: Incompatible types
+ReferenceOperandErrors.dpr(100,12) E2015: Operator not applicable to this operand type
+ReferenceOperandErrors.dpr(101,12) E2015: Operator not applicable to this operand type
+ReferenceOperandErrors.dpr(102,10) E2015: Operator not applicable to this operand type
+ReferenceOperandErrors.dpr(103,12) E2010: Incompatible types: 'TRI' and 'Pointer'
+ReferenceOperandErrors.dpr(104,10) E2010: Incompatible types: 'Pointer' and 'TRI'
+ReferenceOperandErrors.dpr(105,12) E2010: Incompatible types: 'TRI' and 'Pointer'
+ReferenceOperandErrors.dpr(106,12) E2008: Incompatible types
+ReferenceOperandErrors.dpr(107,12) E2008: Incompatible types
+ReferenceOperandErrors.dpr(108,12) E2008: Incompatible types
+ReferenceOperandErrors.dpr(109,12) E2008: Incompatible types
+ReferenceOperandErrors.dpr(110,12) E2008: Incompatible types
+ReferenceOperandErrors.dpr(111,8) E2015: Operator not applicable to this operand type
+ReferenceOperandErrors.dpr(112,8) E2015: Operator not applicable to this operand type
+ReferenceOperandErrors.dpr(113,12) E2015: Operator not applicable to this operand type

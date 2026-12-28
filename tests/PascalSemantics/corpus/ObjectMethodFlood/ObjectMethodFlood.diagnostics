@@ -1,0 +1,5 @@
+ObjectMethodFlood.dpr(17,8) E2003: Undeclared identifier: 'Gone'
+ObjectMethodFlood.dpr(17,27) E2169: Field definition not allowed after methods or properties
+ObjectMethodFlood.dpr(22,8) E2007: Constant or type identifier expected
+ObjectMethodFlood.dpr(22,35) E2169: Field definition not allowed after methods or properties
+ObjectMethodFlood.dpr(27,8) E2007: Constant or type identifier expected

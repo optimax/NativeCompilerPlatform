@@ -1,0 +1,2 @@
+CapturedFinalization.pas(30,1) E2555: Cannot capture symbol 'R'
+RecordMethodCapturedFinalization.dpr(9,3) F2063: Could not compile used unit 'CapturedFinalization.pas'

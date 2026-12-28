@@ -1,0 +1,168 @@
+From 98b1d14a39e652fe61fa00ba4e5510b7afc57443 Mon Sep 17 00:00:00 2001
+From: AndreW <andrew@optimax.com>
+Date: Sun, 13 Dec 2026 09:09:24 -0600
+Subject: [PATCH] [WinEH][AsmPrinter] Skip meta-instructions after EH_LABEL for
+ eh-asynch nop
+
+Under module flag `eh-asynch` (asynchronous Windows SEH, clang-cl `/EHa`),
+`AsmPrinter::emitFunctionBody()` checks the instruction immediately following
+an `EH_LABEL` to decide whether to emit a 1-byte `nop` before a potentially
+trapping instruction so that its address is strictly greater than the `EH_LABEL`
+in the Windows EH IP-to-state / scope tables.
+
+Previously, this check used `std::next(MI.getIterator())` without skipping
+zero-byte meta-instructions such as `DBG_VALUE`, `DBG_VALUE_LIST`,
+`IMPLICIT_DEF`, or `KILL`. As a result, compiling with debug information
+(e.g. `clang-cl /O2 /EHa /Z7`) caused `AsmPrinter` to see a `DBG_VALUE` right
+after `EH_LABEL`, drop the required 1-byte `nop`, and place the first trapping
+instruction at offset 0 from `EH_LABEL` -- both violating debug-info codegen
+invariance and leaving the faulting instruction outside its async EH scope.
+
+Skip meta-instructions (`MI2->isMetaInstruction() && !MI2->isEHLabel()`) when
+inspecting the instruction following `EH_LABEL` under `NeedsEHaNops`. Stopping
+at a subsequent `EH_LABEL` avoids emitting redundant `nop`s for consecutive
+`EH_LABEL`s.
+---
+ llvm/lib/CodeGen/AsmPrinter/AsmPrinter.cpp    |   7 +-
+ .../CodeGen/X86/wineh-eha-nop-meta-instr.mir  | 110 ++++++++++++++++++
+ 2 files changed, 115 insertions(+), 2 deletions(-)
+ create mode 100644 llvm/test/CodeGen/X86/wineh-eha-nop-meta-instr.mir
+
+diff --git a/llvm/lib/CodeGen/AsmPrinter/AsmPrinter.cpp b/llvm/lib/CodeGen/AsmPrinter/AsmPrinter.cpp
+index 5e8349dc4..ebf0138ca 100644
+--- a/llvm/lib/CodeGen/AsmPrinter/AsmPrinter.cpp
++++ b/llvm/lib/CodeGen/AsmPrinter/AsmPrinter.cpp
+@@ -2227,9 +2227,12 @@ void AsmPrinter::emitFunctionBody() {
+         //    must have being turned into an UndefValue.
+         //  Div with variable opnds won't be the first instruction in
+         //  an EH region as it must be led by at least a Load
+-        {
++        if (NeedsEHaNops) {
+           auto MI2 = std::next(MI.getIterator());
+-          if (NeedsEHaNops && MI2 != MBB.end() &&
++          while (MI2 != MBB.end() && MI2->isMetaInstruction() &&
++                 !MI2->isEHLabel())
++            ++MI2;
++          if (MI2 != MBB.end() &&
+               (MI2->mayLoadOrStore() || MI2->mayRaiseFPException()))
+             emitNops(1);
+         }
+diff --git a/llvm/test/CodeGen/X86/wineh-eha-nop-meta-instr.mir b/llvm/test/CodeGen/X86/wineh-eha-nop-meta-instr.mir
+new file mode 100644
+index 000000000..2f348f2da
+--- /dev/null
++++ b/llvm/test/CodeGen/X86/wineh-eha-nop-meta-instr.mir
+@@ -0,0 +1,110 @@
++# RUN: llc -mtriple=x86_64-pc-windows-msvc -start-before=x86-asm-printer -o - %s | FileCheck %s
++
++# Verify that under module flag "eh-asynch", AsmPrinter skips zero-byte
++# meta-instructions (such as DBG_VALUE, DBG_VALUE_LIST, IMPLICIT_DEF, KILL)
++# after an EH_LABEL when deciding whether to emit a 1-byte nop before a
++# potentially trapping instruction, while not emitting duplicate nops across
++# consecutive EH_LABELs.
++
++--- |
++  declare i32 @__CxxFrameHandler3(...)
++
++  define i32 @dbg_value_before_load(ptr %p) personality ptr @__CxxFrameHandler3 !dbg !4 {
++    ret i32 0
++  }
++
++  define void @meta_before_store(ptr %p) personality ptr @__CxxFrameHandler3 {
++    ret void
++  }
++
++  define i32 @consecutive_eh_labels_with_dbg(ptr %p) personality ptr @__CxxFrameHandler3 !dbg !9 {
++    ret i32 0
++  }
++
++  define i32 @dbg_value_before_non_trapping(i32 %x) personality ptr @__CxxFrameHandler3 !dbg !11 {
++    ret i32 %x
++  }
++
++  !llvm.dbg.cu = !{!0}
++  !llvm.module.flags = !{!2, !3, !16}
++  !0 = distinct !DICompileUnit(language: DW_LANG_C_plus_plus_14, file: !1, producer: "clang", isOptimized: true, runtimeVersion: 0, emissionKind: FullDebug)
++  !1 = !DIFile(filename: "test.cpp", directory: ".")
++  !2 = !{i32 2, !"CodeView", i32 1}
++  !3 = !{i32 2, !"eh-asynch", i32 1}
++  !16 = !{i32 2, !"Debug Info Version", i32 3}
++  !4 = distinct !DISubprogram(name: "dbg_value_before_load", scope: !1, file: !1, line: 1, type: !5, scopeLine: 1, spFlags: DISPFlagDefinition, unit: !0)
++  !5 = !DISubroutineType(types: !6)
++  !6 = !{!7}
++  !7 = !DIBasicType(name: "int", size: 32, encoding: DW_ATE_signed)
++  !8 = !DILocalVariable(name: "v", scope: !4, file: !1, line: 2, type: !7)
++  !9 = distinct !DISubprogram(name: "consecutive_eh_labels_with_dbg", scope: !1, file: !1, line: 5, type: !5, scopeLine: 5, spFlags: DISPFlagDefinition, unit: !0)
++  !10 = !DILocalVariable(name: "w", scope: !9, file: !1, line: 6, type: !7)
++  !11 = distinct !DISubprogram(name: "dbg_value_before_non_trapping", scope: !1, file: !1, line: 9, type: !5, scopeLine: 9, spFlags: DISPFlagDefinition, unit: !0)
++  !12 = !DILocalVariable(name: "z", scope: !11, file: !1, line: 10, type: !7)
++  !13 = !DILocation(line: 2, scope: !4)
++  !14 = !DILocation(line: 6, scope: !9)
++  !15 = !DILocation(line: 10, scope: !11)
++...
++---
++name:            dbg_value_before_load
++body:             |
++  bb.0:
++    liveins: $rcx
++    EH_LABEL <mcsymbol .Ltmp_dbg0>
++    DBG_VALUE $noreg, $noreg, !8, !DIExpression(), debug-location !13
++    DBG_VALUE_LIST !8, !DIExpression(DW_OP_LLVM_arg, 0), $rcx, debug-location !13
++    $eax = MOV32rm killed $rcx, 1, $noreg, 0, $noreg
++    RET64 $eax
++...
++# CHECK-LABEL: dbg_value_before_load:
++# CHECK:       # EH_LABEL
++# CHECK-NEXT:  nop
++# CHECK:       movl (%rcx), %eax
++---
++name:            meta_before_store
++body:             |
++  bb.0:
++    liveins: $rcx
++    EH_LABEL <mcsymbol .Ltmp_meta0>
++    $eax = IMPLICIT_DEF
++    KILL $eax
++    MOV32mi killed $rcx, 1, $noreg, 0, $noreg, 0
++    RET64
++...
++# CHECK-LABEL: meta_before_store:
++# CHECK:       # EH_LABEL
++# CHECK-NEXT:  nop
++# CHECK:       movl $0, (%rcx)
++---
++name:            consecutive_eh_labels_with_dbg
++body:             |
++  bb.0:
++    liveins: $rcx
++    EH_LABEL <mcsymbol .Ltmp_c0>
++    DBG_VALUE $noreg, $noreg, !10, !DIExpression(), debug-location !14
++    EH_LABEL <mcsymbol .Ltmp_c1>
++    DBG_VALUE $noreg, $noreg, !10, !DIExpression(), debug-location !14
++    $eax = MOV32rm killed $rcx, 1, $noreg, 0, $noreg
++    RET64 $eax
++...
++# CHECK-LABEL: consecutive_eh_labels_with_dbg:
++# CHECK:       # EH_LABEL
++# CHECK-NOT:   nop
++# CHECK:       # EH_LABEL
++# CHECK-NEXT:  nop
++# CHECK:       movl (%rcx), %eax
++---
++name:            dbg_value_before_non_trapping
++body:             |
++  bb.0:
++    liveins: $ecx
++    EH_LABEL <mcsymbol .Ltmp_nt0>
++    DBG_VALUE $ecx, $noreg, !12, !DIExpression(), debug-location !15
++    $ecx = ADD32ri killed $ecx, 1, implicit-def dead $eflags
++    $eax = MOV32rr killed $ecx
++    RET64 $eax
++...
++# CHECK-LABEL: dbg_value_before_non_trapping:
++# CHECK:       # EH_LABEL
++# CHECK-NOT:   nop
++# CHECK:       addl $1, %ecx
+-- 
+2.54.0.windows.1
+

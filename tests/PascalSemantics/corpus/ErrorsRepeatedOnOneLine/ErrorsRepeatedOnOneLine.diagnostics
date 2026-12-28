@@ -1,0 +1,22 @@
+ErrorsRepeatedOnOneLine.dpr(14,8) E2003: Undeclared identifier: 'Missing1'
+ErrorsRepeatedOnOneLine.dpr(14,19) E2003: Undeclared identifier: 'Gone1'
+ErrorsRepeatedOnOneLine.dpr(15,8) E2003: Undeclared identifier: 'Missing2'
+ErrorsRepeatedOnOneLine.dpr(15,41) E2003: Undeclared identifier: 'Gone2'
+ErrorsRepeatedOnOneLine.dpr(16,8) E2010: Incompatible types: 'Integer' and 'Char'
+ErrorsRepeatedOnOneLine.dpr(17,8) E2010: Incompatible types: 'Integer' and 'Char'
+ErrorsRepeatedOnOneLine.dpr(17,38) E2010: Incompatible types: 'Integer' and 'Char'
+ErrorsRepeatedOnOneLine.dpr(18,8) E2003: Undeclared identifier: 'Missing3'
+ErrorsRepeatedOnOneLine.dpr(19,8) E2003: Undeclared identifier: 'Missing5'
+ErrorsRepeatedOnOneLine.dpr(19,44) E2003: Undeclared identifier: 'Missing6'
+ErrorsRepeatedOnOneLine.dpr(25,10) E2030: Duplicate case label
+ErrorsRepeatedOnOneLine.dpr(26,34) E2030: Duplicate case label
+ErrorsRepeatedOnOneLine.dpr(26,60) E2030: Duplicate case label
+ErrorsRepeatedOnOneLine.dpr(32,8) E2010: Incompatible types: 'string' and 'Integer'
+ErrorsRepeatedOnOneLine.dpr(32,24) E2010: Incompatible types: 'string' and 'Integer'
+ErrorsRepeatedOnOneLine.dpr(33,8) E2010: Incompatible types: 'string' and 'Integer'
+ErrorsRepeatedOnOneLine.dpr(33,38) E2010: Incompatible types: 'string' and 'Integer'
+ErrorsRepeatedOnOneLine.dpr(33,67) E2010: Incompatible types: 'string' and 'Integer'
+ErrorsRepeatedOnOneLine.dpr(34,12) E2008: Incompatible types
+ErrorsRepeatedOnOneLine.dpr(34,42) E2008: Incompatible types
+ErrorsRepeatedOnOneLine.dpr(39,8) E2003: Undeclared identifier: 'Missing7'
+ErrorsRepeatedOnOneLine.dpr(40,48) E2003: Undeclared identifier: 'Missing8'

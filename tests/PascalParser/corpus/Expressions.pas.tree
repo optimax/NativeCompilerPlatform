@@ -1,0 +1,267 @@
+Unit
+  unit
+  QualifiedName(Corpus . Expressions)
+  ;
+  InterfaceSection
+    interface
+    RoutineDeclaration
+      RoutineHeading
+        function
+        Evaluate
+        ParameterList(( Parameter(A , B : Integer) ; Parameter(const S : StringType(string)) ))
+        :
+        Integer
+        ;
+  ImplementationSection
+    implementation
+    UsesClause
+      uses
+      UsesItem(QualifiedName(System . SysUtils))
+      ,
+      UsesItem(QualifiedName(System . Classes))
+      ,
+      UsesItem(QualifiedName(QualifiedName(System . Generics) . Collections))
+      ,
+      UsesItem(QualifiedName(QualifiedName(System . Generics) . Defaults))
+      ;
+    TypeSection
+      type
+      TypeDeclaration(TFlag = EnumType(( EnumMember(fA) , EnumMember(fB) , EnumMember(fC) )) ;)
+      TypeDeclaration(TFlags = SetType(set of TFlag) ;)
+    RoutineDeclaration
+      RoutineHeading
+        function
+        Evaluate
+        ParameterList(( Parameter(A , B : Integer) ; Parameter(const S : StringType(string)) ))
+        :
+        Integer
+        ;
+      RoutineBody
+        VarSection
+          var
+          VarDeclaration(Flags : TFlags ;)
+          VarDeclaration(Ok : Boolean ;)
+          VarDeclaration(R : Double ;)
+          VarDeclaration(P : Pointer ;)
+          VarDeclaration(Obj : TObject ;)
+          VarDeclaration(List : GenericName(TList TypeArgumentList(< Integer >)) ;)
+          VarDeclaration
+            Map
+            :
+            GenericName
+              TDictionary
+              TypeArgumentList(< StringType(string) , GenericName(TList TypeArgumentList(< Integer >)) >)
+            ;
+          VarDeclaration(Square : GenericName(TFunc TypeArgumentList(< Integer , Integer >)) ;)
+          VarDeclaration(Hex , Bin , Big : Int64 ;)
+          VarDeclaration(C : Char ;)
+          VarDeclaration(T : StringType(string) ;)
+        Compound
+          begin
+          Assignment
+            Result
+            :=
+            Binary(Binary(A + Binary(B * 2)) - Binary(Binary(Parenthesized(( Binary(A - B) )) div 3) mod 4))
+          ;
+          Assignment(R := Binary(Binary(A / B) + Binary(1.5e-3 * Unary(- A))))
+          ;
+          Assignment
+            Result
+            :=
+            Binary
+              Binary(Binary(Result shl 2) or Parenthesized(( Binary(Result shr 1) )))
+              xor
+              Binary($0F and Unary(not B))
+          ;
+          Assignment
+            Ok
+            :=
+            Binary
+              Binary(Parenthesized(( Binary(A > B) )) and Parenthesized(( Binary(A <> 0) )))
+              or
+              Binary(Unary(not Parenthesized(( Binary(B >= 10) ))) and Parenthesized(( Binary(A <= B) )))
+          ;
+          Assignment(Ok := Binary(A = B))
+          ;
+          Assignment(Hex := $7FFF_FFFF)
+          ;
+          Assignment(Bin := %1011)
+          ;
+          Assignment(Big := 1_000_000_000)
+          ;
+          Assignment(C := #65)
+          ;
+          Assignment(Flags := SetConstructor([ fA , fC ]))
+          ;
+          Assignment
+            Flags
+            :=
+            Binary
+              Binary(Flags + SetConstructor([ fB ]))
+              -
+              Binary(SetConstructor([ ]) * SetConstructor([ Range(fA .. fC) ]))
+          ;
+          Assignment(Ok := Binary(fA in Flags))
+          ;
+          Assignment(Ok := Binary(fB not in Flags))
+          ;
+          Assignment
+            Ok
+            :=
+            Binary
+              Invocation(Ord ArgumentList(( Index(S [ 1 ]) )))
+              in
+              SetConstructor
+                [
+                Range(Invocation(Ord ArgumentList(( '0' ))) .. Invocation(Ord ArgumentList(( '9' ))))
+                ,
+                95
+                ]
+          ;
+          Assignment(Obj := MemberAccess(TObject . Create))
+          ;
+          Assignment(Ok := Binary(Obj is TComponent))
+          ;
+          Assignment(Ok := Binary(Obj is not TComponent))
+          ;
+          Assignment(Ok := Binary(Parenthesized(( Binary(Obj as TComponent) )) <> nil))
+          ;
+          Assignment(P := AddressOf(@ Result))
+          ;
+          Assignment(Result := Dereference(Invocation(PInteger ArgumentList(( P ))) ^))
+          ;
+          Assignment
+            P
+            :=
+            Invocation
+              Pointer
+              ArgumentList
+                (
+                Binary
+                  Invocation(NativeInt ArgumentList(( P )))
+                  +
+                  Invocation(SizeOf ArgumentList(( Integer )))
+                )
+          ;
+          Assignment
+            Result
+            :=
+            Binary
+              Binary
+                Invocation(Integer ArgumentList(( fB )))
+                +
+                Invocation(Length ArgumentList(( Invocation(StringType(string) ArgumentList(( S ))) )))
+              +
+              Invocation(Ord ArgumentList(( Invocation(AnsiChar ArgumentList(( 'x' ))) )))
+          ;
+          Assignment(List := MemberAccess(GenericName(TList TypeArgumentList(< Integer >)) . Create))
+          ;
+          Assignment
+            Map
+            :=
+            MemberAccess
+              GenericName
+                TDictionary
+                TypeArgumentList(< StringType(string) , GenericName(TList TypeArgumentList(< Integer >)) >)
+              .
+              Create
+          ;
+          Expression(Invocation(MemberAccess(Map . Add) ArgumentList(( S , List ))))
+          ;
+          Expression
+            Invocation
+              MemberAccess(List . Sort)
+              ArgumentList(( MemberAccess(GenericName(TComparer TypeArgumentList(< Integer >)) . Default) ))
+          ;
+          Assignment
+            Result
+            :=
+            Binary
+              Invocation(Default ArgumentList(( Integer )))
+              +
+              Invocation(SizeOf ArgumentList(( GenericName(TArray TypeArgumentList(< Byte >)) )))
+          ;
+          Assignment(Ok := Binary(A < B))
+          ;
+          Assignment(Ok := Binary(Parenthesized(( Binary(A < B) )) = Parenthesized(( Binary(B > A) ))))
+          ;
+          Assignment
+            Square
+            :=
+            AnonymousMethod
+              function
+              ParameterList(( Parameter(X : Integer) ))
+              :
+              Integer
+              Compound(begin Assignment(Result := Binary(X * X)) ; Empty end)
+          ;
+          Assignment(Result := Invocation(Square ArgumentList(( Result ))))
+          ;
+          Expression
+            Invocation
+              MemberAccess(TThread . Queue)
+              ArgumentList
+                (
+                nil
+                ,
+                AnonymousMethod
+                  procedure
+                  VarSection(var VarDeclaration(Local : Integer ;))
+                  Compound
+                    begin
+                    Assignment(Local := 0)
+                    ;
+                    Expression(Invocation(WriteLn ArgumentList(( Local ))))
+                    ;
+                    Empty
+                    end
+                )
+          ;
+          Assignment(Result := Conditional(if Binary(A > B) then A else B))
+          ;
+          Assignment
+            T
+            :=
+            Binary('sign: ' + Parenthesized(( Conditional(if Binary(A < 0) then '-' else '+') )))
+          ;
+          Assignment(T := Binary(Binary(Binary('It''s ' + S) + #13#10) + 'end'#0))
+          ;
+          Assignment(T := Invocation(Format ArgumentList(( '%d of %d' , SetConstructor([ A , B ]) ))))
+          ;
+          Assignment
+            T
+            :=
+            Binary
+              Binary
+                Binary(T + Invocation(Chr ArgumentList(( 10 ))))
+                +
+                Index(T [ Invocation(Length ArgumentList(( T ))) ])
+              +
+              Invocation(Copy ArgumentList(( T , 2 , 3 )))
+          ;
+          Assignment(T := '''\n    A multiline string\n    of two lines\n    ''')
+          ;
+          Assignment(Index(MemberAccess(List . Items) [ 0 ]) := MemberAccess(List . Count))
+          ;
+          Assignment
+            Result
+            :=
+            Binary
+              Index(MemberAccess(List . Items) [ Binary(MemberAccess(List . Count) - 1) ])
+              +
+              Index(List [ 0 ])
+          ;
+          Assignment(Result := MemberAccess(Index(Map [ S ]) . Count))
+          ;
+          Expression(Invocation(Write ArgumentList(( Argument(A : 4) , Argument(R : 10 : 3) ))))
+          ;
+          Expression(MemberAccess(List . Free))
+          ;
+          Expression(Invocation(FreeAndNil ArgumentList(( Map ))))
+          ;
+          Empty
+          end
+        ;
+  end
+  .
+  

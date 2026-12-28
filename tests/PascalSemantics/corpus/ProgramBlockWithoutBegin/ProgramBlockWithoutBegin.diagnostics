@@ -1,0 +1,2 @@
+ProgramBlockWithoutBegin.dpr(11,3) H2164: Variable 'J' is declared but never used in 'ProgramBlockWithoutBegin'
+ProgramBlockWithoutBegin.dpr(20,1) W1011: Text after final 'END.' - ignored by compiler

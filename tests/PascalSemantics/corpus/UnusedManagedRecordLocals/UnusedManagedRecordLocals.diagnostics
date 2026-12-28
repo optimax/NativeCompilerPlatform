@@ -1,0 +1,6 @@
+UnusedManagedRecordLocals.dpr(65,3) H2164: Variable 'D' is declared but never used in 'Locals'
+UnusedManagedRecordLocals.dpr(66,3) H2164: Variable 'B' is declared but never used in 'Locals'
+UnusedManagedRecordLocals.dpr(67,3) H2164: Variable 'S' is declared but never used in 'Locals'
+UnusedManagedRecordLocals.dpr(68,3) H2164: Variable 'I' is declared but never used in 'Locals'
+UnusedManagedRecordLocals.dpr(54,3) H2164: Variable 'G' is declared but never used in 'UnusedManagedRecordLocals'
+UnusedManagedRecordLocals.dpr(55,3) H2164: Variable 'GK' is declared but never used in 'UnusedManagedRecordLocals'

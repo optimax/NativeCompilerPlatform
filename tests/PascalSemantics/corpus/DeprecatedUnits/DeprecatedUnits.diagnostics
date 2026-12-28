@@ -1,0 +1,5 @@
+DeprecatedUnits.dpr(11,3) W1006: Unit 'DeprecatedUnitA' is deprecated
+DeprecatedUnits.dpr(12,3) W1006: Unit 'DeprecatedUnitB' is deprecated
+DeprecatedUnits.dpr(13,3) W1005: Unit 'DeprecatedUnitC' is specific to a platform
+DeprecatedUnits.dpr(14,3) W1007: Unit 'DeprecatedUnitD' is experimental
+DeprecatedUnits.dpr(15,3) W1004: Unit 'DeprecatedUnitE' is specific to a library

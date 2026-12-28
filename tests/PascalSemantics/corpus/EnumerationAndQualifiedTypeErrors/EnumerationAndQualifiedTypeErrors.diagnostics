@@ -1,0 +1,32 @@
+EnumerationAndQualifiedTypeErrors.dpr(11,9) E2029: Identifier expected but number found
+EnumerationAndQualifiedTypeErrors.dpr(12,9) E2029: Identifier expected but number found
+EnumerationAndQualifiedTypeErrors.dpr(12,34) E2029: ',' or ')' expected but ';' found
+EnumerationAndQualifiedTypeErrors.dpr(13,9) E2029: Identifier expected but number found
+EnumerationAndQualifiedTypeErrors.dpr(13,32) E2029: ',' or ')' expected but ';' found
+EnumerationAndQualifiedTypeErrors.dpr(14,9) E2029: Identifier expected but number found
+EnumerationAndQualifiedTypeErrors.dpr(15,9) E2004: Identifier redeclared: 'A'
+EnumerationAndQualifiedTypeErrors.dpr(15,24) E2004: Identifier redeclared: 'deprecated'
+EnumerationAndQualifiedTypeErrors.dpr(16,9) E2029: Identifier expected but number found
+EnumerationAndQualifiedTypeErrors.dpr(16,24) E2004: Identifier redeclared: 'deprecated'
+EnumerationAndQualifiedTypeErrors.dpr(16,35) E2029: ',' or ')' expected but string constant found
+EnumerationAndQualifiedTypeErrors.dpr(19,16) E2003: Undeclared identifier: 'Unit1'
+EnumerationAndQualifiedTypeErrors.dpr(19,30) E2067: Missing parameter type
+EnumerationAndQualifiedTypeErrors.dpr(21,8) E2010: Incompatible types: 'Integer' and 'Char'
+EnumerationAndQualifiedTypeErrors.dpr(24,16) E2003: Undeclared identifier: 'AVeryLongUnitName'
+EnumerationAndQualifiedTypeErrors.dpr(24,33) E2029: ';', ')' or '=' expected but '.' found
+EnumerationAndQualifiedTypeErrors.dpr(26,8) E2010: Incompatible types: 'Integer' and 'Char'
+EnumerationAndQualifiedTypeErrors.dpr(29,16) E2003: Undeclared identifier: 'AnotherLongUnitName'
+EnumerationAndQualifiedTypeErrors.dpr(29,35) E2029: ';', ')' or '=' expected but '.' found
+EnumerationAndQualifiedTypeErrors.dpr(33,16) E2003: Undeclared identifier: 'Unit3'
+EnumerationAndQualifiedTypeErrors.dpr(33,47) E2067: Missing parameter type
+EnumerationAndQualifiedTypeErrors.dpr(39,7) E2003: Undeclared identifier: 'YetAnotherLongName'
+EnumerationAndQualifiedTypeErrors.dpr(39,25) E2029: ';' expected but '.' found
+EnumerationAndQualifiedTypeErrors.dpr(41,8) E2003: Undeclared identifier: 'FieldLongUnitName'
+EnumerationAndQualifiedTypeErrors.dpr(41,25) E2029: ';' expected but '.' found
+EnumerationAndQualifiedTypeErrors.dpr(46,6) E2007: Constant or type identifier expected
+EnumerationAndQualifiedTypeErrors.dpr(46,20) E2029: ',' or ':' expected but ';' found
+EnumerationAndQualifiedTypeErrors.dpr(47,6) E2003: Undeclared identifier: 'AFourthLongUnitName'
+EnumerationAndQualifiedTypeErrors.dpr(47,25) E2029: ';' expected but '.' found
+EnumerationAndQualifiedTypeErrors.dpr(48,6) E2003: Undeclared identifier: 'Unit2'
+EnumerationAndQualifiedTypeErrors.dpr(48,41) E2029: ',' or ':' expected but ';' found
+EnumerationAndQualifiedTypeErrors.dpr(52,8) E2010: Incompatible types: 'Integer' and 'Char'

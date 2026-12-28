@@ -1,0 +1,28 @@
+ConcatCharErrors.dpr(32,19) E2015: Operator not applicable to this operand type
+ConcatCharErrors.dpr(33,19) E2015: Operator not applicable to this operand type
+ConcatCharErrors.dpr(34,19) E2015: Operator not applicable to this operand type
+ConcatCharErrors.dpr(35,24) E2015: Operator not applicable to this operand type
+ConcatCharErrors.dpr(36,19) E2015: Operator not applicable to this operand type
+ConcatCharErrors.dpr(37,19) E2015: Operator not applicable to this operand type
+ConcatCharErrors.dpr(38,19) E2008: Incompatible types
+ConcatCharErrors.dpr(39,19) E2008: Incompatible types
+ConcatCharErrors.dpr(40,19) E2008: Incompatible types
+ConcatCharErrors.dpr(41,19) E2008: Incompatible types
+ConcatCharErrors.dpr(42,19) E2008: Incompatible types
+ConcatCharErrors.dpr(43,19) E2008: Incompatible types
+ConcatCharErrors.dpr(44,18) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+ConcatCharErrors.dpr(44,18) E2008: Incompatible types
+ConcatCharErrors.dpr(45,18) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+ConcatCharErrors.dpr(45,18) E2008: Incompatible types
+ConcatCharErrors.dpr(46,21) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+ConcatCharErrors.dpr(46,21) E2008: Incompatible types
+ConcatCharErrors.dpr(47,19) E2008: Incompatible types
+ConcatCharErrors.dpr(48,18) E2008: Incompatible types
+ConcatCharErrors.dpr(49,19) E2008: Incompatible types
+ConcatCharErrors.dpr(50,20) E2008: Incompatible types
+ConcatCharErrors.dpr(51,19) E2008: Incompatible types
+ConcatCharErrors.dpr(52,18) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+ConcatCharErrors.dpr(52,18) E2008: Incompatible types
+ConcatCharErrors.dpr(53,19) E2008: Incompatible types
+ConcatCharErrors.dpr(54,19) E2008: Incompatible types
+ConcatCharErrors.dpr(55,22) E2015: Operator not applicable to this operand type

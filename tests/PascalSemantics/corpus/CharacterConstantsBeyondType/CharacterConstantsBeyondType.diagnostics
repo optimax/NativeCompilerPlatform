@@ -1,0 +1,53 @@
+CharacterConstantsBeyondType.dpr(19,18) W1061: Narrowing given WideChar constant (#$012C) to AnsiChar lost information
+CharacterConstantsBeyondType.dpr(20,14) E2010: Incompatible types: 'Char' and 'string'
+CharacterConstantsBeyondType.dpr(21,9) W1061: Narrowing given WideChar constant (#$012C) to AnsiChar lost information
+CharacterConstantsBeyondType.dpr(45,8) W1061: Narrowing given WideChar constant (#$012C) to AnsiChar lost information
+CharacterConstantsBeyondType.dpr(47,8) W1061: Narrowing given WideChar constant (#$0100) to AnsiChar lost information
+CharacterConstantsBeyondType.dpr(48,8) W1061: Narrowing given WideChar constant (#$03A9) to AnsiChar lost information
+CharacterConstantsBeyondType.dpr(51,8) W1061: Narrowing given WideChar constant (#$FFFF) to AnsiChar lost information
+CharacterConstantsBeyondType.dpr(52,8) W1061: Narrowing given WideChar constant (#$D800) to AnsiChar lost information
+CharacterConstantsBeyondType.dpr(53,8) W1061: Narrowing given WideChar constant (#$012C) to AnsiChar lost information
+CharacterConstantsBeyondType.dpr(58,8) W1061: Narrowing given WideChar constant (#$012D) to AnsiChar lost information
+CharacterConstantsBeyondType.dpr(59,8) W1061: Narrowing given WideChar constant (#$012D) to AnsiChar lost information
+CharacterConstantsBeyondType.dpr(60,8) W1061: Narrowing given WideChar constant (#$012B) to AnsiChar lost information
+CharacterConstantsBeyondType.dpr(61,8) W1061: Narrowing given WideChar constant (#$012C) to AnsiChar lost information
+CharacterConstantsBeyondType.dpr(62,8) W1061: Narrowing given WideChar constant (#$012C) to AnsiChar lost information
+CharacterConstantsBeyondType.dpr(63,8) W1061: Narrowing given WideChar constant (#$012C) to AnsiChar lost information
+CharacterConstantsBeyondType.dpr(64,8) W1061: Narrowing given WideChar constant (#$012C) to AnsiChar lost information
+CharacterConstantsBeyondType.dpr(65,8) W1061: Narrowing given WideChar constant (#$FFFF) to AnsiChar lost information
+CharacterConstantsBeyondType.dpr(67,8) W1061: Narrowing given WideChar constant (#$1170) to AnsiChar lost information
+CharacterConstantsBeyondType.dpr(68,9) W1061: Narrowing given WideChar constant (#$012C) to AnsiChar lost information
+CharacterConstantsBeyondType.dpr(71,9) W1061: Narrowing given WideChar constant (#$012D) to AnsiChar lost information
+CharacterConstantsBeyondType.dpr(72,17) W1061: Narrowing given WideChar constant (#$012C) to AnsiChar lost information
+CharacterConstantsBeyondType.dpr(75,13) W1061: Narrowing given WideChar constant (#$012C) to AnsiChar lost information
+CharacterConstantsBeyondType.dpr(76,9) W1061: Narrowing given WideChar constant (#$012C) to AnsiChar lost information
+CharacterConstantsBeyondType.dpr(77,12) W1061: Narrowing given WideChar constant (#$012C) to AnsiChar lost information
+CharacterConstantsBeyondType.dpr(79,5) W1061: Narrowing given WideChar constant (#$012C) to AnsiChar lost information
+CharacterConstantsBeyondType.dpr(83,5) W1061: Narrowing given WideChar constant (#$012C) to AnsiChar lost information
+CharacterConstantsBeyondType.dpr(87,5) W1061: Narrowing given WideChar constant (#$012C) to AnsiChar lost information
+CharacterConstantsBeyondType.dpr(87,5) E2030: Duplicate case label
+CharacterConstantsBeyondType.dpr(90,10) W1061: Narrowing given WideChar constant (#$012C) to AnsiChar lost information
+CharacterConstantsBeyondType.dpr(90,5) E2011: Low bound exceeds high bound
+CharacterConstantsBeyondType.dpr(97,5) E2030: Duplicate case label
+CharacterConstantsBeyondType.dpr(100,5) E1012: Constant expression violates subrange bounds
+CharacterConstantsBeyondType.dpr(100,5) W1018: Case label outside of range of case expression
+CharacterConstantsBeyondType.dpr(102,9) W1061: Narrowing given WideChar constant (#$0100) to AnsiChar lost information
+CharacterConstantsBeyondType.dpr(103,9) W1061: Narrowing given WideChar constant (#$0100) to AnsiChar lost information
+CharacterConstantsBeyondType.dpr(106,14) W1061: Narrowing given WideChar constant (#$0105) to AnsiChar lost information
+CharacterConstantsBeyondType.dpr(107,14) W1061: Narrowing given WideChar constant (#$012C) to AnsiChar lost information
+CharacterConstantsBeyondType.dpr(108,14) W1061: Narrowing given WideChar constant (#$012C) to AnsiChar lost information
+CharacterConstantsBeyondType.dpr(108,10) E2010: Incompatible types: 'Integer' and 'AnsiChar'
+CharacterConstantsBeyondType.dpr(109,14) W1061: Narrowing given WideChar constant (#$012C) to AnsiChar lost information
+CharacterConstantsBeyondType.dpr(111,10) E2015: Operator not applicable to this operand type
+CharacterConstantsBeyondType.dpr(112,10) E2015: Operator not applicable to this operand type
+CharacterConstantsBeyondType.dpr(113,10) E2015: Operator not applicable to this operand type
+CharacterConstantsBeyondType.dpr(114,10) E2015: Operator not applicable to this operand type
+CharacterConstantsBeyondType.dpr(116,13) E2015: Operator not applicable to this operand type
+CharacterConstantsBeyondType.dpr(122,7) E2010: Incompatible types: 'AnsiChar' and 'Char'
+CharacterConstantsBeyondType.dpr(123,7) E2010: Incompatible types: 'AnsiChar' and 'Char'
+CharacterConstantsBeyondType.dpr(125,8) E2010: Incompatible types: 'Char' and 'string'
+CharacterConstantsBeyondType.dpr(126,8) E2010: Incompatible types: 'Char' and 'string'
+CharacterConstantsBeyondType.dpr(127,8) E2010: Incompatible types: 'Char' and 'string'
+CharacterConstantsBeyondType.dpr(129,8) E2010: Incompatible types: 'AnsiChar' and 'string'
+CharacterConstantsBeyondType.dpr(130,8) E2010: Incompatible types: 'AnsiChar' and 'string'
+CharacterConstantsBeyondType.dpr(131,12) E2008: Incompatible types

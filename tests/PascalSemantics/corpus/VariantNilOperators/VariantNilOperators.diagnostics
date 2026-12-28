@@ -1,0 +1,45 @@
+VariantNilOperators.dpr(30,10) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantNilOperators.dpr(30,10) E2008: Incompatible types
+VariantNilOperators.dpr(31,10) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantNilOperators.dpr(31,10) E2008: Incompatible types
+VariantNilOperators.dpr(32,12) E2008: Incompatible types
+VariantNilOperators.dpr(33,11) W1058: Implicit string cast with potential data loss from 'OleVariant' to 'ShortString'
+VariantNilOperators.dpr(33,11) E2008: Incompatible types
+VariantNilOperators.dpr(34,10) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantNilOperators.dpr(34,10) E2008: Incompatible types
+VariantNilOperators.dpr(35,8) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantNilOperators.dpr(35,8) E2008: Incompatible types
+VariantNilOperators.dpr(36,10) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantNilOperators.dpr(36,10) E2008: Incompatible types
+VariantNilOperators.dpr(37,11) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantNilOperators.dpr(37,11) E2008: Incompatible types
+VariantNilOperators.dpr(38,10) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantNilOperators.dpr(38,10) E2008: Incompatible types
+VariantNilOperators.dpr(39,11) W1058: Implicit string cast with potential data loss from 'TV2' to 'ShortString'
+VariantNilOperators.dpr(39,11) E2008: Incompatible types
+VariantNilOperators.dpr(40,12) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantNilOperators.dpr(40,12) E2008: Incompatible types
+VariantNilOperators.dpr(41,10) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantNilOperators.dpr(41,10) E2008: Incompatible types
+VariantNilOperators.dpr(42,10) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantNilOperators.dpr(42,10) E2008: Incompatible types
+VariantNilOperators.dpr(43,10) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantNilOperators.dpr(43,10) E2008: Incompatible types
+VariantNilOperators.dpr(44,11) W1058: Implicit string cast with potential data loss from 'OleVariant' to 'ShortString'
+VariantNilOperators.dpr(44,11) E2008: Incompatible types
+VariantNilOperators.dpr(45,11) W1058: Implicit string cast with potential data loss from 'OleVariant' to 'ShortString'
+VariantNilOperators.dpr(45,11) E2008: Incompatible types
+VariantNilOperators.dpr(46,12) E2008: Incompatible types
+VariantNilOperators.dpr(47,12) E2008: Incompatible types
+VariantNilOperators.dpr(48,10) E2015: Operator not applicable to this operand type
+VariantNilOperators.dpr(49,10) E2015: Operator not applicable to this operand type
+VariantNilOperators.dpr(50,10) E2015: Operator not applicable to this operand type
+VariantNilOperators.dpr(51,10) E2015: Operator not applicable to this operand type
+VariantNilOperators.dpr(52,10) E2015: Operator not applicable to this operand type
+VariantNilOperators.dpr(53,10) E2015: Operator not applicable to this operand type
+VariantNilOperators.dpr(54,10) E2015: Operator not applicable to this operand type
+VariantNilOperators.dpr(55,11) E2015: Operator not applicable to this operand type
+VariantNilOperators.dpr(56,12) E2015: Operator not applicable to this operand type
+VariantNilOperators.dpr(57,12) E2015: Operator not applicable to this operand type
+VariantNilOperators.dpr(58,12) E2015: Operator not applicable to this operand type
+VariantNilOperators.dpr(59,8) E2010: Incompatible types: 'Variant' and 'Pointer'

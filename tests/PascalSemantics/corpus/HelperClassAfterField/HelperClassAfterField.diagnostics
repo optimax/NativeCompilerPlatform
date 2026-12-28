@@ -1,0 +1,31 @@
+HelperClassAfterField.dpr(27,5) E2599: Field definition not allowed in helper type
+HelperClassAfterField.dpr(29,21) E2398: Class methods in record types must be static
+HelperClassAfterField.dpr(32,5) E2599: Field definition not allowed in helper type
+HelperClassAfterField.dpr(33,21) E2376: STATIC can only be used on non-virtual class methods
+HelperClassAfterField.dpr(37,5) E2599: Field definition not allowed in helper type
+HelperClassAfterField.dpr(38,21) E2376: STATIC can only be used on non-virtual class methods
+HelperClassAfterField.dpr(42,5) E2599: Field definition not allowed in helper type
+HelperClassAfterField.dpr(42,18) E2029: 'END' expected but ';' found
+HelperClassAfterField.dpr(46,5) E2599: Field definition not allowed in helper type
+HelperClassAfterField.dpr(48,21) E2398: Class methods in record types must be static
+HelperClassAfterField.dpr(51,21) E2398: Class methods in record types must be static
+HelperClassAfterField.dpr(54,5) E2599: Field definition not allowed in helper type
+HelperClassAfterField.dpr(58,5) E2599: Field definition not allowed in helper type
+HelperClassAfterField.dpr(63,5) E2599: Field definition not allowed in helper type
+HelperClassAfterField.dpr(63,16) E2029: 'END' expected but '=' found
+HelperClassAfterField.dpr(65,5) E2599: Field definition not allowed in helper type
+HelperClassAfterField.dpr(65,19) E2029: 'END' expected but '=' found
+HelperClassAfterField.dpr(66,5) E2599: Field definition not allowed in helper type
+HelperClassAfterField.dpr(66,16) E2029: 'END' expected but '=' found
+HelperClassAfterField.dpr(66,29) E2029: 'END' expected but ';' found
+HelperClassAfterField.dpr(70,5) E2599: Field definition not allowed in helper type
+HelperClassAfterField.dpr(70,16) E2029: 'END' expected but '=' found
+HelperClassAfterField.dpr(71,5) E2599: Field definition not allowed in helper type
+HelperClassAfterField.dpr(74,5) E2599: Field definition not allowed in helper type
+HelperClassAfterField.dpr(82,15) E2037: Declaration of 'C5' differs from previous declaration
+HelperClassAfterField.dpr(84,20) E2037: Declaration of 'C6' differs from previous declaration
+HelperClassAfterField.dpr(87,21) E2037: Declaration of 'C9' differs from previous declaration
+HelperClassAfterField.dpr(96,11) E2076: This form of method call only allowed for class methods or constructor
+HelperClassAfterField.dpr(38,21) E2065: Unsatisfied forward or external declaration: 'TH3.C5'
+HelperClassAfterField.dpr(43,20) E2065: Unsatisfied forward or external declaration: 'TH4.C6'
+HelperClassAfterField.dpr(55,21) E2065: Unsatisfied forward or external declaration: 'TH6.C9'

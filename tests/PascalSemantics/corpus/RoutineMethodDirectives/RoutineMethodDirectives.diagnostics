@@ -1,0 +1,16 @@
+RoutineMethodDirectives.dpr(11,15) E2070: Unknown directive: 'dispid'
+RoutineMethodDirectives.dpr(15,15) E2070: Unknown directive: 'virtual'
+RoutineMethodDirectives.dpr(19,15) E2070: Unknown directive: 'dynamic'
+RoutineMethodDirectives.dpr(23,24) E2070: Unknown directive: 'override'
+RoutineMethodDirectives.dpr(27,15) E2070: Unknown directive: 'abstract'
+RoutineMethodDirectives.dpr(31,15) E2070: Unknown directive: 'message'
+RoutineMethodDirectives.dpr(35,15) E2070: Unknown directive: 'reintroduce'
+RoutineMethodDirectives.dpr(35,28) E2070: Unknown directive: 'final'
+RoutineMethodDirectives.dpr(39,23) E2070: Unknown directive: 'virtual'
+RoutineMethodDirectives.dpr(45,3) E2070: Unknown directive: 'dispid'
+RoutineMethodDirectives.dpr(46,3) E2029: Declaration expected but number found
+RoutineMethodDirectives.dpr(51,15) E2070: Unknown directive: 'dispid'
+RoutineMethodDirectives.dpr(51,32) E2029: Declaration expected but number found
+RoutineMethodDirectives.dpr(56,16) E2070: Unknown directive: 'virtual'
+RoutineMethodDirectives.dpr(61,20) E2070: Unknown directive: 'virtual'
+RoutineMethodDirectives.dpr(68,16) E2070: Unknown directive: 'virtual'

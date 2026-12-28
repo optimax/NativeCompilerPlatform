@@ -1,0 +1,5 @@
+TextAfterEndBrace.pas(9,35) W1011: Text after final 'END.' - ignored by compiler
+TextAfterEndWords.pas(11,1) W1011: Text after final 'END.' - ignored by compiler
+TextAfterEndSlash.pas(12,14) W1011: Text after final 'END.' - ignored by compiler
+TextAfterEndOpen.pas(11,1) W1011: Text after final 'END.' - ignored by compiler
+TextAfterEnd.dpr(14,1) W1011: Text after final 'END.' - ignored by compiler

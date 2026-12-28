@@ -1,0 +1,11 @@
+GenericSizeOfIncomplete.dpr(30,23) E2086: Type 'TDuo<T>' is not yet completely defined
+GenericSizeOfIncomplete.dpr(31,23) E2086: Type 'TArray<T>' is not yet completely defined
+GenericSizeOfIncomplete.dpr(48,22) E2086: Type 'TDuo<T>' is not yet completely defined
+GenericSizeOfIncomplete.dpr(51,22) E2086: Type 'TPair<TKey,TValue>' is not yet completely defined
+GenericSizeOfIncomplete.dpr(53,26) E2086: Type 'TArray<T>' is not yet completely defined
+GenericSizeOfIncomplete.dpr(55,37) E2086: Type 'TG6<T>' is not yet completely defined
+GenericSizeOfIncomplete.dpr(63,32) E2086: Type 'TG7<T>' is not yet completely defined
+GenericSizeOfIncomplete.dpr(64,32) E2086: Type 'TG8<T>' is not yet completely defined
+GenericSizeOfIncomplete.dpr(64,52) E2086: Type 'TG8<T>' is not yet completely defined
+GenericSizeOfIncomplete.dpr(65,33) E2086: Type 'TG9<T>' is not yet completely defined
+GenericSizeOfIncomplete.dpr(66,33) E2086: Type 'TG9<T>' is not yet completely defined

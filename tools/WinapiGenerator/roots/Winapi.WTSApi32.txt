@@ -1,0 +1,8 @@
+# The names of Delphi's Winapi.WTSApi32 that the VCL names, Delphi's names (TO-DO-PAS "Compile VCL: The Other Windows
+# Units the VCL Uses"); what each needs is declared with it.
+
+WTSRegisterSessionNotification
+WTSUnRegisterSessionNotification
+NOTIFY_FOR_THIS_SESSION
+WTS_REMOTE_CONNECT
+WTS_CONSOLE_CONNECT

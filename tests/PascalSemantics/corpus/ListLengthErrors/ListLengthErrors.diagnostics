@@ -1,0 +1,17 @@
+ListLengthErrors.dpr(14,18) E2008: Incompatible types
+ListLengthErrors.dpr(15,16) E2008: Incompatible types
+ListLengthErrors.dpr(16,15) E2008: Incompatible types
+ListLengthErrors.dpr(17,18) E2008: Incompatible types
+ListLengthErrors.dpr(18,18) E2008: Incompatible types
+ListLengthErrors.dpr(19,18) E2008: Incompatible types
+ListLengthErrors.dpr(20,16) E2008: Incompatible types
+ListLengthErrors.dpr(21,15) E2008: Incompatible types
+ListLengthErrors.dpr(22,18) E2008: Incompatible types
+ListLengthErrors.dpr(23,22) E2015: Operator not applicable to this operand type
+ListLengthErrors.dpr(24,22) E2015: Operator not applicable to this operand type
+ListLengthErrors.dpr(25,28) E2015: Operator not applicable to this operand type
+ListLengthErrors.dpr(26,19) E2003: Undeclared identifier: 'Missing'
+ListLengthErrors.dpr(27,8) E2010: Incompatible types: 'string' and 'Int64'
+ListLengthErrors.dpr(28,8) E2010: Incompatible types: 'string' and 'Int64'
+ListLengthErrors.dpr(29,8) E2010: Incompatible types: 'string' and 'Int64'
+ListLengthErrors.dpr(30,20) E2029: ')' expected but '+' found

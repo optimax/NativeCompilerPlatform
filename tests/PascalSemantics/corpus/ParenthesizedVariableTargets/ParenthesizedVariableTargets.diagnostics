@@ -1,0 +1,38 @@
+ParenthesizedVariableTargets.dpr(58,3) E2064: Left side cannot be assigned to
+ParenthesizedVariableTargets.dpr(59,7) E2064: Left side cannot be assigned to
+ParenthesizedVariableTargets.dpr(60,3) E2064: Left side cannot be assigned to
+ParenthesizedVariableTargets.dpr(61,3) E2064: Left side cannot be assigned to
+ParenthesizedVariableTargets.dpr(62,8) E2197: Constant object cannot be passed as var parameter
+ParenthesizedVariableTargets.dpr(63,8) E2197: Constant object cannot be passed as var parameter
+ParenthesizedVariableTargets.dpr(68,3) E2064: Left side cannot be assigned to
+ParenthesizedVariableTargets.dpr(69,3) E2064: Left side cannot be assigned to
+ParenthesizedVariableTargets.dpr(70,8) E2197: Constant object cannot be passed as var parameter
+ParenthesizedVariableTargets.dpr(83,3) E2064: Left side cannot be assigned to
+ParenthesizedVariableTargets.dpr(84,3) E2064: Left side cannot be assigned to
+ParenthesizedVariableTargets.dpr(85,7) E2064: Left side cannot be assigned to
+ParenthesizedVariableTargets.dpr(86,7) E2064: Left side cannot be assigned to
+ParenthesizedVariableTargets.dpr(87,8) E2197: Constant object cannot be passed as var parameter
+ParenthesizedVariableTargets.dpr(88,8) E2197: Constant object cannot be passed as var parameter
+ParenthesizedVariableTargets.dpr(89,11) E2197: Constant object cannot be passed as var parameter
+ParenthesizedVariableTargets.dpr(93,3) E2064: Left side cannot be assigned to
+ParenthesizedVariableTargets.dpr(94,7) E2064: Left side cannot be assigned to
+ParenthesizedVariableTargets.dpr(95,8) E2197: Constant object cannot be passed as var parameter
+ParenthesizedVariableTargets.dpr(96,3) E2064: Left side cannot be assigned to
+ParenthesizedVariableTargets.dpr(97,3) E2064: Left side cannot be assigned to
+ParenthesizedVariableTargets.dpr(98,3) E2064: Left side cannot be assigned to
+ParenthesizedVariableTargets.dpr(99,8) E2197: Constant object cannot be passed as var parameter
+ParenthesizedVariableTargets.dpr(100,8) E2197: Constant object cannot be passed as var parameter
+ParenthesizedVariableTargets.dpr(102,3) E2064: Left side cannot be assigned to
+ParenthesizedVariableTargets.dpr(103,3) E2064: Left side cannot be assigned to
+ParenthesizedVariableTargets.dpr(105,3) E2064: Left side cannot be assigned to
+ParenthesizedVariableTargets.dpr(107,3) E2064: Left side cannot be assigned to
+ParenthesizedVariableTargets.dpr(109,3) E2064: Left side cannot be assigned to
+ParenthesizedVariableTargets.dpr(110,3) E2064: Left side cannot be assigned to
+ParenthesizedVariableTargets.dpr(111,3) E2064: Left side cannot be assigned to
+ParenthesizedVariableTargets.dpr(112,8) E2197: Constant object cannot be passed as var parameter
+ParenthesizedVariableTargets.dpr(114,3) E2064: Left side cannot be assigned to
+ParenthesizedVariableTargets.dpr(115,10) W1057: Implicit string cast from 'ShortString' to 'string'
+ParenthesizedVariableTargets.dpr(115,10) E2064: Left side cannot be assigned to
+ParenthesizedVariableTargets.dpr(116,12) E2197: Constant object cannot be passed as var parameter
+ParenthesizedVariableTargets.dpr(117,8) E2064: Left side cannot be assigned to
+ParenthesizedVariableTargets.dpr(118,15) E2064: Left side cannot be assigned to

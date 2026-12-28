@@ -1,0 +1,20 @@
+AbsoluteFieldErrors.dpr(44,21) E2088: Variable name expected
+AbsoluteFieldErrors.dpr(45,24) E2088: Variable name expected
+AbsoluteFieldErrors.dpr(46,21) E2088: Variable name expected
+AbsoluteFieldErrors.dpr(47,21) E2088: Variable name expected
+AbsoluteFieldErrors.dpr(48,24) E2088: Variable name expected
+AbsoluteFieldErrors.dpr(49,21) E2088: Variable name expected
+AbsoluteFieldErrors.dpr(50,21) E2088: Variable name expected
+AbsoluteFieldErrors.dpr(51,21) E2088: Variable name expected
+AbsoluteFieldErrors.dpr(52,21) E2088: Variable name expected
+AbsoluteFieldErrors.dpr(53,22) E2088: Variable name expected
+AbsoluteFieldErrors.dpr(54,22) E2088: Variable name expected
+AbsoluteFieldErrors.dpr(55,22) E2088: Variable name expected
+AbsoluteFieldErrors.dpr(56,22) E2088: Variable name expected
+AbsoluteFieldErrors.dpr(57,22) E2088: Variable name expected
+AbsoluteFieldErrors.dpr(58,22) E2088: Variable name expected
+AbsoluteFieldErrors.dpr(59,24) E2003: Undeclared identifier: 'Missing'
+AbsoluteFieldErrors.dpr(67,3) E2064: Left side cannot be assigned to
+AbsoluteFieldErrors.dpr(68,7) E2064: Left side cannot be assigned to
+AbsoluteFieldErrors.dpr(72,3) E2064: Left side cannot be assigned to
+AbsoluteFieldErrors.dpr(73,7) E2064: Left side cannot be assigned to

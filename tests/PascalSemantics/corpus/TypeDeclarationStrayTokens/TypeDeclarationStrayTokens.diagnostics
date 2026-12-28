@@ -1,0 +1,23 @@
+TypeDeclarationStrayTokens.dpr(12,20) E1030: Invalid compiler directive: 'Named'
+TypeDeclarationStrayTokens.dpr(14,30) E1030: Invalid compiler directive: 'Second'
+TypeDeclarationStrayTokens.dpr(14,46) E2029: '=' expected but identifier 'Third' found
+TypeDeclarationStrayTokens.dpr(16,3) E1030: Invalid compiler directive: 'TNext'
+TypeDeclarationStrayTokens.dpr(17,23) E2029: ';' expected but identifier 'platform' found
+TypeDeclarationStrayTokens.dpr(18,29) E2029: ';' expected but identifier 'Stray' found
+TypeDeclarationStrayTokens.dpr(19,28) E2029: ';' expected but identifier 'experimental' found
+TypeDeclarationStrayTokens.dpr(19,40) E2029: '=' expected but ';' found
+TypeDeclarationStrayTokens.dpr(21,38) E2029: ';' expected but string constant found
+TypeDeclarationStrayTokens.dpr(22,20) E2029: ';' expected but '(' found
+TypeDeclarationStrayTokens.dpr(23,26) E2029: ';' expected but '(' found
+TypeDeclarationStrayTokens.dpr(24,31) E2029: ';' expected but '(' found
+TypeDeclarationStrayTokens.dpr(26,48) E2029: ';' expected but string constant found
+TypeDeclarationStrayTokens.dpr(27,43) E2029: ';' expected but '+' found
+TypeDeclarationStrayTokens.dpr(28,12) E2029: '=' expected but 'OF' found
+TypeDeclarationStrayTokens.dpr(28,32) E1030: Invalid compiler directive: 'Fourth'
+TypeDeclarationStrayTokens.dpr(29,18) E2029: '=' expected but '>' found
+TypeDeclarationStrayTokens.dpr(30,23) E1030: Invalid compiler directive: 'Fifth'
+TypeDeclarationStrayTokens.dpr(31,20) E1030: Invalid compiler directive: 'Sixth'
+TypeDeclarationStrayTokens.dpr(31,43) E1030: Invalid compiler directive: 'Eighth'
+TypeDeclarationStrayTokens.dpr(31,59) E2029: '=' expected but identifier 'Ninth' found
+TypeDeclarationStrayTokens.dpr(37,6) W1000: Symbol 'TMessage' is deprecated: 'old'
+TypeDeclarationStrayTokens.dpr(38,6) W1002: Symbol 'TRecord' is specific to a platform

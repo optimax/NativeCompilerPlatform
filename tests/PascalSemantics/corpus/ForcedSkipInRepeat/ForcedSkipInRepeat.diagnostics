@@ -1,0 +1,25 @@
+ForcedSkipInRepeat.dpr(19,18) E2029: ')' expected but ',' found
+ForcedSkipInRepeat.dpr(20,5) E2012: Type of expression must be BOOLEAN
+ForcedSkipInRepeat.dpr(21,3) E2029: 'END' expected but 'UNTIL' found
+ForcedSkipInRepeat.dpr(29,20) E2029: ')' expected but ',' found
+ForcedSkipInRepeat.dpr(31,5) E2029: 'UNTIL' expected but 'END' found
+ForcedSkipInRepeat.dpr(32,5) E2029: Declaration expected but identifier 'I' found
+ForcedSkipInRepeat.dpr(35,4) E2029: '.' expected but ';' found
+ForcedSkipInRepeat.dpr(40,18) E2029: ')' expected but ',' found
+ForcedSkipInRepeat.dpr(42,8) E2010: Incompatible types: 'Integer' and 'Char'
+ForcedSkipInRepeat.dpr(48,28) E2029: ')' expected but ',' found
+ForcedSkipInRepeat.dpr(49,5) E2012: Type of expression must be BOOLEAN
+ForcedSkipInRepeat.dpr(50,3) E2029: 'END' expected but 'UNTIL' found
+ForcedSkipInRepeat.dpr(58,20) E2029: ')' expected but ',' found
+ForcedSkipInRepeat.dpr(60,10) E2010: Incompatible types: 'Integer' and 'Char'
+ForcedSkipInRepeat.dpr(62,8) E2010: Incompatible types: 'Integer' and 'Char'
+ForcedSkipInRepeat.dpr(68,18) E2029: ')' expected but ',' found
+ForcedSkipInRepeat.dpr(69,9) E2012: Type of expression must be BOOLEAN
+ForcedSkipInRepeat.dpr(70,8) E2010: Incompatible types: 'Integer' and 'Char'
+ForcedSkipInRepeat.dpr(77,20) E2029: ')' expected but ',' found
+ForcedSkipInRepeat.dpr(79,10) E2010: Incompatible types: 'Integer' and 'Char'
+ForcedSkipInRepeat.dpr(81,8) E2010: Incompatible types: 'Integer' and 'Char'
+ForcedSkipInRepeat.dpr(88,23) E2029: ')' expected but ',' found
+ForcedSkipInRepeat.dpr(89,5) E2029: 'UNTIL' expected but 'END' found
+ForcedSkipInRepeat.dpr(90,5) E2029: Declaration expected but identifier 'I' found
+ForcedSkipInRepeat.dpr(93,4) W1011: Text after final 'END.' - ignored by compiler

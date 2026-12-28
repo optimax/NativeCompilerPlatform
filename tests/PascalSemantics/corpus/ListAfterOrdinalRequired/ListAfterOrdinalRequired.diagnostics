@@ -1,0 +1,28 @@
+ListAfterOrdinalRequired.dpr(25,9) E2001: Ordinal type required
+ListAfterOrdinalRequired.dpr(25,8) E2010: Incompatible types: 'TM' and 'Set'
+ListAfterOrdinalRequired.dpr(30,9) E2001: Ordinal type required
+ListAfterOrdinalRequired.dpr(35,9) E2001: Ordinal type required
+ListAfterOrdinalRequired.dpr(35,24) E2010: Incompatible types: 'Integer' and 'Set'
+ListAfterOrdinalRequired.dpr(40,9) E2001: Ordinal type required
+ListAfterOrdinalRequired.dpr(40,34) E2010: Incompatible types: 'Integer' and 'Set'
+ListAfterOrdinalRequired.dpr(40,8) E2010: Incompatible types: 'TM' and 'Set'
+ListAfterOrdinalRequired.dpr(45,9) E2001: Ordinal type required
+ListAfterOrdinalRequired.dpr(45,8) E2010: Incompatible types: 'TCharSet' and 'Set'
+ListAfterOrdinalRequired.dpr(50,9) E2001: Ordinal type required
+ListAfterOrdinalRequired.dpr(50,24) E2010: Incompatible types: 'Integer' and 'Set'
+ListAfterOrdinalRequired.dpr(62,10) E2001: Ordinal type required
+ListAfterOrdinalRequired.dpr(62,23) E2010: Incompatible types: 'Integer' and 'AnsiChar'
+ListAfterOrdinalRequired.dpr(62,9) E2010: Incompatible types: 'TCharSet' and 'Set'
+ListAfterOrdinalRequired.dpr(63,10) E2001: Ordinal type required
+ListAfterOrdinalRequired.dpr(63,31) E2010: Incompatible types: 'Integer' and 'AnsiChar'
+ListAfterOrdinalRequired.dpr(64,10) E2001: Ordinal type required
+ListAfterOrdinalRequired.dpr(64,9) E2010: Incompatible types: 'TCharSet' and 'Set'
+ListAfterOrdinalRequired.dpr(65,9) E2001: Ordinal type required
+ListAfterOrdinalRequired.dpr(65,8) E2010: Incompatible types: 'string' and 'Set'
+ListAfterOrdinalRequired.dpr(66,10) E2001: Ordinal type required
+ListAfterOrdinalRequired.dpr(67,9) E2001: Ordinal type required
+ListAfterOrdinalRequired.dpr(67,8) E2010: Incompatible types: 'Integer' and 'Set'
+ListAfterOrdinalRequired.dpr(68,12) E2001: Ordinal type required
+ListAfterOrdinalRequired.dpr(68,11) E2010: Incompatible types: 'TCharSet' and 'Set'
+ListAfterOrdinalRequired.dpr(69,12) E2001: Ordinal type required
+ListAfterOrdinalRequired.dpr(69,11) E2010: Incompatible types: 'Integer' and 'Set'

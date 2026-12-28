@@ -1,0 +1,4 @@
+RestFinalizationUnit.pas(8,4) E2029: '.' expected but ';' found
+RestFinalizationUnit.pas(9,1) E2029: Declaration expected but 'FINALIZATION' found
+RestFinalizationUnit.pas(10,3) E2003: Undeclared identifier: 'X'
+UnitRestFinalization.dpr(9,3) F2063: Could not compile used unit 'RestFinalizationUnit.pas'

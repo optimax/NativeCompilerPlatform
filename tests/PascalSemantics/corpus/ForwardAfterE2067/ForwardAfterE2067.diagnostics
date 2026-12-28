@@ -1,0 +1,5 @@
+ForwardAfterE2067.dpr(9,21) E2067: Missing parameter type
+ForwardAfterE2067.dpr(11,21) E2067: Missing parameter type
+ForwardAfterE2067.dpr(15,14) E2067: Missing parameter type
+ForwardAfterE2067.dpr(23,4) E2029: ';' expected but '.' found
+ForwardAfterE2067.dpr(25,1) E2029: Declaration expected but end of file found

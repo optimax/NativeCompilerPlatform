@@ -1,0 +1,14 @@
+ReferenceToVariables.dpr(19,8) E2003: Undeclared identifier: 'reference'
+ReferenceToVariables.dpr(19,30) E2029: Identifier expected but ';' found
+ReferenceToVariables.dpr(22,8) E2007: Constant or type identifier expected
+ReferenceToVariables.dpr(22,30) E2029: Identifier expected but ';' found
+ReferenceToVariables.dpr(24,17) E2007: Constant or type identifier expected
+ReferenceToVariables.dpr(24,39) E2029: Identifier expected but ';' found
+ReferenceToVariables.dpr(27,6) E2007: Constant or type identifier expected
+ReferenceToVariables.dpr(27,28) E2029: Identifier expected but ';' found
+ReferenceToVariables.dpr(30,6) E2007: Constant or type identifier expected
+ReferenceToVariables.dpr(30,28) E2029: Identifier expected but ';' found
+ReferenceToVariables.dpr(36,6) E2007: Constant or type identifier expected
+ReferenceToVariables.dpr(36,28) E2029: Identifier expected but ';' found
+ReferenceToVariables.dpr(43,9) E2007: Constant or type identifier expected
+ReferenceToVariables.dpr(43,31) E2029: Identifier expected but ';' found

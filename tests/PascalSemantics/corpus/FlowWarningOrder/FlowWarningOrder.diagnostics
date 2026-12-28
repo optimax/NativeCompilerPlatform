@@ -1,0 +1,26 @@
+FlowWarningOrder.dpr(21,3) H2077: Value assigned to 'Dead2' never used
+FlowWarningOrder.dpr(20,11) W1037: FOR-Loop variable 'Loop1' may be undefined after loop
+FlowWarningOrder.dpr(17,3) H2077: Value assigned to 'Dead1' never used
+FlowWarningOrder.dpr(18,11) W1036: Variable 'Uninit1' might not have been initialized
+FlowWarningOrder.dpr(22,11) W1036: Variable 'Uninit2' might not have been initialized
+FlowWarningOrder.dpr(11,3) H2164: Variable 'Unused1' is declared but never used in 'All'
+FlowWarningOrder.dpr(15,3) H2164: Variable 'Unused2' is declared but never used in 'All'
+FlowWarningOrder.dpr(32,11) W1036: Variable 'A' might not have been initialized
+FlowWarningOrder.dpr(31,11) W1036: Variable 'B' might not have been initialized
+FlowWarningOrder.dpr(30,11) W1036: Variable 'C' might not have been initialized
+FlowWarningOrder.dpr(29,11) W1036: Variable 'D' might not have been initialized
+FlowWarningOrder.dpr(39,11) W1036: Variable 'B' might not have been initialized
+FlowWarningOrder.dpr(42,11) W1036: Variable 'C' might not have been initialized
+FlowWarningOrder.dpr(41,11) W1036: Variable 'D' might not have been initialized
+FlowWarningOrder.dpr(40,25) W1036: Variable 'A' might not have been initialized
+FlowWarningOrder.dpr(49,11) W1036: Variable 'A' might not have been initialized
+FlowWarningOrder.dpr(49,15) W1036: Variable 'B' might not have been initialized
+FlowWarningOrder.dpr(49,19) W1036: Variable 'C' might not have been initialized
+FlowWarningOrder.dpr(49,23) W1036: Variable 'D' might not have been initialized
+FlowWarningOrder.dpr(56,11) W1036: Variable 'A' might not have been initialized
+FlowWarningOrder.dpr(57,11) W1036: Variable 'B' might not have been initialized
+FlowWarningOrder.dpr(58,11) W1036: Variable 'C' might not have been initialized
+FlowWarningOrder.dpr(59,11) W1036: Variable 'D' might not have been initialized
+FlowWarningOrder.dpr(67,11) W1036: Variable 'A' might not have been initialized
+FlowWarningOrder.dpr(75,11) W1036: Variable 'A' might not have been initialized
+FlowWarningOrder.dpr(75,14) W1036: Variable 'B' might not have been initialized

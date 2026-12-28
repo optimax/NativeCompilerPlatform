@@ -1,0 +1,47 @@
+name: Bug report
+description: Report a compiler, runtime, linker, or installer defect
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - ncs (Native C#)
+        - npas (Native Pascal)
+        - ncp (Mixed C# + Pascal)
+        - NativeCore / CoreMath runtime
+        - LLVM backend / Linker / Debug info
+        - Installer / Packaging
+        - Documentation
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Host and target platform
+      placeholder: "e.g. host win-x64, target --platform win-x86"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Compiler version
+      description: Output of `ncs --version` or `npas --version`
+      placeholder: "e.g. ncs 0.1 (...)"
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproducer
+      description: Source code and exact command line needed to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs. actual behavior
+      description: Include diagnostics, exit codes, or stack traces
+    validations:
+      required: true

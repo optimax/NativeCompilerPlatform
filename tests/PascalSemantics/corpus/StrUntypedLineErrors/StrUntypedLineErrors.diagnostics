@@ -1,0 +1,20 @@
+StrUntypedLineErrors.dpr(22,5) E2008: Incompatible types
+StrUntypedLineErrors.dpr(24,5) E2035: Not enough actual parameters
+StrUntypedLineErrors.dpr(25,5) E2008: Incompatible types
+StrUntypedLineErrors.dpr(26,8) E2010: Incompatible types: 'Integer' and 'Char'
+StrUntypedLineErrors.dpr(31,7) E2008: Incompatible types
+StrUntypedLineErrors.dpr(37,7) E2008: Incompatible types
+StrUntypedLineErrors.dpr(37,36) E2014: Statement expected, but expression of type 'string' found
+StrUntypedLineErrors.dpr(43,7) E2008: Incompatible types
+StrUntypedLineErrors.dpr(43,36) E2014: Statement expected, but expression of type 'string' found
+StrUntypedLineErrors.dpr(49,7) E2008: Incompatible types
+StrUntypedLineErrors.dpr(49,19) E2014: Statement expected, but expression of type 'string' found
+StrUntypedLineErrors.dpr(55,7) E2008: Incompatible types
+StrUntypedLineErrors.dpr(56,5) E2008: Incompatible types
+StrUntypedLineErrors.dpr(62,7) E2008: Incompatible types
+StrUntypedLineErrors.dpr(63,5) E2014: Statement expected, but expression of type 'string' found
+StrUntypedLineErrors.dpr(69,7) E2008: Incompatible types
+StrUntypedLineErrors.dpr(70,5) E2008: Incompatible types
+StrUntypedLineErrors.dpr(71,8) E2010: Incompatible types: 'Integer' and 'Char'
+StrUntypedLineErrors.dpr(76,7) E2008: Incompatible types
+StrUntypedLineErrors.dpr(77,8) E2010: Incompatible types: 'Integer' and 'Char'

@@ -1,0 +1,26 @@
+RelatedMethodLines.dpr(56,3) E2251: Ambiguous overloaded call to 'Amb'
+RelatedMethodLines.dpr(57,8) E2010: Incompatible types: 'Integer' and 'Char'
+RelatedMethodLines.dpr(31,11) E2494: Related method: procedure Amb(Integer; Double);
+RelatedMethodLines.dpr(32,11) E2494: Related method: procedure Amb(Double; Integer);
+RelatedMethodLines.dpr(58,8) E2010: Incompatible types: 'Integer' and 'Char'
+RelatedMethodLines.dpr(33,11) E2494: Related method: procedure Three(Integer; Double);
+RelatedMethodLines.dpr(34,11) E2494: Related method: procedure Three(Double; Integer);
+RelatedMethodLines.dpr(59,8) E2010: Incompatible types: 'Integer' and 'Char'
+RelatedMethodLines.dpr(13,15) E2494: Related method: procedure TFoo.M(Integer; Double);
+RelatedMethodLines.dpr(14,15) E2494: Related method: procedure TFoo.M(Double; Integer);
+RelatedMethodLines.dpr(60,8) E2010: Incompatible types: 'Integer' and 'Char'
+RelatedMethodLines.dpr(19,19) E2494: Related method: procedure TFoo.TIn.N(Integer; Double);
+RelatedMethodLines.dpr(20,19) E2494: Related method: procedure TFoo.TIn.N(Double; Integer);
+RelatedMethodLines.dpr(61,8) E2010: Incompatible types: 'Integer' and 'Char'
+RelatedMethodLines.dpr(38,11) E2494: Related method: procedure Fwd(Integer; Double);
+RelatedMethodLines.dpr(39,11) E2494: Related method: procedure Fwd(Double; Integer);
+RelatedMethodLines.dpr(62,8) E2010: Incompatible types: 'Integer' and 'Char'
+RelatedMethodLines.dpr(42,10) E2494: Related method: function Ptr(Integer; Double): PChar;
+RelatedMethodLines.dpr(43,10) E2494: Related method: function Ptr(Double; Integer): Int64;
+RelatedMethodLines.dpr(64,8) E2010: Incompatible types: 'Integer' and 'Char'
+RelatedMethodLines.dpr(64,12) E2251: Ambiguous overloaded call to 'Untyped'
+RelatedMethodLines.dpr(65,3) E2251: Ambiguous overloaded call to 'UR'
+RelatedMethodLines.dpr(65,6) W1057: Implicit string cast from 'AnsiString' to 'string'
+RelatedMethodLines.dpr(66,3) E2251: Ambiguous overloaded call to 'RU'
+RelatedMethodLines.dpr(67,3) E2251: Ambiguous overloaded call to 'UR'
+RelatedMethodLines.dpr(67,6) W1057: Implicit string cast from 'string' to 'UTF8String'

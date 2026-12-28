@@ -1,0 +1,16 @@
+Package
+  package
+  CorpusPackage
+  ;
+  UsesClause(requires UsesItem(rtl) , UsesItem(vcl) ;)
+  UsesClause
+    contains
+    UsesItem(QualifiedName(Corpus . Types) in 'Types.pas')
+    ,
+    UsesItem(QualifiedName(Corpus . Classes) in 'Classes.pas')
+    ,
+    UsesItem(QualifiedName(Corpus . Constants))
+    ;
+  end
+  .
+  

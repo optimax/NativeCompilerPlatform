@@ -1,0 +1,31 @@
+ObjectDirectivesWithoutVirtual.dpr(18,19) E2167: Abstract methods must be virtual or dynamic
+ObjectDirectivesWithoutVirtual.dpr(19,28) E2167: Abstract methods must be virtual or dynamic
+ObjectDirectivesWithoutVirtual.dpr(20,19) E2351: Final methods must be virtual or dynamic
+ObjectDirectivesWithoutVirtual.dpr(21,26) E2351: Final methods must be virtual or dynamic
+ObjectDirectivesWithoutVirtual.dpr(22,15) E2376: STATIC can only be used on non-virtual class methods
+ObjectDirectivesWithoutVirtual.dpr(24,15) E2376: STATIC can only be used on non-virtual class methods
+ObjectDirectivesWithoutVirtual.dpr(24,15) E2376: STATIC can only be used on non-virtual class methods
+ObjectDirectivesWithoutVirtual.dpr(25,15) E2376: STATIC can only be used on non-virtual class methods
+ObjectDirectivesWithoutVirtual.dpr(25,15) E2376: STATIC can only be used on non-virtual class methods
+ObjectDirectivesWithoutVirtual.dpr(26,21) E2376: STATIC can only be used on non-virtual class methods
+ObjectDirectivesWithoutVirtual.dpr(32,18) E2138: Invalid message parameter list
+ObjectDirectivesWithoutVirtual.dpr(33,3) E2029: Expression expected but 'END' found
+ObjectDirectivesWithoutVirtual.dpr(36,30) E2138: Invalid message parameter list
+ObjectDirectivesWithoutVirtual.dpr(37,3) E2029: Expression expected but 'END' found
+ObjectDirectivesWithoutVirtual.dpr(40,33) E2138: Invalid message parameter list
+ObjectDirectivesWithoutVirtual.dpr(41,3) E2029: Expression expected but 'END' found
+ObjectDirectivesWithoutVirtual.dpr(44,31) E2138: Invalid message parameter list
+ObjectDirectivesWithoutVirtual.dpr(45,3) E2029: Expression expected but 'END' found
+ObjectDirectivesWithoutVirtual.dpr(53,15) E2037: Declaration of 'W' differs from previous declaration
+ObjectDirectivesWithoutVirtual.dpr(54,7) E2376: STATIC can only be used on non-virtual class methods
+ObjectDirectivesWithoutVirtual.dpr(55,15) E2376: STATIC can only be used on non-virtual class methods
+ObjectDirectivesWithoutVirtual.dpr(57,7) E2376: STATIC can only be used on non-virtual class methods
+ObjectDirectivesWithoutVirtual.dpr(59,5) E2037: Declaration of 'C' differs from previous declaration
+ObjectDirectivesWithoutVirtual.dpr(62,23) E2136: No definition for abstract method 'A1' allowed
+ObjectDirectivesWithoutVirtual.dpr(63,23) E2136: No definition for abstract method 'A2' allowed
+ObjectDirectivesWithoutVirtual.dpr(22,15) E2065: Unsatisfied forward or external declaration: 'TDirectives.S1'
+ObjectDirectivesWithoutVirtual.dpr(24,15) E2065: Unsatisfied forward or external declaration: 'TDirectives.S3'
+ObjectDirectivesWithoutVirtual.dpr(25,15) E2065: Unsatisfied forward or external declaration: 'TDirectives.S4'
+ObjectDirectivesWithoutVirtual.dpr(26,21) E2065: Unsatisfied forward or external declaration: 'TDirectives.S5'
+ObjectDirectivesWithoutVirtual.dpr(53,15) E2065: Unsatisfied forward or external declaration: 'TDer.W'
+ObjectDirectivesWithoutVirtual.dpr(55,15) E2065: Unsatisfied forward or external declaration: 'TDer.C'

@@ -1,0 +1,25 @@
+DuplicateCaseLabels.dpr(28,5) E2030: Duplicate case label
+DuplicateCaseLabels.dpr(32,5) E2030: Duplicate case label
+DuplicateCaseLabels.dpr(34,5) E2030: Duplicate case label
+DuplicateCaseLabels.dpr(38,5) E2030: Duplicate case label
+DuplicateCaseLabels.dpr(40,5) E2030: Duplicate case label
+DuplicateCaseLabels.dpr(44,5) E2030: Duplicate case label
+DuplicateCaseLabels.dpr(45,5) E2030: Duplicate case label
+DuplicateCaseLabels.dpr(49,5) W1012: Constant expression violates subrange bounds
+DuplicateCaseLabels.dpr(49,5) E2030: Duplicate case label
+DuplicateCaseLabels.dpr(53,5) W1012: Constant expression violates subrange bounds
+DuplicateCaseLabels.dpr(53,5) E2030: Duplicate case label
+DuplicateCaseLabels.dpr(54,5) W1012: Constant expression violates subrange bounds
+DuplicateCaseLabels.dpr(57,8) W1012: Constant expression violates subrange bounds
+DuplicateCaseLabels.dpr(58,5) W1012: Constant expression violates subrange bounds
+DuplicateCaseLabels.dpr(58,5) E2030: Duplicate case label
+DuplicateCaseLabels.dpr(61,5) W1012: Constant expression violates subrange bounds
+DuplicateCaseLabels.dpr(62,5) W1012: Constant expression violates subrange bounds
+DuplicateCaseLabels.dpr(62,5) E2030: Duplicate case label
+DuplicateCaseLabels.dpr(65,10) W1012: Constant expression violates subrange bounds
+DuplicateCaseLabels.dpr(65,5) E2011: Low bound exceeds high bound
+DuplicateCaseLabels.dpr(71,5) E2030: Duplicate case label
+DuplicateCaseLabels.dpr(75,5) E2030: Duplicate case label
+DuplicateCaseLabels.dpr(79,12) E2030: Duplicate case label
+DuplicateCaseLabels.dpr(80,5) E2011: Low bound exceeds high bound
+DuplicateCaseLabels.dpr(85,5) E2030: Duplicate case label

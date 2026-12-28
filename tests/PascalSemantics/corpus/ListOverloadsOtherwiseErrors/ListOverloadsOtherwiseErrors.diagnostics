@@ -1,0 +1,49 @@
+ListOverloadsOtherwiseErrors.dpr(31,33) W1013: Constant 0 converted to NIL
+ListOverloadsOtherwiseErrors.dpr(47,12) W1012: Constant expression violates subrange bounds
+ListOverloadsOtherwiseErrors.dpr(47,12) E1012: Constant expression violates subrange bounds
+ListOverloadsOtherwiseErrors.dpr(48,12) W1012: Constant expression violates subrange bounds
+ListOverloadsOtherwiseErrors.dpr(48,12) E1012: Constant expression violates subrange bounds
+ListOverloadsOtherwiseErrors.dpr(49,12) W1012: Constant expression violates subrange bounds
+ListOverloadsOtherwiseErrors.dpr(50,12) E2001: Ordinal type required
+ListOverloadsOtherwiseErrors.dpr(51,12) E2001: Ordinal type required
+ListOverloadsOtherwiseErrors.dpr(52,15) E2010: Incompatible types: 'Integer' and 'Int64'
+ListOverloadsOtherwiseErrors.dpr(53,12) E2001: Ordinal type required
+ListOverloadsOtherwiseErrors.dpr(54,15) E2010: Incompatible types: 'Integer' and 'Int64'
+ListOverloadsOtherwiseErrors.dpr(54,15) W1012: Constant expression violates subrange bounds
+ListOverloadsOtherwiseErrors.dpr(54,15) E1012: Constant expression violates subrange bounds
+ListOverloadsOtherwiseErrors.dpr(55,12) E2001: Ordinal type required
+ListOverloadsOtherwiseErrors.dpr(56,12) W1012: Constant expression violates subrange bounds
+ListOverloadsOtherwiseErrors.dpr(56,12) E1012: Constant expression violates subrange bounds
+ListOverloadsOtherwiseErrors.dpr(57,9) E2001: Ordinal type required
+ListOverloadsOtherwiseErrors.dpr(58,9) E2001: Ordinal type required
+ListOverloadsOtherwiseErrors.dpr(59,9) E2001: Ordinal type required
+ListOverloadsOtherwiseErrors.dpr(60,9) E2001: Ordinal type required
+ListOverloadsOtherwiseErrors.dpr(60,9) W1012: Constant expression violates subrange bounds
+ListOverloadsOtherwiseErrors.dpr(60,9) E1012: Constant expression violates subrange bounds
+ListOverloadsOtherwiseErrors.dpr(61,10) E2010: Incompatible types: 'Integer' and 'Int64'
+ListOverloadsOtherwiseErrors.dpr(62,7) E2001: Ordinal type required
+ListOverloadsOtherwiseErrors.dpr(63,7) E2001: Ordinal type required
+ListOverloadsOtherwiseErrors.dpr(63,28) W1012: Constant expression violates subrange bounds
+ListOverloadsOtherwiseErrors.dpr(63,28) E1012: Constant expression violates subrange bounds
+ListOverloadsOtherwiseErrors.dpr(64,7) E2001: Ordinal type required
+ListOverloadsOtherwiseErrors.dpr(65,7) E2001: Ordinal type required
+ListOverloadsOtherwiseErrors.dpr(66,7) E2001: Ordinal type required
+ListOverloadsOtherwiseErrors.dpr(67,3) E2250: There is no overloaded version of 'T3' that can be called with these arguments
+ListOverloadsOtherwiseErrors.dpr(68,7) W1012: Constant expression violates subrange bounds
+ListOverloadsOtherwiseErrors.dpr(68,7) E1012: Constant expression violates subrange bounds
+ListOverloadsOtherwiseErrors.dpr(69,7) E2001: Ordinal type required
+ListOverloadsOtherwiseErrors.dpr(70,8) W1013: Constant 0 converted to NIL
+ListOverloadsOtherwiseErrors.dpr(71,8) E2010: Incompatible types: 'TObject' and 'Integer'
+ListOverloadsOtherwiseErrors.dpr(72,9) W1013: Constant 0 converted to NIL
+ListOverloadsOtherwiseErrors.dpr(73,9) E2010: Incompatible types: 'TObject' and 'Integer'
+ListOverloadsOtherwiseErrors.dpr(74,9) W1013: Constant 0 converted to NIL
+ListOverloadsOtherwiseErrors.dpr(75,9) E2010: Incompatible types: 'Pointer' and 'Integer'
+ListOverloadsOtherwiseErrors.dpr(76,9) W1013: Constant 0 converted to NIL
+ListOverloadsOtherwiseErrors.dpr(77,8) E2015: Operator not applicable to this operand type
+ListOverloadsOtherwiseErrors.dpr(78,8) W1013: Constant 0 converted to NIL
+ListOverloadsOtherwiseErrors.dpr(79,8) W1013: Constant 0 converted to NIL
+ListOverloadsOtherwiseErrors.dpr(80,8) W1013: Constant 0 converted to NIL
+ListOverloadsOtherwiseErrors.dpr(81,8) W1013: Constant 0 converted to NIL
+ListOverloadsOtherwiseErrors.dpr(82,9) E2010: Incompatible types: 'Pointer' and 'Integer'
+ListOverloadsOtherwiseErrors.dpr(83,10) W1013: Constant 0 converted to NIL
+ListOverloadsOtherwiseErrors.dpr(84,9) E2010: Incompatible types: 'Pointer' and 'Integer'

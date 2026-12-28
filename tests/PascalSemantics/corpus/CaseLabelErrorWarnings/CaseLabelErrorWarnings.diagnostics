@@ -1,0 +1,141 @@
+CaseLabelErrorWarnings.dpr(29,5) W1012: Constant expression violates subrange bounds
+CaseLabelErrorWarnings.dpr(29,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(32,5) W1012: Constant expression violates subrange bounds
+CaseLabelErrorWarnings.dpr(32,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(32,9) W1012: Constant expression violates subrange bounds
+CaseLabelErrorWarnings.dpr(32,9) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(35,5) W1012: Constant expression violates subrange bounds
+CaseLabelErrorWarnings.dpr(35,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(38,5) W1012: Constant expression violates subrange bounds
+CaseLabelErrorWarnings.dpr(38,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(41,5) W1012: Constant expression violates subrange bounds
+CaseLabelErrorWarnings.dpr(41,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(41,9) W1012: Constant expression violates subrange bounds
+CaseLabelErrorWarnings.dpr(41,5) E2011: Low bound exceeds high bound
+CaseLabelErrorWarnings.dpr(44,5) W1012: Constant expression violates subrange bounds
+CaseLabelErrorWarnings.dpr(51,7) E2010: Incompatible types: 'TSmall' and 'Char'
+CaseLabelErrorWarnings.dpr(55,7) E2010: Incompatible types: 'TLow' and 'Integer'
+CaseLabelErrorWarnings.dpr(79,5) E2010: Incompatible types: 'TSmall' and 'Char'
+CaseLabelErrorWarnings.dpr(79,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(82,5) E2010: Incompatible types: 'TSmall' and 'TColor'
+CaseLabelErrorWarnings.dpr(82,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(85,5) E2010: Incompatible types: 'TSmall' and 'Boolean'
+CaseLabelErrorWarnings.dpr(85,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(88,5) E2010: Incompatible types: 'TSmall' and 'Double'
+CaseLabelErrorWarnings.dpr(88,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(91,5) E2010: Incompatible types: 'TSmall' and 'Char'
+CaseLabelErrorWarnings.dpr(91,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(91,10) E2010: Incompatible types: 'TSmall' and 'Char'
+CaseLabelErrorWarnings.dpr(91,10) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(94,5) E2010: Incompatible types: 'TLow' and 'Integer'
+CaseLabelErrorWarnings.dpr(94,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(97,5) E2010: Incompatible types: 'TLow' and 'TColor'
+CaseLabelErrorWarnings.dpr(97,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(100,5) E2010: Incompatible types: 'TLow' and 'Integer'
+CaseLabelErrorWarnings.dpr(100,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(100,10) E2010: Incompatible types: 'TLow' and 'Integer'
+CaseLabelErrorWarnings.dpr(100,10) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(103,5) E2010: Incompatible types: 'TBig' and 'Char'
+CaseLabelErrorWarnings.dpr(103,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(106,5) E2010: Incompatible types: 'TBig' and 'TColor'
+CaseLabelErrorWarnings.dpr(106,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(109,5) E2010: Incompatible types: 'TG' and 'Integer'
+CaseLabelErrorWarnings.dpr(109,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(112,5) E2010: Incompatible types: 'TZ' and 'Char'
+CaseLabelErrorWarnings.dpr(115,5) E2010: Incompatible types: 'TN' and 'Char'
+CaseLabelErrorWarnings.dpr(118,5) E2010: Incompatible types: 'TCZ' and 'Integer'
+CaseLabelErrorWarnings.dpr(121,5) E2010: Incompatible types: 'TZ' and 'Char'
+CaseLabelErrorWarnings.dpr(124,5) E2010: Incompatible types: 'Integer' and 'Char'
+CaseLabelErrorWarnings.dpr(127,5) E2010: Incompatible types: 'Byte' and 'Char'
+CaseLabelErrorWarnings.dpr(130,5) E2010: Incompatible types: 'Char' and 'Integer'
+CaseLabelErrorWarnings.dpr(133,5) E2010: Incompatible types: 'TColor' and 'Integer'
+CaseLabelErrorWarnings.dpr(136,5) E2010: Incompatible types: 'TSub' and 'Integer'
+CaseLabelErrorWarnings.dpr(139,5) E2010: Incompatible types: 'Boolean' and 'Integer'
+CaseLabelErrorWarnings.dpr(142,5) E2003: Undeclared identifier: 'Missing'
+CaseLabelErrorWarnings.dpr(142,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(145,5) E2026: Constant expression expected
+CaseLabelErrorWarnings.dpr(145,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(147,13) E2010: Incompatible types: 'TSmall' and 'Char'
+CaseLabelErrorWarnings.dpr(147,13) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(148,13) E2010: Incompatible types: 'TLow' and 'Integer'
+CaseLabelErrorWarnings.dpr(148,13) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(148,18) E1012: Constant expression violates subrange bounds
+CaseLabelErrorWarnings.dpr(148,18) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(150,8) E2010: Incompatible types: 'TSmall' and 'Char'
+CaseLabelErrorWarnings.dpr(153,5) E2010: Incompatible types: 'TSmall' and 'Char'
+CaseLabelErrorWarnings.dpr(153,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(154,5) E2030: Duplicate case label
+CaseLabelErrorWarnings.dpr(157,5) W1012: Constant expression violates subrange bounds
+CaseLabelErrorWarnings.dpr(157,9) E2010: Incompatible types: 'TSmall' and 'Char'
+CaseLabelErrorWarnings.dpr(160,5) E2010: Incompatible types: 'Integer' and 'Char'
+CaseLabelErrorWarnings.dpr(163,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(163,14) E1012: Constant expression violates subrange bounds
+CaseLabelErrorWarnings.dpr(163,14) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(166,5) E2010: Incompatible types: 'TSmall' and 'Char'
+CaseLabelErrorWarnings.dpr(166,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(166,10) E2010: Incompatible types: 'TSmall' and 'Char'
+CaseLabelErrorWarnings.dpr(166,10) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(166,10) E2030: Duplicate case label
+CaseLabelErrorWarnings.dpr(169,5) E2010: Incompatible types: 'TSmall' and 'Char'
+CaseLabelErrorWarnings.dpr(169,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(170,5) W1012: Constant expression violates subrange bounds
+CaseLabelErrorWarnings.dpr(170,5) E2030: Duplicate case label
+CaseLabelErrorWarnings.dpr(173,5) E2010: Incompatible types: 'TSmall' and 'Char'
+CaseLabelErrorWarnings.dpr(173,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(174,5) E2010: Incompatible types: 'TSmall' and 'TColor'
+CaseLabelErrorWarnings.dpr(174,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(174,5) E2030: Duplicate case label
+CaseLabelErrorWarnings.dpr(177,5) E2010: Incompatible types: 'TSmall' and 'Double'
+CaseLabelErrorWarnings.dpr(177,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(178,5) E2010: Incompatible types: 'TSmall' and 'Char'
+CaseLabelErrorWarnings.dpr(178,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(178,5) E2030: Duplicate case label
+CaseLabelErrorWarnings.dpr(181,5) E2010: Incompatible types: 'TSmall' and 'Char'
+CaseLabelErrorWarnings.dpr(181,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(181,10) E2010: Incompatible types: 'TSmall' and 'Char'
+CaseLabelErrorWarnings.dpr(181,10) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(182,5) E2010: Incompatible types: 'TSmall' and 'Char'
+CaseLabelErrorWarnings.dpr(182,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(182,5) E2030: Duplicate case label
+CaseLabelErrorWarnings.dpr(186,5) E2010: Incompatible types: 'TSmall' and 'Char'
+CaseLabelErrorWarnings.dpr(186,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(189,5) W1012: Constant expression violates subrange bounds
+CaseLabelErrorWarnings.dpr(190,5) E2010: Incompatible types: 'TSmall' and 'Char'
+CaseLabelErrorWarnings.dpr(190,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(190,5) E2030: Duplicate case label
+CaseLabelErrorWarnings.dpr(193,5) E2010: Incompatible types: 'TLow' and 'Integer'
+CaseLabelErrorWarnings.dpr(193,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(194,5) E1012: Constant expression violates subrange bounds
+CaseLabelErrorWarnings.dpr(194,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(194,5) E2030: Duplicate case label
+CaseLabelErrorWarnings.dpr(197,5) E2010: Incompatible types: 'TG' and 'Integer'
+CaseLabelErrorWarnings.dpr(197,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(198,5) E2010: Incompatible types: 'TG' and 'Integer'
+CaseLabelErrorWarnings.dpr(198,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(198,5) E2030: Duplicate case label
+CaseLabelErrorWarnings.dpr(202,5) E2010: Incompatible types: 'TG' and 'Integer'
+CaseLabelErrorWarnings.dpr(202,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(202,5) E2030: Duplicate case label
+CaseLabelErrorWarnings.dpr(205,5) W1012: Constant expression violates subrange bounds
+CaseLabelErrorWarnings.dpr(206,5) W1018: Case label outside of range of case expression
+CaseLabelErrorWarnings.dpr(206,5) E2030: Duplicate case label
+CaseLabelErrorWarnings.dpr(209,5) E2010: Incompatible types: 'Integer' and 'Char'
+CaseLabelErrorWarnings.dpr(210,5) E2010: Incompatible types: 'Integer' and 'Char'
+CaseLabelErrorWarnings.dpr(213,5) E2010: Incompatible types: 'Integer' and 'Char'
+CaseLabelErrorWarnings.dpr(214,5) E2030: Duplicate case label
+CaseLabelErrorWarnings.dpr(217,5) E2010: Incompatible types: 'Integer' and 'Char'
+CaseLabelErrorWarnings.dpr(218,5) E2030: Duplicate case label
+CaseLabelErrorWarnings.dpr(222,5) E2010: Incompatible types: 'Integer' and 'Char'
+CaseLabelErrorWarnings.dpr(225,5) E2010: Incompatible types: 'Integer' and 'Char'
+CaseLabelErrorWarnings.dpr(226,5) E2010: Incompatible types: 'Integer' and 'Char'
+CaseLabelErrorWarnings.dpr(227,5) E2030: Duplicate case label
+CaseLabelErrorWarnings.dpr(230,5) E2010: Incompatible types: 'TColor' and 'Integer'
+CaseLabelErrorWarnings.dpr(231,5) E2010: Incompatible types: 'TColor' and 'Integer'
+CaseLabelErrorWarnings.dpr(234,5) E2010: Incompatible types: 'TColor' and 'Integer'
+CaseLabelErrorWarnings.dpr(235,5) E2030: Duplicate case label
+CaseLabelErrorWarnings.dpr(238,5) E2010: Incompatible types: 'TZ' and 'Char'
+CaseLabelErrorWarnings.dpr(239,5) E2010: Incompatible types: 'TZ' and 'Char'
+CaseLabelErrorWarnings.dpr(243,5) E2010: Incompatible types: 'TN' and 'Char'
+CaseLabelErrorWarnings.dpr(247,9) E2010: Incompatible types: 'TN' and 'Char'
+CaseLabelErrorWarnings.dpr(250,5) E2010: Incompatible types: 'TCZ' and 'Integer'
+CaseLabelErrorWarnings.dpr(251,5) E2030: Duplicate case label

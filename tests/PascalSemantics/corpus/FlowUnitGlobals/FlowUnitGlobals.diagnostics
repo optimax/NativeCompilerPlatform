@@ -1,0 +1,9 @@
+FlowUnitA.pas(33,3) H2077: Value assigned to 'ImplTwice' never used
+FlowUnitA.pas(32,3) H2077: Value assigned to 'ImplTwice' never used
+FlowUnitA.pas(18,3) H2164: Variable 'ImplUnusedA' is declared but never used in 'FlowUnitA'
+FlowUnitA.pas(20,3) H2164: Variable 'ImplUnusedB' is declared but never used in 'FlowUnitA'
+FlowUnitB.pas(14,17) W1036: Variable 'L' might not have been initialized
+FlowUnitB.pas(8,3) H2164: Variable 'Unused' is declared but never used in 'FlowUnitB'
+FlowUnitC.pas(13,3) H2077: Value assigned to 'H' never used
+FlowUnitC.pas(12,3) H2077: Value assigned to 'H' never used
+FlowUnitC.pas(11,11) W1036: Variable 'G' might not have been initialized

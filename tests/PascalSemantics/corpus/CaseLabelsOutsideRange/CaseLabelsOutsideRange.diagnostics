@@ -1,0 +1,44 @@
+CaseLabelsOutsideRange.dpr(27,5) W1018: Case label outside of range of case expression
+CaseLabelsOutsideRange.dpr(28,5) W1018: Case label outside of range of case expression
+CaseLabelsOutsideRange.dpr(28,16) W1018: Case label outside of range of case expression
+CaseLabelsOutsideRange.dpr(28,5) E2030: Duplicate case label
+CaseLabelsOutsideRange.dpr(29,11) W1018: Case label outside of range of case expression
+CaseLabelsOutsideRange.dpr(29,5) E2030: Duplicate case label
+CaseLabelsOutsideRange.dpr(30,5) W1018: Case label outside of range of case expression
+CaseLabelsOutsideRange.dpr(30,5) E2011: Low bound exceeds high bound
+CaseLabelsOutsideRange.dpr(31,5) W1018: Case label outside of range of case expression
+CaseLabelsOutsideRange.dpr(32,5) W1018: Case label outside of range of case expression
+CaseLabelsOutsideRange.dpr(32,5) E2030: Duplicate case label
+CaseLabelsOutsideRange.dpr(33,5) E2030: Duplicate case label
+CaseLabelsOutsideRange.dpr(36,5) E1012: Constant expression violates subrange bounds
+CaseLabelsOutsideRange.dpr(36,5) W1018: Case label outside of range of case expression
+CaseLabelsOutsideRange.dpr(37,12) E1012: Constant expression violates subrange bounds
+CaseLabelsOutsideRange.dpr(37,12) W1018: Case label outside of range of case expression
+CaseLabelsOutsideRange.dpr(37,5) E2030: Duplicate case label
+CaseLabelsOutsideRange.dpr(38,5) E1012: Constant expression violates subrange bounds
+CaseLabelsOutsideRange.dpr(38,5) W1018: Case label outside of range of case expression
+CaseLabelsOutsideRange.dpr(39,5) W1018: Case label outside of range of case expression
+CaseLabelsOutsideRange.dpr(40,5) W1018: Case label outside of range of case expression
+CaseLabelsOutsideRange.dpr(40,5) E2011: Low bound exceeds high bound
+CaseLabelsOutsideRange.dpr(43,5) E1012: Constant expression violates subrange bounds
+CaseLabelsOutsideRange.dpr(43,5) W1018: Case label outside of range of case expression
+CaseLabelsOutsideRange.dpr(43,5) E2011: Low bound exceeds high bound
+CaseLabelsOutsideRange.dpr(46,5) E1012: Constant expression violates subrange bounds
+CaseLabelsOutsideRange.dpr(46,5) W1018: Case label outside of range of case expression
+CaseLabelsOutsideRange.dpr(46,16) E1012: Constant expression violates subrange bounds
+CaseLabelsOutsideRange.dpr(49,5) E1012: Constant expression violates subrange bounds
+CaseLabelsOutsideRange.dpr(49,5) W1018: Case label outside of range of case expression
+CaseLabelsOutsideRange.dpr(50,5) E1012: Constant expression violates subrange bounds
+CaseLabelsOutsideRange.dpr(50,5) W1018: Case label outside of range of case expression
+CaseLabelsOutsideRange.dpr(50,5) E2030: Duplicate case label
+CaseLabelsOutsideRange.dpr(53,5) E1012: Constant expression violates subrange bounds
+CaseLabelsOutsideRange.dpr(53,5) W1018: Case label outside of range of case expression
+CaseLabelsOutsideRange.dpr(54,5) E1012: Constant expression violates subrange bounds
+CaseLabelsOutsideRange.dpr(54,5) W1018: Case label outside of range of case expression
+CaseLabelsOutsideRange.dpr(54,10) E1012: Constant expression violates subrange bounds
+CaseLabelsOutsideRange.dpr(54,10) W1018: Case label outside of range of case expression
+CaseLabelsOutsideRange.dpr(55,5) W1018: Case label outside of range of case expression
+CaseLabelsOutsideRange.dpr(56,5) E1012: Constant expression violates subrange bounds
+CaseLabelsOutsideRange.dpr(56,5) W1018: Case label outside of range of case expression
+CaseLabelsOutsideRange.dpr(60,5) W1018: Case label outside of range of case expression
+CaseLabelsOutsideRange.dpr(61,5) W1018: Case label outside of range of case expression

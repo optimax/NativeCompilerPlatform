@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- HNIR, the language-neutral high-level IR (Plan §8A.4, NC-010.2). It must not reference Roslyn or any
+       frontend (invariant 11): no package or project references belong here. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>NativeCompiler.Hnir</RootNamespace>
+  </PropertyGroup>
+</Project>

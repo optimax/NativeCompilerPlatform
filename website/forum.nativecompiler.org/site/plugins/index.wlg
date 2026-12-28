@@ -1,0 +1,3 @@
+// Native Compiler Platform forum plugins, in hook invocation order.
+
+export const plugins = ["ncp"];

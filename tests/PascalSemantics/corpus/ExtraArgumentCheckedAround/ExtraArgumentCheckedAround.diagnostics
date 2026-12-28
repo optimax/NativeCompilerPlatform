@@ -1,0 +1,28 @@
+ExtraArgumentCheckedAround.dpr(19,5) E2029: ')' expected but ',' found
+ExtraArgumentCheckedAround.dpr(20,5) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+ExtraArgumentCheckedAround.dpr(21,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentCheckedAround.dpr(32,5) E2029: ')' expected but ',' found
+ExtraArgumentCheckedAround.dpr(33,5) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+ExtraArgumentCheckedAround.dpr(33,5) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+ExtraArgumentCheckedAround.dpr(33,5) E2008: Incompatible types
+ExtraArgumentCheckedAround.dpr(34,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentCheckedAround.dpr(43,5) E2029: ')' expected but ',' found
+ExtraArgumentCheckedAround.dpr(44,5) E2029: ')' expected but identifier 'I' found
+ExtraArgumentCheckedAround.dpr(45,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentCheckedAround.dpr(54,5) E2029: ')' expected but ',' found
+ExtraArgumentCheckedAround.dpr(55,5) E2250: There is no overloaded version of 'StringOfChar' that can be called with these arguments
+ExtraArgumentCheckedAround.dpr(56,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentCheckedAround.dpr(67,5) E2029: ')' expected but ',' found
+ExtraArgumentCheckedAround.dpr(68,5) E2064: Left side cannot be assigned to
+ExtraArgumentCheckedAround.dpr(69,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentCheckedAround.dpr(78,5) E2029: ')' expected but ',' found
+ExtraArgumentCheckedAround.dpr(79,5) E2008: Incompatible types
+ExtraArgumentCheckedAround.dpr(80,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentCheckedAround.dpr(89,5) E2029: ')' expected but ',' found
+ExtraArgumentCheckedAround.dpr(90,5) E2029: ')' expected but identifier 'I' found
+ExtraArgumentCheckedAround.dpr(91,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentCheckedAround.dpr(100,5) E2029: ')' expected but ',' found
+ExtraArgumentCheckedAround.dpr(101,5) E2029: ')' expected but identifier 'I' found
+ExtraArgumentCheckedAround.dpr(102,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentCheckedAround.dpr(112,20) E2029: ')' expected but ',' found
+ExtraArgumentCheckedAround.dpr(118,8) E2010: Incompatible types: 'Integer' and 'Char'

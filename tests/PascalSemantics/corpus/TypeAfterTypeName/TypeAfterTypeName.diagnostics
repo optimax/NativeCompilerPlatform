@@ -1,0 +1,13 @@
+TypeAfterTypeName.dpr(16,19) E2029: ';' expected but '[' found
+TypeAfterTypeName.dpr(17,28) E2574: Instantiated type can not be used for TYPE'd type declaration
+TypeAfterTypeName.dpr(18,26) E2574: Instantiated type can not be used for TYPE'd type declaration
+TypeAfterTypeName.dpr(19,35) E2574: Instantiated type can not be used for TYPE'd type declaration
+TypeAfterTypeName.dpr(20,13) E2005: 'Low' is not a type identifier
+TypeAfterTypeName.dpr(21,13) E2005: 'N' is not a type identifier
+TypeAfterTypeName.dpr(22,13) E2005: 'V' is not a type identifier
+TypeAfterTypeName.dpr(23,13) E2005: 'High' is not a type identifier
+TypeAfterTypeName.dpr(24,20) E2029: ';' expected but '(' found
+TypeAfterTypeName.dpr(27,17) E2029: ';' expected but '..' found
+TypeAfterTypeName.dpr(28,18) E2029: ';' expected but 'OF' found
+TypeAfterTypeName.dpr(36,8) E2010: Incompatible types: 'Integer' and 'Char'
+TypeAfterTypeName.dpr(37,8) E2010: Incompatible types: 'Integer' and 'Char'

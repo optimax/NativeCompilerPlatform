@@ -1,0 +1,11 @@
+ForwardsOtherKeysUnit.pas(19,10) E2023: Function needs result type
+ForwardsOtherKeysUnit.pas(25,10) E2267: Previous declaration of 'G2' was not marked with the 'overload' directive
+ForwardsOtherKeysUnit.pas(26,11) E2254: Overloaded procedure 'G3' must be marked with the 'overload' directive
+ForwardsOtherKeysUnit.pas(28,11) E2267: Previous declaration of 'G4' was not marked with the 'overload' directive
+ForwardsOtherKeysUnit.pas(37,10) E2267: Previous declaration of 'G8' was not marked with the 'overload' directive
+ForwardsOtherKeysUnit.pas(11,10) E2065: Unsatisfied forward or external declaration: 'G2'
+ForwardsOtherKeysUnit.pas(13,11) E2065: Unsatisfied forward or external declaration: 'G4'
+ForwardsOtherKeysUnit.pas(14,11) E2065: Unsatisfied forward or external declaration: 'G5'
+ForwardsOtherKeysUnit.pas(18,12) E2065: Unsatisfied forward or external declaration: 'G6'
+ForwardsOtherKeysUnit.pas(20,10) E2065: Unsatisfied forward or external declaration: 'G8'
+ForwardsOtherKeysInUnit.dpr(10,3) F2063: Could not compile used unit 'ForwardsOtherKeysUnit.pas'

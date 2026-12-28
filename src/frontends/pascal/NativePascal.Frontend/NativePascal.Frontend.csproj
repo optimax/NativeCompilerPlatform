@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The Native Pascal frontend: Aster's trees bound and lowered to HNIR through the frontend contract (TO-DO-PAS "Start the
+       Project"). Like the Native C# frontend it is the only place that knows its parser; see implementation.md. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>NativePascal.Frontend</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\core\NativeCompiler.FrontendContract\NativeCompiler.FrontendContract.csproj" />
+    <ProjectReference Include="..\..\..\core\NativeCompiler.HNIR\NativeCompiler.HNIR.csproj" />
+    <ProjectReference Include="..\..\..\core\NativeCompiler.Modules\NativeCompiler.Modules.csproj" />
+    <ProjectReference Include="..\NativePascal.Parser\NativePascal.Parser.csproj" />
+    <ProjectReference Include="..\NativePascal.Helpers\NativePascal.Helpers.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- tests\PascalSemantics and tests\FrontendContract check forms of the lowering that no module carries yet
+         (Lowerer.TypeArgumentForms). The attribute is generated into obj\, which tests\PascalNative's native build of npas leaves out. -->
+    <InternalsVisibleTo Include="PascalSemantics" />
+    <InternalsVisibleTo Include="FrontendContract" />
+  </ItemGroup>
+</Project>

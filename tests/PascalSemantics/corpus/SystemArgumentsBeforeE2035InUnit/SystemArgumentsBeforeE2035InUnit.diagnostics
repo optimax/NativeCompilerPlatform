@@ -1,0 +1,15 @@
+SystemArgumentsBeforeE2035U.pas(14,7) E2008: Incompatible types
+SystemArgumentsBeforeE2035U.pas(15,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035U.pas(20,15) E2008: Incompatible types
+SystemArgumentsBeforeE2035U.pas(21,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035U.pas(26,11) E2008: Incompatible types
+SystemArgumentsBeforeE2035U.pas(33,10) E2008: Incompatible types
+SystemArgumentsBeforeE2035U.pas(34,5) E2035: Not enough actual parameters
+SystemArgumentsBeforeE2035U.pas(35,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035U.pas(40,14) E2035: Not enough actual parameters
+SystemArgumentsBeforeE2035U.pas(41,24) E2008: Incompatible types
+SystemArgumentsBeforeE2035U.pas(42,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035U.pas(47,12) E2197: Constant object cannot be passed as var parameter
+SystemArgumentsBeforeE2035U.pas(48,11) E2197: Constant object cannot be passed as var parameter
+SystemArgumentsBeforeE2035U.pas(49,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035InUnit.dpr(10,3) F2063: Could not compile used unit 'SystemArgumentsBeforeE2035U.pas'

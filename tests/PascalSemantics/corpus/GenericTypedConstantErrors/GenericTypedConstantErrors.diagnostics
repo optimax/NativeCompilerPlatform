@@ -1,0 +1,22 @@
+GenericTypedConstantErrors.dpr(32,16) E2010: Incompatible types: 'string' and 'Int64'
+GenericTypedConstantErrors.dpr(33,15) E2010: Incompatible types: 'Char' and 'Int64'
+GenericTypedConstantErrors.dpr(34,17) E2010: Incompatible types: 'Pointer' and 'Int64'
+GenericTypedConstantErrors.dpr(35,24) E2001: Ordinal type required
+GenericTypedConstantErrors.dpr(36,17) E2010: Incompatible types: 'Boolean' and 'Int64'
+GenericTypedConstantErrors.dpr(38,23) E2010: Incompatible types: 'Integer' and 'string'
+GenericTypedConstantErrors.dpr(47,23) E2010: Incompatible types: 'Integer' and 'string'
+GenericTypedConstantErrors.dpr(48,17) E2010: Incompatible types: 'Integer' and 'string'
+GenericTypedConstantErrors.dpr(49,17) E2026: Constant expression expected
+GenericTypedConstantErrors.dpr(50,31) E2026: Constant expression expected
+GenericTypedConstantErrors.dpr(51,17) E2010: Incompatible types: 'Integer' and 'string'
+GenericTypedConstantErrors.dpr(59,24) E2026: Constant expression expected
+GenericTypedConstantErrors.dpr(60,15) E2026: Constant expression expected
+GenericTypedConstantErrors.dpr(62,26) E2026: Constant expression expected
+GenericTypedConstantErrors.dpr(63,41) E2026: Constant expression expected
+GenericTypedConstantErrors.dpr(64,34) E2026: Constant expression expected
+GenericTypedConstantErrors.dpr(73,7) E2026: Constant expression expected
+GenericTypedConstantErrors.dpr(74,17) E2026: Constant expression expected
+GenericTypedConstantErrors.dpr(76,15) E2026: Constant expression expected
+GenericTypedConstantErrors.dpr(83,25) E2026: Constant expression expected
+GenericTypedConstantErrors.dpr(91,24) E2026: Constant expression expected
+GenericTypedConstantErrors.dpr(92,17) E2026: Constant expression expected

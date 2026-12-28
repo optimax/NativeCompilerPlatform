@@ -1,0 +1,4 @@
+AnonymousNestedRoutinesInNested.dpr(42,9) E2555: Cannot capture symbol 'Middle'
+AnonymousNestedRoutinesInNested.dpr(43,9) E2555: Cannot capture symbol 'Sibling'
+AnonymousNestedRoutinesInNested.dpr(44,14) E2555: Cannot capture symbol 'Deep'
+AnonymousNestedRoutinesInNested.dpr(45,15) E2555: Cannot capture symbol 'Deep'

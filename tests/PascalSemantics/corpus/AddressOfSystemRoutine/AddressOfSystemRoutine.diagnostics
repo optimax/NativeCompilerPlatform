@@ -1,0 +1,31 @@
+AddressOfSystemRoutine.dpr(14,15) E2029: '(' expected but ';' found
+AddressOfSystemRoutine.dpr(15,22) E2029: '(' expected but ';' found
+AddressOfSystemRoutine.dpr(16,16) E2029: '(' expected but ';' found
+AddressOfSystemRoutine.dpr(17,12) E2029: '(' expected but ';' found
+AddressOfSystemRoutine.dpr(18,17) E2029: '(' expected but ';' found
+AddressOfSystemRoutine.dpr(19,15) E2029: '(' expected but ';' found
+AddressOfSystemRoutine.dpr(20,19) E2029: '(' expected but ')' found
+AddressOfSystemRoutine.dpr(21,16) E2029: '(' expected but ')' found
+AddressOfSystemRoutine.dpr(22,15) E2029: '(' expected but '[' found
+AddressOfSystemRoutine.dpr(23,15) E2029: '(' expected but ';' found
+AddressOfSystemRoutine.dpr(24,18) E2029: '(' expected but ')' found
+AddressOfSystemRoutine.dpr(25,9) E2036: Variable required
+AddressOfSystemRoutine.dpr(26,9) E2036: Variable required
+AddressOfSystemRoutine.dpr(27,9) E2036: Variable required
+AddressOfSystemRoutine.dpr(28,9) E2036: Variable required
+AddressOfSystemRoutine.dpr(29,9) E2036: Variable required
+AddressOfSystemRoutine.dpr(30,9) E2036: Variable required
+AddressOfSystemRoutine.dpr(31,9) E2036: Variable required
+AddressOfSystemRoutine.dpr(32,9) E2036: Variable required
+AddressOfSystemRoutine.dpr(33,9) E2036: Variable required
+AddressOfSystemRoutine.dpr(34,9) E2036: Variable required
+AddressOfSystemRoutine.dpr(35,9) E2036: Variable required
+AddressOfSystemRoutine.dpr(36,9) E2036: Variable required
+AddressOfSystemRoutine.dpr(37,9) E2036: Variable required
+AddressOfSystemRoutine.dpr(38,13) E2036: Variable required
+AddressOfSystemRoutine.dpr(39,13) E2036: Variable required
+AddressOfSystemRoutine.dpr(40,9) E2036: Variable required
+AddressOfSystemRoutine.dpr(41,12) E2036: Variable required
+AddressOfSystemRoutine.dpr(42,9) E2078: Procedure FAIL only allowed in object constructor
+AddressOfSystemRoutine.dpr(43,13) E2078: Procedure FAIL only allowed in object constructor
+AddressOfSystemRoutine.dpr(44,8) E2010: Incompatible types: 'Integer' and 'Char'

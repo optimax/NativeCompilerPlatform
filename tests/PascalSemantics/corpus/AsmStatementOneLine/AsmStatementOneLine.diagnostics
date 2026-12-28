@@ -1,0 +1,3 @@
+AsmStatementOneLine.dpr(11,3) E1025: Unsupported language feature: 'ASM'
+AsmStatementOneLine.dpr(11,3) E2029: ';' expected but 'ASM' found
+AsmStatementOneLine.dpr(13,4) W1011: Text after final 'END.' - ignored by compiler

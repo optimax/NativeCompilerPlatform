@@ -1,0 +1,5 @@
+AsmStatementAnonymous.dpr(20,9) E1025: Unsupported language feature: 'ASM'
+AsmStatementAnonymous.dpr(20,9) E2029: 'END' expected but 'ASM' found
+AsmStatementAnonymous.dpr(20,9) E2029: ';' expected but 'ASM' found
+AsmStatementAnonymous.dpr(22,12) E2029: '.' expected but ';' found
+AsmStatementAnonymous.dpr(23,10) W1011: Text after final 'END.' - ignored by compiler

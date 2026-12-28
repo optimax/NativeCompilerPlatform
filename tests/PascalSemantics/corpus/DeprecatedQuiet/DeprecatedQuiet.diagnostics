@@ -1,0 +1,26 @@
+DeprecatedQuiet.dpr(21,20) W1000: Symbol 'TOldC' is deprecated
+DeprecatedQuiet.dpr(21,20) W1000: Symbol 'TOldC' is deprecated
+DeprecatedQuiet.dpr(45,8) W1002: Symbol 'VP' is specific to a platform
+DeprecatedQuiet.dpr(54,3) W1000: Symbol 'R9' is deprecated
+DeprecatedQuiet.dpr(73,8) W1002: Symbol 'VP' is specific to a platform
+DeprecatedQuiet.dpr(83,28) W1000: Symbol 'TOldC' is deprecated
+DeprecatedQuiet.dpr(83,28) W1000: Symbol 'TOldC' is deprecated
+DeprecatedQuiet.dpr(90,6) W1000: Symbol 'TOld' is deprecated
+DeprecatedQuiet.dpr(90,6) W1000: Symbol 'TOld' is deprecated
+DeprecatedQuiet.dpr(94,5) W1000: Symbol 'M' is deprecated
+DeprecatedQuiet.dpr(97,19) W1000: Symbol 'TOldC' is deprecated
+DeprecatedQuiet.dpr(97,19) W1000: Symbol 'TOldC' is deprecated
+DeprecatedQuiet.dpr(105,13) W1000: Symbol 'VD' is deprecated
+DeprecatedQuiet.dpr(117,3) W1000: Symbol 'R' is deprecated
+DeprecatedQuiet.dpr(119,3) W1000: Symbol 'R' is deprecated
+DeprecatedQuiet.dpr(124,17) W1000: Symbol 'Z' is deprecated
+DeprecatedQuiet.dpr(124,17) W1003: Symbol 'Z' is experimental
+DeprecatedQuiet.dpr(127,16) W1000: Symbol 'Z' is deprecated
+DeprecatedQuiet.dpr(127,16) W1002: Symbol 'Z' is specific to a platform
+DeprecatedQuiet.dpr(129,12) W1002: Symbol 'W' is specific to a platform
+DeprecatedQuiet.dpr(129,16) W1003: Symbol 'X' is experimental
+DeprecatedQuiet.dpr(129,20) W1000: Symbol 'Z' is deprecated
+DeprecatedQuiet.dpr(129,20) W1002: Symbol 'Z' is specific to a platform
+DeprecatedQuiet.dpr(129,20) W1003: Symbol 'Z' is experimental
+DeprecatedQuiet.dpr(129,24) W1000: Symbol 'VD' is deprecated
+DeprecatedQuiet.dpr(132,3) E1000: Symbol 'R' is deprecated

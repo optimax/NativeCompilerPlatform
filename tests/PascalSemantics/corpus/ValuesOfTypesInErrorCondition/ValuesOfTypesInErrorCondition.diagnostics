@@ -1,0 +1,4 @@
+ValuesOfTypesInErrorCondition.dpr(8,6) E2003: Undeclared identifier: 'Gone'
+ValuesOfTypesInErrorCondition.dpr(12,8) E2010: Incompatible types: 'Integer' and 'Char'
+ValuesOfTypesInErrorCondition.dpr(13,8) E2029: 'THEN' expected but identifier 'X' found
+ValuesOfTypesInErrorCondition.dpr(18,1) E2029: Statement expected but end of file found

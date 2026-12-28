@@ -1,0 +1,4 @@
+F2063InitializationWarned.pas(16,8) W1012: Constant expression violates subrange bounds
+F2063InitializationUnit.pas(16,8) W1012: Constant expression violates subrange bounds
+F2063InitializationUnit.pas(21,11) E2003: Undeclared identifier: 'MissingInit'
+F2063Initialization.dpr(10,30) F2063: Could not compile used unit 'F2063InitializationUnit.pas'

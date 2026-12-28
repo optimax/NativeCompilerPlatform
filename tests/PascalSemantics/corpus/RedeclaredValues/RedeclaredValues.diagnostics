@@ -1,0 +1,23 @@
+RedeclaredValues.dpr(10,3) E2004: Identifier redeclared: 'K'
+RedeclaredValues.dpr(14,3) E2004: Identifier redeclared: 'V'
+RedeclaredValues.dpr(20,3) E2004: Identifier redeclared: 'W'
+RedeclaredValues.dpr(26,3) E2004: Identifier redeclared: 'C'
+RedeclaredValues.dpr(32,3) E2004: Identifier redeclared: 'T'
+RedeclaredValues.dpr(33,6) E2007: Constant or type identifier expected
+RedeclaredValues.dpr(40,3) E2004: Identifier redeclared: 'P'
+RedeclaredValues.dpr(44,9) E2004: Identifier redeclared: 'eb'
+RedeclaredValues.dpr(48,5) E2004: Identifier redeclared: 'F'
+RedeclaredValues.dpr(52,3) E2004: Identifier redeclared: 'TT'
+RedeclaredValues.dpr(58,3) E2004: Identifier redeclared: 'VT'
+RedeclaredValues.dpr(62,3) E2004: Identifier redeclared: 'A'
+RedeclaredValues.dpr(64,3) E2004: Identifier redeclared: 'L'
+RedeclaredValues.dpr(67,8) E2010: Incompatible types: 'string' and 'Integer'
+RedeclaredValues.dpr(69,8) E2010: Incompatible types: 'string' and 'Integer'
+RedeclaredValues.dpr(81,8) E2010: Incompatible types: 'Integer' and 'Char'
+RedeclaredValues.dpr(83,8) E2010: Incompatible types: 'string' and 'Integer'
+RedeclaredValues.dpr(84,3) E2064: Left side cannot be assigned to
+RedeclaredValues.dpr(87,8) E2010: Incompatible types: 'string' and 'Integer'
+RedeclaredValues.dpr(90,3) E2014: Statement expected, but expression of type 'Integer' found
+RedeclaredValues.dpr(91,8) E2010: Incompatible types: 'TE' and 'TF'
+RedeclaredValues.dpr(94,10) E2010: Incompatible types: 'string' and 'Integer'
+RedeclaredValues.dpr(95,9) E2010: Incompatible types: 'Integer' and 'Char'

@@ -1,0 +1,14 @@
+ClassOwnAncestor.dpr(15,14) E2086: Type 'TC' is not yet completely defined
+ClassOwnAncestor.dpr(24,20) E2086: Type 'IFoo' is not yet completely defined
+ClassOwnAncestor.dpr(33,14) E2086: Type 'TA' is not yet completely defined
+ClassOwnAncestor.dpr(41,18) E2086: Type 'IA' is not yet completely defined
+ClassOwnAncestor.dpr(45,5) E2086: Type 'IA' is not yet completely defined
+ClassOwnAncestor.dpr(54,14) E2086: Type 'T2' is not yet completely defined
+ClassOwnAncestor.dpr(56,14) E2086: Type 'T1' is not yet completely defined
+ClassOwnAncestor.dpr(61,26) E2086: Type 'TPacked' is not yet completely defined
+ClassOwnAncestor.dpr(63,26) E2086: Type 'TSealed' is not yet completely defined
+ClassOwnAncestor.dpr(66,5) E2086: Type 'TAbstract' is not yet completely defined
+ClassOwnAncestor.dpr(68,18) E2086: Type 'TShort' is not yet completely defined
+ClassOwnAncestor.dpr(70,17) E2086: Type 'TG<T>' is not yet completely defined
+ClassOwnAncestor.dpr(74,17) E2086: Type 'TH<T>' is not yet completely defined
+ClassOwnAncestor.dpr(76,21) E2086: Type 'IG' is not yet completely defined

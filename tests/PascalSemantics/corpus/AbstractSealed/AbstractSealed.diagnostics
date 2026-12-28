@@ -1,0 +1,17 @@
+AbstractSealed.dpr(15,5) E2383: ABSTRACT and SEALED cannot be used together
+AbstractSealed.dpr(19,3) E2540: Cannot seal abstract type 'TClass'
+AbstractSealed.dpr(20,27) E2383: ABSTRACT and SEALED cannot be used together
+AbstractSealed.dpr(20,41) E2540: Cannot seal abstract type 'TShort'
+AbstractSealed.dpr(21,27) E2383: ABSTRACT and SEALED cannot be used together
+AbstractSealed.dpr(22,3) E2540: Cannot seal abstract type 'TThree'
+AbstractSealed.dpr(23,27) E2383: ABSTRACT and SEALED cannot be used together
+AbstractSealed.dpr(24,3) E2540: Cannot seal abstract type 'TReverse'
+AbstractSealed.dpr(25,29) E2383: ABSTRACT and SEALED cannot be used together
+AbstractSealed.dpr(26,35) E2383: ABSTRACT and SEALED cannot be used together
+AbstractSealed.dpr(27,3) E2540: Cannot seal abstract type 'TPacked'
+AbstractSealed.dpr(38,3) E2383: ABSTRACT and SEALED cannot be used together
+AbstractSealed.dpr(41,3) E2540: Cannot seal abstract type 'TObj'
+AbstractSealed.dpr(42,27) E2383: ABSTRACT and SEALED cannot be used together
+AbstractSealed.dpr(43,3) E2540: Cannot seal abstract type 'TObjDer'
+AbstractSealed.dpr(46,3) E2353: Cannot extend sealed class 'TClass'
+AbstractSealed.dpr(48,3) E2353: Cannot extend sealed class 'TObj'

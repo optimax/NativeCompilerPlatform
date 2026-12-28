@@ -1,0 +1,6 @@
+UsedUnitOverloadTies.dpr(22,8) E2251: Ambiguous overloaded call to 'Max'
+UsedUnitOverloadTies.dpr(23,8) E2251: Ambiguous overloaded call to 'Max'
+UsedUnitOverloadTies.dpr(24,8) E2251: Ambiguous overloaded call to 'Max'
+UsedUnitOverloadTies.dpr(25,8) E2251: Ambiguous overloaded call to 'Min'
+UsedUnitOverloadTies.dpr(27,3) E2251: Ambiguous overloaded call to 'X'
+UsedUnitOverloadTies.dpr(29,3) E2251: Ambiguous overloaded call to 'UQ'

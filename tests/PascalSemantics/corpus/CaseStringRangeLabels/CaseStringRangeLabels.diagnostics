@@ -1,0 +1,29 @@
+CaseStringRangeLabels.dpr(29,8) E2001: Ordinal type required
+CaseStringRangeLabels.dpr(30,5) E2010: Incompatible types: 'Integer' and 'string'
+CaseStringRangeLabels.dpr(31,5) E2010: Incompatible types: 'Integer' and 'string'
+CaseStringRangeLabels.dpr(33,8) E2001: Ordinal type required
+CaseStringRangeLabels.dpr(34,5) E2010: Incompatible types: 'Integer' and 'Char'
+CaseStringRangeLabels.dpr(36,8) E2001: Ordinal type required
+CaseStringRangeLabels.dpr(37,5) E2010: Incompatible types: 'Integer' and 'string'
+CaseStringRangeLabels.dpr(37,23) E2010: Incompatible types: 'Integer' and 'string'
+CaseStringRangeLabels.dpr(39,8) E2001: Ordinal type required
+CaseStringRangeLabels.dpr(40,5) E2010: Incompatible types: 'Integer' and 'string'
+CaseStringRangeLabels.dpr(41,5) E2010: Incompatible types: 'Integer' and 'string'
+CaseStringRangeLabels.dpr(45,8) E2001: Ordinal type required
+CaseStringRangeLabels.dpr(46,5) E2010: Incompatible types: 'Integer' and 'string'
+CaseStringRangeLabels.dpr(46,16) E2010: Incompatible types: 'Integer' and 'string'
+CaseStringRangeLabels.dpr(48,8) E2001: Ordinal type required
+CaseStringRangeLabels.dpr(49,5) E2010: Incompatible types: 'Integer' and 'string'
+CaseStringRangeLabels.dpr(51,8) E2001: Ordinal type required
+CaseStringRangeLabels.dpr(52,5) E2010: Incompatible types: 'Integer' and 'string'
+CaseStringRangeLabels.dpr(54,8) E2001: Ordinal type required
+CaseStringRangeLabels.dpr(55,5) E2010: Incompatible types: 'Integer' and 'string'
+CaseStringRangeLabels.dpr(58,5) E2010: Incompatible types: 'Char' and 'string'
+CaseStringRangeLabels.dpr(61,10) E2010: Incompatible types: 'Char' and 'string'
+CaseStringRangeLabels.dpr(64,5) E2010: Incompatible types: 'Char' and 'string'
+CaseStringRangeLabels.dpr(67,5) E2010: Incompatible types: 'Char' and 'string'
+CaseStringRangeLabels.dpr(70,5) E2010: Incompatible types: 'Char' and 'string'
+CaseStringRangeLabels.dpr(71,5) E2010: Incompatible types: 'Char' and 'string'
+CaseStringRangeLabels.dpr(72,5) E2030: Duplicate case label
+CaseStringRangeLabels.dpr(75,5) E2010: Incompatible types: 'TLower' and 'string'
+CaseStringRangeLabels.dpr(75,5) W1018: Case label outside of range of case expression

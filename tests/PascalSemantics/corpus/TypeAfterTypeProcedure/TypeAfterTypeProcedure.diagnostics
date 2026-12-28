@@ -1,0 +1,7 @@
+TypeAfterTypeProcedure.dpr(8,13) E2003: Undeclared identifier: 'reference'
+TypeAfterTypeProcedure.dpr(8,35) E2029: Identifier expected but ';' found
+TypeAfterTypeProcedure.dpr(9,10) E2029: ';' expected but '=' found
+TypeAfterTypeProcedure.dpr(13,6) E2007: Constant or type identifier expected
+TypeAfterTypeProcedure.dpr(16,8) E2010: Incompatible types: 'Integer' and 'Char'
+TypeAfterTypeProcedure.dpr(18,4) E2029: ';' expected but '.' found
+TypeAfterTypeProcedure.dpr(20,1) E2029: Declaration expected but end of file found

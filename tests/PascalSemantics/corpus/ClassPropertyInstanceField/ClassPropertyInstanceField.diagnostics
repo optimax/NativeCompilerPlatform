@@ -1,0 +1,40 @@
+ClassPropertyInstanceField.dpr(25,37) E2355: Class property accessor must be a class field or class static method
+ClassPropertyInstanceField.dpr(26,37) E2355: Class property accessor must be a class field or class static method
+ClassPropertyInstanceField.dpr(27,37) E2355: Class property accessor must be a class field or class static method
+ClassPropertyInstanceField.dpr(28,37) E2355: Class property accessor must be a class field or class static method
+ClassPropertyInstanceField.dpr(29,46) E2355: Class property accessor must be a class field or class static method
+ClassPropertyInstanceField.dpr(30,37) E2355: Class property accessor must be a class field or class static method
+ClassPropertyInstanceField.dpr(31,38) E2355: Class property accessor must be a class field or class static method
+ClassPropertyInstanceField.dpr(48,37) E2355: Class property accessor must be a class field or class static method
+ClassPropertyInstanceField.dpr(54,37) E2355: Class property accessor must be a class field or class static method
+ClassPropertyInstanceField.dpr(62,37) E2355: Class property accessor must be a class field or class static method
+ClassPropertyInstanceField.dpr(74,8) E2124: Instance member 'FI' inaccessible here
+ClassPropertyInstanceField.dpr(77,3) E2124: Instance member 'FI' inaccessible here
+ClassPropertyInstanceField.dpr(78,3) E2124: Instance member 'FI' inaccessible here
+ClassPropertyInstanceField.dpr(79,13) E2124: Instance member 'FI' inaccessible here
+ClassPropertyInstanceField.dpr(86,8) E2124: Instance member 'FI' inaccessible here
+ClassPropertyInstanceField.dpr(96,11) E2124: Instance member 'FI' inaccessible here
+ClassPropertyInstanceField.dpr(97,19) E2124: Instance member 'FI' inaccessible here
+ClassPropertyInstanceField.dpr(103,8) E2124: Instance member 'FI' inaccessible here
+ClassPropertyInstanceField.dpr(109,8) E2124: Instance member 'FI' inaccessible here
+ClassPropertyInstanceField.dpr(116,10) E2124: Instance member 'FI' inaccessible here
+ClassPropertyInstanceField.dpr(119,8) E2124: Instance member 'FI' inaccessible here
+ClassPropertyInstanceField.dpr(120,11) E2124: Instance member 'FI' inaccessible here
+ClassPropertyInstanceField.dpr(126,8) E2124: Instance member 'FI' inaccessible here
+ClassPropertyInstanceField.dpr(133,11) E2124: Instance member 'FI' inaccessible here
+ClassPropertyInstanceField.dpr(139,8) E2124: Instance member 'FI' inaccessible here
+ClassPropertyInstanceField.dpr(151,8) E2124: Instance member 'FI' inaccessible here
+ClassPropertyInstanceField.dpr(162,11) E2124: Instance member 'FI' inaccessible here
+ClassPropertyInstanceField.dpr(165,11) E2124: Instance member 'FI' inaccessible here
+ClassPropertyInstanceField.dpr(166,6) E2124: Instance member 'FI' inaccessible here
+ClassPropertyInstanceField.dpr(167,6) E2124: Instance member 'FI' inaccessible here
+ClassPropertyInstanceField.dpr(168,11) E2124: Instance member 'FI' inaccessible here
+ClassPropertyInstanceField.dpr(174,10) E2124: Instance member 'FI' inaccessible here
+ClassPropertyInstanceField.dpr(175,11) E2124: Instance member 'FI' inaccessible here
+ClassPropertyInstanceField.dpr(178,14) E2124: Instance member 'FI' inaccessible here
+ClassPropertyInstanceField.dpr(179,11) E2124: Instance member 'FI' inaccessible here
+ClassPropertyInstanceField.dpr(181,20) E2124: Instance member 'FI' inaccessible here
+ClassPropertyInstanceField.dpr(182,19) E2124: Instance member 'FI' inaccessible here
+ClassPropertyInstanceField.dpr(184,11) E2124: Instance member 'FI' inaccessible here
+ClassPropertyInstanceField.dpr(185,6) E2124: Instance member 'FI' inaccessible here
+ClassPropertyInstanceField.dpr(186,12) E2124: Instance member 'FI' inaccessible here

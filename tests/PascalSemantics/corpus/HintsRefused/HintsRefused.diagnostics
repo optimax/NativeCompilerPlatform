@@ -1,0 +1,20 @@
+HintsRefused.dpr(16,33) E2169: Field definition not allowed after methods or properties
+HintsRefused.dpr(17,5) E2029: Type expected but 'PROPERTY' found
+HintsRefused.dpr(17,25) E2029: ',' or ':' expected but identifier 'read' found
+HintsRefused.dpr(18,3) E2029: Type expected but 'END' found
+HintsRefused.dpr(22,32) E2029: ';' expected but identifier 'deprecated' found
+HintsRefused.dpr(23,5) E2029: Type expected but 'PROPERTY' found
+HintsRefused.dpr(23,25) E2029: ',' or ':' expected but identifier 'read' found
+HintsRefused.dpr(24,3) E2029: Type expected but 'END' found
+HintsRefused.dpr(28,33) E2169: Field definition not allowed after methods or properties
+HintsRefused.dpr(34,32) E2029: ';' expected but identifier 'experimental' found
+HintsRefused.dpr(34,44) E2029: ',' or ':' expected but ';' found
+HintsRefused.dpr(35,3) E2029: Type expected but 'END' found
+HintsRefused.dpr(38,38) E2169: Field definition not allowed after methods or properties
+HintsRefused.dpr(44,7) E1030: Invalid compiler directive: 'DEPRECATED'
+HintsRefused.dpr(48,7) E1030: Invalid compiler directive: 'DEPRECATED'
+HintsRefused.dpr(52,16) E1030: Invalid compiler directive: 'DEPRECATED'
+HintsRefused.dpr(64,7) E1030: Invalid compiler directive: 'DEPRECATED'
+HintsRefused.dpr(68,7) E1030: Invalid compiler directive: 'DEPRECATED'
+HintsRefused.dpr(74,15) E2029: Declaration expected but 'LIBRARY' found
+HintsRefused.dpr(78,3) E2029: Declaration expected but 'LIBRARY' found

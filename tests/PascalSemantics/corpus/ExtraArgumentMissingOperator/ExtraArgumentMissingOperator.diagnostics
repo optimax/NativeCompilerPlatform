@@ -1,0 +1,59 @@
+ExtraArgumentMissingOperator.dpr(14,36) E2029: ')' expected but ',' found
+ExtraArgumentMissingOperator.dpr(14,35) W1057: Implicit string cast from 'ShortString' to 'string'
+ExtraArgumentMissingOperator.dpr(14,38) E2066: Missing operator or semicolon
+ExtraArgumentMissingOperator.dpr(15,36) E2029: ')' expected but ',' found
+ExtraArgumentMissingOperator.dpr(16,39) E2029: ')' expected but ',' found
+ExtraArgumentMissingOperator.dpr(16,50) E2066: Missing operator or semicolon
+ExtraArgumentMissingOperator.dpr(17,39) E2029: ')' expected but ',' found
+ExtraArgumentMissingOperator.dpr(17,38) W1057: Implicit string cast from 'ShortString' to 'string'
+ExtraArgumentMissingOperator.dpr(17,50) E2066: Missing operator or semicolon
+ExtraArgumentMissingOperator.dpr(18,34) E2029: ')' expected but ',' found
+ExtraArgumentMissingOperator.dpr(18,33) W1057: Implicit string cast from 'ShortString' to 'string'
+ExtraArgumentMissingOperator.dpr(18,35) E2066: Missing operator or semicolon
+ExtraArgumentMissingOperator.dpr(19,45) E2029: ')' expected but ',' found
+ExtraArgumentMissingOperator.dpr(19,37) W1057: Implicit string cast from 'ShortString' to 'string'
+ExtraArgumentMissingOperator.dpr(19,47) E2066: Missing operator or semicolon
+ExtraArgumentMissingOperator.dpr(20,37) E2029: ')' expected but ',' found
+ExtraArgumentMissingOperator.dpr(21,37) E2029: ')' expected but ',' found
+ExtraArgumentMissingOperator.dpr(22,37) E2029: ')' expected but ',' found
+ExtraArgumentMissingOperator.dpr(22,36) W1057: Implicit string cast from 'ShortString' to 'string'
+ExtraArgumentMissingOperator.dpr(22,39) E2066: Missing operator or semicolon
+ExtraArgumentMissingOperator.dpr(23,38) E2029: ')' expected but ',' found
+ExtraArgumentMissingOperator.dpr(23,37) W1057: Implicit string cast from 'ShortString' to 'string'
+ExtraArgumentMissingOperator.dpr(23,40) E2066: Missing operator or semicolon
+ExtraArgumentMissingOperator.dpr(24,34) E2029: ')' expected but ',' found
+ExtraArgumentMissingOperator.dpr(24,33) W1057: Implicit string cast from 'ShortString' to 'string'
+ExtraArgumentMissingOperator.dpr(24,36) E2066: Missing operator or semicolon
+ExtraArgumentMissingOperator.dpr(25,36) E2029: ')' expected but ',' found
+ExtraArgumentMissingOperator.dpr(25,35) W1057: Implicit string cast from 'ShortString' to 'string'
+ExtraArgumentMissingOperator.dpr(25,47) E2066: Missing operator or semicolon
+ExtraArgumentMissingOperator.dpr(26,40) E2029: ')' expected but ',' found
+ExtraArgumentMissingOperator.dpr(26,39) W1057: Implicit string cast from 'ShortString' to 'string'
+ExtraArgumentMissingOperator.dpr(26,51) E2066: Missing operator or semicolon
+ExtraArgumentMissingOperator.dpr(27,33) E2029: ')' expected but ',' found
+ExtraArgumentMissingOperator.dpr(27,32) W1057: Implicit string cast from 'ShortString' to 'string'
+ExtraArgumentMissingOperator.dpr(27,44) E2066: Missing operator or semicolon
+ExtraArgumentMissingOperator.dpr(31,16) E2029: ')' expected but ',' found
+ExtraArgumentMissingOperator.dpr(31,27) E2066: Missing operator or semicolon
+ExtraArgumentMissingOperator.dpr(37,11) E2029: ')' expected but ',' found
+ExtraArgumentMissingOperator.dpr(37,22) E2066: Missing operator or semicolon
+ExtraArgumentMissingOperator.dpr(41,40) E2029: ')' expected but ',' found
+ExtraArgumentMissingOperator.dpr(41,51) E2066: Missing operator or semicolon
+ExtraArgumentMissingOperator.dpr(42,34) E2029: ')' expected but ',' found
+ExtraArgumentMissingOperator.dpr(42,45) E2066: Missing operator or semicolon
+ExtraArgumentMissingOperator.dpr(43,41) E2029: ')' expected but ',' found
+ExtraArgumentMissingOperator.dpr(43,52) E2066: Missing operator or semicolon
+ExtraArgumentMissingOperator.dpr(44,38) E2029: ')' expected but ',' found
+ExtraArgumentMissingOperator.dpr(44,49) E2066: Missing operator or semicolon
+ExtraArgumentMissingOperator.dpr(45,46) E2029: ')' expected but ',' found
+ExtraArgumentMissingOperator.dpr(45,57) E2066: Missing operator or semicolon
+ExtraArgumentMissingOperator.dpr(46,44) E2029: ')' expected but ',' found
+ExtraArgumentMissingOperator.dpr(46,55) E2066: Missing operator or semicolon
+ExtraArgumentMissingOperator.dpr(47,42) E2029: ')' expected but ',' found
+ExtraArgumentMissingOperator.dpr(47,53) E2066: Missing operator or semicolon
+ExtraArgumentMissingOperator.dpr(48,41) E2029: ')' expected but ',' found
+ExtraArgumentMissingOperator.dpr(48,52) E2066: Missing operator or semicolon
+ExtraArgumentMissingOperator.dpr(52,11) E2029: ')' expected but ',' found
+ExtraArgumentMissingOperator.dpr(52,10) W1057: Implicit string cast from 'ShortString' to 'string'
+ExtraArgumentMissingOperator.dpr(52,22) E2066: Missing operator or semicolon
+ExtraArgumentMissingOperator.dpr(60,8) E2010: Incompatible types: 'Integer' and 'Char'

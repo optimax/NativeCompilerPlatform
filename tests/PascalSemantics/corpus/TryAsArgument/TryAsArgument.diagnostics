@@ -1,0 +1,12 @@
+TryAsArgument.dpr(21,10) E2010: Incompatible types: 'Integer' and 'Char'
+TryAsArgument.dpr(24,3) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+TryAsArgument.dpr(26,8) E2010: Incompatible types: 'Integer' and 'Char'
+TryAsArgument.dpr(35,10) E2010: Incompatible types: 'Integer' and 'Char'
+TryAsArgument.dpr(37,3) E2008: Incompatible types
+TryAsArgument.dpr(39,8) E2010: Incompatible types: 'Integer' and 'Char'
+TryAsArgument.dpr(50,3) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+TryAsArgument.dpr(51,8) E2010: Incompatible types: 'Integer' and 'Char'
+TryAsArgument.dpr(56,5) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+TryAsArgument.dpr(57,8) E2010: Incompatible types: 'Integer' and 'Char'
+TryAsArgument.dpr(62,14) E2054: Illegal type in Write/Writeln statement
+TryAsArgument.dpr(63,8) E2010: Incompatible types: 'Integer' and 'Char'

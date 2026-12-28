@@ -1,0 +1,33 @@
+MethodKeptAfterE2252.dpr(11,15) E2254: Overloaded procedure 'M' must be marked with the 'overload' directive
+MethodKeptAfterE2252.dpr(12,5) E2252: Method 'M' with identical parameters already exists
+MethodKeptAfterE2252.dpr(13,14) E2254: Overloaded procedure 'F' must be marked with the 'overload' directive
+MethodKeptAfterE2252.dpr(14,5) E2252: Method 'F' with identical parameters already exists
+MethodKeptAfterE2252.dpr(15,15) E2252: Method 'A' with identical parameters already exists
+MethodKeptAfterE2252.dpr(17,15) E2267: Previous declaration of 'B' was not marked with the 'overload' directive
+MethodKeptAfterE2252.dpr(18,5) E2252: Method 'B' with identical parameters already exists
+MethodKeptAfterE2252.dpr(19,15) E2254: Overloaded procedure 'C' must be marked with the 'overload' directive
+MethodKeptAfterE2252.dpr(20,5) E2252: Method 'C' with identical parameters already exists
+MethodKeptAfterE2252.dpr(21,15) E2254: Overloaded procedure 'D' must be marked with the 'overload' directive
+MethodKeptAfterE2252.dpr(22,5) E2252: Method 'D' with identical parameters already exists
+MethodKeptAfterE2252.dpr(23,5) E2252: Method 'D' with identical parameters already exists
+MethodKeptAfterE2252.dpr(25,15) E2254: Overloaded procedure 'E' must be marked with the 'overload' directive
+MethodKeptAfterE2252.dpr(26,5) E2252: Method 'E' with identical parameters already exists
+MethodKeptAfterE2252.dpr(31,15) E2254: Overloaded procedure 'M' must be marked with the 'overload' directive
+MethodKeptAfterE2252.dpr(32,3) E2252: Method 'M' with identical parameters already exists
+MethodKeptAfterE2252.dpr(36,15) E2254: Overloaded procedure 'M' must be marked with the 'overload' directive
+MethodKeptAfterE2252.dpr(37,3) E2252: Method 'M' with identical parameters already exists
+MethodKeptAfterE2252.dpr(78,5) E2010: Incompatible types: 'Integer' and 'Char'
+MethodKeptAfterE2252.dpr(96,5) E2251: Ambiguous overloaded call to 'A'
+MethodKeptAfterE2252.dpr(98,5) E2251: Ambiguous overloaded call to 'C'
+MethodKeptAfterE2252.dpr(100,7) E2010: Incompatible types: 'Integer' and 'Char'
+MethodKeptAfterE2252.dpr(101,5) E2251: Ambiguous overloaded call to 'E'
+MethodKeptAfterE2252.dpr(105,8) E2010: Incompatible types: 'Integer' and 'Char'
+MethodKeptAfterE2252.dpr(11,15) E2065: Unsatisfied forward or external declaration: 'TC.M'
+MethodKeptAfterE2252.dpr(13,14) E2065: Unsatisfied forward or external declaration: 'TC.F'
+MethodKeptAfterE2252.dpr(15,15) E2065: Unsatisfied forward or external declaration: 'TC.A'
+MethodKeptAfterE2252.dpr(17,15) E2065: Unsatisfied forward or external declaration: 'TC.B'
+MethodKeptAfterE2252.dpr(19,15) E2065: Unsatisfied forward or external declaration: 'TC.C'
+MethodKeptAfterE2252.dpr(21,15) E2065: Unsatisfied forward or external declaration: 'TC.D'
+MethodKeptAfterE2252.dpr(22,15) E2065: Unsatisfied forward or external declaration: 'TC.D'
+MethodKeptAfterE2252.dpr(25,15) E2065: Unsatisfied forward or external declaration: 'TC.E'
+MethodKeptAfterE2252.dpr(31,15) E2065: Unsatisfied forward or external declaration: 'TR.M'

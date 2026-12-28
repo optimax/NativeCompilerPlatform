@@ -1,0 +1,22 @@
+RefusedNumberArgumentType.dpr(16,12) E2008: Incompatible types
+RefusedNumberArgumentType.dpr(16,8) E2010: Incompatible types: 'Boolean' and 'Integer'
+RefusedNumberArgumentType.dpr(21,10) E2008: Incompatible types
+RefusedNumberArgumentType.dpr(21,6) E2012: Type of expression must be BOOLEAN
+RefusedNumberArgumentType.dpr(26,12) E2008: Incompatible types
+RefusedNumberArgumentType.dpr(31,7) E2008: Incompatible types
+RefusedNumberArgumentType.dpr(31,3) E2014: Statement expected, but expression of type 'Integer' found
+RefusedNumberArgumentType.dpr(36,12) E2008: Incompatible types
+RefusedNumberArgumentType.dpr(36,8) E2010: Incompatible types: 'Boolean' and 'Integer'
+RefusedNumberArgumentType.dpr(41,12) E2008: Incompatible types
+RefusedNumberArgumentType.dpr(41,8) E2010: Incompatible types: 'Char' and 'Integer'
+RefusedNumberArgumentType.dpr(46,10) E2008: Incompatible types
+RefusedNumberArgumentType.dpr(51,14) E2008: Incompatible types
+RefusedNumberArgumentType.dpr(51,8) E2010: Incompatible types: 'Boolean' and 'Int64'
+RefusedNumberArgumentType.dpr(56,12) E2008: Incompatible types
+RefusedNumberArgumentType.dpr(56,8) E2010: Incompatible types: 'Boolean' and 'Integer'
+RefusedNumberArgumentType.dpr(61,14) E2008: Incompatible types
+RefusedNumberArgumentType.dpr(61,8) E2010: Incompatible types: 'Boolean' and 'Int64'
+RefusedNumberArgumentType.dpr(66,11) E2008: Incompatible types
+RefusedNumberArgumentType.dpr(66,7) E2026: Constant expression expected
+RefusedNumberArgumentType.dpr(72,14) E2008: Incompatible types
+RefusedNumberArgumentType.dpr(72,8) E2010: Incompatible types: 'Char' and 'Int64'

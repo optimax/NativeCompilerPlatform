@@ -1,0 +1,11 @@
+FieldTypeThenName.dpr(13,16) E1030: Invalid compiler directive: 'Foo'
+FieldTypeThenName.dpr(17,16) E1030: Invalid compiler directive: 'Foo'
+FieldTypeThenName.dpr(22,5) E1030: Invalid compiler directive: 'Y'
+FieldTypeThenName.dpr(25,25) E1030: Invalid compiler directive: 'Foo'
+FieldTypeThenName.dpr(29,16) E1030: Invalid compiler directive: 'Foo'
+FieldTypeThenName.dpr(29,30) E2029: ',' or ':' expected but ';' found
+FieldTypeThenName.dpr(33,16) E1030: Invalid compiler directive: 'Foo'
+FieldTypeThenName.dpr(38,14) E1030: Invalid compiler directive: 'Foo'
+FieldTypeThenName.dpr(40,3) E1030: Invalid compiler directive: 'C'
+FieldTypeThenName.dpr(41,14) E1030: Invalid compiler directive: 'Foo'
+FieldTypeThenName.dpr(45,8) E2010: Incompatible types: 'Integer' and 'Char'

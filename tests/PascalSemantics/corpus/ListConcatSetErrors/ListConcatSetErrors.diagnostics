@@ -1,0 +1,20 @@
+ListConcatSetErrors.dpr(36,8) E2010: Incompatible types: 'string' and 'Set'
+ListConcatSetErrors.dpr(37,12) E2192: Constants cannot be used as open array arguments
+ListConcatSetErrors.dpr(38,8) E2010: Incompatible types: 'Integer' and 'Set'
+ListConcatSetErrors.dpr(39,8) E2010: Incompatible types: 'Variant' and 'Set'
+ListConcatSetErrors.dpr(40,11) E2010: Incompatible types: 'string' and 'Set'
+ListConcatSetErrors.dpr(41,13) E2192: Constants cannot be used as open array arguments
+ListConcatSetErrors.dpr(42,11) E2054: Illegal type in Write/Writeln statement
+ListConcatSetErrors.dpr(43,8) E2010: Incompatible types: 'Pointer' and 'Set'
+ListConcatSetErrors.dpr(44,9) E2010: Incompatible types: 'TByteSet' and 'Set'
+ListConcatSetErrors.dpr(45,8) E2010: Incompatible types: 'string' and 'Set'
+ListConcatSetErrors.dpr(46,8) E2010: Incompatible types: 'string' and 'Set'
+ListConcatSetErrors.dpr(47,8) E2010: Incompatible types: 'string' and 'Set'
+ListConcatSetErrors.dpr(48,16) E2008: Incompatible types
+ListConcatSetErrors.dpr(49,23) E2010: Incompatible types: 'AnsiChar' and 'Integer'
+ListConcatSetErrors.dpr(50,21) E2010: Incompatible types: 'Integer' and 'AnsiChar'
+ListConcatSetErrors.dpr(51,20) E2015: Operator not applicable to this operand type
+ListConcatSetErrors.dpr(52,20) E2015: Operator not applicable to this operand type
+ListConcatSetErrors.dpr(53,25) E2008: Incompatible types
+ListConcatSetErrors.dpr(54,29) E2015: Operator not applicable to this operand type
+ListConcatSetErrors.dpr(55,26) E2003: Undeclared identifier: 'Missing'

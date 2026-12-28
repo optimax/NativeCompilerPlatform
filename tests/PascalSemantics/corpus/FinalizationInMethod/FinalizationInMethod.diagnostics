@@ -1,0 +1,6 @@
+FinalizationInMethod.dpr(17,3) E2029: 'END' expected but 'FINALIZATION' found
+FinalizationInMethod.dpr(17,3) E2029: ';' expected but 'FINALIZATION' found
+FinalizationInMethod.dpr(19,4) E2029: '.' expected but ';' found
+FinalizationInMethod.dpr(26,5) E2029: 'END' expected but 'FINALIZATION' found
+FinalizationInMethod.dpr(26,5) E2029: ';' expected but 'FINALIZATION' found
+FinalizationInMethod.dpr(32,4) W1011: Text after final 'END.' - ignored by compiler

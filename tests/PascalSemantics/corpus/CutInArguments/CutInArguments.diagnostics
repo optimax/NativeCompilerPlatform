@@ -1,0 +1,34 @@
+CutInArguments.dpr(24,3) E2003: Undeclared identifier: 'Lost'
+CutInArguments.dpr(25,3) E2035: Not enough actual parameters
+CutInArguments.dpr(31,3) E2003: Undeclared identifier: 'Lost'
+CutInArguments.dpr(32,12) E2029: ')' expected but identifier 'Y' found
+CutInArguments.dpr(38,3) E2003: Undeclared identifier: 'Lost'
+CutInArguments.dpr(39,19) E2029: ',' or ')' expected but identifier 'Y' found
+CutInArguments.dpr(45,3) E2003: Undeclared identifier: 'Lost'
+CutInArguments.dpr(46,3) E2035: Not enough actual parameters
+CutInArguments.dpr(52,3) E2003: Undeclared identifier: 'Lost'
+CutInArguments.dpr(53,3) E2250: There is no overloaded version of 'Ov' that can be called with these arguments
+CutInArguments.dpr(59,3) E2003: Undeclared identifier: 'Lost'
+CutInArguments.dpr(60,10) E2034: Too many actual parameters
+CutInArguments.dpr(66,3) E2003: Undeclared identifier: 'Lost'
+CutInArguments.dpr(67,3) E2035: Not enough actual parameters
+CutInArguments.dpr(73,3) E2003: Undeclared identifier: 'Lost'
+CutInArguments.dpr(74,9) E2035: Not enough actual parameters
+CutInArguments.dpr(80,3) E2003: Undeclared identifier: 'Lost'
+CutInArguments.dpr(81,14) E2029: ')' expected but identifier 'Y' found
+CutInArguments.dpr(87,8) E2010: Incompatible types: 'Integer' and 'Char'
+CutInArguments.dpr(94,3) E2003: Undeclared identifier: 'Lost'
+CutInArguments.dpr(95,7) E2035: Not enough actual parameters
+CutInArguments.dpr(99,10) E2010: Incompatible types: 'Integer' and 'Char'
+CutInArguments.dpr(104,3) E2003: Undeclared identifier: 'Lost'
+CutInArguments.dpr(105,18) E2029: ')' expected but identifier 'Y' found
+CutInArguments.dpr(112,3) E2003: Undeclared identifier: 'Lost'
+CutInArguments.dpr(113,8) E2035: Not enough actual parameters
+CutInArguments.dpr(114,13) E2010: Incompatible types: 'Integer' and 'Char'
+CutInArguments.dpr(116,8) E2010: Incompatible types: 'Integer' and 'Char'
+CutInArguments.dpr(122,3) E2003: Undeclared identifier: 'Lost'
+CutInArguments.dpr(123,12) E2029: ')' expected but identifier 'Y' found
+CutInArguments.dpr(125,3) E2029: ';' expected but 'BEGIN' found
+CutInArguments.dpr(126,10) E2010: Incompatible types: 'Integer' and 'Char'
+CutInArguments.dpr(127,6) E2029: '.' expected but ';' found
+CutInArguments.dpr(129,4) W1011: Text after final 'END.' - ignored by compiler

@@ -1,0 +1,27 @@
+IsAsPrecedenceErrors.dpr(20,13) E2015: Operator not applicable to this operand type
+IsAsPrecedenceErrors.dpr(21,13) E2015: Operator not applicable to this operand type
+IsAsPrecedenceErrors.dpr(22,13) E2015: Operator not applicable to this operand type
+IsAsPrecedenceErrors.dpr(23,11) E2015: Operator not applicable to this operand type
+IsAsPrecedenceErrors.dpr(24,13) E2015: Operator not applicable to this operand type
+IsAsPrecedenceErrors.dpr(25,21) E2015: Operator not applicable to this operand type
+IsAsPrecedenceErrors.dpr(26,17) E2015: Operator not applicable to this operand type
+IsAsPrecedenceErrors.dpr(27,17) E2015: Operator not applicable to this operand type
+IsAsPrecedenceErrors.dpr(28,13) E2015: Operator not applicable to this operand type
+IsAsPrecedenceErrors.dpr(29,25) E2015: Operator not applicable to this operand type
+IsAsPrecedenceErrors.dpr(30,13) E2015: Operator not applicable to this operand type
+IsAsPrecedenceErrors.dpr(31,10) E2015: Operator not applicable to this operand type
+IsAsPrecedenceErrors.dpr(32,13) E2015: Operator not applicable to this operand type
+IsAsPrecedenceErrors.dpr(33,13) E2015: Operator not applicable to this operand type
+IsAsPrecedenceErrors.dpr(34,8) E2015: Operator not applicable to this operand type
+IsAsPrecedenceErrors.dpr(35,13) E2008: Incompatible types
+IsAsPrecedenceErrors.dpr(36,10) E2008: Incompatible types
+IsAsPrecedenceErrors.dpr(37,13) E2015: Operator not applicable to this operand type
+IsAsPrecedenceErrors.dpr(38,13) E2015: Operator not applicable to this operand type
+IsAsPrecedenceErrors.dpr(39,8) E2015: Operator not applicable to this operand type
+IsAsPrecedenceErrors.dpr(43,13) E2008: Incompatible types
+IsAsPrecedenceErrors.dpr(44,13) E2015: Operator not applicable to this operand type
+IsAsPrecedenceErrors.dpr(45,13) E2015: Operator not applicable to this operand type
+IsAsPrecedenceErrors.dpr(47,13) E2015: Operator not applicable to this operand type
+IsAsPrecedenceErrors.dpr(48,13) E2008: Incompatible types
+IsAsPrecedenceErrors.dpr(49,8) E2010: Incompatible types: 'Variant' and 'class of TFoo'
+IsAsPrecedenceErrors.dpr(50,13) E2008: Incompatible types

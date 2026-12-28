@@ -1,0 +1,28 @@
+ParamCountAndParamStrErrors.dpr(50,19) E2010: Incompatible types: 'Integer' and 'Double'
+ParamCountAndParamStrErrors.dpr(51,19) E2010: Incompatible types: 'Integer' and 'Char'
+ParamCountAndParamStrErrors.dpr(52,19) E2034: Too many actual parameters
+ParamCountAndParamStrErrors.dpr(53,22) E2034: Too many actual parameters
+ParamCountAndParamStrErrors.dpr(54,10) E2035: Not enough actual parameters
+ParamCountAndParamStrErrors.dpr(55,8) E2035: Not enough actual parameters
+ParamCountAndParamStrErrors.dpr(56,10) E2010: Incompatible types: 'string' and 'Integer'
+ParamCountAndParamStrErrors.dpr(57,8) E2010: Incompatible types: 'TP' and 'ParamCount'
+ParamCountAndParamStrErrors.dpr(58,9) E2009: Incompatible types: 'Parameter lists differ'
+ParamCountAndParamStrErrors.dpr(59,9) E2010: Incompatible types: 'TSI' and 'ParamStr'
+ParamCountAndParamStrErrors.dpr(60,9) E2010: Incompatible types: 'TFS' and 'ParamCount'
+ParamCountAndParamStrErrors.dpr(61,9) E2009: Incompatible types: 'method pointer and regular procedure'
+ParamCountAndParamStrErrors.dpr(62,8) E2010: Incompatible types: 'TRec' and 'Integer'
+ParamCountAndParamStrErrors.dpr(63,8) E2035: Not enough actual parameters
+ParamCountAndParamStrErrors.dpr(66,9) E2035: Not enough actual parameters
+ParamCountAndParamStrErrors.dpr(67,11) E2010: Incompatible types: 'string' and 'Integer'
+ParamCountAndParamStrErrors.dpr(68,11) E2197: Constant object cannot be passed as var parameter
+ParamCountAndParamStrErrors.dpr(69,9) E2010: Incompatible types: 'TP' and 'ParamCount'
+ParamCountAndParamStrErrors.dpr(71,10) E2010: Incompatible types: 'string' and 'Integer'
+ParamCountAndParamStrErrors.dpr(75,6) E2035: Not enough actual parameters
+ParamCountAndParamStrErrors.dpr(76,11) E2035: Not enough actual parameters
+ParamCountAndParamStrErrors.dpr(79,19) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+ParamCountAndParamStrErrors.dpr(80,19) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+ParamCountAndParamStrErrors.dpr(82,21) E2035: Not enough actual parameters
+ParamCountAndParamStrErrors.dpr(85,3) E2064: Left side cannot be assigned to
+ParamCountAndParamStrErrors.dpr(86,15) E2035: Not enough actual parameters
+ParamCountAndParamStrErrors.dpr(88,7) E2064: Left side cannot be assigned to
+ParamCountAndParamStrErrors.dpr(89,10) E2010: Incompatible types: 'TF' and 'Integer'

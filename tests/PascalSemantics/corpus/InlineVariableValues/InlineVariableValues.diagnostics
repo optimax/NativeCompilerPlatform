@@ -1,0 +1,18 @@
+InlineVariableValues.dpr(32,25) E2008: Incompatible types
+InlineVariableValues.dpr(33,21) E2010: Incompatible types: 'Integer' and 'Char'
+InlineVariableValues.dpr(34,20) E2010: Incompatible types: 'string' and 'Integer'
+InlineVariableValues.dpr(35,20) E2010: Incompatible types: 'Double' and 'Char'
+InlineVariableValues.dpr(36,22) E2010: Incompatible types: 'Integer' and 'Double'
+InlineVariableValues.dpr(37,21) E2010: Incompatible types: 'Boolean' and 'Integer'
+InlineVariableValues.dpr(38,20) E2010: Incompatible types: 'TColor' and 'Integer'
+InlineVariableValues.dpr(39,21) W1012: Constant expression violates subrange bounds
+InlineVariableValues.dpr(40,19) W1012: Constant expression violates subrange bounds
+InlineVariableValues.dpr(41,21) E2010: Incompatible types: 'Pointer' and 'Integer'
+InlineVariableValues.dpr(42,20) E2010: Incompatible types: 'TRec' and 'Integer'
+InlineVariableValues.dpr(43,22) E2010: Incompatible types: 'TObject' and 'TRec'
+InlineVariableValues.dpr(44,22) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+InlineVariableValues.dpr(45,21) E2010: Incompatible types: 'string' and 'Integer'
+InlineVariableValues.dpr(46,19) E2010: Incompatible types: 'Char' and 'string'
+InlineVariableValues.dpr(47,26) E2008: Incompatible types
+InlineVariableValues.dpr(50,21) E2010: Incompatible types: 'Integer' and 'Char'
+InlineVariableValues.dpr(52,23) E2010: Incompatible types: 'TColors' and 'Set'

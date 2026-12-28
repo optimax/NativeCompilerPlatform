@@ -1,0 +1,42 @@
+AutomatedMethods.dpr(19,3) W1000: Symbol 'AUTOMATED' is deprecated
+AutomatedMethods.dpr(24,3) W1000: Symbol 'AUTOMATED' is deprecated
+AutomatedMethods.dpr(25,15) E2180: Dispid '1' already used by 'TBase'
+AutomatedMethods.dpr(26,15) E2180: Dispid '2' already used by 'TBase'
+AutomatedMethods.dpr(28,15) E2180: Dispid '3' already used by 'C'
+AutomatedMethods.dpr(34,3) W1000: Symbol 'AUTOMATED' is deprecated
+AutomatedMethods.dpr(37,15) E2180: Dispid '2' already used by 'T2.GetI'
+AutomatedMethods.dpr(39,15) E2180: Dispid '3' already used by 'T2.SetI'
+AutomatedMethods.dpr(40,15) E2180: Dispid '3' already used by 'C'
+AutomatedMethods.dpr(45,3) W1000: Symbol 'AUTOMATED' is deprecated
+AutomatedMethods.dpr(47,23) E2177: Constructors and destructors not allowed in OLE automation section
+AutomatedMethods.dpr(48,15) E2178: Dynamic methods and message handlers not allowed in OLE automation section
+AutomatedMethods.dpr(48,15) E2180: Dispid '1' already used by 'A'
+AutomatedMethods.dpr(49,23) E2177: Constructors and destructors not allowed in OLE automation section
+AutomatedMethods.dpr(49,35) E2169: Field definition not allowed after methods or properties
+AutomatedMethods.dpr(50,15) E2179: Only register calling convention allowed in OLE automation section
+AutomatedMethods.dpr(50,15) E2180: Dispid '1' already used by 'B'
+AutomatedMethods.dpr(51,24) E2176: Illegal type in OLE automation section: 'procedure, untyped pointer or untyped parameter'
+AutomatedMethods.dpr(52,15) E2179: Only register calling convention allowed in OLE automation section
+AutomatedMethods.dpr(53,5) E2178: Dynamic methods and message handlers not allowed in OLE automation section
+AutomatedMethods.dpr(55,15) E2179: Only register calling convention allowed in OLE automation section
+AutomatedMethods.dpr(56,15) E2179: Only register calling convention allowed in OLE automation section
+AutomatedMethods.dpr(59,3) W1000: Symbol 'AUTOMATED' is deprecated
+AutomatedMethods.dpr(61,5) E2178: Dynamic methods and message handlers not allowed in OLE automation section
+AutomatedMethods.dpr(67,5) E2177: Constructors and destructors not allowed in OLE automation section
+AutomatedMethods.dpr(69,5) E2179: Only register calling convention allowed in OLE automation section
+AutomatedMethods.dpr(73,15) E2179: Only register calling convention allowed in OLE automation section
+AutomatedMethods.dpr(73,25) E2169: Field definition not allowed after methods or properties
+AutomatedMethods.dpr(74,3) E2029: Type expected but 'END' found
+AutomatedMethods.dpr(76,3) W1000: Symbol 'AUTOMATED' is deprecated
+AutomatedMethods.dpr(81,27) E2176: Illegal type in OLE automation section: 'Boolean'
+AutomatedMethods.dpr(82,24) E2176: Illegal type in OLE automation section: 'Comp'
+AutomatedMethods.dpr(83,24) E2176: Illegal type in OLE automation section: 'Char'
+AutomatedMethods.dpr(84,31) E2176: Illegal type in OLE automation section: 'ShortString'
+AutomatedMethods.dpr(85,35) E2176: Illegal type in OLE automation section: 'OpenString'
+AutomatedMethods.dpr(86,27) E2176: Illegal type in OLE automation section: 'Pointer'
+AutomatedMethods.dpr(87,27) E2176: Illegal type in OLE automation section: 'TObject'
+AutomatedMethods.dpr(88,22) E2176: Illegal type in OLE automation section: 'TE'
+AutomatedMethods.dpr(89,25) E2176: Illegal type in OLE automation section: 'procedure, untyped pointer or untyped parameter'
+AutomatedMethods.dpr(90,23) E2176: Illegal type in OLE automation section: 'TClass'
+AutomatedMethods.dpr(91,27) E2176: Illegal type in OLE automation section: 'Boolean'
+AutomatedMethods.dpr(92,18) E2176: Illegal type in OLE automation section: 'LongBool'

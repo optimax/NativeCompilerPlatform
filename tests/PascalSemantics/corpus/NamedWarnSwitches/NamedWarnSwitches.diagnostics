@@ -1,0 +1,10 @@
+NamedWarnSwitches.dpr(14,1) E1030: Invalid compiler directive: 'WARN'
+NamedWarnSwitches.dpr(15,1) E1030: Invalid compiler directive: 'WARN'
+NamedWarnSwitches.dpr(27,2) W1025: Unsupported language feature: 'custom attribute'
+NamedWarnSwitches.dpr(57,8) W1012: Constant expression violates subrange bounds
+NamedWarnSwitches.dpr(59,8) E1012: Constant expression violates subrange bounds
+NamedWarnSwitches.dpr(61,8) W1012: Constant expression violates subrange bounds
+NamedWarnSwitches.dpr(74,14) W1012: Constant expression violates subrange bounds
+NamedWarnSwitches.dpr(96,8) W1058: Implicit string cast with potential data loss from 'Char' to 'AnsiString'
+NamedWarnSwitches.dpr(98,14) W1012: Constant expression violates subrange bounds
+NamedWarnSwitches.dpr(98,14) E1018: Case label outside of range of case expression

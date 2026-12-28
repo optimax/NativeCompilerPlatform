@@ -1,0 +1,2 @@
+NearestClassOverloadTies.dpr(38,13) E2251: Ambiguous overloaded call to 'Cross'
+NearestClassOverloadTies.dpr(39,13) E2251: Ambiguous overloaded call to 'One'

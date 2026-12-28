@@ -1,0 +1,60 @@
+CallEndedAtWord.dpr(20,26) E2029: 'ELSE' expected but ')' found
+CallEndedAtWord.dpr(24,5) E2029: ',' or ')' expected but ':=' found
+CallEndedAtWord.dpr(27,26) E2029: 'ELSE' expected but ')' found
+CallEndedAtWord.dpr(28,6) E2010: Incompatible types: 'Integer' and 'Boolean'
+CallEndedAtWord.dpr(29,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(32,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(35,26) E2029: 'ELSE' expected but ')' found
+CallEndedAtWord.dpr(36,6) E2010: Incompatible types: 'Integer' and 'Boolean'
+CallEndedAtWord.dpr(36,18) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(37,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(40,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(43,13) E2029: ',' or ')' expected but 'THEN' found
+CallEndedAtWord.dpr(43,23) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(44,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(47,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(50,28) E2010: Incompatible types: 'Integer' and 'Boolean'
+CallEndedAtWord.dpr(50,40) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(51,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(54,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(57,30) E2029: ',' or ')' expected but 'THEN' found
+CallEndedAtWord.dpr(57,40) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(58,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(61,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(64,25) E2010: Incompatible types: 'Integer' and 'Boolean'
+CallEndedAtWord.dpr(68,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(71,13) E2029: ',' or ')' expected but 'DO' found
+CallEndedAtWord.dpr(71,21) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(72,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(75,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(78,13) E2029: ',' or ')' expected but 'OF' found
+CallEndedAtWord.dpr(78,21) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(79,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(82,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(85,13) E2029: ',' or ')' expected but ']' found
+CallEndedAtWord.dpr(86,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(89,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(92,13) E2029: ',' or ')' expected but 'TO' found
+CallEndedAtWord.dpr(92,21) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(93,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(96,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(99,13) E2029: ',' or ')' expected but 'THEN' found
+CallEndedAtWord.dpr(99,28) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(100,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(103,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(106,23) E2029: ',' or ')' expected but 'THEN' found
+CallEndedAtWord.dpr(106,33) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(107,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(110,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(113,13) E2029: ',' or ')' expected but 'THEN' found
+CallEndedAtWord.dpr(114,5) E2066: Missing operator or semicolon
+CallEndedAtWord.dpr(115,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(118,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(121,13) E2029: ',' or ')' expected but 'UNTIL' found
+CallEndedAtWord.dpr(121,24) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(122,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(125,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(128,13) E2029: ',' or ')' expected but 'THEN' found
+CallEndedAtWord.dpr(128,28) E2066: Missing operator or semicolon
+CallEndedAtWord.dpr(129,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWord.dpr(132,8) E2010: Incompatible types: 'Integer' and 'Char'

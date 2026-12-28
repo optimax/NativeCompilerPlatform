@@ -1,0 +1,5 @@
+AsmStatementNestedRoutine.dpr(13,5) E1025: Unsupported language feature: 'ASM'
+AsmStatementNestedRoutine.dpr(13,5) E2029: ';' expected but 'ASM' found
+AsmStatementNestedRoutine.dpr(16,6) E2029: '.' expected but ';' found
+AsmStatementNestedRoutine.dpr(19,3) E2003: Undeclared identifier: 'Inner'
+AsmStatementNestedRoutine.dpr(20,4) W1011: Text after final 'END.' - ignored by compiler

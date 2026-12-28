@@ -1,0 +1,15 @@
+MemberlessValueCuts.dpr(19,15) E2671: Record, object, class type, or type helper required
+MemberlessValueCuts.dpr(27,14) E2029: '(' expected but ')' found
+MemberlessValueCuts.dpr(35,15) E2671: Record, object, class type, or type helper required
+MemberlessValueCuts.dpr(43,14) E2029: '(' expected but ')' found
+MemberlessValueCuts.dpr(51,11) E2671: Record, object, class type, or type helper required
+MemberlessValueCuts.dpr(59,16) E2671: Record, object, class type, or type helper required
+MemberlessValueCuts.dpr(67,8) E2671: Record, object, class type, or type helper required
+MemberlessValueCuts.dpr(71,10) E2010: Incompatible types: 'Integer' and 'Char'
+MemberlessValueCuts.dpr(72,8) E2010: Incompatible types: 'Integer' and 'Char'
+MemberlessValueCuts.dpr(79,13) E2671: Record, object, class type, or type helper required
+MemberlessValueCuts.dpr(88,12) E2671: Record, object, class type, or type helper required
+MemberlessValueCuts.dpr(89,13) E2010: Incompatible types: 'Integer' and 'Char'
+MemberlessValueCuts.dpr(91,8) E2010: Incompatible types: 'Integer' and 'Char'
+MemberlessValueCuts.dpr(98,21) E2671: Record, object, class type, or type helper required
+MemberlessValueCuts.dpr(107,8) E2010: Incompatible types: 'Integer' and 'Char'

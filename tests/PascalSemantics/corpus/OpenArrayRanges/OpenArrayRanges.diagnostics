@@ -1,0 +1,7 @@
+OpenArrayRanges.dpr(36,17) E2029: ']' expected but '..' found
+OpenArrayRanges.dpr(42,20) E2029: ']' expected but '..' found
+OpenArrayRanges.dpr(47,10) E2029: ']' expected but '..' found
+OpenArrayRanges.dpr(55,17) E2029: ']' expected but '..' found
+OpenArrayRanges.dpr(60,10) E2029: ']' expected but '..' found
+OpenArrayRanges.dpr(67,11) E2003: Undeclared identifier: 'Missing4'
+OpenArrayRanges.dpr(73,8) E2003: Undeclared identifier: 'Missing5'

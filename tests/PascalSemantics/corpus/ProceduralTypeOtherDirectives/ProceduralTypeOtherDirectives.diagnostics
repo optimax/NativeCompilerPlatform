@@ -1,0 +1,47 @@
+ProceduralTypeOtherDirectives.dpr(22,35) E2029: ';' expected but '=' found
+ProceduralTypeOtherDirectives.dpr(23,24) E2070: Unknown directive: 'virtual'
+ProceduralTypeOtherDirectives.dpr(24,24) E2070: Unknown directive: 'forward'
+ProceduralTypeOtherDirectives.dpr(25,23) E2070: Unknown directive: 'static'
+ProceduralTypeOtherDirectives.dpr(26,25) E2070: Unknown directive: 'abstract'
+ProceduralTypeOtherDirectives.dpr(27,24) E2070: Unknown directive: 'message'
+ProceduralTypeOtherDirectives.dpr(28,23) E2070: Unknown directive: 'dispid'
+ProceduralTypeOtherDirectives.dpr(29,28) E2070: Unknown directive: 'reintroduce'
+ProceduralTypeOtherDirectives.dpr(30,30) E2070: Unknown directive: 'final'
+ProceduralTypeOtherDirectives.dpr(31,24) E2070: Unknown directive: 'delayed'
+ProceduralTypeOtherDirectives.dpr(32,36) E2070: Unknown directive: 'dynamic'
+ProceduralTypeOtherDirectives.dpr(33,35) E2070: Unknown directive: 'override'
+ProceduralTypeOtherDirectives.dpr(34,21) E2070: Unknown directive: 'Foo'
+ProceduralTypeOtherDirectives.dpr(35,22) E2070: Unknown directive: 'Foo'
+ProceduralTypeOtherDirectives.dpr(35,35) E2070: Unknown directive: 'Bar'
+ProceduralTypeOtherDirectives.dpr(36,31) E2070: Unknown directive: 'virtual'
+ProceduralTypeOtherDirectives.dpr(37,27) E2070: Unknown directive: 'message'
+ProceduralTypeOtherDirectives.dpr(37,44) E2029: ';' expected but number found
+ProceduralTypeOtherDirectives.dpr(39,5) E2070: Unknown directive: 'TSkipped'
+ProceduralTypeOtherDirectives.dpr(39,20) E2029: '=' expected but ';' found
+ProceduralTypeOtherDirectives.dpr(40,26) E2029: 'OBJECT' expected but identifier 'TObject' found
+ProceduralTypeOtherDirectives.dpr(41,30) E2029: 'OBJECT' expected but ';' found
+ProceduralTypeOtherDirectives.dpr(42,5) E2070: Unknown directive: 'Directive'
+ProceduralTypeOtherDirectives.dpr(43,28) E2029: 'OBJECT' expected but number found
+ProceduralTypeOtherDirectives.dpr(44,27) E2029: 'OBJECT' expected but identifier 'TObject' found
+ProceduralTypeOtherDirectives.dpr(44,44) E2029: ';' expected but 'OF' found
+ProceduralTypeOtherDirectives.dpr(45,49) E2029: ';' expected but 'OF' found
+ProceduralTypeOtherDirectives.dpr(46,36) E1030: Invalid compiler directive: 'Foo'
+ProceduralTypeOtherDirectives.dpr(47,37) E1030: Invalid compiler directive: 'Foo'
+ProceduralTypeOtherDirectives.dpr(47,50) E2029: '=' expected but identifier 'Bar' found
+ProceduralTypeOtherDirectives.dpr(48,34) E2029: ';' expected but 'OF' found
+ProceduralTypeOtherDirectives.dpr(50,5) E1030: Invalid compiler directive: 'TDeclared'
+ProceduralTypeOtherDirectives.dpr(51,35) E1030: Invalid compiler directive: 'EXPERIMENTAL'
+ProceduralTypeOtherDirectives.dpr(51,48) E2029: ';' expected but string constant found
+ProceduralTypeOtherDirectives.dpr(52,31) E1030: Invalid compiler directive: 'PLATFORM'
+ProceduralTypeOtherDirectives.dpr(53,34) E1030: Invalid compiler directive: 'DEPRECATED'
+ProceduralTypeOtherDirectives.dpr(54,39) E1030: Invalid compiler directive: 'Foo'
+ProceduralTypeOtherDirectives.dpr(55,28) E2029: ';' expected but number found
+ProceduralTypeOtherDirectives.dpr(60,23) E2070: Unknown directive: 'virtual'
+ProceduralTypeOtherDirectives.dpr(61,24) E2070: Unknown directive: 'absolute'
+ProceduralTypeOtherDirectives.dpr(62,21) E2029: 'OBJECT' expected but identifier 'TObject' found
+ProceduralTypeOtherDirectives.dpr(63,28) E1030: Invalid compiler directive: 'EXPERIMENTAL'
+ProceduralTypeOtherDirectives.dpr(63,41) E2029: ';' expected but string constant found
+ProceduralTypeOtherDirectives.dpr(68,25) E2070: Unknown directive: 'virtual'
+ProceduralTypeOtherDirectives.dpr(70,43) E2029: ';' expected but number found
+ProceduralTypeOtherDirectives.dpr(79,25) E2070: Unknown directive: 'external'
+ProceduralTypeOtherDirectives.dpr(79,25) E2226: Compilation terminated; too many errors

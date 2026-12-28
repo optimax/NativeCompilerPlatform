@@ -1,0 +1,10 @@
+RoutineAfterMissingEqualsInClass.dpr(14,6) E2029: '=' expected but ';' found
+RoutineAfterMissingEqualsInClass.dpr(15,14) E2003: Undeclared identifier: 'P'
+RoutineAfterMissingEqualsInClass.dpr(15,25) E2029: '=' expected but identifier 'read' found
+RoutineAfterMissingEqualsInClass.dpr(16,3) E2029: Expression expected but 'END' found
+RoutineAfterMissingEqualsInClass.dpr(15,30) E2004: Identifier redeclared: 'F'
+RoutineAfterMissingEqualsInClass.dpr(16,3) E2029: ';' expected but 'END' found
+RoutineAfterMissingEqualsInClass.dpr(20,6) E2029: '=' expected but ';' found
+RoutineAfterMissingEqualsInClass.dpr(21,21) E2070: Unknown directive: 'M'
+RoutineAfterMissingEqualsInClass.dpr(22,3) E2029: Declaration expected but 'END' found
+RoutineAfterMissingEqualsInClass.dpr(22,3) E2226: Compilation terminated; too many errors

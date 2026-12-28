@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Native Compiler Platform — Native C# 14 and Native Pascal Ahead-of-Time Compilers</title>
+<meta name="description" content="Compile C# 14 (ncs) and Delphi 13–dialect Object Pascal (npas) straight to standalone native executables and shared libraries for Windows, macOS, and Linux — with no .NET runtime, garbage collector, JIT, or external Windows CRT.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="Native Compiler Platform (NCP)">
+<meta property="og:description" content="Ahead-of-time Native C# 14 and Native Pascal compilers over one LLVM 23 platform for Windows, macOS, and Linux. Zero .NET runtime, zero GC, zero JIT.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nativecompiler.org/">
+<meta property="og:site_name" content="Native Compiler Platform">
+<link rel="icon" href="images/ncp.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="./"><img src="images/ncp-wordmark.svg" alt="Native Compiler Platform" width="256" height="32"></a>
+    <nav aria-label="Sections">
+      <a href="#download">Download</a>
+      <a href="#languages">Languages</a>
+      <a href="#targets">Targets</a>
+      <a href="#install">Install</a>
+      <a href="#documents">Documents</a>
+      <a href="#support">Community</a>
+      <a href="https://forum.nativecompiler.org/">Forum</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap">
+    <p><span class="badge">0.1 Technical Preview</span></p>
+    <h1>Compile C# 14 and Delphi 13 straight to native machine code</h1>
+    <p class="subtitle">One ahead-of-time LLVM 23 compiler platform for Windows, macOS, and Linux</p>
+    <p class="lead">Native Compiler Platform pairs <strong>Native C#</strong> (<code>ncs</code>, built on Roslyn 5.9.0) and <strong>Native Pascal</strong> (<code>npas</code>, parsed by Aster) over one shared language-neutral platform. Produce standalone native executables and shared libraries with no .NET runtime, no garbage collector, no JIT, and no external Windows C runtime.</p>
+    <p class="actions">
+      <a class="button primary" href="#download">Download 0.1 Preview</a>
+      <a class="button" href="https://github.com/optimax/NativeCompilerPlatform">View on GitHub</a>
+      <a class="button" href="https://forum.nativecompiler.org/">Discussion Forum</a>
+    </p>
+    <p class="meta">Version 0.1 Technical Preview &middot; Open Source under the <a href="license.html">MIT License with Compiled-Program Exception</a> &middot; Self-hosted Stages 1/2/3</p>
+  </div>
+</section>
+
+<section id="download" class="band">
+  <div class="wrap">
+    <h2>Download Native Compiler Platform 0.1 Preview</h2>
+    <p>Every standalone package bundles self-hosted native <code>ncs</code>, <code>npas</code>, and <code>ncp</code> compilers, the shared <code>NativeCompiler.Platform</code> library, <code>NativeCore</code>, <code>CoreMath</code>, the precompiled Native Pascal RTL, LLVM 23.1.4 link/codegen tools, and full license notices. No .NET runtime, Visual C++ Build Tools, or Delphi installation is required.</p>
+
+    <div class="notice">
+      <p><strong>0.1 Preview notices:</strong> Object ABI (v9), HNIR (format 44), and <code>.nlib</code> (format 7.0) are intentionally <strong>not frozen</strong> until <code>1.0</code> GA — rebuild <code>.nlib</code> libraries when upgrading between <code>0.x</code> previews. <code>0.1</code> installers ship unsigned on Windows (SmartScreen: <em>More info &rarr; Run anyway</em>) and ad-hoc signed on macOS (clear quarantine with <code>xattr -dr com.apple.quarantine</code>). Verify downloads against <a href="downloads/SHA256SUMS.txt">SHA256SUMS.txt</a>.</p>
+    </div>
+
+    <!-- DOWNLOAD-CARDS-START -->
+    <div class="cards three">
+      <article class="card download">
+        <h3>Windows x64 <span class="badge">+ Win32</span></h3>
+        <p class="recommended">Recommended for Windows (includes prebuilt <code>win-x86</code> cross-target core &amp; RTL)</p>
+        <div class="btn-row">
+          <a class="button primary" href="downloads/ncp-dist-win-x64.msi">MSI Installer</a>
+          <a class="button" href="downloads/ncp-dist-win-x64.zip">ZIP Archive</a>
+        </div>
+        <dl>
+          <dt>Targets</dt><dd><code>win-x64</code>, <code>win-x86</code> (WOW64), cross-compile all targets</dd>
+          <dt>Checksums</dt><dd><a href="downloads/SHA256SUMS.txt">SHA256SUMS.txt</a></dd>
+        </dl>
+      </article>
+
+      <article class="card download">
+        <h3>Windows ARM64 <span class="badge">Preview</span></h3>
+        <p class="recommended">Cross-compiled and PE32+ verified (awaiting physical ARM64 hardware test)</p>
+        <div class="btn-row">
+          <a class="button" href="downloads/ncp-dist-win-arm64.msi">MSI Installer</a>
+          <a class="button" href="downloads/ncp-dist-win-arm64.zip">ZIP Archive</a>
+        </div>
+        <dl>
+          <dt>Targets</dt><dd><code>win-arm64</code> (preview)</dd>
+          <dt>Checksums</dt><dd><a href="downloads/SHA256SUMS.txt">SHA256SUMS.txt</a></dd>
+        </dl>
+      </article>
+
+      <article class="card download">
+        <h3>macOS Apple Silicon</h3>
+        <p class="recommended">macOS 14+ on M1/M2/M3/M4 (builds <code>macos-arm64</code>, <code>macos-x64</code>, <code>macos-universal</code>)</p>
+        <div class="btn-row">
+          <a class="button primary" href="downloads/ncp-dist-macos-arm64.pkg">PKG Installer</a>
+          <a class="button" href="downloads/ncp-dist-macos-arm64.tar.gz">TAR.GZ</a>
+        </div>
+        <dl>
+          <dt>Signing</dt><dd>Ad-hoc signed in 0.1 (<a href="#install">Gatekeeper note</a>)</dd>
+          <dt>Checksums</dt><dd><a href="downloads/SHA256SUMS.txt">SHA256SUMS.txt</a></dd>
+        </dl>
+      </article>
+
+      <article class="card download">
+        <h3>macOS Intel</h3>
+        <p class="recommended">macOS 14+ on x86_64 Intel Macs (verified under Rosetta 2)</p>
+        <div class="btn-row">
+          <a class="button" href="downloads/ncp-dist-macos-x64.pkg">PKG Installer</a>
+          <a class="button" href="downloads/ncp-dist-macos-x64.tar.gz">TAR.GZ</a>
+        </div>
+        <dl>
+          <dt>Signing</dt><dd>Ad-hoc signed in 0.1 (<a href="#install">Gatekeeper note</a>)</dd>
+          <dt>Checksums</dt><dd><a href="downloads/SHA256SUMS.txt">SHA256SUMS.txt</a></dd>
+        </dl>
+      </article>
+
+      <article class="card download">
+        <h3>Linux x64</h3>
+        <p class="recommended">GNU/Linux x86_64 (glibc &ge; 2.31; Debian, Ubuntu, Fedora, RHEL)</p>
+        <div class="btn-row">
+          <a class="button primary" href="downloads/ncp-dist-linux-x64.deb">.deb</a>
+          <a class="button" href="downloads/ncp-dist-linux-x64.rpm">.rpm</a>
+          <a class="button" href="downloads/ncp-dist-linux-x64.tar.gz">.tar.gz</a>
+        </div>
+        <dl>
+          <dt>Note</dt><dd><code>musl</code> Linux is not yet supported</dd>
+          <dt>Checksums</dt><dd><a href="downloads/SHA256SUMS.txt">SHA256SUMS.txt</a></dd>
+        </dl>
+      </article>
+
+      <article class="card download">
+        <h3>Linux ARM64</h3>
+        <p class="recommended">GNU/Linux aarch64 (glibc &ge; 2.31; servers, SBCs, ARM64 VMs)</p>
+        <div class="btn-row">
+          <a class="button" href="downloads/ncp-dist-linux-arm64.deb">.deb</a>
+          <a class="button" href="downloads/ncp-dist-linux-arm64.rpm">.rpm</a>
+          <a class="button" href="downloads/ncp-dist-linux-arm64.tar.gz">.tar.gz</a>
+        </div>
+        <dl>
+          <dt>Note</dt><dd><code>musl</code> Linux is not yet supported</dd>
+          <dt>Checksums</dt><dd><a href="downloads/SHA256SUMS.txt">SHA256SUMS.txt</a></dd>
+        </dl>
+      </article>
+    </div>
+    <!-- DOWNLOAD-CARDS-END -->
+
+    <p class="note">Debug symbol archives (<code>-symbols.zip</code> / <code>-symbols.tar.gz</code>) and full checksums are published alongside each release in <a href="downloads/SHA256SUMS.txt">downloads/SHA256SUMS.txt</a> and on <a href="https://github.com/optimax/NativeCompilerPlatform/releases">GitHub Releases</a>.</p>
+  </div>
+</section>
+
+<section id="languages">
+  <div class="wrap">
+    <h2>Two languages, one native platform</h2>
+    <p class="note">Both frontends lower to the same language-neutral IR (HNIR), compile-time generic specializer, explicit lifetime lowering (LNIR), and LLVM 23 backend.</p>
+
+    <div class="cards three">
+      <article class="card">
+        <h3>Native C# 14 (<code>ncs</code>)</h3>
+        <p>Built from pinned Roslyn 5.9.0 source so C# 14 syntax, binding, generics, LINQ, <code>async</code>/<code>await</code>, pattern matching, regex, generic math, and CORE-MATH transcendentals work naturally — compiled directly to native machine code.</p>
+      </article>
+      <article class="card">
+        <h3>Native Pascal / Delphi 13 (<code>npas</code>)</h3>
+        <p>Parsed by Aster with Delphi 13 semantics plus approved extensions (multi-file partial units/classes/methods, <code>try..except..finally</code>, <code>case</code> on strings, exception filters), 67 Windows RTL/Winapi units, and 41 POSIX RTL units.</p>
+      </article>
+      <article class="card">
+        <h3>Bidirectional Interop (<code>ncp</code>)</h3>
+        <p>Compile mixed C# and Pascal sources in one command or share precompiled <code>.nlib</code> modules and native DLLs/dylibs/<code>.so</code>s across languages with unified strings, arrays, classes, interfaces, generics, and cross-image exceptions.</p>
+      </article>
+      <article class="card">
+        <h3>Deterministic Memory &amp; <code>--trace</code></h3>
+        <p>No garbage-collector pauses: class instances use explicit <code>Free</code> or C# <code>using</code>, while strings, arrays, delegates, boxes, tasks, and Pascal interfaces are atomically reference-counted. Build with <code>--trace</code> to catch double frees and use-after-free bugs immediately.</p>
+      </article>
+      <article class="card">
+        <h3>Native Debug Info</h3>
+        <p>Emit CodeView PDBs with embedded <code>NativeCompiler.natvis</code> on Windows (verified interactively in Visual Studio 2026), DWARF / <code>.dSYM</code> bundles on macOS, and embedded or split DWARF v4 on Linux.</p>
+      </article>
+      <article class="card">
+        <h3>Self-Hosted &amp; Verified</h3>
+        <p><code>ncs</code> compiles itself through byte-identical Stage 1 &rarr; Stage 2 &rarr; Stage 3 fixed points on Windows x64, macOS ARM64, and Linux x64, backed by thousands of automated differential and native execution checks.</p>
+      </article>
+    </div>
+
+    <div class="cards two">
+      <article class="card">
+        <h3>Native C# quick example</h3>
+<pre><code>using System;
+
+using var timer = new Timer("work");
+Console.WriteLine($"Hello from Native C# ({Environment.OSVersion})!");
+
+sealed class Timer(string name)
+{
+    ~Timer() =&gt; Console.WriteLine($"Freed {name}");
+}</code></pre>
+<pre><code>ncs hello.cs -o hello &amp;&amp; ./hello</code></pre>
+      </article>
+      <article class="card">
+        <h3>Native Pascal quick example</h3>
+<pre><code>program Hello;
+uses System.SysUtils, System.Generics.Collections;
+var
+  Items: TList&lt;string&gt;;
+begin
+  Items := TList&lt;string&gt;.Create;
+  try
+    Items.Add('Hello from Native Pascal!');
+    WriteLn(Items[0]);
+  finally
+    Items.Free;
+  end;
+end.</code></pre>
+<pre><code>npas Hello.dpr -o Hello &amp;&amp; ./Hello</code></pre>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="targets" class="band">
+  <div class="wrap">
+    <h2>Supported targets</h2>
+    <p class="note">Select any target with <code>--platform &lt;name&gt;</code> on <code>ncs</code>, <code>npas</code>, or <code>ncp</code>.</p>
+    <div class="table-wrap">
+      <table class="matrix">
+        <thead>
+          <tr><th>Target</th><th>Format &amp; Exception Model</th><th>Debug Info</th><th>Status</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>win-x64</code></td><td>PE32+ x86-64 / Windows SEH / <code>lld-link</code></td><td>CodeView PDB + Natvis</td><td>Supported (self-hosted)</td></tr>
+          <tr><td><code>win-x86</code></td><td>PE32 x86 (SSE2) / zero-CRT <code>FS:[0]</code> SEH / <code>lld-link</code></td><td>CodeView PDB + Natvis</td><td>Supported (cross-target, WOW64 verified)</td></tr>
+          <tr><td><code>win-arm64</code></td><td>PE32+ ARM64 / Windows SEH / <code>lld-link</code></td><td>CodeView PDB + Natvis</td><td><strong>Preview</strong> (binary-verified; awaiting hardware test)</td></tr>
+          <tr><td><code>macos-arm64</code></td><td>Mach-O arm64 / Itanium DWARF EH / <code>ld64.lld</code></td><td>DWARF / <code>.dSYM</code></td><td>Supported (self-hosted)</td></tr>
+          <tr><td><code>macos-x64</code></td><td>Mach-O x86_64 / Itanium DWARF EH / <code>ld64.lld</code></td><td>DWARF / <code>.dSYM</code></td><td>Supported (Rosetta 2 verified)</td></tr>
+          <tr><td><code>macos-universal</code></td><td>Fat Mach-O (<code>arm64</code> + <code>x86_64</code> via <code>llvm-lipo</code>)</td><td>DWARF / <code>.dSYM</code></td><td>Supported</td></tr>
+          <tr><td><code>linux-x64</code></td><td>ELF64 PIE &amp; <code>.so</code> (glibc &ge; 2.31) / Itanium EH / <code>ld.lld</code></td><td>Embedded &amp; split DWARF v4</td><td>Supported (self-hosted)</td></tr>
+          <tr><td><code>linux-arm64</code></td><td>ELF64 PIE &amp; <code>.so</code> (glibc &ge; 2.31) / Itanium EH / <code>ld.lld</code></td><td>Embedded &amp; split DWARF v4</td><td>Supported (<code>qemu-aarch64</code> verified)</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="install">
+  <div class="wrap">
+    <h2>Install &amp; OS trust guidance (0.1 Preview)</h2>
+    <ol class="steps">
+      <li><strong>Verify checksums:</strong> Compare your downloaded archive or installer against <a href="downloads/SHA256SUMS.txt">SHA256SUMS.txt</a> (<code>Get-FileHash</code> on Windows or <code>sha256sum -c</code> on macOS/Linux).</li>
+      <li><strong>Windows SmartScreen (unsigned 0.1 preview):</strong> Run the <code>.msi</code> installer (or <code>Unblock-File</code> the <code>.zip</code> before extracting). If SmartScreen prompts <em>&ldquo;Windows protected your PC&rdquo;</em>, choose <strong>More info</strong> &rarr; <strong>Run anyway</strong>. Full Authenticode signing is scheduled for <code>1.0</code> GA.</li>
+      <li><strong>macOS Gatekeeper (ad-hoc signed 0.1 preview):</strong> Clear the browser quarantine flag before opening the <code>.pkg</code> or extracted folder:
+<pre><code>xattr -d com.apple.quarantine ncp-dist-macos-arm64-*.pkg
+sudo installer -pkg ncp-dist-macos-arm64-*.pkg -target /</code></pre>
+      Full Apple Developer ID signing and notarization are scheduled for <code>1.0</code> GA.</li>
+      <li><strong>Linux (<code>.deb</code>, <code>.rpm</code>, or <code>.tar.gz</code>):</strong> Install with <code>sudo dpkg -i ncp-dist-linux-x64-*.deb</code>, <code>sudo rpm -Uvh ncp-dist-linux-x64-*.rpm</code>, or extract the relocatable <code>.tar.gz</code> and add <code>bin/</code> to <code>PATH</code>.</li>
+      <li><strong>Check your install:</strong> Run <code>ncs --version</code>, <code>npas --version</code>, and <code>ncp --version</code>. Builds use the CLI and <code>@response.rsp</code> files (MSBuild / <code>.csproj</code> / <code>.dproj</code> integration is not yet implemented).</li>
+    </ol>
+  </div>
+</section>
+
+<section id="documents" class="band">
+  <div class="wrap">
+    <h2>Documentation</h2>
+    <ul class="docs">
+      <li><a href="https://github.com/optimax/NativeCompilerPlatform/blob/main/Documents/Release-Notes-0.1.md">0.1 Technical Preview Release Notes</a> — targets, install steps, preview notices, and OS trust guidance.</li>
+      <li><a href="https://github.com/optimax/NativeCompilerPlatform/blob/main/Documents/Native-CSharp-Getting-Started.md">Getting Started with Native C#</a> — step-by-step tutorial from Hello World to multi-feature native C# apps.</li>
+      <li><a href="https://github.com/optimax/NativeCompilerPlatform/blob/main/Documents/NCS-User-Manual.md">ncs User Manual</a> — CLI options, response files, DLLs, cross-compilation, debugging, and troubleshooting.</li>
+      <li><a href="https://github.com/optimax/NativeCompilerPlatform/blob/main/Documents/Native-CSharp-Language-Reference.md">Native C# Language Reference</a> — exact specification of every deliberate difference from .NET C#.</li>
+      <li><a href="https://github.com/optimax/NativeCompilerPlatform/blob/main/Documents/pascal/Native-Pascal-Getting-Started.md">Getting Started with Native Pascal</a> — hands-on tutorial for Delphi developers.</li>
+      <li><a href="https://github.com/optimax/NativeCompilerPlatform/blob/main/Documents/NPAS-User-Manual.md">npas User Manual</a> — Delphi-compatible options, <code>.nlib</code> units, RTL, and C# interop.</li>
+      <li><a href="https://github.com/optimax/NativeCompilerPlatform/blob/main/Documents/pascal/Native-Pascal-Language-Reference.md">Native Pascal Language Reference</a> — exact differences from Delphi 13, extensions, and partial classes.</li>
+      <li><a href="license.html">License</a> &amp; <a href="https://github.com/optimax/NativeCompilerPlatform/blob/main/THIRD-PARTY-NOTICES.md">Third-Party Notices</a> — MIT License with Compiled-Program Exception and full component notices (Roslyn, .NET Runtime, LLVM/lld, CORE-MATH, WiX).</li>
+    </ul>
+  </div>
+</section>
+
+<section id="support">
+  <div class="wrap">
+    <h2>Community &amp; Support</h2>
+    <div class="cards three">
+      <article class="card">
+        <h3>Discussion Forum</h3>
+        <p>Ask questions, share benchmarks, discuss Native C# and Native Pascal design, and report early-adopter experiences on the official forum (powered by Optimax WASP).</p>
+        <p><a class="button primary" href="https://forum.nativecompiler.org/">Open the Forum</a></p>
+      </article>
+      <article class="card">
+        <h3>Source &amp; Bug Tracker</h3>
+        <p>Browse the source code, submit minimal bug reproducers, or contribute pull requests on GitHub.</p>
+        <p><a class="button" href="https://github.com/optimax/NativeCompilerPlatform">NativeCompilerPlatform on GitHub</a></p>
+      </article>
+      <article class="card">
+        <h3>Security Reports</h3>
+        <p>Report compiler, runtime, or installer security vulnerabilities privately via GitHub Security Advisories.</p>
+        <p><a class="button" href="https://github.com/optimax/NativeCompilerPlatform/blob/main/SECURITY.md">Security Policy</a></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>&copy; 2026 Optimax Technologies Inc. Native Compiler Platform is free and open-source software licensed under the <a href="license.html">MIT License with Compiled-Program Exception</a>.</p>
+    <p>Companion native GUI framework (<code>Native.UI</code>) is planned for its own public open-source release under the same license.</p>
+  </div>
+</footer>
+
+</body>
+</html>

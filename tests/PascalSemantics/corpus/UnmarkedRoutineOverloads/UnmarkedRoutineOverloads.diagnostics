@@ -1,0 +1,37 @@
+UnmarkedRoutineOverloads.dpr(14,11) E2267: Previous declaration of 'A1' was not marked with the 'overload' directive
+UnmarkedRoutineOverloads.dpr(16,11) E2254: Overloaded procedure 'A2' must be marked with the 'overload' directive
+UnmarkedRoutineOverloads.dpr(18,11) E2267: Previous declaration of 'A3' was not marked with the 'overload' directive
+UnmarkedRoutineOverloads.dpr(20,10) E2004: Identifier redeclared: 'A4'
+UnmarkedRoutineOverloads.dpr(22,11) E2004: Identifier redeclared: 'A5'
+UnmarkedRoutineOverloads.dpr(25,11) E2254: Overloaded procedure 'A6' must be marked with the 'overload' directive
+UnmarkedRoutineOverloads.dpr(27,11) E2004: Identifier redeclared: 'A7'
+UnmarkedRoutineOverloads.dpr(28,11) E2267: Previous declaration of 'A7' was not marked with the 'overload' directive
+UnmarkedRoutineOverloads.dpr(30,10) E2267: Previous declaration of 'A8' was not marked with the 'overload' directive
+UnmarkedRoutineOverloads.dpr(33,11) E2254: Overloaded procedure 'M1' must be marked with the 'overload' directive
+UnmarkedRoutineOverloads.dpr(34,11) E2254: Overloaded procedure 'M1' must be marked with the 'overload' directive
+UnmarkedRoutineOverloads.dpr(36,11) E2267: Previous declaration of 'M2' was not marked with the 'overload' directive
+UnmarkedRoutineOverloads.dpr(37,11) E2254: Overloaded procedure 'M2' must be marked with the 'overload' directive
+UnmarkedRoutineOverloads.dpr(39,11) E2267: Previous declaration of 'M3' was not marked with the 'overload' directive
+UnmarkedRoutineOverloads.dpr(42,11) E2267: Previous declaration of 'M4' was not marked with the 'overload' directive
+UnmarkedRoutineOverloads.dpr(43,11) E2254: Overloaded procedure 'M4' must be marked with the 'overload' directive
+UnmarkedRoutineOverloads.dpr(46,11) E2267: Previous declaration of 'F1' was not marked with the 'overload' directive
+UnmarkedRoutineOverloads.dpr(48,11) E2254: Overloaded procedure 'F2' must be marked with the 'overload' directive
+UnmarkedRoutineOverloads.dpr(50,11) E2267: Previous declaration of 'F3' was not marked with the 'overload' directive
+UnmarkedRoutineOverloads.dpr(52,11) E2004: Identifier redeclared: 'F4'
+UnmarkedRoutineOverloads.dpr(61,3) E2267: Previous declaration of 'L1' was not marked with the 'overload' directive
+UnmarkedRoutineOverloads.dpr(66,3) E2254: Overloaded procedure 'L2' must be marked with the 'overload' directive
+UnmarkedRoutineOverloads.dpr(72,3) E2267: Previous declaration of 'L3' was not marked with the 'overload' directive
+UnmarkedRoutineOverloads.dpr(77,14) E2267: Previous declaration of 'L4' was not marked with the 'overload' directive
+UnmarkedRoutineOverloads.dpr(82,11) E2004: Identifier redeclared: 'R1'
+UnmarkedRoutineOverloads.dpr(85,11) E2004: Identifier redeclared: 'R2'
+UnmarkedRoutineOverloads.dpr(90,11) E2004: Identifier redeclared: 'R3'
+UnmarkedRoutineOverloads.dpr(95,3) E2004: Identifier redeclared: 'R4'
+UnmarkedRoutineOverloads.dpr(100,13) E2267: Previous declaration of 'N1' was not marked with the 'overload' directive
+UnmarkedRoutineOverloads.dpr(102,13) E2254: Overloaded procedure 'N2' must be marked with the 'overload' directive
+UnmarkedRoutineOverloads.dpr(104,13) E2004: Identifier redeclared: 'N3'
+UnmarkedRoutineOverloads.dpr(114,13) E2267: Previous declaration of 'G1' was not marked with the 'overload' directive
+UnmarkedRoutineOverloads.dpr(120,11) E2267: Previous declaration of 'C1' was not marked with the 'overload' directive
+UnmarkedRoutineOverloads.dpr(136,3) E2250: There is no overloaded version of 'C1' that can be called with these arguments
+UnmarkedRoutineOverloads.dpr(137,8) E2010: Incompatible types: 'string' and 'Integer'
+UnmarkedRoutineOverloads.dpr(46,11) E2065: Unsatisfied forward or external declaration: 'F1'
+UnmarkedRoutineOverloads.dpr(48,11) E2065: Unsatisfied forward or external declaration: 'F2'

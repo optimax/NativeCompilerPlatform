@@ -1,0 +1,10 @@
+EmptyWriteParentheses.dpr(13,11) E2029: 'END' expected but ')' found
+EmptyWriteParentheses.dpr(19,9) E2029: 'END' expected but ')' found
+EmptyWriteParentheses.dpr(24,10) E2029: 'END' expected but ')' found
+EmptyWriteParentheses.dpr(29,8) E2029: 'END' expected but ')' found
+EmptyWriteParentheses.dpr(34,18) E2029: 'END' expected but ')' found
+EmptyWriteParentheses.dpr(39,24) E2029: 'END' expected but ')' found
+EmptyWriteParentheses.dpr(45,11) E2029: 'END' expected but ')' found
+EmptyWriteParentheses.dpr(50,11) E2003: Undeclared identifier: 'Missing3'
+EmptyWriteParentheses.dpr(56,13) E2029: 'END' expected but ')' found
+EmptyWriteParentheses.dpr(57,6) E2029: '.' expected but ';' found

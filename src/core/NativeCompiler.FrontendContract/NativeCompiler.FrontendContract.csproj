@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The frontend contract (Plan §8A.3, NC-010.4; Documents/architecture/frontend-contract-v1-draft.md).
+       Language-neutral: it references HNIR and Modules (the native libraries the platform reads for a frontend, TO-DO
+       "Platform: One Language-Neutral Driver", slice 4), never Roslyn or any frontend (invariant 11). -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>NativeCompiler.FrontendContract</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\NativeCompiler.HNIR\NativeCompiler.HNIR.csproj" />
+    <ProjectReference Include="..\NativeCompiler.Modules\NativeCompiler.Modules.csproj" />
+  </ItemGroup>
+</Project>

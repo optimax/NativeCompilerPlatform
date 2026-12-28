@@ -1,0 +1,7 @@
+ExtraArgumentIfThenWord.dpr(17,13) E2029: ')' expected but ',' found
+ExtraArgumentIfThenWord.dpr(17,24) E2029: 'THEN' expected but identifier 'True' found
+ExtraArgumentIfThenWord.dpr(24,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentIfThenWord.dpr(28,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentIfThenWord.dpr(29,4) E2671: Record, object, class type, or type helper required
+ExtraArgumentIfThenWord.dpr(31,1) E2029: 'END' expected but end of file found
+ExtraArgumentIfThenWord.dpr(31,1) E2029: ';' expected but end of file found

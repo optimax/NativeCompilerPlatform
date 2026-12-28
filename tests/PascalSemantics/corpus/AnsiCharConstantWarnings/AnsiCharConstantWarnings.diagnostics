@@ -1,0 +1,90 @@
+AnsiCharConstantWarnings.dpr(25,24) W1058: Implicit string cast with potential data loss from 'string' to 'RawByteString'
+AnsiCharConstantWarnings.dpr(26,18) W1058: Implicit string cast with potential data loss from 'string' to 'TA1251'
+AnsiCharConstantWarnings.dpr(26,18) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(31,16) W1058: Implicit string cast with potential data loss from 'string' to 'TA1251'
+AnsiCharConstantWarnings.dpr(31,16) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(35,36) W1058: Implicit string cast with potential data loss from 'string' to 'TA1251'
+AnsiCharConstantWarnings.dpr(35,36) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(36,42) W1058: Implicit string cast with potential data loss from 'string' to 'TA1251'
+AnsiCharConstantWarnings.dpr(36,42) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(37,47) W1058: Implicit string cast with potential data loss from 'string' to 'RawByteString'
+AnsiCharConstantWarnings.dpr(45,10) W1058: Implicit string cast with potential data loss from 'string' to 'TA1250'
+AnsiCharConstantWarnings.dpr(45,10) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(46,10) W1058: Implicit string cast with potential data loss from 'string' to 'TA1251'
+AnsiCharConstantWarnings.dpr(46,10) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(49,8) W1058: Implicit string cast with potential data loss from 'string' to 'RawByteString'
+AnsiCharConstantWarnings.dpr(51,10) W1058: Implicit string cast with potential data loss from 'string' to 'TA1251'
+AnsiCharConstantWarnings.dpr(51,10) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(52,10) W1058: Implicit string cast with potential data loss from 'string' to 'TA1251'
+AnsiCharConstantWarnings.dpr(52,10) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(53,10) W1058: Implicit string cast with potential data loss from 'string' to 'TA1251'
+AnsiCharConstantWarnings.dpr(53,10) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(54,10) W1058: Implicit string cast with potential data loss from 'string' to 'TA1251'
+AnsiCharConstantWarnings.dpr(54,10) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(55,10) W1058: Implicit string cast with potential data loss from 'string' to 'TA1251'
+AnsiCharConstantWarnings.dpr(55,10) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(56,10) W1058: Implicit string cast with potential data loss from 'string' to 'TA1251'
+AnsiCharConstantWarnings.dpr(56,10) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(57,10) W1058: Implicit string cast with potential data loss from 'string' to 'TA1251'
+AnsiCharConstantWarnings.dpr(57,10) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(58,8) W1058: Implicit string cast with potential data loss from 'string' to 'RawByteString'
+AnsiCharConstantWarnings.dpr(59,10) W1058: Implicit string cast with potential data loss from 'string' to 'TA1251'
+AnsiCharConstantWarnings.dpr(59,10) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(60,8) W1058: Implicit string cast with potential data loss from 'string' to 'RawByteString'
+AnsiCharConstantWarnings.dpr(61,8) W1058: Implicit string cast with potential data loss from 'Char' to 'RawByteString'
+AnsiCharConstantWarnings.dpr(62,8) W1058: Implicit string cast with potential data loss from 'Char' to 'RawByteString'
+AnsiCharConstantWarnings.dpr(62,8) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(64,10) W1058: Implicit string cast with potential data loss from 'Char' to 'TA1251'
+AnsiCharConstantWarnings.dpr(64,10) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(65,8) W1058: Implicit string cast with potential data loss from 'string' to 'AnsiString'
+AnsiCharConstantWarnings.dpr(65,8) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(66,11) W1058: Implicit string cast with potential data loss from 'string' to 'TA1251'
+AnsiCharConstantWarnings.dpr(66,11) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(67,9) W1058: Implicit string cast with potential data loss from 'string' to 'RawByteString'
+AnsiCharConstantWarnings.dpr(69,10) W1057: Implicit string cast from 'AnsiString' to 'string'
+AnsiCharConstantWarnings.dpr(69,10) W1058: Implicit string cast with potential data loss from 'string' to 'TA1251'
+AnsiCharConstantWarnings.dpr(70,8) W1057: Implicit string cast from 'AnsiString' to 'string'
+AnsiCharConstantWarnings.dpr(70,8) W1057: Implicit string cast from 'string' to 'UTF8String'
+AnsiCharConstantWarnings.dpr(72,10) W1057: Implicit string cast from 'AnsiString' to 'string'
+AnsiCharConstantWarnings.dpr(72,10) W1058: Implicit string cast with potential data loss from 'string' to 'TA1251'
+AnsiCharConstantWarnings.dpr(75,10) W1058: Implicit string cast with potential data loss from 'string' to 'TA1250'
+AnsiCharConstantWarnings.dpr(75,10) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(76,10) W1058: Implicit string cast with potential data loss from 'string' to 'TA1251'
+AnsiCharConstantWarnings.dpr(76,10) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(78,8) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(79,10) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(80,8) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(81,8) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(82,9) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(83,10) W1058: Implicit string cast with potential data loss from 'string' to 'TA1251'
+AnsiCharConstantWarnings.dpr(83,10) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(84,8) W1057: Implicit string cast from 'UTF8String' to 'string'
+AnsiCharConstantWarnings.dpr(84,8) W1058: Implicit string cast with potential data loss from 'string' to 'AnsiString'
+AnsiCharConstantWarnings.dpr(84,8) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(85,10) W1057: Implicit string cast from 'UTF8String' to 'string'
+AnsiCharConstantWarnings.dpr(85,10) W1058: Implicit string cast with potential data loss from 'string' to 'TA1251'
+AnsiCharConstantWarnings.dpr(85,10) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(88,8) W1058: Implicit string cast with potential data loss from 'string' to 'AnsiString'
+AnsiCharConstantWarnings.dpr(88,8) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(90,10) W1058: Implicit string cast with potential data loss from 'string' to 'TA1251'
+AnsiCharConstantWarnings.dpr(90,10) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(92,8) W1058: Implicit string cast with potential data loss from 'string' to 'AnsiString'
+AnsiCharConstantWarnings.dpr(92,8) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(96,10) W1058: Implicit string cast with potential data loss from 'string' to 'TA1252'
+AnsiCharConstantWarnings.dpr(96,10) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(97,10) W1058: Implicit string cast with potential data loss from 'string' to 'TA1251'
+AnsiCharConstantWarnings.dpr(97,10) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(98,10) W1058: Implicit string cast with potential data loss from 'string' to 'TA1251'
+AnsiCharConstantWarnings.dpr(98,10) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(100,10) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(101,8) W1057: Implicit string cast from 'UTF8String' to 'string'
+AnsiCharConstantWarnings.dpr(101,8) W1058: Implicit string cast with potential data loss from 'string' to 'AnsiString'
+AnsiCharConstantWarnings.dpr(101,8) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(103,8) W1058: Implicit string cast with potential data loss from 'string' to 'AnsiString'
+AnsiCharConstantWarnings.dpr(103,8) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(105,16) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(106,10) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(107,12) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(108,14) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(109,16) W1062: Narrowing given wide string constant lost information
+AnsiCharConstantWarnings.dpr(111,16) W1062: Narrowing given wide string constant lost information

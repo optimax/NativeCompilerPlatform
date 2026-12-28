@@ -1,0 +1,8 @@
+TypedConstantParenthesis.dpr(17,3) E2029: '=' expected but '(' found
+TypedConstantParenthesis.dpr(18,30) E2029: '=' expected but '(' found
+TypedConstantParenthesis.dpr(19,15) E2029: '=' expected but '(' found
+TypedConstantParenthesis.dpr(21,3) E2029: '=' expected but '(' found
+TypedConstantParenthesis.dpr(23,3) E2029: '=' expected but '(' found
+TypedConstantParenthesis.dpr(24,12) E2029: '=' expected but '(' found
+TypedConstantParenthesis.dpr(25,10) E2029: '=' expected but '(' found
+TypedConstantParenthesis.dpr(27,3) E2029: '=' expected but '(' found

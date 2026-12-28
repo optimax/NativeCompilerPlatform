@@ -1,0 +1,17 @@
+MissingParameterType.dpr(13,24) E2067: Missing parameter type
+MissingParameterType.dpr(17,19) E2067: Missing parameter type
+MissingParameterType.dpr(18,17) E2067: Missing parameter type
+MissingParameterType.dpr(21,16) E2067: Missing parameter type
+MissingParameterType.dpr(25,19) E2067: Missing parameter type
+MissingParameterType.dpr(27,3) E2003: Undeclared identifier: 'Nope1'
+MissingParameterType.dpr(30,15) E2067: Missing parameter type
+MissingParameterType.dpr(34,16) E2067: Missing parameter type
+MissingParameterType.dpr(38,15) E2067: Missing parameter type
+MissingParameterType.dpr(42,15) E2067: Missing parameter type
+MissingParameterType.dpr(42,30) E2067: Missing parameter type
+MissingParameterType.dpr(46,16) E2067: Missing parameter type
+MissingParameterType.dpr(50,14) E2067: Missing parameter type
+MissingParameterType.dpr(56,3) E2067: Missing parameter type
+MissingParameterType.dpr(65,20) E2067: Missing parameter type
+MissingParameterType.dpr(73,3) E2035: Not enough actual parameters
+MissingParameterType.dpr(75,3) E2003: Undeclared identifier: 'Nope2'

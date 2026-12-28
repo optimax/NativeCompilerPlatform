@@ -1,0 +1,5 @@
+ConstructorNamedAfterVariable.dpr(17,13) E2037: Declaration of 'Create' differs from previous declaration
+ConstructorNamedAfterVariable.dpr(21,8) E2010: Incompatible types: 'Integer' and 'Char'
+ConstructorNamedAfterVariable.dpr(25,3) E2037: Declaration of 'Create' differs from previous declaration
+ConstructorNamedAfterVariable.dpr(30,3) E2037: Declaration of 'Done' differs from previous declaration
+ConstructorNamedAfterVariable.dpr(35,3) E2037: Declaration of 'Make' differs from previous declaration

@@ -1,0 +1,21 @@
+ImplicitOperatorErrors.dpr(118,11) E2010: Incompatible types: 'TTwin' and 'Integer'
+ImplicitOperatorErrors.dpr(119,8) E2010: Incompatible types: 'Integer' and 'TTwin'
+ImplicitOperatorErrors.dpr(120,11) E2010: Incompatible types: 'TTwin' and 'Word'
+ImplicitOperatorErrors.dpr(121,8) E2010: Incompatible types: 'Int64' and 'TTwin'
+ImplicitOperatorErrors.dpr(122,11) E2010: Incompatible types: 'TTwin' and 'Integer'
+ImplicitOperatorErrors.dpr(123,8) E2089: Invalid typecast
+ImplicitOperatorErrors.dpr(124,11) E2089: Invalid typecast
+ImplicitOperatorErrors.dpr(125,15) E2010: Incompatible types: 'Integer' and 'TTwin'
+ImplicitOperatorErrors.dpr(126,3) E2250: There is no overloaded version of 'Prefer' that can be called with these arguments
+ImplicitOperatorErrors.dpr(127,3) E2251: Ambiguous overloaded call to 'Mark'
+ImplicitOperatorErrors.dpr(128,3) E2251: Ambiguous overloaded call to 'Pick'
+ImplicitOperatorErrors.dpr(129,11) E2089: Invalid typecast
+ImplicitOperatorErrors.dpr(130,8) E2089: Invalid typecast
+ImplicitOperatorErrors.dpr(131,8) E2010: Incompatible types: 'TOther' and 'TFlags'
+ImplicitOperatorErrors.dpr(132,8) E2010: Incompatible types: 'TFlags' and 'TOther'
+ImplicitOperatorErrors.dpr(133,10) E2015: Operator not applicable to this operand type
+ImplicitOperatorErrors.dpr(134,13) E2015: Operator not applicable to this operand type
+ImplicitOperatorErrors.dpr(135,8) E2015: Operator not applicable to this operand type
+ImplicitOperatorErrors.dpr(136,10) E2015: Operator not applicable to this operand type
+ImplicitOperatorErrors.dpr(137,19) E2033: Types of actual and formal var parameters must be identical: Cardinal and TFlags
+ImplicitOperatorErrors.dpr(138,9) E2054: Illegal type in Write/Writeln statement

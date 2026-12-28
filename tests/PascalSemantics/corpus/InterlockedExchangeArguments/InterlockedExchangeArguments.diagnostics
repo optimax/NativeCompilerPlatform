@@ -1,0 +1,4 @@
+InterlockedExchangeArguments.dpr(27,16) E2532: Couldn't infer generic type argument from different argument types for method 'Exchange'
+InterlockedExchangeArguments.dpr(31,16) E2532: Couldn't infer generic type argument from different argument types for method 'Exchange'
+InterlockedExchangeArguments.dpr(32,16) E2532: Couldn't infer generic type argument from different argument types for method 'Exchange'
+InterlockedExchangeArguments.dpr(36,16) E2532: Couldn't infer generic type argument from different argument types for method 'Exchange'

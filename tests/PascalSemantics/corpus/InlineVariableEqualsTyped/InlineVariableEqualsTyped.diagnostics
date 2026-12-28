@@ -1,0 +1,22 @@
+InlineVariableEqualsTyped.dpr(10,19) E2029: ':=' expected but '=' found
+InlineVariableEqualsTyped.dpr(11,5) E2015: Operator not applicable to this operand type
+InlineVariableEqualsTyped.dpr(12,5) E2014: Statement expected, but expression of type 'Integer' found
+InlineVariableEqualsTyped.dpr(13,9) E2010: Incompatible types: 'Integer' and 'Char'
+InlineVariableEqualsTyped.dpr(19,5) E2029: ':=' expected but '=' found
+InlineVariableEqualsTyped.dpr(20,5) E2015: Operator not applicable to this operand type
+InlineVariableEqualsTyped.dpr(23,5) E2014: Statement expected, but expression of type 'Integer' found
+InlineVariableEqualsTyped.dpr(24,9) E2010: Incompatible types: 'Integer' and 'Char'
+InlineVariableEqualsTyped.dpr(29,28) E2029: ':=' expected but '=' found
+InlineVariableEqualsTyped.dpr(29,44) E2015: Operator not applicable to this operand type
+InlineVariableEqualsTyped.dpr(30,9) E2010: Incompatible types: 'Integer' and 'Char'
+InlineVariableEqualsTyped.dpr(35,28) E2029: ':=' expected but '=' found
+InlineVariableEqualsTyped.dpr(35,44) E2015: Operator not applicable to this operand type
+InlineVariableEqualsTyped.dpr(35,61) E2066: Missing operator or semicolon
+InlineVariableEqualsTyped.dpr(40,28) E2029: ':=' expected but '=' found
+InlineVariableEqualsTyped.dpr(40,44) E2015: Operator not applicable to this operand type
+InlineVariableEqualsTyped.dpr(40,44) E2014: Statement expected, but expression of type 'Integer' found
+InlineVariableEqualsTyped.dpr(41,9) E2010: Incompatible types: 'Integer' and 'Char'
+InlineVariableEqualsTyped.dpr(46,28) E2029: ':=' expected but '=' found
+InlineVariableEqualsTyped.dpr(46,44) E2015: Operator not applicable to this operand type
+InlineVariableEqualsTyped.dpr(46,44) E2014: Statement expected, but expression of type 'Boolean' found
+InlineVariableEqualsTyped.dpr(47,9) E2010: Incompatible types: 'Integer' and 'Char'

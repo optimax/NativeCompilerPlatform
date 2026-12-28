@@ -1,0 +1,28 @@
+RoutineAfterMissingEquals.dpr(14,5) E2029: '=' expected but ';' found
+RoutineAfterMissingEquals.dpr(15,11) E2070: Unknown directive: 'P1'
+RoutineAfterMissingEquals.dpr(18,6) E2029: '=' expected but ')' found
+RoutineAfterMissingEquals.dpr(18,18) E2070: Unknown directive: 'P2'
+RoutineAfterMissingEquals.dpr(21,5) E2029: '=' expected but ';' found
+RoutineAfterMissingEquals.dpr(22,11) E2070: Unknown directive: 'P3'
+RoutineAfterMissingEquals.dpr(22,26) E2029: Declaration expected but ';' found
+RoutineAfterMissingEquals.dpr(25,5) E2029: '=' expected but ';' found
+RoutineAfterMissingEquals.dpr(26,10) E2023: Function needs result type
+RoutineAfterMissingEquals.dpr(30,5) E2029: '=' expected but ';' found
+RoutineAfterMissingEquals.dpr(31,10) E2023: Function needs result type
+RoutineAfterMissingEquals.dpr(31,25) E2029: Declaration expected but ':' found
+RoutineAfterMissingEquals.dpr(35,5) E2029: '=' expected but ';' found
+RoutineAfterMissingEquals.dpr(36,10) E2029: Declaration expected but ';' found
+RoutineAfterMissingEquals.dpr(39,5) E2029: '=' expected but ';' found
+RoutineAfterMissingEquals.dpr(40,22) E2029: Declaration expected but ';' found
+RoutineAfterMissingEquals.dpr(44,5) E2029: '=' expected but ';' found
+RoutineAfterMissingEquals.dpr(45,11) E2070: Unknown directive: 'P8'
+RoutineAfterMissingEquals.dpr(49,8) E2010: Incompatible types: 'Integer' and 'Char'
+RoutineAfterMissingEquals.dpr(51,5) E2029: '=' expected but ';' found
+RoutineAfterMissingEquals.dpr(52,11) E2070: Unknown directive: 'P9'
+RoutineAfterMissingEquals.dpr(54,3) E2003: Undeclared identifier: 'Lost9'
+RoutineAfterMissingEquals.dpr(57,6) E2029: '=' expected but ';' found
+RoutineAfterMissingEquals.dpr(58,18) E2029: Declaration expected but ';' found
+RoutineAfterMissingEquals.dpr(66,6) E2029: '=' expected but ';' found
+RoutineAfterMissingEquals.dpr(67,11) E2070: Unknown directive: 'P11'
+RoutineAfterMissingEquals.dpr(78,3) E2003: Undeclared identifier: 'P1'
+RoutineAfterMissingEquals.dpr(79,3) E2003: Undeclared identifier: 'F4'

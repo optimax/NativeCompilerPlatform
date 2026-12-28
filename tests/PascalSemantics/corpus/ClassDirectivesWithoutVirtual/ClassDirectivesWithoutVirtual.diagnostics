@@ -1,0 +1,54 @@
+ClassDirectivesWithoutVirtual.dpr(21,19) E2167: Abstract methods must be virtual or dynamic
+ClassDirectivesWithoutVirtual.dpr(22,19) E2351: Final methods must be virtual or dynamic
+ClassDirectivesWithoutVirtual.dpr(23,15) E2376: STATIC can only be used on non-virtual class methods
+ClassDirectivesWithoutVirtual.dpr(24,19) E2138: Invalid message parameter list
+ClassDirectivesWithoutVirtual.dpr(26,25) E2167: Abstract methods must be virtual or dynamic
+ClassDirectivesWithoutVirtual.dpr(27,25) E2351: Final methods must be virtual or dynamic
+ClassDirectivesWithoutVirtual.dpr(29,34) E2138: Invalid message parameter list
+ClassDirectivesWithoutVirtual.dpr(30,22) E2167: Abstract methods must be virtual or dynamic
+ClassDirectivesWithoutVirtual.dpr(31,22) E2351: Final methods must be virtual or dynamic
+ClassDirectivesWithoutVirtual.dpr(32,31) E2138: Invalid message parameter list
+ClassDirectivesWithoutVirtual.dpr(33,20) E2167: Abstract methods must be virtual or dynamic
+ClassDirectivesWithoutVirtual.dpr(34,21) E2376: STATIC can only be used on non-virtual class methods
+ClassDirectivesWithoutVirtual.dpr(35,15) E2376: STATIC can only be used on non-virtual class methods
+ClassDirectivesWithoutVirtual.dpr(35,15) E2376: STATIC can only be used on non-virtual class methods
+ClassDirectivesWithoutVirtual.dpr(36,36) E2138: Invalid message parameter list
+ClassDirectivesWithoutVirtual.dpr(38,30) E2138: Invalid message parameter list
+ClassDirectivesWithoutVirtual.dpr(39,30) E2138: Invalid message parameter list
+ClassDirectivesWithoutVirtual.dpr(40,15) E2376: STATIC can only be used on non-virtual class methods
+ClassDirectivesWithoutVirtual.dpr(40,15) E2376: STATIC can only be used on non-virtual class methods
+ClassDirectivesWithoutVirtual.dpr(41,40) E2167: Abstract methods must be virtual or dynamic
+ClassDirectivesWithoutVirtual.dpr(42,40) E2351: Final methods must be virtual or dynamic
+ClassDirectivesWithoutVirtual.dpr(43,15) E2376: STATIC can only be used on non-virtual class methods
+ClassDirectivesWithoutVirtual.dpr(43,15) E2376: STATIC can only be used on non-virtual class methods
+ClassDirectivesWithoutVirtual.dpr(47,19) E2167: Abstract methods must be virtual or dynamic
+ClassDirectivesWithoutVirtual.dpr(48,19) E2351: Final methods must be virtual or dynamic
+ClassDirectivesWithoutVirtual.dpr(49,15) E2376: STATIC can only be used on non-virtual class methods
+ClassDirectivesWithoutVirtual.dpr(51,33) E2167: Abstract methods must be virtual or dynamic
+ClassDirectivesWithoutVirtual.dpr(52,33) E2351: Final methods must be virtual or dynamic
+ClassDirectivesWithoutVirtual.dpr(53,27) E2167: Abstract methods must be virtual or dynamic
+ClassDirectivesWithoutVirtual.dpr(57,19) E2167: Abstract methods must be virtual or dynamic
+ClassDirectivesWithoutVirtual.dpr(58,19) E2351: Final methods must be virtual or dynamic
+ClassDirectivesWithoutVirtual.dpr(59,15) E2376: STATIC can only be used on non-virtual class methods
+ClassDirectivesWithoutVirtual.dpr(60,19) E2138: Invalid message parameter list
+ClassDirectivesWithoutVirtual.dpr(61,15) E2376: STATIC can only be used on non-virtual class methods
+ClassDirectivesWithoutVirtual.dpr(61,15) E2376: STATIC can only be used on non-virtual class methods
+ClassDirectivesWithoutVirtual.dpr(65,19) E2167: Abstract methods must be virtual or dynamic
+ClassDirectivesWithoutVirtual.dpr(70,19) E2167: Abstract methods must be virtual or dynamic
+ClassDirectivesWithoutVirtual.dpr(71,26) E2167: Abstract methods must be virtual or dynamic
+ClassDirectivesWithoutVirtual.dpr(75,19) E2167: Abstract methods must be virtual or dynamic
+ClassDirectivesWithoutVirtual.dpr(79,14) E2136: No definition for abstract method 'A4' allowed
+ClassDirectivesWithoutVirtual.dpr(81,14) E2136: No definition for abstract method 'A1' allowed
+ClassDirectivesWithoutVirtual.dpr(23,15) E2065: Unsatisfied forward or external declaration: 'TC.S1'
+ClassDirectivesWithoutVirtual.dpr(35,15) E2065: Unsatisfied forward or external declaration: 'TC.VS'
+ClassDirectivesWithoutVirtual.dpr(40,15) E2065: Unsatisfied forward or external declaration: 'TC.MS'
+ClassDirectivesWithoutVirtual.dpr(43,15) E2065: Unsatisfied forward or external declaration: 'TC.V'
+ClassDirectivesWithoutVirtual.dpr(47,15) E2065: Unsatisfied forward or external declaration: 'TR.A1'
+ClassDirectivesWithoutVirtual.dpr(49,15) E2065: Unsatisfied forward or external declaration: 'TR.S1'
+ClassDirectivesWithoutVirtual.dpr(51,21) E2065: Unsatisfied forward or external declaration: 'TR.CA'
+ClassDirectivesWithoutVirtual.dpr(53,15) E2065: Unsatisfied forward or external declaration: 'TR.IA'
+ClassDirectivesWithoutVirtual.dpr(57,15) E2065: Unsatisfied forward or external declaration: 'THelper.HA'
+ClassDirectivesWithoutVirtual.dpr(59,15) E2065: Unsatisfied forward or external declaration: 'THelper.HS'
+ClassDirectivesWithoutVirtual.dpr(61,15) E2065: Unsatisfied forward or external declaration: 'THelper.HV'
+ClassDirectivesWithoutVirtual.dpr(70,15) E2065: Unsatisfied forward or external declaration: 'TF.A4'
+ClassDirectivesWithoutVirtual.dpr(71,21) E2065: Unsatisfied forward or external declaration: 'TF.CA4'

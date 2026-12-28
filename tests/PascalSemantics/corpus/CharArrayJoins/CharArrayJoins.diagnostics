@@ -1,0 +1,38 @@
+CharArrayJoins.dpr(48,14) W1062: Narrowing given wide string constant lost information
+CharArrayJoins.dpr(48,14) W1062: Narrowing given wide string constant lost information
+CharArrayJoins.dpr(49,9) W1062: Narrowing given wide string constant lost information
+CharArrayJoins.dpr(49,9) W1062: Narrowing given wide string constant lost information
+CharArrayJoins.dpr(50,14) W1062: Narrowing given wide string constant lost information
+CharArrayJoins.dpr(50,14) W1062: Narrowing given wide string constant lost information
+CharArrayJoins.dpr(51,22) W1062: Narrowing given wide string constant lost information
+CharArrayJoins.dpr(51,22) W1062: Narrowing given wide string constant lost information
+CharArrayJoins.dpr(54,18) W1062: Narrowing given wide string constant lost information
+CharArrayJoins.dpr(54,18) W1062: Narrowing given wide string constant lost information
+CharArrayJoins.dpr(70,8) E2010: Incompatible types: 'Integer' and 'ShortString'
+CharArrayJoins.dpr(71,8) E2010: Incompatible types: 'Integer' and 'ShortString'
+CharArrayJoins.dpr(72,8) E2010: Incompatible types: 'Integer' and 'ShortString'
+CharArrayJoins.dpr(73,8) E2010: Incompatible types: 'Integer' and 'ShortString'
+CharArrayJoins.dpr(74,8) E2010: Incompatible types: 'Integer' and 'ShortString'
+CharArrayJoins.dpr(75,8) E2010: Incompatible types: 'Integer' and 'ShortString'
+CharArrayJoins.dpr(76,8) E2010: Incompatible types: 'Integer' and 'ShortString'
+CharArrayJoins.dpr(77,8) E2010: Incompatible types: 'Integer' and 'ShortString'
+CharArrayJoins.dpr(78,8) E2010: Incompatible types: 'Integer' and 'ShortString'
+CharArrayJoins.dpr(79,8) E2010: Incompatible types: 'Integer' and 'ShortString'
+CharArrayJoins.dpr(80,8) E2010: Incompatible types: 'Integer' and 'ShortString'
+CharArrayJoins.dpr(81,8) E2010: Incompatible types: 'Integer' and 'ShortString'
+CharArrayJoins.dpr(82,8) E2010: Incompatible types: 'Integer' and 'ShortString'
+CharArrayJoins.dpr(83,8) E2010: Incompatible types: 'Integer' and 'string'
+CharArrayJoins.dpr(84,8) E2010: Incompatible types: 'Integer' and 'string'
+CharArrayJoins.dpr(85,8) E2010: Incompatible types: 'Integer' and 'string'
+CharArrayJoins.dpr(86,8) E2010: Incompatible types: 'Integer' and 'ShortString'
+CharArrayJoins.dpr(87,8) E2010: Incompatible types: 'Integer' and 'AnsiString'
+CharArrayJoins.dpr(88,8) E2010: Incompatible types: 'Integer' and 'ShortString'
+CharArrayJoins.dpr(89,8) E2010: Incompatible types: 'Integer' and 'AnsiString'
+CharArrayJoins.dpr(90,8) E2010: Incompatible types: 'Integer' and 'AnsiString'
+CharArrayJoins.dpr(91,8) E2010: Incompatible types: 'Integer' and 'AnsiString'
+CharArrayJoins.dpr(92,13) E2008: Incompatible types
+CharArrayJoins.dpr(93,11) E2008: Incompatible types
+CharArrayJoins.dpr(94,19) E2008: Incompatible types
+CharArrayJoins.dpr(95,8) E2010: Incompatible types: 'PAnsiChar' and 'ShortString'
+CharArrayJoins.dpr(96,11) E2008: Incompatible types
+CharArrayJoins.dpr(97,11) E2015: Operator not applicable to this operand type

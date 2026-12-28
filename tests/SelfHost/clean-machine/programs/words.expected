@@ -1,0 +1,2 @@
+COMPILER NATIVE STAGE 9 Word { Text = native, Weight = 3 }
+exit 42

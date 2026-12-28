@@ -1,0 +1,10 @@
+ForInListJoins.dpr(22,16) E2015: Operator not applicable to this operand type
+ForInListJoins.dpr(23,16) E2015: Operator not applicable to this operand type
+ForInListJoins.dpr(24,22) E2015: Operator not applicable to this operand type
+ForInListJoins.dpr(25,19) E2015: Operator not applicable to this operand type
+ForInListJoins.dpr(26,19) E2015: Operator not applicable to this operand type
+ForInListJoins.dpr(27,19) E2010: Incompatible types: 'Integer' and 'Char'
+ForInListJoins.dpr(28,21) E2010: Incompatible types: 'Char' and 'string'
+ForInListJoins.dpr(29,20) E2010: Incompatible types: 'TE3' and 'Integer'
+ForInListJoins.dpr(30,21) E2010: Incompatible types: 'Char' and 'Integer'
+ForInListJoins.dpr(31,13) E2010: Incompatible types: 'Integer' and 'Double'

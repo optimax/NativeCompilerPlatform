@@ -1,0 +1,10 @@
+FieldInitializers.dpr(14,16) E2029: ';' expected but '=' found
+FieldInitializers.dpr(18,19) E2029: ';' expected but '=' found
+FieldInitializers.dpr(20,16) E2029: ';' expected but '=' found
+FieldInitializers.dpr(25,22) E2029: ';' expected but '=' found
+FieldInitializers.dpr(28,16) E2029: ';' expected but '=' found
+FieldInitializers.dpr(31,26) E2029: ';' expected but '=' found
+FieldInitializers.dpr(35,16) E2029: ';' expected but '=' found
+FieldInitializers.dpr(36,12) E2029: ',' or ':' expected but ';' found
+FieldInitializers.dpr(47,30) E2356: Property accessor must be an instance field or method
+FieldInitializers.dpr(47,44) E2029: ';' expected but '=' found

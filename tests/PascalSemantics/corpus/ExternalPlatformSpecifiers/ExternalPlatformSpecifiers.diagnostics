@@ -1,0 +1,37 @@
+ExternalPlatformSpecifiers.dpr(11,31) W1002: Symbol 'INDEX' is specific to a platform
+ExternalPlatformSpecifiers.dpr(12,31) W1002: Symbol 'DELAYED' is specific to a platform
+ExternalPlatformSpecifiers.dpr(13,40) W1002: Symbol 'INDEX' is specific to a platform
+ExternalPlatformSpecifiers.dpr(14,40) W1002: Symbol 'DELAYED' is specific to a platform
+ExternalPlatformSpecifiers.dpr(15,31) W1002: Symbol 'INDEX' is specific to a platform
+ExternalPlatformSpecifiers.dpr(15,39) W1002: Symbol 'DELAYED' is specific to a platform
+ExternalPlatformSpecifiers.dpr(16,48) W1002: Symbol 'INDEX' is specific to a platform
+ExternalPlatformSpecifiers.dpr(18,3) W1002: Symbol 'INDEX' is specific to a platform
+ExternalPlatformSpecifiers.dpr(21,3) W1002: Symbol 'DELAYED' is specific to a platform
+ExternalPlatformSpecifiers.dpr(25,31) W1002: Symbol 'INDEX' is specific to a platform
+ExternalPlatformSpecifiers.dpr(25,39) W1002: Symbol 'DELAYED' is specific to a platform
+ExternalPlatformSpecifiers.dpr(26,40) W1002: Symbol 'DELAYED' is specific to a platform
+ExternalPlatformSpecifiers.dpr(27,32) W1002: Symbol 'INDEX' is specific to a platform
+ExternalPlatformSpecifiers.dpr(30,32) W1002: Symbol 'DELAYED' is specific to a platform
+ExternalPlatformSpecifiers.dpr(33,31) W1002: Symbol 'INDEX' is specific to a platform
+ExternalPlatformSpecifiers.dpr(33,37) E2003: Undeclared identifier: 'Missing'
+ExternalPlatformSpecifiers.dpr(34,31) W1002: Symbol 'INDEX' is specific to a platform
+ExternalPlatformSpecifiers.dpr(34,37) E2010: Incompatible types: 'Char' and 'Integer'
+ExternalPlatformSpecifiers.dpr(37,6) E1030: Invalid compiler directive: 'EXTERNAL'
+ExternalPlatformSpecifiers.dpr(38,32) W1002: Symbol 'INDEX' is specific to a platform
+ExternalPlatformSpecifiers.dpr(39,3) W1002: Symbol 'INDEX' is specific to a platform
+ExternalPlatformSpecifiers.dpr(40,4) E1030: Invalid compiler directive: 'EXTERNAL'
+ExternalPlatformSpecifiers.dpr(42,3) E2003: Undeclared identifier: 'index'
+ExternalPlatformSpecifiers.dpr(43,3) E2066: Missing operator or semicolon
+ExternalPlatformSpecifiers.dpr(44,24) E2003: Undeclared identifier: 'delayed'
+ExternalPlatformSpecifiers.dpr(45,32) W1002: Symbol 'DELAYED' is specific to a platform
+ExternalPlatformSpecifiers.dpr(46,3) W1002: Symbol 'DELAYED' is specific to a platform
+ExternalPlatformSpecifiers.dpr(46,10) E1030: Invalid compiler directive: 'EXTERNAL'
+ExternalPlatformSpecifiers.dpr(47,32) W1002: Symbol 'INDEX' is specific to a platform
+ExternalPlatformSpecifiers.dpr(47,45) W1002: Symbol 'DELAYED' is specific to a platform
+ExternalPlatformSpecifiers.dpr(48,3) W1002: Symbol 'INDEX' is specific to a platform
+ExternalPlatformSpecifiers.dpr(49,4) E1030: Invalid compiler directive: 'EXTERNAL'
+ExternalPlatformSpecifiers.dpr(52,3) E1030: Invalid compiler directive: 'EXTERNAL'
+ExternalPlatformSpecifiers.dpr(54,3) W1002: Symbol 'INDEX' is specific to a platform
+ExternalPlatformSpecifiers.dpr(54,10) E1030: Invalid compiler directive: 'EXTERNAL'
+ExternalPlatformSpecifiers.dpr(55,50) E1030: Invalid compiler directive: 'EXTERNAL'
+ExternalPlatformSpecifiers.dpr(56,33) W1002: Symbol 'INDEX' is specific to a platform

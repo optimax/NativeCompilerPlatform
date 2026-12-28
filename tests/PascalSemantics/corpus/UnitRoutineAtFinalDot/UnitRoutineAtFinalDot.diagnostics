@@ -1,0 +1,3 @@
+RoutineAtFinalDot.pas(12,4) E2029: ';' expected but '.' found
+RoutineAtFinalDot.pas(14,1) E2029: Declaration expected but end of file found
+UnitRoutineAtFinalDot.dpr(9,3) F2063: Could not compile used unit 'RoutineAtFinalDot.pas'

@@ -1,0 +1,4 @@
+InlineNestedCalls.dpr(53,3) E2501: Inline function cannot call nested routine 'Inner'
+InlineNestedCalls.dpr(54,3) E2501: Inline function cannot call nested routine 'Inner'
+InlineNestedCalls.dpr(55,9) E2501: Inline function cannot call nested routine 'Inner'
+InlineNestedCalls.dpr(72,3) E2003: Undeclared identifier: 'Missing'

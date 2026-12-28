@@ -1,0 +1,3 @@
+RestHintsUnit.pas(9,3) H2164: Variable 'G' is declared but never used in 'RestHintsUnit'
+RestHintsUnit.pas(14,4) E2029: '.' expected but ';' found
+UnitRestHints.dpr(9,3) F2063: Could not compile used unit 'RestHintsUnit.pas'

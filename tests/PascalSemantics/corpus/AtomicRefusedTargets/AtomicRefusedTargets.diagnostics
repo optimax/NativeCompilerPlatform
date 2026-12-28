@@ -1,0 +1,64 @@
+AtomicRefusedTargets.dpr(24,38) E2008: Incompatible types
+AtomicRefusedTargets.dpr(24,65) E2066: Missing operator or semicolon
+AtomicRefusedTargets.dpr(24,76) E2010: Incompatible types: 'Integer' and 'Char'
+AtomicRefusedTargets.dpr(25,41) E2008: Incompatible types
+AtomicRefusedTargets.dpr(25,65) E2066: Missing operator or semicolon
+AtomicRefusedTargets.dpr(25,76) E2010: Incompatible types: 'Integer' and 'Char'
+AtomicRefusedTargets.dpr(26,43) E2008: Incompatible types
+AtomicRefusedTargets.dpr(26,68) E2066: Missing operator or semicolon
+AtomicRefusedTargets.dpr(26,79) E2010: Incompatible types: 'Integer' and 'Char'
+AtomicRefusedTargets.dpr(27,46) E2008: Incompatible types
+AtomicRefusedTargets.dpr(27,70) E2066: Missing operator or semicolon
+AtomicRefusedTargets.dpr(27,81) E2010: Incompatible types: 'Integer' and 'Char'
+AtomicRefusedTargets.dpr(28,46) E2008: Incompatible types
+AtomicRefusedTargets.dpr(28,71) E2066: Missing operator or semicolon
+AtomicRefusedTargets.dpr(28,82) E2010: Incompatible types: 'Integer' and 'Char'
+AtomicRefusedTargets.dpr(29,48) E2008: Incompatible types
+AtomicRefusedTargets.dpr(29,72) E2066: Missing operator or semicolon
+AtomicRefusedTargets.dpr(29,83) E2010: Incompatible types: 'Integer' and 'Char'
+AtomicRefusedTargets.dpr(30,47) E2008: Incompatible types
+AtomicRefusedTargets.dpr(30,71) E2066: Missing operator or semicolon
+AtomicRefusedTargets.dpr(30,82) E2010: Incompatible types: 'Integer' and 'Char'
+AtomicRefusedTargets.dpr(31,42) E2008: Incompatible types
+AtomicRefusedTargets.dpr(31,72) E2066: Missing operator or semicolon
+AtomicRefusedTargets.dpr(31,83) E2010: Incompatible types: 'Integer' and 'Char'
+AtomicRefusedTargets.dpr(32,43) E2008: Incompatible types
+AtomicRefusedTargets.dpr(32,68) E2066: Missing operator or semicolon
+AtomicRefusedTargets.dpr(32,79) E2010: Incompatible types: 'Integer' and 'Char'
+AtomicRefusedTargets.dpr(33,46) E2008: Incompatible types
+AtomicRefusedTargets.dpr(33,65) E2066: Missing operator or semicolon
+AtomicRefusedTargets.dpr(33,76) E2010: Incompatible types: 'Integer' and 'Char'
+AtomicRefusedTargets.dpr(34,43) E2008: Incompatible types
+AtomicRefusedTargets.dpr(34,68) E2066: Missing operator or semicolon
+AtomicRefusedTargets.dpr(34,79) E2010: Incompatible types: 'Integer' and 'Char'
+AtomicRefusedTargets.dpr(35,44) E2008: Incompatible types
+AtomicRefusedTargets.dpr(35,71) E2066: Missing operator or semicolon
+AtomicRefusedTargets.dpr(35,82) E2010: Incompatible types: 'Integer' and 'Char'
+AtomicRefusedTargets.dpr(36,47) E2008: Incompatible types
+AtomicRefusedTargets.dpr(36,73) E2066: Missing operator or semicolon
+AtomicRefusedTargets.dpr(36,84) E2010: Incompatible types: 'Integer' and 'Char'
+AtomicRefusedTargets.dpr(37,39) E2008: Incompatible types
+AtomicRefusedTargets.dpr(37,68) E2066: Missing operator or semicolon
+AtomicRefusedTargets.dpr(37,79) E2010: Incompatible types: 'Integer' and 'Char'
+AtomicRefusedTargets.dpr(38,44) E2008: Incompatible types
+AtomicRefusedTargets.dpr(38,73) E2066: Missing operator or semicolon
+AtomicRefusedTargets.dpr(38,84) E2010: Incompatible types: 'Integer' and 'Char'
+AtomicRefusedTargets.dpr(39,44) E2008: Incompatible types
+AtomicRefusedTargets.dpr(39,69) E2066: Missing operator or semicolon
+AtomicRefusedTargets.dpr(39,80) E2010: Incompatible types: 'Integer' and 'Char'
+AtomicRefusedTargets.dpr(40,68) E2671: Record, object, class type, or type helper required
+AtomicRefusedTargets.dpr(40,79) E2010: Incompatible types: 'Integer' and 'Char'
+AtomicRefusedTargets.dpr(41,68) E2671: Record, object, class type, or type helper required
+AtomicRefusedTargets.dpr(41,79) E2010: Incompatible types: 'Integer' and 'Char'
+AtomicRefusedTargets.dpr(42,46) E2008: Incompatible types
+AtomicRefusedTargets.dpr(42,70) E2066: Missing operator or semicolon
+AtomicRefusedTargets.dpr(42,82) E2010: Incompatible types: 'Integer' and 'Char'
+AtomicRefusedTargets.dpr(43,38) E2008: Incompatible types
+AtomicRefusedTargets.dpr(43,69) E2008: Incompatible types
+AtomicRefusedTargets.dpr(43,91) E2010: Incompatible types: 'Integer' and 'Char'
+AtomicRefusedTargets.dpr(44,49) E2008: Incompatible types
+AtomicRefusedTargets.dpr(44,79) E2066: Missing operator or semicolon
+AtomicRefusedTargets.dpr(44,90) E2010: Incompatible types: 'Integer' and 'Char'
+AtomicRefusedTargets.dpr(50,21) E2008: Incompatible types
+AtomicRefusedTargets.dpr(50,46) E2029: 'THEN' expected but identifier 'Y' found
+AtomicRefusedTargets.dpr(54,1) E2029: Statement expected but end of file found

@@ -1,0 +1,19 @@
+NewBareTryInRepeat.dpr(23,8) E2029: '(' expected but ';' found
+NewBareTryInRepeat.dpr(24,5) E2029: Identifier expected but 'INHERITED' found
+NewBareTryInRepeat.dpr(25,10) E2010: Incompatible types: 'Integer' and 'Char'
+NewBareTryInRepeat.dpr(26,3) E2029: 'END' expected but 'UNTIL' found
+NewBareTryInRepeat.dpr(32,8) E2029: '(' expected but ';' found
+NewBareTryInRepeat.dpr(33,5) E2029: Identifier expected but 'TRY' found
+NewBareTryInRepeat.dpr(35,20) E2010: Incompatible types: 'Integer' and 'Char'
+NewBareTryInRepeat.dpr(36,7) E2003: Undeclared identifier: 'Lost'
+NewBareTryInRepeat.dpr(38,8) E2012: Type of expression must be BOOLEAN
+NewBareTryInRepeat.dpr(39,3) E2029: 'END' expected but 'UNTIL' found
+NewBareTryInRepeat.dpr(44,8) E2029: '(' expected but ';' found
+NewBareTryInRepeat.dpr(45,5) E2029: Identifier expected but 'TRY' found
+NewBareTryInRepeat.dpr(48,11) E2012: Type of expression must be BOOLEAN
+NewBareTryInRepeat.dpr(50,3) E2029: 'END' expected but 'UNTIL' found
+NewBareTryInRepeat.dpr(56,8) E2029: '(' expected but ';' found
+NewBareTryInRepeat.dpr(57,5) E2029: Identifier expected but 'TRY' found
+NewBareTryInRepeat.dpr(61,3) E2012: Type of expression must be BOOLEAN
+NewBareTryInRepeat.dpr(63,28) E2010: Incompatible types: 'Integer' and 'Char'
+NewBareTryInRepeat.dpr(66,8) E2010: Incompatible types: 'Integer' and 'Char'

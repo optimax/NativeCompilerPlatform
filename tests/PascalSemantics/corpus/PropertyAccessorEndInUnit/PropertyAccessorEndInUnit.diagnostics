@@ -1,0 +1,5 @@
+PropertyAccessorEndInUnitUnit.pas(16,31) E2008: Incompatible types
+PropertyAccessorEndInUnitUnit.pas(18,5) E2029: ',' or ':' expected but identifier 'G' found
+PropertyAccessorEndInUnitUnit.pas(21,39) E2459: Class property accessor must not have field selector
+PropertyAccessorEndInUnitUnit.pas(22,3) E2029: Type expected but 'END' found
+PropertyAccessorEndInUnit.dpr(11,3) F2063: Could not compile used unit 'PropertyAccessorEndInUnitUnit.pas'

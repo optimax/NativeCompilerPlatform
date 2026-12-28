@@ -1,0 +1,13 @@
+InsertDeleteRefusedType.dpr(21,5) E2008: Incompatible types
+InsertDeleteRefusedType.dpr(25,8) E2010: Incompatible types: 'Integer' and 'Char'
+InsertDeleteRefusedType.dpr(33,5) E2008: Incompatible types
+InsertDeleteRefusedType.dpr(37,8) E2010: Incompatible types: 'Integer' and 'Char'
+InsertDeleteRefusedType.dpr(45,5) E2008: Incompatible types
+InsertDeleteRefusedType.dpr(49,8) E2010: Incompatible types: 'Integer' and 'Char'
+InsertDeleteRefusedType.dpr(57,5) E2008: Incompatible types
+InsertDeleteRefusedType.dpr(61,8) E2010: Incompatible types: 'Integer' and 'Char'
+InsertDeleteRefusedType.dpr(67,5) E2008: Incompatible types
+InsertDeleteRefusedType.dpr(73,8) E2010: Incompatible types: 'Integer' and 'Char'
+InsertDeleteRefusedType.dpr(79,5) E2008: Incompatible types
+InsertDeleteRefusedType.dpr(85,8) E2010: Incompatible types: 'Integer' and 'Char'
+InsertDeleteRefusedType.dpr(90,8) E2010: Incompatible types: 'Integer' and 'Char'

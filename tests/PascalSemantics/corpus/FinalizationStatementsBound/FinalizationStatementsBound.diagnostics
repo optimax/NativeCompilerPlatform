@@ -1,0 +1,7 @@
+FinalizationStatementsBound.dpr(15,3) E2029: 'END' expected but 'FINALIZATION' found
+FinalizationStatementsBound.dpr(15,3) E2029: ';' expected but 'FINALIZATION' found
+FinalizationStatementsBound.dpr(16,8) E2010: Incompatible types: 'Integer' and 'Char'
+FinalizationStatementsBound.dpr(17,8) E2010: Incompatible types: 'Integer' and 'Char'
+FinalizationStatementsBound.dpr(18,4) E2029: '.' expected but ';' found
+FinalizationStatementsBound.dpr(22,8) E2010: Incompatible types: 'Integer' and 'Char'
+FinalizationStatementsBound.dpr(27,8) E2010: Incompatible types: 'Integer' and 'Char'

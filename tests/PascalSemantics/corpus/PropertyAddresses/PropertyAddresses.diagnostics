@@ -1,0 +1,5 @@
+PropertyAddresses.dpr(55,3) E2250: There is no overloaded version of 'Perform' that can be called with these arguments
+PropertyAddresses.dpr(56,3) E2250: There is no overloaded version of 'Perform' that can be called with these arguments
+PropertyAddresses.dpr(67,9) E2036: Variable required
+PropertyAddresses.dpr(68,9) E2036: Variable required
+PropertyAddresses.dpr(69,7) E2064: Left side cannot be assigned to

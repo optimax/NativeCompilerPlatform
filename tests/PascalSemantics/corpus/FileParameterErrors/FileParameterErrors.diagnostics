@@ -1,0 +1,26 @@
+FileParameterErrors.dpr(20,22) E2002: File type not allowed here
+FileParameterErrors.dpr(21,19) E2024: Invalid function result type
+FileParameterErrors.dpr(22,35) E2002: File type not allowed here
+FileParameterErrors.dpr(24,22) E2002: File type not allowed here
+FileParameterErrors.dpr(28,21) E2002: File type not allowed here
+FileParameterErrors.dpr(29,18) E2024: Invalid function result type
+FileParameterErrors.dpr(32,19) E2002: File type not allowed here
+FileParameterErrors.dpr(35,17) E2002: File type not allowed here
+FileParameterErrors.dpr(39,17) E2002: File type not allowed here
+FileParameterErrors.dpr(40,6) E2002: File type not allowed here
+FileParameterErrors.dpr(41,6) E2002: File type not allowed here
+FileParameterErrors.dpr(46,6) E2002: File type not allowed here
+FileParameterErrors.dpr(54,17) E2002: File type not allowed here
+FileParameterErrors.dpr(58,18) E2002: File type not allowed here
+FileParameterErrors.dpr(60,18) E2002: File type not allowed here
+FileParameterErrors.dpr(64,19) E2002: File type not allowed here
+FileParameterErrors.dpr(70,14) E2024: Invalid function result type
+FileParameterErrors.dpr(74,14) E2024: Invalid function result type
+FileParameterErrors.dpr(86,20) E2002: File type not allowed here
+FileParameterErrors.dpr(90,17) E2024: Invalid function result type
+FileParameterErrors.dpr(104,23) E2002: File type not allowed here
+FileParameterErrors.dpr(114,5) E2002: File type not allowed here
+FileParameterErrors.dpr(119,5) E2024: Invalid function result type
+FileParameterErrors.dpr(131,6) E2197: Constant object cannot be passed as var parameter
+FileParameterErrors.dpr(132,6) E2033: Types of actual and formal var parameters must be identical: file and Text
+FileParameterErrors.dpr(133,8) E2010: Incompatible types: 'Integer' and 'Text'

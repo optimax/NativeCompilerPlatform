@@ -1,0 +1,33 @@
+ForVariableInError.dpr(23,7) E2003: Undeclared identifier: 'Gone'
+ForVariableInError.dpr(23,15) W1019: For loop control variable must be simple local variable
+ForVariableInError.dpr(24,10) E2010: Incompatible types: 'Integer' and 'Char'
+ForVariableInError.dpr(25,8) E2010: Incompatible types: 'Integer' and 'Char'
+ForVariableInError.dpr(31,9) E2003: Undeclared identifier: 'Missing'
+ForVariableInError.dpr(31,17) W1019: For loop control variable must be simple local variable
+ForVariableInError.dpr(32,10) E2010: Incompatible types: 'Integer' and 'Char'
+ForVariableInError.dpr(33,8) E2010: Incompatible types: 'Integer' and 'Char'
+ForVariableInError.dpr(39,9) E2003: Undeclared identifier: 'Missing'
+ForVariableInError.dpr(39,17) W1019: For loop control variable must be simple local variable
+ForVariableInError.dpr(40,10) E2010: Incompatible types: 'Integer' and 'Char'
+ForVariableInError.dpr(41,8) E2010: Incompatible types: 'Integer' and 'Char'
+ForVariableInError.dpr(47,7) E2003: Undeclared identifier: 'Gone'
+ForVariableInError.dpr(47,15) W1019: For loop control variable must be simple local variable
+ForVariableInError.dpr(48,10) E2010: Incompatible types: 'Integer' and 'Char'
+ForVariableInError.dpr(49,8) E2010: Incompatible types: 'Integer' and 'Char'
+ForVariableInError.dpr(56,9) E2671: Record, object, class type, or type helper required
+ForVariableInError.dpr(56,7) W1019: For loop control variable must be simple local variable
+ForVariableInError.dpr(56,9) E2029: ':=' expected but identifier 'Y' found
+ForVariableInError.dpr(59,1) E2029: Expression expected but 'END' found
+ForVariableInError.dpr(64,9) E2671: Record, object, class type, or type helper required
+ForVariableInError.dpr(64,7) W1019: For loop control variable must be simple local variable
+ForVariableInError.dpr(64,9) E2029: ':=' expected but identifier 'Y' found
+ForVariableInError.dpr(65,10) E2010: Incompatible types: 'Integer' and 'Char'
+ForVariableInError.dpr(66,8) E2010: Incompatible types: 'Integer' and 'Char'
+ForVariableInError.dpr(71,9) E2003: Undeclared identifier: 'Missing'
+ForVariableInError.dpr(72,10) E2010: Incompatible types: 'Integer' and 'Char'
+ForVariableInError.dpr(73,8) E2010: Incompatible types: 'Integer' and 'Char'
+ForVariableInError.dpr(74,7) E2003: Undeclared identifier: 'Gone'
+ForVariableInError.dpr(75,10) E2010: Incompatible types: 'Integer' and 'Char'
+ForVariableInError.dpr(76,9) E2671: Record, object, class type, or type helper required
+ForVariableInError.dpr(79,3) E2029: Expression expected but 'BEGIN' found
+ForVariableInError.dpr(80,10) E2010: Incompatible types: 'Integer' and 'Char'

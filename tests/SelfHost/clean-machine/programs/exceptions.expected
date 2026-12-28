@@ -1,0 +1,5 @@
+8;f;10;f;caught over 10;f;
+IndexOutOfRangeException: Index was outside the bounds of the array.
+FormatException
+1,234,567.89 0.30000000000000004 1.41421
+exit 7

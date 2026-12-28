@@ -1,0 +1,31 @@
+MethodParametersAsDeclarations.dpr(21,3) E2003: Undeclared identifier: 'Divide'
+MethodParametersAsDeclarations.dpr(24,3) E2029: '=' expected but ',' found
+MethodParametersAsDeclarations.dpr(25,3) E2003: Undeclared identifier: 'R8'
+MethodParametersAsDeclarations.dpr(26,3) E2029: ';' expected but ':' found
+MethodParametersAsDeclarations.dpr(28,3) E2029: '=' expected but ')' found
+MethodParametersAsDeclarations.dpr(31,3) E2026: Constant expression expected
+MethodParametersAsDeclarations.dpr(33,3) E2003: Undeclared identifier: 'Result'
+MethodParametersAsDeclarations.dpr(36,17) E2003: Undeclared identifier: 'Show'
+MethodParametersAsDeclarations.dpr(37,3) E2029: ';' expected but '(' found
+MethodParametersAsDeclarations.dpr(42,3) E2029: '=' expected but ';' found
+MethodParametersAsDeclarations.dpr(47,3) E2029: '=' expected but ')' found
+MethodParametersAsDeclarations.dpr(48,3) E2029: Expression expected but ';' found
+MethodParametersAsDeclarations.dpr(52,16) E2003: Undeclared identifier: 'Twice'
+MethodParametersAsDeclarations.dpr(53,3) E2029: ';' expected but '(' found
+MethodParametersAsDeclarations.dpr(60,3) E2029: ';' expected but ')' found
+MethodParametersAsDeclarations.dpr(63,3) E2029: '=' expected but ';' found
+MethodParametersAsDeclarations.dpr(64,1) E2029: Expression expected but 'BEGIN' found
+MethodParametersAsDeclarations.dpr(65,3) E2003: Undeclared identifier: 'Result'
+MethodParametersAsDeclarations.dpr(68,17) E2003: Undeclared identifier: 'Plain'
+MethodParametersAsDeclarations.dpr(69,3) E2029: ';' expected but '(' found
+MethodParametersAsDeclarations.dpr(78,3) E2003: Undeclared identifier: 'A11'
+MethodParametersAsDeclarations.dpr(81,17) E2003: Undeclared identifier: 'Change'
+MethodParametersAsDeclarations.dpr(82,3) E2029: ';' expected but '(' found
+MethodParametersAsDeclarations.dpr(87,3) E2029: ';' expected but ')' found
+MethodParametersAsDeclarations.dpr(92,17) E2003: Undeclared identifier: 'Line'
+MethodParametersAsDeclarations.dpr(92,31) E2029: '=' expected but ',' found
+MethodParametersAsDeclarations.dpr(92,43) E2029: '=' expected but ')' found
+MethodParametersAsDeclarations.dpr(93,1) E2029: Expression expected but 'BEGIN' found
+MethodParametersAsDeclarations.dpr(96,30) E2003: Undeclared identifier: 'Negative'
+MethodParametersAsDeclarations.dpr(96,53) E2029: '=' expected but ')' found
+MethodParametersAsDeclarations.dpr(103,8) E2010: Incompatible types: 'Integer' and 'Char'

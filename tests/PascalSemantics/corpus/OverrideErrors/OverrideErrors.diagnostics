@@ -1,0 +1,8 @@
+OverrideErrors.dpr(26,15) E2170: Cannot override a non-virtual method
+OverrideErrors.dpr(27,15) E2352: Cannot override a final method
+OverrideErrors.dpr(28,14) E2037: Declaration of 'G' differs from previous declaration
+OverrideErrors.dpr(29,15) E2037: Declaration of 'R' differs from previous declaration
+OverrideErrors.dpr(30,14) E2037: Declaration of 'H' differs from previous declaration
+OverrideErrors.dpr(31,15) E2137: Method 'Missing' not found in base class
+OverrideErrors.dpr(32,15) E2137: Method 'V' not found in base class
+OverrideErrors.dpr(34,15) E2037: Declaration of 'C' differs from previous declaration

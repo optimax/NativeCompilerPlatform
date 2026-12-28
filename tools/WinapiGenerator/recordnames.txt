@@ -1,0 +1,13 @@
+# The names Delphi gives records whose letters differ from the metadata's struct names (Delphi's interface, so that
+# programs written for Delphi compile unchanged; a name differing only in case needs none): the metadata's name, then
+# Delphi's record name. The pointer is the same name with P for T; a W record's plain aliases drop the W.
+
+CRITICAL_SECTION TRTLCriticalSection
+CRITICAL_SECTION_DEBUG TRTLCriticalSectionDebug
+DEVMODEA TDeviceModeA
+DEVMODEW TDeviceModeW
+NMHEADERW THDNotifyW
+NMTTDISPINFOW TToolTipTextW
+REQRESIZE TReqSize
+NMTVDISPINFOW TTVDispInfoW
+NMLVDISPINFOW TLVDispInfoW

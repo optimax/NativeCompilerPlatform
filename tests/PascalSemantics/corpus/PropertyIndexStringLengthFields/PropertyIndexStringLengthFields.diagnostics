@@ -1,0 +1,25 @@
+PropertyIndexStringLengthFields.dpr(15,25) E2029: ';', ')' or '=' expected but '[' found
+PropertyIndexStringLengthFields.dpr(15,39) E2029: ',' or ':' expected but identifier 'read' found
+PropertyIndexStringLengthFields.dpr(16,15) E2070: Unknown directive: 'Foo'
+PropertyIndexStringLengthFields.dpr(21,25) E2029: ';', ')' or '=' expected but '[' found
+PropertyIndexStringLengthFields.dpr(21,37) E2029: ':' expected but ']' found
+PropertyIndexStringLengthFields.dpr(21,48) E2029: ',' or ':' expected but identifier 'read' found
+PropertyIndexStringLengthFields.dpr(22,3) E2029: Type expected but 'END' found
+PropertyIndexStringLengthFields.dpr(29,25) E2029: ';', ')' or '=' expected but '[' found
+PropertyIndexStringLengthFields.dpr(29,40) E2029: ';' expected but ']' found
+PropertyIndexStringLengthFields.dpr(29,51) E2029: ',' or ':' expected but identifier 'read' found
+PropertyIndexStringLengthFields.dpr(29,67) E2029: ',' or ':' expected but identifier 'SetP' found
+PropertyIndexStringLengthFields.dpr(29,80) E2029: ',' or ':' expected but ';' found
+PropertyIndexStringLengthFields.dpr(30,5) E2029: Type expected but 'PROPERTY' found
+PropertyIndexStringLengthFields.dpr(30,17) E2004: Identifier redeclared: 'Integer'
+PropertyIndexStringLengthFields.dpr(30,30) E2029: ',' or ':' expected but identifier 'FQ' found
+PropertyIndexStringLengthFields.dpr(31,5) E2004: Identifier redeclared: 'FQ'
+PropertyIndexStringLengthFields.dpr(34,14) E2003: Undeclared identifier: 'Foo'
+PropertyIndexStringLengthFields.dpr(38,13) E2037: Declaration of 'GetP' differs from previous declaration
+PropertyIndexStringLengthFields.dpr(40,3) E2003: Undeclared identifier: 'Result'
+PropertyIndexStringLengthFields.dpr(14,14) E2065: Unsatisfied forward or external declaration: 'TF.GetP'
+PropertyIndexStringLengthFields.dpr(20,14) E2065: Unsatisfied forward or external declaration: 'TG.GetP'
+PropertyIndexStringLengthFields.dpr(26,14) E2065: Unsatisfied forward or external declaration: 'TH.GetP'
+PropertyIndexStringLengthFields.dpr(27,15) E2065: Unsatisfied forward or external declaration: 'TH.SetP'
+PropertyIndexStringLengthFields.dpr(26,14) H2219: Private symbol 'GetP' declared but never used
+PropertyIndexStringLengthFields.dpr(27,15) H2219: Private symbol 'SetP' declared but never used

@@ -1,0 +1,96 @@
+# The Windows units the generator writes, in the order they may use one another: [Unit] starts one, "uses A, B" names
+# the units it uses whatever it holds, "pointermath" writes its interface under {$POINTERMATH ON}, as Delphi's unit of its
+# name has its own, and each other line a namespace of the metadata whose declarations go into it (a trailing * those
+# below it too; the longest pattern that matches wins). A declaration whose namespace no unit names goes into the first
+# unit, and one that an earlier unit needs goes into that unit.
+
+[Winapi.Windows]
+uses System.Types
+Windows.Win32.Foundation
+Windows.Win32.Foundation.*
+Windows.Win32.System.*
+Windows.Win32.Security
+Windows.Win32.Security.*
+Windows.Win32.Storage.FileSystem
+Windows.Win32.Globalization
+Windows.Win32.Graphics.Gdi
+Windows.Win32.UI.WindowsAndMessaging
+Windows.Win32.UI.Input.KeyboardAndMouse
+Windows.Win32.UI.HiDpi
+
+# The messages' numbers and the controls' notification codes the roots name; the message records are manual.
+[Winapi.Messages]
+uses Winapi.Windows, System.Types
+
+# The common controls' and the shell's units (TO-DO-PAS "Compile VCL: The Windows Units of the Common Controls and the
+# Shell"), each with Delphi's uses that the run-time library has. A unit that uses Winapi.ActiveX takes COM's names from it.
+[Winapi.MultiMon]
+uses Winapi.Windows
+
+[Winapi.FlatSB]
+uses Winapi.Windows
+
+[Winapi.Dlgs]
+
+[Winapi.RichEdit]
+uses Winapi.Messages, Winapi.Windows
+Windows.Win32.UI.Controls.RichEdit
+
+[Winapi.CommCtrl]
+uses Winapi.Messages, Winapi.Windows, Winapi.ActiveX
+pointermath
+Windows.Win32.UI.Controls
+
+[Winapi.UxTheme]
+uses Winapi.Windows, Winapi.CommCtrl
+
+[Winapi.DwmApi]
+uses Winapi.Windows, Winapi.UxTheme
+Windows.Win32.Graphics.Dwm
+
+[Winapi.ShellAPI]
+uses Winapi.Windows
+
+[Winapi.ShlObj]
+uses Winapi.Windows, Winapi.ActiveX, Winapi.CommCtrl, Winapi.ShellAPI, Winapi.Messages
+pointermath
+Windows.Win32.UI.Shell
+Windows.Win32.UI.Shell.*
+
+[Winapi.CommDlg]
+uses Winapi.Windows, Winapi.Messages, Winapi.ShlObj
+Windows.Win32.UI.Controls.Dialogs
+
+[Winapi.ShellScaling]
+uses Winapi.ShlObj, Winapi.Windows, Winapi.MultiMon
+
+[Winapi.Imm]
+uses Winapi.Windows
+Windows.Win32.UI.Input.Ime
+
+[Winapi.MsCTF]
+uses Winapi.Windows, Winapi.ActiveX
+Windows.Win32.UI.TextServices
+
+[Winapi.UIAutomation]
+uses Winapi.Windows, Winapi.ActiveX
+Windows.Win32.UI.Accessibility
+
+[Winapi.TpcShrd]
+uses Winapi.Windows
+
+[Winapi.PenInputPanel]
+uses Winapi.Windows, Winapi.ActiveX
+Windows.Win32.UI.TabletPC
+
+[Winapi.Wincodec]
+uses Winapi.Windows, Winapi.ActiveX
+Windows.Win32.Graphics.Imaging
+
+[Winapi.WinSpool]
+uses Winapi.Windows
+Windows.Win32.Graphics.Printing
+
+[Winapi.WTSApi32]
+uses Winapi.Windows
+Windows.Win32.System.RemoteDesktop

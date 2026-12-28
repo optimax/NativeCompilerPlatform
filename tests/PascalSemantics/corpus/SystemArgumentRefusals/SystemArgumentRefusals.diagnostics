@@ -1,0 +1,58 @@
+SystemArgumentRefusals.dpr(42,11) E2008: Incompatible types
+SystemArgumentRefusals.dpr(43,11) E2008: Incompatible types
+SystemArgumentRefusals.dpr(44,11) E2008: Incompatible types
+SystemArgumentRefusals.dpr(46,11) E2008: Incompatible types
+SystemArgumentRefusals.dpr(47,11) E2008: Incompatible types
+SystemArgumentRefusals.dpr(49,12) E2008: Incompatible types
+SystemArgumentRefusals.dpr(50,12) E2008: Incompatible types
+SystemArgumentRefusals.dpr(52,13) E2008: Incompatible types
+SystemArgumentRefusals.dpr(53,13) E2008: Incompatible types
+SystemArgumentRefusals.dpr(55,9) E2008: Incompatible types
+SystemArgumentRefusals.dpr(56,9) E2008: Incompatible types
+SystemArgumentRefusals.dpr(57,11) E2008: Incompatible types
+SystemArgumentRefusals.dpr(58,9) E2008: Incompatible types
+SystemArgumentRefusals.dpr(59,13) E2008: Incompatible types
+SystemArgumentRefusals.dpr(60,9) E2008: Incompatible types
+SystemArgumentRefusals.dpr(61,10) E2008: Incompatible types
+SystemArgumentRefusals.dpr(62,10) E2008: Incompatible types
+SystemArgumentRefusals.dpr(64,10) E2008: Incompatible types
+SystemArgumentRefusals.dpr(65,10) E2008: Incompatible types
+SystemArgumentRefusals.dpr(66,27) E2008: Incompatible types
+SystemArgumentRefusals.dpr(67,27) E2008: Incompatible types
+SystemArgumentRefusals.dpr(69,3) E2250: There is no overloaded version of 'UniqueString' that can be called with these arguments
+SystemArgumentRefusals.dpr(70,3) E2250: There is no overloaded version of 'UniqueString' that can be called with these arguments
+SystemArgumentRefusals.dpr(71,3) E2250: There is no overloaded version of 'UniqueString' that can be called with these arguments
+SystemArgumentRefusals.dpr(72,3) E2250: There is no overloaded version of 'UniqueString' that can be called with these arguments
+SystemArgumentRefusals.dpr(75,12) E2197: Constant object cannot be passed as var parameter
+SystemArgumentRefusals.dpr(76,27) E2197: Constant object cannot be passed as var parameter
+SystemArgumentRefusals.dpr(77,16) E2537: DEFAULT standard function expects a type identifier
+SystemArgumentRefusals.dpr(78,16) E2537: DEFAULT standard function expects a type identifier
+SystemArgumentRefusals.dpr(79,16) E2537: DEFAULT standard function expects a type identifier
+SystemArgumentRefusals.dpr(80,17) E2133: TYPEINFO standard function expects a type identifier
+SystemArgumentRefusals.dpr(81,15) E2019: Object type required
+SystemArgumentRefusals.dpr(82,17) E2008: Incompatible types
+SystemArgumentRefusals.dpr(83,17) E2008: Incompatible types
+SystemArgumentRefusals.dpr(84,15) E2008: Incompatible types
+SystemArgumentRefusals.dpr(84,8) E2010: Incompatible types: 'Integer' and 'Length'
+SystemArgumentRefusals.dpr(85,15) E2017: Pointer type required
+SystemArgumentRefusals.dpr(85,8) E2010: Incompatible types: 'Integer' and 'Length'
+SystemArgumentRefusals.dpr(86,8) E2250: There is no overloaded version of 'UpCase' that can be called with these arguments
+SystemArgumentRefusals.dpr(86,8) E2010: Incompatible types: 'Char' and 'AnsiChar'
+SystemArgumentRefusals.dpr(87,8) E2250: There is no overloaded version of 'UpCase' that can be called with these arguments
+SystemArgumentRefusals.dpr(87,8) E2010: Incompatible types: 'Char' and 'AnsiChar'
+SystemArgumentRefusals.dpr(88,17) E2133: TYPEINFO standard function expects a type identifier
+SystemArgumentRefusals.dpr(89,15) E2019: Object type required
+SystemArgumentRefusals.dpr(90,15) E2019: Object type required
+SystemArgumentRefusals.dpr(91,20) E2133: TYPEINFO standard function expects a type identifier
+SystemArgumentRefusals.dpr(92,15) E2133: TYPEINFO standard function expects a type identifier
+SystemArgumentRefusals.dpr(93,15) E2133: TYPEINFO standard function expects a type identifier
+SystemArgumentRefusals.dpr(94,12) E2133: TYPEINFO standard function expects a type identifier
+SystemArgumentRefusals.dpr(95,21) E2133: TYPEINFO standard function expects a type identifier
+SystemArgumentRefusals.dpr(96,25) E2064: Left side cannot be assigned to
+SystemArgumentRefusals.dpr(97,10) E2008: Incompatible types
+SystemArgumentRefusals.dpr(97,25) E2064: Left side cannot be assigned to
+SystemArgumentRefusals.dpr(98,26) E2034: Too many actual parameters
+SystemArgumentRefusals.dpr(99,28) E2034: Too many actual parameters
+SystemArgumentRefusals.dpr(100,14) E2008: Incompatible types
+SystemArgumentRefusals.dpr(100,7) E2008: Incompatible types
+SystemArgumentRefusals.dpr(100,32) W1057: Implicit string cast from 'ShortString' to 'string'

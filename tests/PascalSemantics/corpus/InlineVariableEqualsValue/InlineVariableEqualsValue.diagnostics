@@ -1,0 +1,27 @@
+InlineVariableEqualsValue.dpr(10,19) E2029: ':=' expected but '=' found
+InlineVariableEqualsValue.dpr(11,9) E2010: Incompatible types: 'Integer' and 'Char'
+InlineVariableEqualsValue.dpr(16,28) E2029: ':=' expected but '=' found
+InlineVariableEqualsValue.dpr(16,44) E2015: Operator not applicable to this operand type
+InlineVariableEqualsValue.dpr(16,44) E2014: Statement expected, but expression of type 'Integer' found
+InlineVariableEqualsValue.dpr(17,9) E2010: Incompatible types: 'Integer' and 'Char'
+InlineVariableEqualsValue.dpr(22,13) E2003: Undeclared identifier: 'Lost3'
+InlineVariableEqualsValue.dpr(23,9) E2010: Incompatible types: 'Integer' and 'Char'
+InlineVariableEqualsValue.dpr(28,13) E2003: Undeclared identifier: 'Lost4'
+InlineVariableEqualsValue.dpr(29,9) E2010: Incompatible types: 'Integer' and 'Char'
+InlineVariableEqualsValue.dpr(34,13) E2003: Undeclared identifier: 'Lost5'
+InlineVariableEqualsValue.dpr(35,9) E2010: Incompatible types: 'Integer' and 'Char'
+InlineVariableEqualsValue.dpr(40,14) E2003: Undeclared identifier: 'Lost6'
+InlineVariableEqualsValue.dpr(41,9) E2010: Incompatible types: 'Integer' and 'Char'
+InlineVariableEqualsValue.dpr(46,19) E2003: Undeclared identifier: 'Lost7'
+InlineVariableEqualsValue.dpr(52,27) E2029: ':=' expected but '=' found
+InlineVariableEqualsValue.dpr(52,43) E2015: Operator not applicable to this operand type
+InlineVariableEqualsValue.dpr(52,43) E2014: Statement expected, but expression of type 'Char' found
+InlineVariableEqualsValue.dpr(53,9) E2010: Incompatible types: 'string' and 'Integer'
+InlineVariableEqualsValue.dpr(58,19) E2029: ',' or ':' expected but '=' found
+InlineVariableEqualsValue.dpr(58,35) E2029: Identifier expected but number found
+InlineVariableEqualsValue.dpr(58,35) E2014: Statement expected, but expression of type 'Integer' found
+InlineVariableEqualsValue.dpr(59,9) E2010: Incompatible types: 'Integer' and 'Char'
+InlineVariableEqualsValue.dpr(64,13) E2029: '=' expected but ':=' found
+InlineVariableEqualsValue.dpr(70,16) E2196: Cannot initialize multiple variables
+InlineVariableEqualsValue.dpr(71,10) E2010: Incompatible types: 'Integer' and 'Char'
+InlineVariableEqualsValue.dpr(72,10) E2010: Incompatible types: 'Integer' and 'Char'

@@ -1,0 +1,37 @@
+InstanceMembersWithoutObject.dpr(43,5) E2124: Instance member 'X' inaccessible here
+InstanceMembersWithoutObject.dpr(46,3) E2124: Instance member 'X' inaccessible here
+InstanceMembersWithoutObject.dpr(47,8) E2124: Instance member 'X' inaccessible here
+InstanceMembersWithoutObject.dpr(48,10) E2124: Instance member 'X' inaccessible here
+InstanceMembersWithoutObject.dpr(49,8) E2124: Instance member 'M0' inaccessible here
+InstanceMembersWithoutObject.dpr(50,12) E2124: Instance member 'M0' inaccessible here
+InstanceMembersWithoutObject.dpr(51,10) E2124: Instance member 'M0' inaccessible here
+InstanceMembersWithoutObject.dpr(52,16) E2124: Instance member 'M0' inaccessible here
+InstanceMembersWithoutObject.dpr(53,8) E2233: Property 'P' inaccessible here
+InstanceMembersWithoutObject.dpr(54,3) E2233: Property 'P' inaccessible here
+InstanceMembersWithoutObject.dpr(55,11) E2124: Instance member 'X' inaccessible here
+InstanceMembersWithoutObject.dpr(56,11) E2233: Property 'P' inaccessible here
+InstanceMembersWithoutObject.dpr(57,11) E2124: Instance member 'X' inaccessible here
+InstanceMembersWithoutObject.dpr(58,8) E2124: Instance member 'X' inaccessible here
+InstanceMembersWithoutObject.dpr(59,7) E2124: Instance member 'X' inaccessible here
+InstanceMembersWithoutObject.dpr(60,8) E2124: Instance member 'FP' inaccessible here
+InstanceMembersWithoutObject.dpr(63,13) E2124: Instance member 'X' inaccessible here
+InstanceMembersWithoutObject.dpr(64,13) E2233: Property 'P' inaccessible here
+InstanceMembersWithoutObject.dpr(65,8) E2124: Instance member 'M0' inaccessible here
+InstanceMembersWithoutObject.dpr(72,3) E2124: Instance member 'X' inaccessible here
+InstanceMembersWithoutObject.dpr(73,8) E2233: Property 'P' inaccessible here
+InstanceMembersWithoutObject.dpr(78,3) E2124: Instance member 'X' inaccessible here
+InstanceMembersWithoutObject.dpr(84,3) E2124: Instance member 'M0' inaccessible here
+InstanceMembersWithoutObject.dpr(85,8) E2124: Instance member 'M0' inaccessible here
+InstanceMembersWithoutObject.dpr(86,3) E2124: Instance member 'X' inaccessible here
+InstanceMembersWithoutObject.dpr(87,8) E2124: Instance member 'P' inaccessible here
+InstanceMembersWithoutObject.dpr(92,3) E2124: Instance member 'X' inaccessible here
+InstanceMembersWithoutObject.dpr(98,13) E2096: Method identifier expected
+InstanceMembersWithoutObject.dpr(99,18) E2096: Method identifier expected
+InstanceMembersWithoutObject.dpr(100,8) E2096: Method identifier expected
+InstanceMembersWithoutObject.dpr(101,13) E2233: Property 'P' inaccessible here
+InstanceMembersWithoutObject.dpr(102,18) E2233: Property 'P' inaccessible here
+InstanceMembersWithoutObject.dpr(103,8) E2233: Property 'P' inaccessible here
+InstanceMembersWithoutObject.dpr(104,15) E2096: Method identifier expected
+InstanceMembersWithoutObject.dpr(105,13) E2096: Method identifier expected
+InstanceMembersWithoutObject.dpr(106,16) E2096: Method identifier expected
+InstanceMembersWithoutObject.dpr(107,16) E2233: Property 'P' inaccessible here

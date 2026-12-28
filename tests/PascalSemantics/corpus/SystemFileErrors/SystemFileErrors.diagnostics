@@ -1,0 +1,30 @@
+SystemFileErrors.dpr(15,15) E2007: Constant or type identifier expected
+SystemFileErrors.dpr(16,29) E2007: Constant or type identifier expected
+SystemFileErrors.dpr(17,25) E2003: Undeclared identifier: 'finalization'
+SystemFileErrors.dpr(20,15) E2007: Constant or type identifier expected
+SystemFileErrors.dpr(22,24) E2007: Constant or type identifier expected
+SystemFileErrors.dpr(23,22) E2007: Constant or type identifier expected
+SystemFileErrors.dpr(27,24) E2005: 'Finalization' is not a type identifier
+SystemFileErrors.dpr(29,28) E2005: 'Finalization' is not a type identifier
+SystemFileErrors.dpr(18,16) E2005: 'Finalization' is not a type identifier
+SystemFileErrors.dpr(32,14) E2007: Constant or type identifier expected
+SystemFileErrors.dpr(40,14) E2007: Constant or type identifier expected
+SystemFileErrors.dpr(41,21) E2007: Constant or type identifier expected
+SystemFileErrors.dpr(42,7) E2007: Constant or type identifier expected
+SystemFileErrors.dpr(46,24) E2005: 'Finalization' is not a type identifier
+SystemFileErrors.dpr(50,14) E2005: 'Finalization' is not a type identifier
+SystemFileErrors.dpr(54,39) E2005: 'Finalization' is not a type identifier
+SystemFileErrors.dpr(59,8) E2015: Operator not applicable to this operand type
+SystemFileErrors.dpr(60,8) E2015: Operator not applicable to this operand type
+SystemFileErrors.dpr(61,8) E2015: Operator not applicable to this operand type
+SystemFileErrors.dpr(62,8) E2015: Operator not applicable to this operand type
+SystemFileErrors.dpr(63,10) E2008: Incompatible types
+SystemFileErrors.dpr(64,10) E2008: Incompatible types
+SystemFileErrors.dpr(65,10) E2008: Incompatible types
+SystemFileErrors.dpr(66,17) E2134: Type 'TF' has no type info
+SystemFileErrors.dpr(67,17) E2134: Type 'file' has no type info
+SystemFileErrors.dpr(68,17) E2134: Type 'file' has no type info
+SystemFileErrors.dpr(69,17) E2134: Type 'TPlain' has no type info
+SystemFileErrors.dpr(70,17) E2622: Type identifier expected
+SystemFileErrors.dpr(71,17) E2134: Type 'file' has no type info
+SystemFileErrors.dpr(72,12) E2029: '(' expected but '.' found

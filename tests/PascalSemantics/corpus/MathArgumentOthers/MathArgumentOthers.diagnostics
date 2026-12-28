@@ -1,0 +1,49 @@
+MathArgumentOthers.dpr(32,12) E2008: Incompatible types
+MathArgumentOthers.dpr(33,14) E2008: Incompatible types
+MathArgumentOthers.dpr(34,14) E2008: Incompatible types
+MathArgumentOthers.dpr(35,12) E2008: Incompatible types
+MathArgumentOthers.dpr(36,14) E2008: Incompatible types
+MathArgumentOthers.dpr(45,12) E2008: Incompatible types
+MathArgumentOthers.dpr(46,12) E2008: Incompatible types
+MathArgumentOthers.dpr(47,12) E2008: Incompatible types
+MathArgumentOthers.dpr(48,12) E2008: Incompatible types
+MathArgumentOthers.dpr(49,14) E2008: Incompatible types
+MathArgumentOthers.dpr(50,14) E2008: Incompatible types
+MathArgumentOthers.dpr(51,14) E2008: Incompatible types
+MathArgumentOthers.dpr(52,14) E2008: Incompatible types
+MathArgumentOthers.dpr(53,8) E2250: There is no overloaded version of 'Sqrt' that can be called with these arguments
+MathArgumentOthers.dpr(54,8) E2250: There is no overloaded version of 'Sqrt' that can be called with these arguments
+MathArgumentOthers.dpr(55,8) E2250: There is no overloaded version of 'Int' that can be called with these arguments
+MathArgumentOthers.dpr(56,8) E2250: There is no overloaded version of 'Frac' that can be called with these arguments
+MathArgumentOthers.dpr(57,12) E2008: Incompatible types
+MathArgumentOthers.dpr(58,12) E2008: Incompatible types
+MathArgumentOthers.dpr(59,14) E2008: Incompatible types
+MathArgumentOthers.dpr(60,8) E2250: There is no overloaded version of 'Sqrt' that can be called with these arguments
+MathArgumentOthers.dpr(64,5) E2008: Incompatible types
+MathArgumentOthers.dpr(66,5) E2008: Incompatible types
+MathArgumentOthers.dpr(68,5) E2015: Operator not applicable to this operand type
+MathArgumentOthers.dpr(70,5) E2015: Operator not applicable to this operand type
+MathArgumentOthers.dpr(72,5) E2250: There is no overloaded version of 'Sqrt' that can be called with these arguments
+MathArgumentOthers.dpr(74,6) E2250: There is no overloaded version of 'Sqrt' that can be called with these arguments
+MathArgumentOthers.dpr(75,12) E2008: Incompatible types
+MathArgumentOthers.dpr(78,12) E2008: Incompatible types
+MathArgumentOthers.dpr(79,12) E2008: Incompatible types
+MathArgumentOthers.dpr(80,12) E2008: Incompatible types
+MathArgumentOthers.dpr(80,23) E2008: Incompatible types
+MathArgumentOthers.dpr(81,12) E2008: Incompatible types
+MathArgumentOthers.dpr(81,30) E2008: Incompatible types
+MathArgumentOthers.dpr(81,48) E2008: Incompatible types
+MathArgumentOthers.dpr(82,12) E2008: Incompatible types
+MathArgumentOthers.dpr(83,14) E2008: Incompatible types
+MathArgumentOthers.dpr(83,25) E2008: Incompatible types
+MathArgumentOthers.dpr(84,8) E2250: There is no overloaded version of 'Sqrt' that can be called with these arguments
+MathArgumentOthers.dpr(84,28) E2250: There is no overloaded version of 'Sqrt' that can be called with these arguments
+MathArgumentOthers.dpr(86,7) E2008: Incompatible types
+MathArgumentOthers.dpr(87,9) E2008: Incompatible types
+MathArgumentOthers.dpr(88,3) E2250: There is no overloaded version of 'Sqrt' that can be called with these arguments
+MathArgumentOthers.dpr(89,15) E2008: Incompatible types
+MathArgumentOthers.dpr(90,17) E2008: Incompatible types
+MathArgumentOthers.dpr(92,12) E2008: Incompatible types
+MathArgumentOthers.dpr(93,8) E2250: There is no overloaded version of 'Sqrt' that can be called with these arguments
+MathArgumentOthers.dpr(94,14) E2015: Operator not applicable to this operand type
+MathArgumentOthers.dpr(95,14) E2015: Operator not applicable to this operand type

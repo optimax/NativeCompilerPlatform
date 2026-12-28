@@ -1,0 +1,23 @@
+AddressOfProceduralNoUse.dpr(39,3) H2077: Value assigned to 'P' never used
+AddressOfProceduralNoUse.dpr(38,3) H2077: Value assigned to 'PF' never used
+AddressOfProceduralNoUse.dpr(48,3) H2077: Value assigned to 'P' never used
+AddressOfProceduralNoUse.dpr(47,3) H2077: Value assigned to 'PF' never used
+AddressOfProceduralNoUse.dpr(57,3) H2077: Value assigned to 'P' never used
+AddressOfProceduralNoUse.dpr(56,3) H2077: Value assigned to 'PF' never used
+AddressOfProceduralNoUse.dpr(66,3) H2077: Value assigned to 'P' never used
+AddressOfProceduralNoUse.dpr(74,9) W1036: Variable 'PF' might not have been initialized
+AddressOfProceduralNoUse.dpr(96,3) H2077: Value assigned to 'X' never used
+AddressOfProceduralNoUse.dpr(95,3) H2077: Value assigned to 'O' never used
+AddressOfProceduralNoUse.dpr(105,3) H2077: Value assigned to 'J' never used
+AddressOfProceduralNoUse.dpr(104,3) H2077: Value assigned to 'O' never used
+AddressOfProceduralNoUse.dpr(114,3) H2077: Value assigned to 'P' never used
+AddressOfProceduralNoUse.dpr(113,3) H2077: Value assigned to 'O' never used
+AddressOfProceduralNoUse.dpr(123,3) H2077: Value assigned to 'P' never used
+AddressOfProceduralNoUse.dpr(122,3) H2077: Value assigned to 'O' never used
+AddressOfProceduralNoUse.dpr(132,3) H2077: Value assigned to 'P' never used
+AddressOfProceduralNoUse.dpr(131,3) H2077: Value assigned to 'O' never used
+AddressOfProceduralNoUse.dpr(141,3) H2077: Value assigned to 'P' never used
+AddressOfProceduralNoUse.dpr(140,3) H2077: Value assigned to 'O' never used
+AddressOfProceduralNoUse.dpr(150,3) H2077: Value assigned to 'X' never used
+AddressOfProceduralNoUse.dpr(159,3) H2077: Value assigned to 'P' never used
+AddressOfProceduralNoUse.dpr(179,9) W1036: Variable 'O' might not have been initialized

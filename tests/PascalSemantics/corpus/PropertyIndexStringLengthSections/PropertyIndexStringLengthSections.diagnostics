@@ -1,0 +1,33 @@
+PropertyIndexStringLengthSections.dpr(17,25) E2029: ';', ')' or '=' expected but '[' found
+PropertyIndexStringLengthSections.dpr(17,39) E2029: ',' or ':' expected but identifier 'read' found
+PropertyIndexStringLengthSections.dpr(18,3) E2029: Type expected but 'END' found
+PropertyIndexStringLengthSections.dpr(22,25) E2029: ';', ')' or '=' expected but '[' found
+PropertyIndexStringLengthSections.dpr(22,39) E2029: ',' or ':' expected but identifier 'read' found
+PropertyIndexStringLengthSections.dpr(23,3) E2029: Type expected but 'END' found
+PropertyIndexStringLengthSections.dpr(26,25) E2029: ';', ')' or '=' expected but '[' found
+PropertyIndexStringLengthSections.dpr(26,39) E2029: ',' or ':' expected but identifier 'read' found
+PropertyIndexStringLengthSections.dpr(27,14) E2023: Function needs result type
+PropertyIndexStringLengthSections.dpr(27,33) E2029: 'END' expected but ')' found
+PropertyIndexStringLengthSections.dpr(28,14) E2023: Function needs result type
+PropertyIndexStringLengthSections.dpr(28,33) E2029: 'END' expected but ')' found
+PropertyIndexStringLengthSections.dpr(29,3) E2029: Type expected but 'END' found
+PropertyIndexStringLengthSections.dpr(32,25) E2029: ';', ')' or '=' expected but '[' found
+PropertyIndexStringLengthSections.dpr(32,39) E2029: ',' or ':' expected but identifier 'read' found
+PropertyIndexStringLengthSections.dpr(33,5) E2029: Type expected but 'VAR' found
+PropertyIndexStringLengthSections.dpr(33,20) E2023: Function needs result type
+PropertyIndexStringLengthSections.dpr(33,39) E2029: 'END' expected but ')' found
+PropertyIndexStringLengthSections.dpr(34,3) E2029: Type expected but 'END' found
+PropertyIndexStringLengthSections.dpr(36,13) E2037: Declaration of 'GetP' differs from previous declaration
+PropertyIndexStringLengthSections.dpr(36,48) E2029: ';' expected but ')' found
+PropertyIndexStringLengthSections.dpr(37,1) E2029: Type expected but 'BEGIN' found
+PropertyIndexStringLengthSections.dpr(38,3) E2003: Undeclared identifier: 'Result'
+PropertyIndexStringLengthSections.dpr(42,3) E2037: Declaration of 'GetQ' differs from previous declaration
+PropertyIndexStringLengthSections.dpr(51,3) E2029: ';' expected but ')' found
+PropertyIndexStringLengthSections.dpr(54,3) E2029: ',' or ':' expected but ';' found
+PropertyIndexStringLengthSections.dpr(55,1) E2029: Type expected but 'BEGIN' found
+PropertyIndexStringLengthSections.dpr(58,7) E2029: ',' or ':' expected but 'FUNCTION' found
+PropertyIndexStringLengthSections.dpr(58,20) E2029: ';' expected but '(' found
+PropertyIndexStringLengthSections.dpr(58,35) E2029: ';' expected but ')' found
+PropertyIndexStringLengthSections.dpr(60,1) E2029: Type expected but 'BEGIN' found
+PropertyIndexStringLengthSections.dpr(16,14) E2065: Unsatisfied forward or external declaration: 'TA.GetP'
+PropertyIndexStringLengthSections.dpr(21,14) E2065: Unsatisfied forward or external declaration: 'TB.GetQ'

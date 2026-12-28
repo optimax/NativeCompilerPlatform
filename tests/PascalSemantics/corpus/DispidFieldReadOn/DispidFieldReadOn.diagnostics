@@ -1,0 +1,32 @@
+DispidFieldReadOn.dpr(21,15) E2185: Overriding automated virtual method 'A' cannot specify a dispid
+DispidFieldReadOn.dpr(21,18) E2169: Field definition not allowed after methods or properties
+DispidFieldReadOn.dpr(21,35) E2029: ',' or ':' expected but ';' found
+DispidFieldReadOn.dpr(22,15) E2070: Unknown directive: 'B'
+DispidFieldReadOn.dpr(26,15) E2185: Overriding automated virtual method 'A' cannot specify a dispid
+DispidFieldReadOn.dpr(26,18) E2169: Field definition not allowed after methods or properties
+DispidFieldReadOn.dpr(26,35) E2029: ',' or ':' expected but ';' found
+DispidFieldReadOn.dpr(27,15) E2070: Unknown directive: 'V'
+DispidFieldReadOn.dpr(31,15) E2185: Overriding automated virtual method 'A' cannot specify a dispid
+DispidFieldReadOn.dpr(31,18) E2169: Field definition not allowed after methods or properties
+DispidFieldReadOn.dpr(31,36) E2029: ',' or ':' expected but ';' found
+DispidFieldReadOn.dpr(32,5) E2029: Type expected but 'PROPERTY' found
+DispidFieldReadOn.dpr(32,25) E2029: ',' or ':' expected but identifier 'read' found
+DispidFieldReadOn.dpr(33,3) E2029: Type expected but 'END' found
+DispidFieldReadOn.dpr(36,15) W1010: Method 'V' hides virtual method of base type 'TBase'
+DispidFieldReadOn.dpr(36,15) E2185: Overriding automated virtual method 'V' cannot specify a dispid
+DispidFieldReadOn.dpr(41,15) E2185: Overriding automated virtual method 'A' cannot specify a dispid
+DispidFieldReadOn.dpr(41,18) E2169: Field definition not allowed after methods or properties
+DispidFieldReadOn.dpr(41,36) E2029: ',' or ':' expected but number found
+DispidFieldReadOn.dpr(46,15) E2185: Overriding automated virtual method 'A' cannot specify a dispid
+DispidFieldReadOn.dpr(46,18) E2169: Field definition not allowed after methods or properties
+DispidFieldReadOn.dpr(46,35) E2029: ',' or ':' expected but ';' found
+DispidFieldReadOn.dpr(47,14) E2023: Function needs result type
+DispidFieldReadOn.dpr(48,3) E2029: Type expected but 'END' found
+DispidFieldReadOn.dpr(51,15) E2185: Overriding automated virtual method 'A' cannot specify a dispid
+DispidFieldReadOn.dpr(51,18) E2169: Field definition not allowed after methods or properties
+DispidFieldReadOn.dpr(52,15) W1010: Method 'W' hides virtual method of base type 'TBase'
+DispidFieldReadOn.dpr(56,15) E2185: Overriding automated virtual method 'A' cannot specify a dispid
+DispidFieldReadOn.dpr(56,18) E2169: Field definition not allowed after methods or properties
+DispidFieldReadOn.dpr(57,3) E2029: ',' or ':' expected but 'END' found
+DispidFieldReadOn.dpr(62,14) E2003: Undeclared identifier: 'B'
+DispidFieldReadOn.dpr(64,14) E2003: Undeclared identifier: 'V'

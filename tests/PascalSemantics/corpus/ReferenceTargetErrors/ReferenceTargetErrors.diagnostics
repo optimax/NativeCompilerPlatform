@@ -1,0 +1,45 @@
+ReferenceTargetErrors.dpr(44,16) E2008: Incompatible types
+ReferenceTargetErrors.dpr(66,11) E2008: Incompatible types
+ReferenceTargetErrors.dpr(67,11) E2054: Illegal type in Write/Writeln statement
+ReferenceTargetErrors.dpr(68,8) E2010: Incompatible types: 'Integer' and 'TRI'
+ReferenceTargetErrors.dpr(69,8) E2010: Incompatible types: 'string' and 'TRI'
+ReferenceTargetErrors.dpr(70,8) E2010: Incompatible types: 'Double' and 'TRI'
+ReferenceTargetErrors.dpr(71,11) E2008: Incompatible types
+ReferenceTargetErrors.dpr(72,3) E2014: Statement expected, but expression of type 'TRI' found
+ReferenceTargetErrors.dpr(73,4) E2014: Statement expected, but expression of type 'TRI' found
+ReferenceTargetErrors.dpr(74,9) E2008: Incompatible types
+ReferenceTargetErrors.dpr(75,13) E2008: Incompatible types
+ReferenceTargetErrors.dpr(76,11) E2015: Operator not applicable to this operand type
+ReferenceTargetErrors.dpr(77,11) E2015: Operator not applicable to this operand type
+ReferenceTargetErrors.dpr(78,11) E2015: Operator not applicable to this operand type
+ReferenceTargetErrors.dpr(79,8) E2015: Operator not applicable to this operand type
+ReferenceTargetErrors.dpr(80,11) E2054: Illegal type in Write/Writeln statement
+ReferenceTargetErrors.dpr(81,9) E2010: Incompatible types: 'Integer' and 'TRI'
+ReferenceTargetErrors.dpr(82,11) E2008: Incompatible types
+ReferenceTargetErrors.dpr(83,11) E2008: Incompatible types
+ReferenceTargetErrors.dpr(84,6) E2012: Type of expression must be BOOLEAN
+ReferenceTargetErrors.dpr(85,8) E2001: Ordinal type required
+ReferenceTargetErrors.dpr(86,12) E2008: Incompatible types
+ReferenceTargetErrors.dpr(87,15) E2008: Incompatible types
+ReferenceTargetErrors.dpr(88,12) E2008: Incompatible types
+ReferenceTargetErrors.dpr(89,8) E2089: Invalid typecast
+ReferenceTargetErrors.dpr(90,14) E2008: Incompatible types
+ReferenceTargetErrors.dpr(91,3) E2014: Statement expected, but expression of type 'TRI' found
+ReferenceTargetErrors.dpr(92,14) E2008: Incompatible types
+ReferenceTargetErrors.dpr(93,3) E2014: Statement expected, but expression of type 'TRI' found
+ReferenceTargetErrors.dpr(96,12) E2008: Incompatible types
+ReferenceTargetErrors.dpr(97,3) E2014: Statement expected, but expression of type 'TRP' found
+ReferenceTargetErrors.dpr(99,12) E2008: Incompatible types
+ReferenceTargetErrors.dpr(100,3) E2014: Statement expected, but expression of type 'TRA' found
+ReferenceTargetErrors.dpr(102,13) E2008: Incompatible types
+ReferenceTargetErrors.dpr(103,14) E2008: Incompatible types
+ReferenceTargetErrors.dpr(104,14) E2008: Incompatible types
+ReferenceTargetErrors.dpr(105,15) E2008: Incompatible types
+ReferenceTargetErrors.dpr(106,14) E2008: Incompatible types
+ReferenceTargetErrors.dpr(107,13) E2008: Incompatible types
+ReferenceTargetErrors.dpr(108,13) E2008: Incompatible types
+ReferenceTargetErrors.dpr(109,13) E2008: Incompatible types
+ReferenceTargetErrors.dpr(110,14) E2008: Incompatible types
+ReferenceTargetErrors.dpr(111,16) E2008: Incompatible types
+ReferenceTargetErrors.dpr(112,3) E2014: Statement expected, but expression of type 'TRI' found
+ReferenceTargetErrors.dpr(113,3) E2014: Statement expected, but expression of type 'TRI' found

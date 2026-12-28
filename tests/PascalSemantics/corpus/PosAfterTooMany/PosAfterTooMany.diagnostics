@@ -1,0 +1,27 @@
+PosAfterTooMany.dpr(14,26) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+PosAfterTooMany.dpr(14,33) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+PosAfterTooMany.dpr(14,26) E2010: Incompatible types: 'string' and 'Integer'
+PosAfterTooMany.dpr(15,26) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+PosAfterTooMany.dpr(15,26) E2010: Incompatible types: 'string' and 'Integer'
+PosAfterTooMany.dpr(16,39) E2034: Too many actual parameters
+PosAfterTooMany.dpr(16,26) E2010: Incompatible types: 'string' and 'Integer'
+PosAfterTooMany.dpr(17,39) E2034: Too many actual parameters
+PosAfterTooMany.dpr(18,41) E2034: Too many actual parameters
+PosAfterTooMany.dpr(18,30) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+PosAfterTooMany.dpr(18,36) E2010: Incompatible types: 'Integer' and 'Char'
+PosAfterTooMany.dpr(19,39) E2034: Too many actual parameters
+PosAfterTooMany.dpr(19,26) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+PosAfterTooMany.dpr(19,30) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+PosAfterTooMany.dpr(19,33) E2008: Incompatible types
+PosAfterTooMany.dpr(20,39) E2034: Too many actual parameters
+PosAfterTooMany.dpr(20,33) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+PosAfterTooMany.dpr(20,26) E2010: Incompatible types: 'string' and 'Integer'
+PosAfterTooMany.dpr(21,26) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+PosAfterTooMany.dpr(21,33) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+PosAfterTooMany.dpr(21,26) E2010: Incompatible types: 'Boolean' and 'Integer'
+PosAfterTooMany.dpr(22,26) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+PosAfterTooMany.dpr(22,30) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+PosAfterTooMany.dpr(22,33) E2008: Incompatible types
+PosAfterTooMany.dpr(23,27) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+PosAfterTooMany.dpr(23,31) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+PosAfterTooMany.dpr(23,37) E2010: Incompatible types: 'Integer' and 'Pointer'

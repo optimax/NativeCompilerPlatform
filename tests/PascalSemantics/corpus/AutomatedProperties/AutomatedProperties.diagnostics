@@ -1,0 +1,20 @@
+AutomatedProperties.dpr(21,3) W1000: Symbol 'AUTOMATED' is deprecated
+AutomatedProperties.dpr(23,33) E2096: Method identifier expected
+AutomatedProperties.dpr(24,33) E2096: Method identifier expected
+AutomatedProperties.dpr(25,43) E2096: Method identifier expected
+AutomatedProperties.dpr(26,15) E2180: Dispid '2' already used by 'TBase.SetI'
+AutomatedProperties.dpr(29,3) W1000: Symbol 'AUTOMATED' is deprecated
+AutomatedProperties.dpr(34,5) E2176: Illegal type in OLE automation section: 'Boolean'
+AutomatedProperties.dpr(38,43) E2180: Dispid '1' already used by 'TBase.GetB'
+AutomatedProperties.dpr(41,3) W1000: Symbol 'AUTOMATED' is deprecated
+AutomatedProperties.dpr(42,24) E2128: INDEX, READ or WRITE clause expected, but ';' found
+AutomatedProperties.dpr(43,5) E2128: INDEX, READ or WRITE clause expected, but 'PROCEDURE' found
+AutomatedProperties.dpr(46,3) W1000: Symbol 'AUTOMATED' is deprecated
+AutomatedProperties.dpr(47,24) E2128: INDEX, READ or WRITE clause expected, but ';' found
+AutomatedProperties.dpr(48,5) E2128: INDEX, READ or WRITE clause expected, but 'FUNCTION' found
+AutomatedProperties.dpr(51,3) W1000: Symbol 'AUTOMATED' is deprecated
+AutomatedProperties.dpr(52,24) E2128: INDEX, READ or WRITE clause expected, but ';' found
+AutomatedProperties.dpr(53,3) E2128: INDEX, READ or WRITE clause expected, but 'END' found
+AutomatedProperties.dpr(55,3) W1000: Symbol 'AUTOMATED' is deprecated
+AutomatedProperties.dpr(56,25) E2128: READ or WRITE clause expected, but identifier 'default' found
+AutomatedProperties.dpr(58,24) E2128: INDEX, READ or WRITE clause expected, but ';' found

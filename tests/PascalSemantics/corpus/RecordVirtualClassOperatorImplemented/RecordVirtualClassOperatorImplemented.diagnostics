@@ -1,0 +1,8 @@
+RecordVirtualClassOperatorImplemented.dpr(11,18) E2379: Virtual methods not allowed in record types
+RecordVirtualClassOperatorImplemented.dpr(12,20) E2029: ',' or ':' expected but identifier 'Add' found
+RecordVirtualClassOperatorImplemented.dpr(12,33) E2029: ';' expected but ':' found
+RecordVirtualClassOperatorImplemented.dpr(13,3) E2029: Type expected but 'END' found
+RecordVirtualClassOperatorImplemented.dpr(15,11) E2004: Identifier redeclared: 'TR'
+RecordVirtualClassOperatorImplemented.dpr(16,16) E2037: Declaration of 'TR' differs from previous declaration
+RecordVirtualClassOperatorImplemented.dpr(21,8) E2010: Incompatible types: 'Integer' and 'Char'
+RecordVirtualClassOperatorImplemented.dpr(11,15) E2065: Unsatisfied forward or external declaration: 'TR.A'

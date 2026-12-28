@@ -1,0 +1,20 @@
+NilOperators.dpr(33,8) E2015: Operator not applicable to this operand type
+NilOperators.dpr(34,8) E2010: Incompatible types: 'string' and 'Pointer'
+NilOperators.dpr(34,8) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+NilOperators.dpr(35,8) E2008: Incompatible types
+NilOperators.dpr(36,8) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+NilOperators.dpr(36,8) E2008: Incompatible types
+NilOperators.dpr(37,8) E2008: Incompatible types
+NilOperators.dpr(38,8) E2008: Incompatible types
+NilOperators.dpr(39,10) E2015: Operator not applicable to this operand type
+NilOperators.dpr(40,10) E2015: Operator not applicable to this operand type
+NilOperators.dpr(41,10) E2015: Operator not applicable to this operand type
+NilOperators.dpr(42,8) E2015: Operator not applicable to this operand type
+NilOperators.dpr(44,8) E2015: Operator not applicable to this operand type
+NilOperators.dpr(45,8) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+NilOperators.dpr(45,8) E2008: Incompatible types
+NilOperators.dpr(46,8) E2015: Operator not applicable to this operand type
+NilOperators.dpr(49,10) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+NilOperators.dpr(49,10) E2008: Incompatible types
+NilOperators.dpr(50,10) E2008: Incompatible types
+NilOperators.dpr(51,12) E2015: Operator not applicable to this operand type

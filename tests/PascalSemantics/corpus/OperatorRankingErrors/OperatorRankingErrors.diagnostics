@@ -1,0 +1,16 @@
+OperatorRankingErrors.dpr(65,3) E2251: Ambiguous overloaded call to 'DoubleExtended'
+OperatorRankingErrors.dpr(66,3) E2251: Ambiguous overloaded call to 'SingleCurrency'
+OperatorRankingErrors.dpr(67,3) E2251: Ambiguous overloaded call to 'CharAnsiChar'
+OperatorRankingErrors.dpr(68,3) E2251: Ambiguous overloaded call to 'IntegerVariant'
+OperatorRankingErrors.dpr(69,3) E2251: Ambiguous overloaded call to 'RawAnsi'
+OperatorRankingErrors.dpr(70,3) E2251: Ambiguous overloaded call to 'PCharShort'
+OperatorRankingErrors.dpr(71,3) E2251: Ambiguous overloaded call to 'IntegerChar'
+OperatorRankingErrors.dpr(72,15) E2008: Incompatible types
+OperatorRankingErrors.dpr(73,15) E2008: Incompatible types
+OperatorRankingErrors.dpr(74,15) E2008: Incompatible types
+OperatorRankingErrors.dpr(75,15) E2008: Incompatible types
+OperatorRankingErrors.dpr(76,9) W1012: Constant expression violates subrange bounds
+OperatorRankingErrors.dpr(78,9) W1012: Constant expression violates subrange bounds
+OperatorRankingErrors.dpr(79,16) W1012: Constant expression violates subrange bounds
+OperatorRankingErrors.dpr(81,9) W1012: Constant expression violates subrange bounds
+OperatorRankingErrors.dpr(83,12) W1012: Constant expression violates subrange bounds

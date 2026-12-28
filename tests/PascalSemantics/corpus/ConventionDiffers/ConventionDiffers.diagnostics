@@ -1,0 +1,46 @@
+ConventionDiffers.dpr(29,11) E2037: Declaration of 'P1' differs from previous declaration
+ConventionDiffers.dpr(35,11) E2037: Declaration of 'P2' differs from previous declaration
+ConventionDiffers.dpr(35,11) E2004: Identifier redeclared: 'P2'
+ConventionDiffers.dpr(36,11) E2037: Declaration of 'P2' differs from previous declaration
+ConventionDiffers.dpr(41,11) E2037: Declaration of 'P3' differs from previous declaration
+ConventionDiffers.dpr(42,11) E2037: Declaration of 'P3' differs from previous declaration
+ConventionDiffers.dpr(45,11) E2004: Identifier redeclared: 'P4'
+ConventionDiffers.dpr(47,11) E2004: Identifier redeclared: 'P5'
+ConventionDiffers.dpr(49,11) E2004: Identifier redeclared: 'P6'
+ConventionDiffers.dpr(51,11) E2037: Declaration of 'P7' differs from previous declaration
+ConventionDiffers.dpr(54,11) E2037: Declaration of 'P8' differs from previous declaration
+ConventionDiffers.dpr(54,11) E2004: Identifier redeclared: 'P8'
+ConventionDiffers.dpr(55,11) E2037: Declaration of 'P8' differs from previous declaration
+ConventionDiffers.dpr(61,11) E2037: Declaration of 'P9' differs from previous declaration
+ConventionDiffers.dpr(62,11) E2037: Declaration of 'P9' differs from previous declaration
+ConventionDiffers.dpr(63,11) E2037: Declaration of 'P9' differs from previous declaration
+ConventionDiffers.dpr(63,11) E2037: Declaration of 'P9' differs from previous declaration
+ConventionDiffers.dpr(63,11) E2004: Identifier redeclared: 'P9'
+ConventionDiffers.dpr(71,3) E2037: Declaration of 'P10' differs from previous declaration
+ConventionDiffers.dpr(74,11) E2037: Declaration of 'Q1' differs from previous declaration
+ConventionDiffers.dpr(84,11) E2037: Declaration of 'Q3' differs from previous declaration
+ConventionDiffers.dpr(89,10) E2037: Declaration of 'Q4' differs from previous declaration
+ConventionDiffers.dpr(95,11) E2037: Declaration of 'Q5' differs from previous declaration
+ConventionDiffers.dpr(95,11) E2037: Declaration of 'Q5' differs from previous declaration
+ConventionDiffers.dpr(100,11) E2037: Declaration of 'Q6' differs from previous declaration
+ConventionDiffers.dpr(105,11) E2004: Identifier redeclared: 'Q7'
+ConventionDiffers.dpr(109,14) E2037: Declaration of 'M1' differs from previous declaration
+ConventionDiffers.dpr(117,20) E2037: Declaration of 'M3' differs from previous declaration
+ConventionDiffers.dpr(121,13) E2037: Declaration of 'F4' differs from previous declaration
+ConventionDiffers.dpr(126,14) E2037: Declaration of 'M5' differs from previous declaration
+ConventionDiffers.dpr(126,14) E2037: Declaration of 'M5' differs from previous declaration
+ConventionDiffers.dpr(130,14) E2037: Declaration of 'N1' differs from previous declaration
+ConventionDiffers.dpr(134,20) E2037: Declaration of 'N2' differs from previous declaration
+ConventionDiffers.dpr(40,11) E2065: Unsatisfied forward or external declaration: 'P3'
+ConventionDiffers.dpr(41,11) E2065: Unsatisfied forward or external declaration: 'P3'
+ConventionDiffers.dpr(42,11) E2065: Unsatisfied forward or external declaration: 'P3'
+ConventionDiffers.dpr(44,11) E2065: Unsatisfied forward or external declaration: 'P4'
+ConventionDiffers.dpr(45,11) E2065: Unsatisfied forward or external declaration: 'P4'
+ConventionDiffers.dpr(46,11) E2065: Unsatisfied forward or external declaration: 'P5'
+ConventionDiffers.dpr(47,11) E2065: Unsatisfied forward or external declaration: 'P5'
+ConventionDiffers.dpr(48,11) E2065: Unsatisfied forward or external declaration: 'P6'
+ConventionDiffers.dpr(49,11) E2065: Unsatisfied forward or external declaration: 'P6'
+ConventionDiffers.dpr(50,11) E2065: Unsatisfied forward or external declaration: 'P7'
+ConventionDiffers.dpr(51,11) E2065: Unsatisfied forward or external declaration: 'P7'
+ConventionDiffers.dpr(69,3) E2065: Unsatisfied forward or external declaration: 'P10'
+ConventionDiffers.dpr(71,12) E2065: Unsatisfied forward or external declaration: 'P10'

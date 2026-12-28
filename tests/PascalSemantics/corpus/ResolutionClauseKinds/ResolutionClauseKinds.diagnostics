@@ -1,0 +1,14 @@
+ResolutionClauseKinds.dpr(19,5) E2211: Declaration of 'QueryInterface' differs from declaration in interface 'IInterface'
+ResolutionClauseKinds.dpr(25,5) E2211: Declaration of 'N' differs from declaration in interface 'IX'
+ResolutionClauseKinds.dpr(29,5) E2211: Declaration of 'QueryInterface' differs from declaration in interface 'IInterface'
+ResolutionClauseKinds.dpr(35,5) E2211: Declaration of 'QueryInterface' differs from declaration in interface 'IInterface'
+ResolutionClauseKinds.dpr(38,5) E2211: Declaration of '_AddRef' differs from declaration in interface 'IX'
+ResolutionClauseKinds.dpr(49,5) E2211: Declaration of 'N' differs from declaration in interface 'IX'
+ResolutionClauseKinds.dpr(51,13) E2010: Incompatible types: 'Char' and 'Integer'
+ResolutionClauseKinds.dpr(17,3) E2211: Declaration of 'Q' differs from declaration in interface 'IInterface'
+ResolutionClauseKinds.dpr(23,3) E2003: Undeclared identifier: 'M'
+ResolutionClauseKinds.dpr(42,3) E2291: Missing implementation of interface method IX.N
+ResolutionClauseKinds.dpr(45,3) E2291: Missing implementation of interface method IX.M
+ResolutionClauseKinds.dpr(45,3) E2291: Missing implementation of interface method IX.N
+ResolutionClauseKinds.dpr(47,3) E2003: Undeclared identifier: 'M'
+ResolutionClauseKinds.dpr(70,8) E2010: Incompatible types: 'Integer' and 'Char'

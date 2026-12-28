@@ -1,0 +1,54 @@
+ExtraArgumentLoopBounds.dpr(19,9) W1019: For loop control variable must be simple local variable
+ExtraArgumentLoopBounds.dpr(19,20) E2029: ')' expected but ',' found
+ExtraArgumentLoopBounds.dpr(20,5) E2066: Missing operator or semicolon
+ExtraArgumentLoopBounds.dpr(21,5) E2029: 'TO' expected but ')' found
+ExtraArgumentLoopBounds.dpr(25,5) E2081: Assignment to FOR-Loop variable 'I'
+ExtraArgumentLoopBounds.dpr(26,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentLoopBounds.dpr(33,20) E2029: ')' expected but ',' found
+ExtraArgumentLoopBounds.dpr(34,5) E2029: 'TO' expected but identifier 'I' found
+ExtraArgumentLoopBounds.dpr(39,10) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentLoopBounds.dpr(40,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentLoopBounds.dpr(47,20) E2029: ')' expected but ',' found
+ExtraArgumentLoopBounds.dpr(49,5) E2029: 'TO' expected but ')' found
+ExtraArgumentLoopBounds.dpr(53,10) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentLoopBounds.dpr(54,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentLoopBounds.dpr(61,20) E2029: ')' expected but ',' found
+ExtraArgumentLoopBounds.dpr(62,5) E2066: Missing operator or semicolon
+ExtraArgumentLoopBounds.dpr(63,5) E2029: 'TO' expected but ')' found
+ExtraArgumentLoopBounds.dpr(67,10) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentLoopBounds.dpr(68,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentLoopBounds.dpr(75,20) E2029: ')' expected but ',' found
+ExtraArgumentLoopBounds.dpr(76,5) E2066: Missing operator or semicolon
+ExtraArgumentLoopBounds.dpr(77,5) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentLoopBounds.dpr(81,10) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentLoopBounds.dpr(82,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentLoopBounds.dpr(85,67) E2029: ')' expected but ',' found
+ExtraArgumentLoopBounds.dpr(85,78) E2066: Missing operator or semicolon
+ExtraArgumentLoopBounds.dpr(85,89) E2029: 'TO' expected but ')' found
+ExtraArgumentLoopBounds.dpr(85,108) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentLoopBounds.dpr(86,71) E2029: ')' expected but ',' found
+ExtraArgumentLoopBounds.dpr(86,82) E2066: Missing operator or semicolon
+ExtraArgumentLoopBounds.dpr(86,95) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentLoopBounds.dpr(86,110) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentLoopBounds.dpr(87,64) E2029: ')' expected but ',' found
+ExtraArgumentLoopBounds.dpr(87,82) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentLoopBounds.dpr(93,25) E2029: ')' expected but ',' found
+ExtraArgumentLoopBounds.dpr(94,5) E2066: Missing operator or semicolon
+ExtraArgumentLoopBounds.dpr(95,5) E2029: 'DO' expected but ')' found
+ExtraArgumentLoopBounds.dpr(99,18) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentLoopBounds.dpr(106,25) E2029: ')' expected but ',' found
+ExtraArgumentLoopBounds.dpr(107,5) E2066: Missing operator or semicolon
+ExtraArgumentLoopBounds.dpr(108,5) E2029: 'DO' expected but ')' found
+ExtraArgumentLoopBounds.dpr(111,12) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentLoopBounds.dpr(113,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentLoopBounds.dpr(120,25) E2029: ')' expected but ',' found
+ExtraArgumentLoopBounds.dpr(121,5) E2029: 'DO' expected but identifier 'I' found
+ExtraArgumentLoopBounds.dpr(126,18) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentLoopBounds.dpr(129,68) E2029: ')' expected but ',' found
+ExtraArgumentLoopBounds.dpr(129,91) E2029: 'DO' expected but ')' found
+ExtraArgumentLoopBounds.dpr(129,131) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentLoopBounds.dpr(130,67) E2029: ')' expected but ',' found
+ExtraArgumentLoopBounds.dpr(130,78) E2066: Missing operator or semicolon
+ExtraArgumentLoopBounds.dpr(130,91) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentLoopBounds.dpr(130,131) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentLoopBounds.dpr(135,8) E2010: Incompatible types: 'Integer' and 'Char'

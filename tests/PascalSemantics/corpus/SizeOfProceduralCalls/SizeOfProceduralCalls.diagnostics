@@ -1,0 +1,26 @@
+SizeOfProceduralCalls.dpr(53,20) E2035: Not enough actual parameters
+SizeOfProceduralCalls.dpr(66,20) E2035: Not enough actual parameters
+SizeOfProceduralCalls.dpr(88,15) E2035: Not enough actual parameters
+SizeOfProceduralCalls.dpr(89,15) E2035: Not enough actual parameters
+SizeOfProceduralCalls.dpr(90,15) E2035: Not enough actual parameters
+SizeOfProceduralCalls.dpr(91,15) E2035: Not enough actual parameters
+SizeOfProceduralCalls.dpr(93,15) E2035: Not enough actual parameters
+SizeOfProceduralCalls.dpr(95,15) E2035: Not enough actual parameters
+SizeOfProceduralCalls.dpr(97,15) E2035: Not enough actual parameters
+SizeOfProceduralCalls.dpr(98,15) E2035: Not enough actual parameters
+SizeOfProceduralCalls.dpr(99,15) E2250: There is no overloaded version of 'Ov' that can be called with these arguments
+SizeOfProceduralCalls.dpr(100,15) E2035: Not enough actual parameters
+SizeOfProceduralCalls.dpr(101,15) E2035: Not enough actual parameters
+SizeOfProceduralCalls.dpr(102,15) E2035: Not enough actual parameters
+SizeOfProceduralCalls.dpr(103,15) E2035: Not enough actual parameters
+SizeOfProceduralCalls.dpr(104,15) E2251: Ambiguous overloaded call to 'G'
+SizeOfProceduralCalls.dpr(105,15) E2250: There is no overloaded version of 'Lone' that can be called with these arguments
+SizeOfProceduralCalls.dpr(106,15) E2076: This form of method call only allowed for class methods or constructor
+SizeOfProceduralCalls.dpr(107,15) E2076: This form of method call only allowed for class methods or constructor
+SizeOfProceduralCalls.dpr(108,8) E2010: Incompatible types: 'Word' and 'TFuncW'
+SizeOfProceduralCalls.dpr(109,8) E2010: Incompatible types: 'Word' and 'TFuncW'
+SizeOfProceduralCalls.dpr(111,22) E2008: Incompatible types
+SizeOfProceduralCalls.dpr(111,37) E2008: Incompatible types
+SizeOfProceduralCalls.dpr(112,3) E2014: Statement expected, but expression of type 'TProc0' found
+SizeOfProceduralCalls.dpr(113,3) E2014: Statement expected, but expression of type 'TProc0' found
+SizeOfProceduralCalls.dpr(114,3) E2014: Statement expected, but expression of type 'TProc0' found

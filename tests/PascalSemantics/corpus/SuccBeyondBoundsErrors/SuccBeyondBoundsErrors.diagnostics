@@ -1,0 +1,6 @@
+SuccBeyondBoundsErrors.dpr(20,13) W1012: Constant expression violates subrange bounds
+SuccBeyondBoundsErrors.dpr(34,8) W1012: Constant expression violates subrange bounds
+SuccBeyondBoundsErrors.dpr(37,8) W1012: Constant expression violates subrange bounds
+SuccBeyondBoundsErrors.dpr(40,8) W1012: Constant expression violates subrange bounds
+SuccBeyondBoundsErrors.dpr(43,9) E1012: Constant expression violates subrange bounds
+SuccBeyondBoundsErrors.dpr(46,16) W1012: Constant expression violates subrange bounds

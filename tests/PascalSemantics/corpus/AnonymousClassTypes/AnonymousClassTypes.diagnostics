@@ -1,0 +1,23 @@
+AnonymousClassTypes.dpr(15,9) E2058: Class, interface and object types only allowed in type section
+AnonymousClassTypes.dpr(21,6) E2058: Class, interface and object types only allowed in type section
+AnonymousClassTypes.dpr(24,6) E2058: Class, interface and object types only allowed in type section
+AnonymousClassTypes.dpr(27,6) E2058: Class, interface and object types only allowed in type section
+AnonymousClassTypes.dpr(30,7) E2058: Class, interface and object types only allowed in type section
+AnonymousClassTypes.dpr(33,11) E2058: Class, interface and object types only allowed in type section
+AnonymousClassTypes.dpr(39,7) E2058: Class, interface and object types only allowed in type section
+AnonymousClassTypes.dpr(40,5) E2059: Local class, interface or object types not allowed
+AnonymousClassTypes.dpr(42,7) E2058: Class, interface and object types only allowed in type section
+AnonymousClassTypes.dpr(43,3) E2059: Local class, interface or object types not allowed
+AnonymousClassTypes.dpr(46,8) E2010: Incompatible types: 'Integer' and ':3'
+AnonymousClassTypes.dpr(47,8) E2010: Incompatible types: 'Integer' and ':1'
+AnonymousClassTypes.dpr(48,8) E2010: Incompatible types: 'Integer' and ':2'
+AnonymousClassTypes.dpr(40,15) E2065: Unsatisfied forward or external declaration: ':1.LM'
+AnonymousClassTypes.dpr(55,8) E2010: Incompatible types: 'Integer' and ':11'
+AnonymousClassTypes.dpr(56,8) E2010: Incompatible types: 'Integer' and ':31'
+AnonymousClassTypes.dpr(57,8) E2010: Incompatible types: 'Integer' and ':2'
+AnonymousClassTypes.dpr(58,8) E2010: Incompatible types: 'Integer' and ':7'
+AnonymousClassTypes.dpr(59,8) E2010: Incompatible types: 'Integer' and ':4'
+AnonymousClassTypes.dpr(60,8) E2010: Incompatible types: 'Integer' and ':5'
+AnonymousClassTypes.dpr(61,8) E2010: Incompatible types: 'Integer' and ':9'
+AnonymousClassTypes.dpr(28,15) E2065: Unsatisfied forward or external declaration: ':5.OM'
+AnonymousClassTypes.dpr(31,15) E2065: Unsatisfied forward or external declaration: ':7.M'

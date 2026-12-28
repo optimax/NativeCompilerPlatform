@@ -1,0 +1,43 @@
+OverflowedConstantUses.dpr(13,14) E2099: Overflow in conversion or arithmetic operation
+OverflowedConstantUses.dpr(14,21) E2099: Overflow in conversion or arithmetic operation
+OverflowedConstantUses.dpr(15,23) E2099: Overflow in conversion or arithmetic operation
+OverflowedConstantUses.dpr(16,10) E2098: Division by zero
+OverflowedConstantUses.dpr(17,10) E2098: Division by zero
+OverflowedConstantUses.dpr(18,13) E2099: Overflow in conversion or arithmetic operation
+OverflowedConstantUses.dpr(19,13) E2099: Overflow in conversion or arithmetic operation
+OverflowedConstantUses.dpr(20,16) E2099: Overflow in conversion or arithmetic operation
+OverflowedConstantUses.dpr(21,10) E2099: Overflow in conversion or arithmetic operation
+OverflowedConstantUses.dpr(22,21) E2099: Overflow in conversion or arithmetic operation
+OverflowedConstantUses.dpr(23,8) E2099: Overflow in conversion or arithmetic operation
+OverflowedConstantUses.dpr(24,20) E2099: Overflow in conversion or arithmetic operation
+OverflowedConstantUses.dpr(25,21) E2099: Overflow in conversion or arithmetic operation
+OverflowedConstantUses.dpr(30,16) E2011: Low bound exceeds high bound
+OverflowedConstantUses.dpr(43,8) E2010: Incompatible types: 'string' and 'Integer'
+OverflowedConstantUses.dpr(45,8) W1012: Constant expression violates subrange bounds
+OverflowedConstantUses.dpr(47,8) E2010: Incompatible types: 'Pointer' and 'Integer'
+OverflowedConstantUses.dpr(48,8) E2010: Incompatible types: 'Char' and 'Integer'
+OverflowedConstantUses.dpr(49,8) E2010: Incompatible types: 'string' and 'Int64'
+OverflowedConstantUses.dpr(50,8) E2010: Incompatible types: 'string' and 'Integer'
+OverflowedConstantUses.dpr(51,8) E2010: Incompatible types: 'string' and 'Integer'
+OverflowedConstantUses.dpr(52,8) E2010: Incompatible types: 'string' and 'Integer'
+OverflowedConstantUses.dpr(53,8) E2010: Incompatible types: 'string' and 'Int64'
+OverflowedConstantUses.dpr(54,8) E2010: Incompatible types: 'string' and 'Integer'
+OverflowedConstantUses.dpr(55,8) E2010: Incompatible types: 'string' and 'Integer'
+OverflowedConstantUses.dpr(56,8) E2010: Incompatible types: 'string' and 'Integer'
+OverflowedConstantUses.dpr(57,8) E2010: Incompatible types: 'string' and 'Integer'
+OverflowedConstantUses.dpr(58,8) E2010: Incompatible types: 'string' and 'Integer'
+OverflowedConstantUses.dpr(59,8) E2010: Incompatible types: 'string' and 'Integer'
+OverflowedConstantUses.dpr(60,8) E2010: Incompatible types: 'string' and 'Integer'
+OverflowedConstantUses.dpr(62,8) E2010: Incompatible types: 'string' and 'Integer'
+OverflowedConstantUses.dpr(62,8) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+OverflowedConstantUses.dpr(67,5) E2030: Duplicate case label
+OverflowedConstantUses.dpr(70,5) W1012: Constant expression violates subrange bounds
+OverflowedConstantUses.dpr(74,5) E2030: Duplicate case label
+OverflowedConstantUses.dpr(78,5) E2030: Duplicate case label
+OverflowedConstantUses.dpr(82,5) E2030: Duplicate case label
+OverflowedConstantUses.dpr(86,5) E2030: Duplicate case label
+OverflowedConstantUses.dpr(90,5) E2030: Duplicate case label
+OverflowedConstantUses.dpr(92,15) E2099: Overflow in conversion or arithmetic operation
+OverflowedConstantUses.dpr(93,15) E2099: Overflow in conversion or arithmetic operation
+OverflowedConstantUses.dpr(93,8) W1012: Constant expression violates subrange bounds
+OverflowedConstantUses.dpr(94,16) E2099: Overflow in conversion or arithmetic operation

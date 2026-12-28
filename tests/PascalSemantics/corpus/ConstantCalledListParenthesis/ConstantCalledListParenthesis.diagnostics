@@ -1,0 +1,20 @@
+ConstantCalledListParenthesis.dpr(20,5) E2066: Missing operator or semicolon
+ConstantCalledListParenthesis.dpr(24,5) E2029: ')' expected but ',' found
+ConstantCalledListParenthesis.dpr(27,5) E2014: Statement expected, but expression of type 'Integer' found
+ConstantCalledListParenthesis.dpr(35,5) E2066: Missing operator or semicolon
+ConstantCalledListParenthesis.dpr(39,5) E2029: ')' expected but ',' found
+ConstantCalledListParenthesis.dpr(42,5) E2029: 'END' expected but ')' found
+ConstantCalledListParenthesis.dpr(50,5) E2066: Missing operator or semicolon
+ConstantCalledListParenthesis.dpr(52,5) E2029: ')' expected but ',' found
+ConstantCalledListParenthesis.dpr(55,5) E2014: Statement expected, but expression of type 'Integer' found
+ConstantCalledListParenthesis.dpr(63,5) E2066: Missing operator or semicolon
+ConstantCalledListParenthesis.dpr(65,5) E2029: ')' expected but ',' found
+ConstantCalledListParenthesis.dpr(68,5) E2029: 'END' expected but ')' found
+ConstantCalledListParenthesis.dpr(75,4) E2066: Missing operator or semicolon
+ConstantCalledListParenthesis.dpr(75,3) E2014: Statement expected, but expression of type 'Integer' found
+ConstantCalledListParenthesis.dpr(81,9) E2066: Missing operator or semicolon
+ConstantCalledListParenthesis.dpr(81,21) E2029: 'END' expected but ')' found
+ConstantCalledListParenthesis.dpr(87,4) E2066: Missing operator or semicolon
+ConstantCalledListParenthesis.dpr(87,41) E2029: ')' expected but ',' found
+ConstantCalledListParenthesis.dpr(87,3) E2014: Statement expected, but expression of type 'Integer' found
+ConstantCalledListParenthesis.dpr(93,8) E2010: Incompatible types: 'Integer' and 'Char'

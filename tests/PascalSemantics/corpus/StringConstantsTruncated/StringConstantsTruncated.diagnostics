@@ -1,0 +1,28 @@
+StringConstantsTruncated.dpr(23,14) W1014: String constant truncated to fit STRING[5]
+StringConstantsTruncated.dpr(25,18) W1014: String constant truncated to fit STRING[5]
+StringConstantsTruncated.dpr(26,31) W1014: String constant truncated to fit STRING[5]
+StringConstantsTruncated.dpr(32,13) W1014: String constant truncated to fit STRING[5]
+StringConstantsTruncated.dpr(37,23) W1014: String constant truncated to fit STRING[5]
+StringConstantsTruncated.dpr(41,13) W1014: String constant truncated to fit STRING[5]
+StringConstantsTruncated.dpr(42,8) W1014: String constant truncated to fit STRING[5]
+StringConstantsTruncated.dpr(46,9) W1014: String constant truncated to fit STRING[5]
+StringConstantsTruncated.dpr(48,9) W1014: String constant truncated to fit STRING[5]
+StringConstantsTruncated.dpr(49,9) W1062: Narrowing given wide string constant lost information
+StringConstantsTruncated.dpr(49,9) W1062: Narrowing given wide string constant lost information
+StringConstantsTruncated.dpr(49,9) W1014: String constant truncated to fit STRING[5]
+StringConstantsTruncated.dpr(50,9) W1014: String constant truncated to fit STRING[5]
+StringConstantsTruncated.dpr(51,9) W1014: String constant truncated to fit STRING[5]
+StringConstantsTruncated.dpr(53,9) W1014: String constant truncated to fit STRING[5]
+StringConstantsTruncated.dpr(54,9) W1062: Narrowing given wide string constant lost information
+StringConstantsTruncated.dpr(54,9) W1062: Narrowing given wide string constant lost information
+StringConstantsTruncated.dpr(54,9) W1014: String constant truncated to fit STRING[5]
+StringConstantsTruncated.dpr(56,9) W1062: Narrowing given wide string constant lost information
+StringConstantsTruncated.dpr(56,9) W1062: Narrowing given wide string constant lost information
+StringConstantsTruncated.dpr(57,9) W1014: String constant truncated to fit STRING[1]
+StringConstantsTruncated.dpr(59,6) W1014: String constant truncated to fit STRING[5]
+StringConstantsTruncated.dpr(60,6) W1014: String constant truncated to fit STRING[5]
+StringConstantsTruncated.dpr(61,6) W1014: String constant truncated to fit STRING[5]
+StringConstantsTruncated.dpr(62,10) W1014: String constant truncated to fit STRING[5]
+StringConstantsTruncated.dpr(63,9) W1014: String constant truncated to fit STRING[5]
+StringConstantsTruncated.dpr(66,5) W1014: String constant truncated to fit STRING[5]
+StringConstantsTruncated.dpr(70,9) W1014: String constant truncated to fit STRING[5]

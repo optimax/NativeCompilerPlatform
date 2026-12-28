@@ -1,0 +1,14 @@
+FlowUninitializedCalls.dpr(18,11) W1036: Variable 'X' might not have been initialized
+FlowUninitializedCalls.dpr(24,8) W1036: Variable 'X' might not have been initialized
+FlowUninitializedCalls.dpr(32,11) W1036: Variable 'X' might not have been initialized
+FlowUninitializedCalls.dpr(39,11) W1036: Variable 'X' might not have been initialized
+FlowUninitializedCalls.dpr(45,12) W1036: Variable 'X' might not have been initialized
+FlowUninitializedCalls.dpr(52,6) W1036: Variable 'X' might not have been initialized
+FlowUninitializedCalls.dpr(53,17) W1036: Variable 'M' might not have been initialized
+FlowUninitializedCalls.dpr(106,9) W1036: Variable 'X' might not have been initialized
+FlowUninitializedCalls.dpr(126,19) W1036: Variable 'B' might not have been initialized
+FlowUninitializedCalls.dpr(135,32) W1036: Variable 'X' might not have been initialized
+FlowUninitializedCalls.dpr(143,11) W1036: Variable 'X' might not have been initialized
+FlowUninitializedCalls.dpr(150,11) W1036: Variable 'X' might not have been initialized
+FlowUninitializedCalls.dpr(157,11) W1036: Variable 'X' might not have been initialized
+FlowUninitializedCalls.dpr(164,11) W1036: Variable 'X' might not have been initialized

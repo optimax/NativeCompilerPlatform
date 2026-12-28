@@ -1,0 +1,9 @@
+CallArgumentsEndedSeparatorU.pas(18,14) E2035: Not enough actual parameters
+CallArgumentsEndedSeparatorU.pas(19,5) E2029: ')' expected but ':=' found
+CallArgumentsEndedSeparatorU.pas(24,14) E2035: Not enough actual parameters
+CallArgumentsEndedSeparatorU.pas(25,5) E2029: ')' expected but ':=' found
+CallArgumentsEndedSeparatorU.pas(30,14) E2029: ')' expected but 'THEN' found
+CallArgumentsEndedSeparatorU.pas(31,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedSeparatorU.pas(36,21) E2029: ')' expected but ';' found
+CallArgumentsEndedSeparatorU.pas(37,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedSeparatorInUnit.dpr(9,3) F2063: Could not compile used unit 'CallArgumentsEndedSeparatorU.pas'

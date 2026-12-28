@@ -1,0 +1,12 @@
+InterfaceConstraintArguments.dpr(63,11) E2514: Type parameter 'T' must support interface 'IBase'
+InterfaceConstraintArguments.dpr(64,11) E2514: Type parameter 'T' must support interface 'IBase'
+InterfaceConstraintArguments.dpr(65,16) E2511: Type parameter 'T' must be a class type
+InterfaceConstraintArguments.dpr(66,14) E2515: Type parameter 'T' is not compatible with type 'TInterfacedObject'
+InterfaceConstraintArguments.dpr(67,15) E2513: Type parameter 'T' must have one public parameterless constructor named Create
+InterfaceConstraintArguments.dpr(68,11) E2514: Type parameter 'T' must support interface 'IPlain'
+InterfaceConstraintArguments.dpr(69,11) E2514: Type parameter 'T' must support interface 'IPlain'
+InterfaceConstraintArguments.dpr(71,16) E2511: Type parameter 'T' must be a class type
+InterfaceConstraintArguments.dpr(72,16) E2513: Type parameter 'T' must have one public parameterless constructor named Create
+InterfaceConstraintArguments.dpr(73,15) E2515: Type parameter 'T' is not compatible with type 'TInterfacedObject'
+InterfaceConstraintArguments.dpr(74,17) E2511: Type parameter 'T' must be a class type
+InterfaceConstraintArguments.dpr(75,15) E2515: Type parameter 'T' is not compatible with type 'TInterfacedObject'

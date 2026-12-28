@@ -1,0 +1,62 @@
+WideStringConstantsNarrowed.dpr(26,20) W1058: Implicit string cast with potential data loss from 'Char' to 'AnsiString'
+WideStringConstantsNarrowed.dpr(26,20) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(27,22) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(27,22) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(37,45) W1058: Implicit string cast with potential data loss from 'Char' to 'AnsiString'
+WideStringConstantsNarrowed.dpr(37,45) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(43,13) W1058: Implicit string cast with potential data loss from 'Char' to 'AnsiString'
+WideStringConstantsNarrowed.dpr(43,13) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(48,8) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(48,8) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(53,29) W1058: Implicit string cast with potential data loss from 'string' to 'AnsiString'
+WideStringConstantsNarrowed.dpr(53,29) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(67,8) W1058: Implicit string cast with potential data loss from 'Char' to 'AnsiString'
+WideStringConstantsNarrowed.dpr(67,8) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(68,8) W1058: Implicit string cast with potential data loss from 'string' to 'AnsiString'
+WideStringConstantsNarrowed.dpr(68,8) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(69,8) W1058: Implicit string cast with potential data loss from 'Char' to 'AnsiString'
+WideStringConstantsNarrowed.dpr(69,8) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(70,8) W1058: Implicit string cast with potential data loss from 'string' to 'AnsiString'
+WideStringConstantsNarrowed.dpr(70,8) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(71,8) W1058: Implicit string cast with potential data loss from 'string' to 'AnsiString'
+WideStringConstantsNarrowed.dpr(71,8) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(72,8) W1058: Implicit string cast with potential data loss from 'Char' to 'AnsiString'
+WideStringConstantsNarrowed.dpr(72,8) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(73,8) W1058: Implicit string cast with potential data loss from 'WideString' to 'AnsiString'
+WideStringConstantsNarrowed.dpr(73,8) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(74,8) W1058: Implicit string cast with potential data loss from 'string' to 'AnsiString'
+WideStringConstantsNarrowed.dpr(74,8) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(75,9) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(75,9) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(76,9) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(76,9) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(77,8) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(77,8) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(78,8) W1058: Implicit string cast with potential data loss from 'Char' to 'RawByteString'
+WideStringConstantsNarrowed.dpr(78,8) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(79,12) W1058: Implicit string cast with potential data loss from 'Char' to 'T1251'
+WideStringConstantsNarrowed.dpr(79,12) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(80,11) W1058: Implicit string cast with potential data loss from 'Char' to 'T437'
+WideStringConstantsNarrowed.dpr(80,11) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(81,9) W1058: Implicit string cast with potential data loss from 'Char' to 'AnsiString'
+WideStringConstantsNarrowed.dpr(81,9) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(82,9) W1058: Implicit string cast with potential data loss from 'Char' to 'TMyDistinct'
+WideStringConstantsNarrowed.dpr(82,9) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(83,12) W1058: Implicit string cast with potential data loss from 'Char' to 'AnsiString'
+WideStringConstantsNarrowed.dpr(83,12) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(84,12) W1058: Implicit string cast with potential data loss from 'Char' to 'AnsiString'
+WideStringConstantsNarrowed.dpr(84,12) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(85,13) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(85,13) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(86,12) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(87,8) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(88,18) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(89,12) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(90,8) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(91,14) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(91,14) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(92,13) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(92,13) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(93,15) W1062: Narrowing given wide string constant lost information
+WideStringConstantsNarrowed.dpr(90,3) H2077: Value assigned to 'B' never used
+WideStringConstantsNarrowed.dpr(89,3) H2077: Value assigned to 'B' never used

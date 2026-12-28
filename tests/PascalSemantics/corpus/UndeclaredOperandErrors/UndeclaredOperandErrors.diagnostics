@@ -1,0 +1,34 @@
+UndeclaredOperandErrors.dpr(28,6) E2003: Undeclared identifier: 'Self'
+UndeclaredOperandErrors.dpr(28,11) E2015: Operator not applicable to this operand type
+UndeclaredOperandErrors.dpr(30,19) E2015: Operator not applicable to this operand type
+UndeclaredOperandErrors.dpr(32,16) E2029: ',' or ')' expected but identifier 'ClassName' found
+UndeclaredOperandErrors.dpr(38,6) E2003: Undeclared identifier: 'Foo1'
+UndeclaredOperandErrors.dpr(38,11) E2015: Operator not applicable to this operand type
+UndeclaredOperandErrors.dpr(39,10) E2010: Incompatible types: 'Integer' and 'Char'
+UndeclaredOperandErrors.dpr(40,6) E2003: Undeclared identifier: 'Foo2'
+UndeclaredOperandErrors.dpr(40,19) E2015: Operator not applicable to this operand type
+UndeclaredOperandErrors.dpr(41,10) E2010: Incompatible types: 'Integer' and 'Char'
+UndeclaredOperandErrors.dpr(42,8) E2010: Incompatible types: 'Integer' and 'Char'
+UndeclaredOperandErrors.dpr(47,11) E2003: Undeclared identifier: 'Foo3'
+UndeclaredOperandErrors.dpr(47,25) E2029: 'END' expected but ')' found
+UndeclaredOperandErrors.dpr(52,8) E2003: Undeclared identifier: 'Foo4'
+UndeclaredOperandErrors.dpr(52,23) E2015: Operator not applicable to this operand type
+UndeclaredOperandErrors.dpr(53,8) E2003: Undeclared identifier: 'Foo5'
+UndeclaredOperandErrors.dpr(53,23) E2015: Operator not applicable to this operand type
+UndeclaredOperandErrors.dpr(54,8) E2003: Undeclared identifier: 'Foo6'
+UndeclaredOperandErrors.dpr(54,23) E2015: Operator not applicable to this operand type
+UndeclaredOperandErrors.dpr(55,8) E2003: Undeclared identifier: 'Foo7'
+UndeclaredOperandErrors.dpr(56,25) E2003: Undeclared identifier: 'Foo8'
+UndeclaredOperandErrors.dpr(57,8) E2003: Undeclared identifier: 'Foo9'
+UndeclaredOperandErrors.dpr(57,23) E2015: Operator not applicable to this operand type
+UndeclaredOperandErrors.dpr(58,8) E2003: Undeclared identifier: 'Foo10'
+UndeclaredOperandErrors.dpr(58,23) E2015: Operator not applicable to this operand type
+UndeclaredOperandErrors.dpr(59,8) E2003: Undeclared identifier: 'Foo11'
+UndeclaredOperandErrors.dpr(60,12) E2003: Undeclared identifier: 'Foo12'
+UndeclaredOperandErrors.dpr(60,23) E2015: Operator not applicable to this operand type
+UndeclaredOperandErrors.dpr(61,12) E2003: Undeclared identifier: 'Foo13'
+UndeclaredOperandErrors.dpr(62,9) E2003: Undeclared identifier: 'Foo14'
+UndeclaredOperandErrors.dpr(62,23) E2015: Operator not applicable to this operand type
+UndeclaredOperandErrors.dpr(63,8) E2003: Undeclared identifier: 'Foo15'
+UndeclaredOperandErrors.dpr(63,23) E2015: Operator not applicable to this operand type
+UndeclaredOperandErrors.dpr(64,8) E2010: Incompatible types: 'Integer' and 'Char'

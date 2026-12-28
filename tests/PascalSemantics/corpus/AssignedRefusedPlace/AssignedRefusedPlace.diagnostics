@@ -1,0 +1,56 @@
+AssignedRefusedPlace.dpr(19,37) E2008: Incompatible types
+AssignedRefusedPlace.dpr(20,38) E2008: Incompatible types
+AssignedRefusedPlace.dpr(20,57) E2010: Incompatible types: 'Integer' and 'Char'
+AssignedRefusedPlace.dpr(21,42) E2008: Incompatible types
+AssignedRefusedPlace.dpr(22,41) E2008: Incompatible types
+AssignedRefusedPlace.dpr(23,41) E2008: Incompatible types
+AssignedRefusedPlace.dpr(24,39) E2008: Incompatible types
+AssignedRefusedPlace.dpr(25,42) E2008: Incompatible types
+AssignedRefusedPlace.dpr(26,40) E2008: Incompatible types
+AssignedRefusedPlace.dpr(26,53) E2010: Incompatible types: 'Integer' and 'Char'
+AssignedRefusedPlace.dpr(27,44) E2008: Incompatible types
+AssignedRefusedPlace.dpr(28,40) E2008: Incompatible types
+AssignedRefusedPlace.dpr(28,58) E2010: Incompatible types: 'Integer' and 'Char'
+AssignedRefusedPlace.dpr(29,40) E2008: Incompatible types
+AssignedRefusedPlace.dpr(29,53) E2010: Incompatible types: 'Integer' and 'Char'
+AssignedRefusedPlace.dpr(30,44) E2008: Incompatible types
+AssignedRefusedPlace.dpr(30,54) E2010: Incompatible types: 'Integer' and 'Char'
+AssignedRefusedPlace.dpr(31,47) E2008: Incompatible types
+AssignedRefusedPlace.dpr(31,57) E2010: Incompatible types: 'Integer' and 'Char'
+AssignedRefusedPlace.dpr(32,43) E2003: Undeclared identifier: 'Lost'
+AssignedRefusedPlace.dpr(32,55) E2010: Incompatible types: 'Integer' and 'Char'
+AssignedRefusedPlace.dpr(33,48) E2003: Undeclared identifier: 'Lost2'
+AssignedRefusedPlace.dpr(33,70) E2008: Incompatible types
+AssignedRefusedPlace.dpr(34,47) E2008: Incompatible types
+AssignedRefusedPlace.dpr(35,38) E2008: Incompatible types
+AssignedRefusedPlace.dpr(35,56) E2008: Incompatible types
+AssignedRefusedPlace.dpr(36,64) E2008: Incompatible types
+AssignedRefusedPlace.dpr(37,40) E2036: Variable required
+AssignedRefusedPlace.dpr(38,45) E2036: Variable required
+AssignedRefusedPlace.dpr(38,55) E2010: Incompatible types: 'Integer' and 'Char'
+AssignedRefusedPlace.dpr(39,54) E2008: Incompatible types
+AssignedRefusedPlace.dpr(39,68) E2010: Incompatible types: 'Integer' and 'Char'
+AssignedRefusedPlace.dpr(41,3) E2008: Incompatible types
+AssignedRefusedPlace.dpr(44,3) E2008: Incompatible types
+AssignedRefusedPlace.dpr(46,3) E2008: Incompatible types
+AssignedRefusedPlace.dpr(48,3) E2008: Incompatible types
+AssignedRefusedPlace.dpr(50,3) E2008: Incompatible types
+AssignedRefusedPlace.dpr(52,3) E2008: Incompatible types
+AssignedRefusedPlace.dpr(54,3) E2008: Incompatible types
+AssignedRefusedPlace.dpr(56,3) E2008: Incompatible types
+AssignedRefusedPlace.dpr(58,3) E2008: Incompatible types
+AssignedRefusedPlace.dpr(60,3) E2008: Incompatible types
+AssignedRefusedPlace.dpr(62,3) E2008: Incompatible types
+AssignedRefusedPlace.dpr(64,3) E2008: Incompatible types
+AssignedRefusedPlace.dpr(66,3) E2008: Incompatible types
+AssignedRefusedPlace.dpr(68,3) E2008: Incompatible types
+AssignedRefusedPlace.dpr(70,3) E2008: Incompatible types
+AssignedRefusedPlace.dpr(72,3) E2008: Incompatible types
+AssignedRefusedPlace.dpr(73,56) E2008: Incompatible types
+AssignedRefusedPlace.dpr(74,3) E2008: Incompatible types
+AssignedRefusedPlace.dpr(76,3) E2036: Variable required
+AssignedRefusedPlace.dpr(78,3) E2036: Variable required
+AssignedRefusedPlace.dpr(80,3) E2008: Incompatible types
+AssignedRefusedPlace.dpr(82,3) E2008: Incompatible types
+AssignedRefusedPlace.dpr(83,45) E2003: Undeclared identifier: 'Lost4'
+AssignedRefusedPlace.dpr(84,3) E2008: Incompatible types

@@ -1,0 +1,21 @@
+ForcedSkipInRepeatWords.dpr(18,18) E2029: ')' expected but ',' found
+ForcedSkipInRepeatWords.dpr(19,17) E2029: 'ELSE' expected but ':=' found
+ForcedSkipInRepeatWords.dpr(27,18) E2029: ')' expected but ',' found
+ForcedSkipInRepeatWords.dpr(28,5) E2029: Expression expected but 'BEGIN' found
+ForcedSkipInRepeatWords.dpr(28,16) E2010: Incompatible types: 'Integer' and 'Char'
+ForcedSkipInRepeatWords.dpr(29,3) E2029: 'END' expected but 'UNTIL' found
+ForcedSkipInRepeatWords.dpr(36,18) E2029: ')' expected but ',' found
+ForcedSkipInRepeatWords.dpr(37,17) E2029: 'ELSE' expected but ':=' found
+ForcedSkipInRepeatWords.dpr(45,29) E2029: ')' expected but ',' found
+ForcedSkipInRepeatWords.dpr(46,5) E2012: Type of expression must be BOOLEAN
+ForcedSkipInRepeatWords.dpr(47,3) E2029: 'END' expected but 'UNTIL' found
+ForcedSkipInRepeatWords.dpr(56,22) E2029: ')' expected but ',' found
+ForcedSkipInRepeatWords.dpr(57,9) E2012: Type of expression must be BOOLEAN
+ForcedSkipInRepeatWords.dpr(58,7) E2029: 'END' expected but 'UNTIL' found
+ForcedSkipInRepeatWords.dpr(60,5) E2029: 'UNTIL' expected but 'END' found
+ForcedSkipInRepeatWords.dpr(61,3) E2029: Declaration expected but 'UNTIL' found
+ForcedSkipInRepeatWords.dpr(63,4) E2029: '.' expected but ';' found
+ForcedSkipInRepeatWords.dpr(69,20) E2029: ')' expected but ',' found
+ForcedSkipInRepeatWords.dpr(72,5) E2029: 'UNTIL' expected but 'END' found
+ForcedSkipInRepeatWords.dpr(73,5) E2029: Declaration expected but identifier 'I' found
+ForcedSkipInRepeatWords.dpr(76,4) W1011: Text after final 'END.' - ignored by compiler

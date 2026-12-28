@@ -1,0 +1,2 @@
+MainLabelAtEndOfFile.dpr(9,1) E2029: Statement expected but end of file found
+MainLabelAtEndOfFile.dpr(5,7) E2074: Label declared and referenced, but not set: 'L1'

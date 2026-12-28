@@ -1,0 +1,19 @@
+SetsOfOtherElements.dpr(17,22) E2008: Incompatible types
+SetsOfOtherElements.dpr(31,21) E2008: Incompatible types
+SetsOfOtherElements.dpr(34,8) E2008: Incompatible types
+SetsOfOtherElements.dpr(35,8) E2008: Incompatible types
+SetsOfOtherElements.dpr(36,8) E2008: Incompatible types
+SetsOfOtherElements.dpr(37,9) E2008: Incompatible types
+SetsOfOtherElements.dpr(38,9) E2008: Incompatible types
+SetsOfOtherElements.dpr(39,8) E2008: Incompatible types
+SetsOfOtherElements.dpr(40,9) E2008: Incompatible types
+SetsOfOtherElements.dpr(41,8) E2008: Incompatible types
+SetsOfOtherElements.dpr(42,9) E2008: Incompatible types
+SetsOfOtherElements.dpr(43,8) E2008: Incompatible types
+SetsOfOtherElements.dpr(44,9) E2008: Incompatible types
+SetsOfOtherElements.dpr(45,9) E2010: Incompatible types: 'TByteSet' and 'Set'
+SetsOfOtherElements.dpr(46,9) E2010: Incompatible types: 'TByteSet' and 'Set'
+SetsOfOtherElements.dpr(47,9) E2010: Incompatible types: 'TByteSet' and 'TCharSet'
+SetsOfOtherElements.dpr(48,10) E2010: Incompatible types: 'TCharSet' and 'TByteSet'
+SetsOfOtherElements.dpr(49,13) E2010: Incompatible types: 'TByteSet' and 'Set'
+SetsOfOtherElements.dpr(50,13) E2010: Incompatible types: 'TByteSet' and 'TCharSet'

@@ -1,0 +1,4 @@
+TypeAfterTypeRecordEnd.dpr(8,13) E2029: Identifier expected but 'PACKED' found
+TypeAfterTypeRecordEnd.dpr(8,27) E2029: ';' expected but 'END' found
+TypeAfterTypeRecordEnd.dpr(13,6) E2003: Undeclared identifier: 'TAfter'
+TypeAfterTypeRecordEnd.dpr(16,8) E2010: Incompatible types: 'Integer' and 'Char'

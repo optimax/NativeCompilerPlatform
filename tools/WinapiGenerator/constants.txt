@@ -1,0 +1,7 @@
+# The names the Windows SDK's headers define as constants that the metadata also gives an enumeration of their own, a name
+# a line: such an enumeration is never declared, its uses its integer type, so that the name is the constant, an
+# enumeration's member or a namespace's constant, as the SDK and Delphi's units have it. richedit.h's CFE_UNDERLINE is 4
+# (CFM_UNDERLINE), a member of the metadata's CFE_EFFECTS, while the metadata names its enumeration of the underline types
+# (CFU_UNDERLINE, CFU_UNDERLINEDOUBLE...) CFE_UNDERLINE too; Vcl.ComCtrls' property Underline: Boolean index CFE_UNDERLINE
+# needs the constant (TO-DO-PAS "Native Pascal: CFE_UNDERLINE and the Winapi Units' Other Constants Generated as Types").
+CFE_UNDERLINE

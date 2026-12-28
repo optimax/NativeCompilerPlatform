@@ -1,0 +1,35 @@
+LoneOverloadCalls.dpr(72,3) E2250: There is no overloaded version of 'M' that can be called with these arguments
+LoneOverloadCalls.dpr(88,6) W1012: Constant expression violates subrange bounds
+LoneOverloadCalls.dpr(98,3) E2250: There is no overloaded version of 'X' that can be called with these arguments
+LoneOverloadCalls.dpr(99,3) E2250: There is no overloaded version of 'X' that can be called with these arguments
+LoneOverloadCalls.dpr(100,8) E2250: There is no overloaded version of 'F' that can be called with these arguments
+LoneOverloadCalls.dpr(101,3) E2250: There is no overloaded version of 'V' that can be called with these arguments
+LoneOverloadCalls.dpr(102,3) E2250: There is no overloaded version of 'D' that can be called with these arguments
+LoneOverloadCalls.dpr(103,3) E2250: There is no overloaded version of 'Two' that can be called with these arguments
+LoneOverloadCalls.dpr(104,3) E2250: There is no overloaded version of 'Two' that can be called with these arguments
+LoneOverloadCalls.dpr(105,9) E2009: Incompatible types: 'Parameter lists differ'
+LoneOverloadCalls.dpr(107,5) E2034: Too many actual parameters
+LoneOverloadCalls.dpr(111,5) E2034: Too many actual parameters
+LoneOverloadCalls.dpr(112,5) E2250: There is no overloaded version of 'Two' that can be called with these arguments
+LoneOverloadCalls.dpr(113,3) E2250: There is no overloaded version of 'Y' that can be called with these arguments
+LoneOverloadCalls.dpr(121,8) E2250: There is no overloaded version of 'H' that can be called with these arguments
+LoneOverloadCalls.dpr(122,11) E2250: There is no overloaded version of 'H' that can be called with these arguments
+LoneOverloadCalls.dpr(123,9) E2250: There is no overloaded version of 'H' that can be called with these arguments
+LoneOverloadCalls.dpr(124,8) E2250: There is no overloaded version of 'H' that can be called with these arguments
+LoneOverloadCalls.dpr(125,6) E2250: There is no overloaded version of 'H' that can be called with these arguments
+LoneOverloadCalls.dpr(126,8) E2250: There is no overloaded version of 'H' that can be called with these arguments
+LoneOverloadCalls.dpr(129,8) E2250: There is no overloaded version of 'H' that can be called with these arguments
+LoneOverloadCalls.dpr(130,8) E2250: There is no overloaded version of 'P1' that can be called with these arguments
+LoneOverloadCalls.dpr(131,8) E2250: There is no overloaded version of 'H2' that can be called with these arguments
+LoneOverloadCalls.dpr(132,8) E2035: Not enough actual parameters
+LoneOverloadCalls.dpr(142,5) E2250: There is no overloaded version of 'M' that can be called with these arguments
+LoneOverloadCalls.dpr(143,11) E2250: There is no overloaded version of 'G' that can be called with these arguments
+LoneOverloadCalls.dpr(145,5) E2250: There is no overloaded version of 'V' that can be called with these arguments
+LoneOverloadCalls.dpr(154,3) E2250: There is no overloaded version of 'TakeR' that can be called with these arguments
+LoneOverloadCalls.dpr(156,12) E2010: Incompatible types: 'IInterface' and 'Integer'
+LoneOverloadCalls.dpr(161,9) E2250: There is no overloaded version of 'H' that can be called with these arguments
+LoneOverloadCalls.dpr(162,9) E2035: Not enough actual parameters
+LoneOverloadCalls.dpr(163,9) E2250: There is no overloaded version of 'H' that can be called with these arguments
+LoneOverloadCalls.dpr(164,9) E2035: Not enough actual parameters
+LoneOverloadCalls.dpr(167,5) E2250: There is no overloaded version of 'H' that can be called with these arguments
+LoneOverloadCalls.dpr(174,3) E2250: There is no overloaded version of 'Q' that can be called with these arguments

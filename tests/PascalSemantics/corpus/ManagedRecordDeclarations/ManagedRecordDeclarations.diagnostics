@@ -1,0 +1,66 @@
+ManagedRecordDeclarations.dpr(66,11) E2635: Declaring a managed record constant in const section is not allowed
+ManagedRecordDeclarations.dpr(70,11) E2635: Declaring a managed record constant in const section is not allowed
+ManagedRecordDeclarations.dpr(102,10) E2635: Declaring a managed record constant in const section is not allowed
+ManagedRecordDeclarations.dpr(103,10) E2635: Declaring a managed record constant in const section is not allowed
+ManagedRecordDeclarations.dpr(104,10) E2635: Declaring a managed record constant in const section is not allowed
+ManagedRecordDeclarations.dpr(105,10) E2635: Declaring a managed record constant in const section is not allowed
+ManagedRecordDeclarations.dpr(106,10) E2635: Declaring a managed record constant in const section is not allowed
+ManagedRecordDeclarations.dpr(107,10) E2635: Declaring a managed record constant in const section is not allowed
+ManagedRecordDeclarations.dpr(108,12) E2635: Declaring a managed record constant in const section is not allowed
+ManagedRecordDeclarations.dpr(109,14) E2635: Declaring a managed record constant in const section is not allowed
+ManagedRecordDeclarations.dpr(110,21) E2635: Declaring a managed record constant in const section is not allowed
+ManagedRecordDeclarations.dpr(115,10) E2635: Declaring a managed record constant in const section is not allowed
+ManagedRecordDeclarations.dpr(116,10) E2635: Declaring a managed record constant in const section is not allowed
+ManagedRecordDeclarations.dpr(116,35) E2010: Incompatible types: 'Integer' and 'Char'
+ManagedRecordDeclarations.dpr(117,10) E2635: Declaring a managed record constant in const section is not allowed
+ManagedRecordDeclarations.dpr(118,6) E2003: Undeclared identifier: 'M0'
+ManagedRecordDeclarations.dpr(119,6) E2003: Undeclared identifier: 'M1'
+ManagedRecordDeclarations.dpr(119,17) E2635: Declaring a managed record constant in const section is not allowed
+ManagedRecordDeclarations.dpr(122,10) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarations.dpr(123,10) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarations.dpr(124,10) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarations.dpr(125,14) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarations.dpr(127,16) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarations.dpr(128,10) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarations.dpr(128,35) E2010: Incompatible types: 'Integer' and 'Char'
+ManagedRecordDeclarations.dpr(132,10) E2634: Declaring a managed record with absolute directive is not allowed
+ManagedRecordDeclarations.dpr(133,10) E2634: Declaring a managed record with absolute directive is not allowed
+ManagedRecordDeclarations.dpr(134,10) E2634: Declaring a managed record with absolute directive is not allowed
+ManagedRecordDeclarations.dpr(135,12) E2634: Declaring a managed record with absolute directive is not allowed
+ManagedRecordDeclarations.dpr(138,10) E2634: Declaring a managed record with absolute directive is not allowed
+ManagedRecordDeclarations.dpr(138,30) E2003: Undeclared identifier: 'Missing2'
+ManagedRecordDeclarations.dpr(139,10) E2634: Declaring a managed record with absolute directive is not allowed
+ManagedRecordDeclarations.dpr(140,23) E2088: Variable name expected
+ManagedRecordDeclarations.dpr(141,23) E2088: Variable name expected
+ManagedRecordDeclarations.dpr(142,6) E2003: Undeclared identifier: 'M6'
+ManagedRecordDeclarations.dpr(143,6) E2003: Undeclared identifier: 'M7'
+ManagedRecordDeclarations.dpr(143,17) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarations.dpr(146,8) E2653: Declaring a managed record threadvar is not allowed
+ManagedRecordDeclarations.dpr(147,8) E2653: Declaring a managed record threadvar is not allowed
+ManagedRecordDeclarations.dpr(148,8) E2653: Declaring a managed record threadvar is not allowed
+ManagedRecordDeclarations.dpr(151,8) E2653: Declaring a managed record threadvar is not allowed
+ManagedRecordDeclarations.dpr(152,8) E2653: Declaring a managed record threadvar is not allowed
+ManagedRecordDeclarations.dpr(153,9) E2653: Declaring a managed record threadvar is not allowed
+ManagedRecordDeclarations.dpr(154,8) E2653: Declaring a managed record threadvar is not allowed
+ManagedRecordDeclarations.dpr(155,9) E2653: Declaring a managed record threadvar is not allowed
+ManagedRecordDeclarations.dpr(158,13) E2653: Declaring a managed record threadvar is not allowed
+ManagedRecordDeclarations.dpr(159,11) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarations.dpr(160,11) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarations.dpr(160,32) E2194: Cannot initialize thread local variables
+ManagedRecordDeclarations.dpr(160,38) E2008: Incompatible types
+ManagedRecordDeclarations.dpr(161,18) E2194: Cannot initialize thread local variables
+ManagedRecordDeclarations.dpr(162,23) E2194: Cannot initialize thread local variables
+ManagedRecordDeclarations.dpr(162,25) E2008: Incompatible types
+ManagedRecordDeclarations.dpr(163,11) E2190: Thread local variables cannot be ABSOLUTE
+ManagedRecordDeclarations.dpr(164,16) E2190: Thread local variables cannot be ABSOLUTE
+ManagedRecordDeclarations.dpr(164,37) E2003: Undeclared identifier: 'Missing8'
+ManagedRecordDeclarations.dpr(165,11) E2190: Thread local variables cannot be ABSOLUTE
+ManagedRecordDeclarations.dpr(166,6) E2003: Undeclared identifier: 'M9'
+ManagedRecordDeclarations.dpr(167,7) E2003: Undeclared identifier: 'M10'
+ManagedRecordDeclarations.dpr(167,18) E2653: Declaring a managed record threadvar is not allowed
+ManagedRecordDeclarations.dpr(171,10) E2635: Declaring a managed record constant in const section is not allowed
+ManagedRecordDeclarations.dpr(173,10) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarations.dpr(175,10) E2634: Declaring a managed record with absolute directive is not allowed
+ManagedRecordDeclarations.dpr(176,10) E2634: Declaring a managed record with absolute directive is not allowed
+ManagedRecordDeclarations.dpr(177,10) E2634: Declaring a managed record with absolute directive is not allowed
+ManagedRecordDeclarations.dpr(181,12) E2635: Declaring a managed record constant in const section is not allowed

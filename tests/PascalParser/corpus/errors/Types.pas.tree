@@ -1,0 +1,49 @@
+! 12,9 E2029: ',' or ':' expected but '=' found
+! 16,13 E2029: ',' or ':' expected but '=' found
+! 17,12 E2029: ',' or ':' expected but identifier 'Integer' found
+! 21,12 E2029: ',' or ':' expected but '=' found
+! 23,13 E2029: ',' or ':' expected but '=' found
+! 23,26 E2029: ']' expected but 'OF' found
+! 25,9 E2029: ',' or ':' expected but '=' found
+! 29,1 E2029: 'END' expected but 'IMPLEMENTATION' found
+Unit
+  unit
+  QualifiedName(QualifiedName(Corpus . Errors) . Types)
+  ;
+  InterfaceSection
+    interface
+    TypeSection
+      type
+      TypeDeclaration
+        TOpen
+        =
+        ClassType
+          class
+          VarDeclaration(FValue : Integer ;)
+          RoutineDeclaration(RoutineHeading(procedure Show ;))
+          VarDeclaration(TNext ?: RecordType(record VarDeclaration(X , Y : Integer ;) end) ;)
+          VarDeclaration
+            TBadField
+            ?:
+            ClassType(class VarDeclaration(FValue ?, Integer ?, FOther : StringType(string) ;) end)
+            ;
+          VarDeclaration
+            TBadEnum
+            ?:
+            EnumType(( EnumMember(Red) , EnumMember(?Identifier) , EnumMember(Blue) ))
+            ;
+          VarDeclaration(TBadArray ?: ArrayType(array [ SubrangeType(0 .. 9) ?] of Integer) ;)
+          VarDeclaration(TFine ?: ClassType(class RoutineDeclaration(RoutineHeading(procedure Run ;)) end) ;)
+          ?end
+        ?;
+  ImplementationSection
+    implementation
+    RoutineDeclaration
+      RoutineHeading(procedure QualifiedName(TOpen . Show) ;)
+      RoutineBody(Compound(begin Empty end) ;)
+    RoutineDeclaration
+      RoutineHeading(procedure QualifiedName(TFine . Run) ;)
+      RoutineBody(Compound(begin Empty end) ;)
+  end
+  .
+  

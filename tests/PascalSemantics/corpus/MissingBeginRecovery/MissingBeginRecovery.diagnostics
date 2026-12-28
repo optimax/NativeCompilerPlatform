@@ -1,0 +1,6 @@
+MissingBeginRecovery.dpr(13,22) E2070: Unknown directive: 'Foo'
+MissingBeginRecovery.dpr(18,3) E2029: Declaration expected but identifier 'WriteLn' found
+MissingBeginRecovery.dpr(21,14) E2029: ';' expected but ':=' found
+MissingBeginRecovery.dpr(27,3) E2029: Declaration expected but 'CASE' found
+MissingBeginRecovery.dpr(30,3) E2029: Declaration expected but identifier 'WriteLn' found
+MissingBeginRecovery.dpr(31,4) E2029: '.' expected but ';' found

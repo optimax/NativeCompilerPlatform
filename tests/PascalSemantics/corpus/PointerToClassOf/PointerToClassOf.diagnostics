@@ -1,0 +1,24 @@
+PointerToClassOf.dpr(16,9) E2029: Identifier expected but 'CLASS' found
+PointerToClassOf.dpr(17,9) E2029: Identifier expected but 'ARRAY' found
+PointerToClassOf.dpr(18,9) E2029: Identifier expected but 'SET' found
+PointerToClassOf.dpr(19,9) E2029: Identifier expected but '(' found
+PointerToClassOf.dpr(20,9) E2029: Identifier expected but 'CLASS' found
+PointerToClassOf.dpr(21,6) E2029: ';' expected but '=' found
+PointerToClassOf.dpr(22,9) E2029: Identifier expected but 'CLASS' found
+PointerToClassOf.dpr(22,26) E2029: ';' expected but identifier 'Y' found
+PointerToClassOf.dpr(23,9) E2029: Identifier expected but 'CLASS' found
+PointerToClassOf.dpr(26,9) E2029: Identifier expected but number found
+PointerToClassOf.dpr(27,6) E2029: ';' expected but '=' found
+PointerToClassOf.dpr(28,9) E2029: Identifier expected but 'TYPE' found
+PointerToClassOf.dpr(19,10) E2003: Undeclared identifier: 'A'
+PointerToClassOf.dpr(21,3) E2003: Undeclared identifier: 'T1'
+PointerToClassOf.dpr(23,15) E2003: Undeclared identifier: 'X'
+PointerToClassOf.dpr(27,3) E2003: Undeclared identifier: 'T2'
+PointerToClassOf.dpr(28,21) E2029: '=' expected but ';' found
+PointerToClassOf.dpr(31,9) E2029: Identifier expected but 'CLASS' found
+PointerToClassOf.dpr(34,9) E2029: Identifier expected but 'DISPINTERFACE' found
+PointerToClassOf.dpr(34,23) E2029: ';' expected but 'END' found
+PointerToClassOf.dpr(37,8) E2029: Identifier expected but 'CLASS' found
+PointerToClassOf.dpr(39,7) E2029: Identifier expected but 'CLASS' found
+PointerToClassOf.dpr(46,9) E2010: Incompatible types: 'Pointer' and 'PK'
+PointerToClassOf.dpr(51,3) E2003: Undeclared identifier: 'Missing'

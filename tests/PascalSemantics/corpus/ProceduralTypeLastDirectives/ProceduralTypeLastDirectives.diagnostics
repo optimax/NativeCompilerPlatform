@@ -1,0 +1,9 @@
+ProceduralTypeLastDirectives.dpr(10,24) E2070: Unknown directive: 'Foo'
+ProceduralTypeLastDirectives.dpr(13,3) E2070: Unknown directive: 'TD'
+ProceduralTypeLastDirectives.dpr(16,28) E2070: Unknown directive: 'Bar'
+ProceduralTypeLastDirectives.dpr(17,32) E1030: Invalid compiler directive: 'cdecl'
+ProceduralTypeLastDirectives.dpr(17,47) E2029: 'END' expected but ';' found
+ProceduralTypeLastDirectives.dpr(18,35) E1030: Invalid compiler directive: 'Baz'
+ProceduralTypeLastDirectives.dpr(18,48) E2029: '=' expected but 'OF' found
+ProceduralTypeLastDirectives.dpr(19,38) E1030: Invalid compiler directive: 'stdcall'
+ProceduralTypeLastDirectives.dpr(24,3) E2004: Identifier redeclared: 'U'

@@ -1,0 +1,12 @@
+ForcedSkipInRepeatEnd.dpr(17,18) E2029: ')' expected but ',' found
+ForcedSkipInRepeatEnd.dpr(18,7) E2064: Left side cannot be assigned to
+ForcedSkipInRepeatEnd.dpr(19,3) E2029: 'END' expected but 'UNTIL' found
+ForcedSkipInRepeatEnd.dpr(26,18) E2029: ')' expected but ',' found
+ForcedSkipInRepeatEnd.dpr(27,3) E2029: Expression expected but 'END' found
+ForcedSkipInRepeatEnd.dpr(28,3) E2029: Declaration expected but identifier 'I' found
+ForcedSkipInRepeatEnd.dpr(29,4) E2029: '.' expected but ';' found
+ForcedSkipInRepeatEnd.dpr(33,8) E2010: Incompatible types: 'Integer' and 'Char'
+ForcedSkipInRepeatEnd.dpr(39,18) E2029: ')' expected but ',' found
+ForcedSkipInRepeatEnd.dpr(40,3) E2029: Expression expected but 'END' found
+ForcedSkipInRepeatEnd.dpr(41,3) E2029: Declaration expected but identifier 'I' found
+ForcedSkipInRepeatEnd.dpr(42,4) W1011: Text after final 'END.' - ignored by compiler

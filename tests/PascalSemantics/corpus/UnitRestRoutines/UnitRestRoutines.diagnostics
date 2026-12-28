@@ -1,0 +1,4 @@
+RestRoutinesUnit.pas(14,4) E2029: '.' expected but ';' found
+RestRoutinesUnit.pas(18,3) E2003: Undeclared identifier: 'X'
+RestRoutinesUnit.pas(22,7) E2003: Undeclared identifier: 'Undef'
+UnitRestRoutines.dpr(9,3) F2063: Could not compile used unit 'RestRoutinesUnit.pas'

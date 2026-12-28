@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The helper library both stages compile (Plan §16, item 22): the native-only operations on object, as C# 14
+       extension members. It references nothing beyond the class library. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>System</RootNamespace>
+  </PropertyGroup>
+</Project>

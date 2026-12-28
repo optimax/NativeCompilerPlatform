@@ -1,0 +1,9 @@
+SysInitTypes.dpr(12,18) E2010: Incompatible types: 'Boolean' and 'Integer'
+SysInitTypes.dpr(13,30) E2010: Incompatible types: 'Boolean' and 'Pointer'
+SysInitTypes.dpr(14,24) E2010: Incompatible types: 'UInt64' and 'Char'
+SysInitTypes.dpr(15,8) E2010: Incompatible types: 'Pointer' and 'UInt64'
+SysInitTypes.dpr(16,14) E2009: Incompatible types: 'Parameter lists differ'
+SysInitTypes.dpr(17,24) E2010: Incompatible types: 'TDLLProcEx' and 'Integer'
+SysInitTypes.dpr(18,11) E2003: Undeclared identifier: 'Nothing'
+SysInitTypes.dpr(19,11) E2029: '.' expected but ':=' found
+SysInitTypes.dpr(20,18) E2029: '.' expected but ')' found

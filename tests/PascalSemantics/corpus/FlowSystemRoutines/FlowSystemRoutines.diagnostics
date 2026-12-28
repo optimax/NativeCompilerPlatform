@@ -1,0 +1,13 @@
+FlowSystemRoutines.dpr(16,3) H2077: Value assigned to 'I' never used
+FlowSystemRoutines.dpr(24,11) H2077: Value assigned to 'I' never used
+FlowSystemRoutines.dpr(30,3) H2077: Value assigned to 'I' never used
+FlowSystemRoutines.dpr(38,12) H2077: Value assigned to 'I' never used
+FlowSystemRoutines.dpr(44,3) H2077: Value assigned to 'P' never used
+FlowSystemRoutines.dpr(52,7) H2077: Value assigned to 'P' never used
+FlowSystemRoutines.dpr(58,3) H2077: Value assigned to 'P' never used
+FlowSystemRoutines.dpr(149,11) W1036: Variable 'P' might not have been initialized
+FlowSystemRoutines.dpr(162,10) W1057: Implicit string cast from 'ShortString' to 'string'
+FlowSystemRoutines.dpr(162,7) W1036: Variable 'I' might not have been initialized
+FlowSystemRoutines.dpr(170,13) H2077: Value assigned to 'I' never used
+FlowSystemRoutines.dpr(169,3) H2077: Value assigned to 'I' never used
+FlowSystemRoutines.dpr(185,11) W1036: Variable 'P' might not have been initialized

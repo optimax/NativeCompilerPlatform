@@ -1,0 +1,24 @@
+FieldAbsolute.dpr(16,16) E2029: ';' expected but identifier 'absolute' found
+FieldAbsolute.dpr(17,3) E2029: Type expected but 'END' found
+FieldAbsolute.dpr(21,16) E2029: ';' expected but identifier 'absolute' found
+FieldAbsolute.dpr(22,7) E2029: ',' or ':' expected but identifier 'X' found
+FieldAbsolute.dpr(23,3) E2029: Type expected but 'END' found
+FieldAbsolute.dpr(27,16) E2029: ';' expected but identifier 'absolute' found
+FieldAbsolute.dpr(27,27) E2029: ',' or ':' expected but identifier 'Q' found
+FieldAbsolute.dpr(28,3) E2029: Type expected but 'END' found
+FieldAbsolute.dpr(32,16) E2029: ';' expected but identifier 'absolute' found
+FieldAbsolute.dpr(38,16) E2029: ';' expected but identifier 'absolute' found
+FieldAbsolute.dpr(39,7) E2029: ',' or ':' expected but identifier 'Byte' found
+FieldAbsolute.dpr(40,3) E2029: Type expected but 'END' found
+FieldAbsolute.dpr(45,19) E2029: ';' expected but identifier 'absolute' found
+FieldAbsolute.dpr(46,10) E2029: Type expected but ')' found
+FieldAbsolute.dpr(51,16) E2029: ';' expected but identifier 'absolute' found
+FieldAbsolute.dpr(52,3) E2029: ',' or ':' expected but 'END' found
+FieldAbsolute.dpr(56,16) E2029: ';' expected but identifier 'absolute' found
+FieldAbsolute.dpr(57,16) E2029: ';' expected but identifier 'absolute' found
+FieldAbsolute.dpr(58,3) E2029: Type expected but 'END' found
+FieldAbsolute.dpr(62,6) E2029: ',' or ':' expected but ';' found
+FieldAbsolute.dpr(64,5) E2029: ',' or ':' expected but identifier 'W' found
+FieldAbsolute.dpr(69,5) E2029: ',' or ':' expected but identifier 'Integer' found
+FieldAbsolute.dpr(70,4) E2029: ',' or ':' expected but ';' found
+FieldAbsolute.dpr(71,1) E2029: Type expected but 'BEGIN' found

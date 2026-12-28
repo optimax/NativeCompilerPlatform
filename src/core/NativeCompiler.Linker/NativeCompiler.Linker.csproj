@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The link step: COFF objects to an executable with the pinned lld-link (Plan §9.2). -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\NativeCompiler.FrontendContract\NativeCompiler.FrontendContract.csproj" />
+    <ProjectReference Include="..\NativeCompiler.LLVM\NativeCompiler.LLVM.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,5 @@
+OverloadUnitOrderReversed.dpr(20,8) E2251: Ambiguous overloaded call to 'StrLen'
+OverloadUnitOrderReversed.dpr(21,8) E2251: Ambiguous overloaded call to 'P'
+OverloadUnitOrderReversed.dpr(21,8) W1000: Symbol 'P' is deprecated: 'Second'
+OverloadUnitOrderReversed.dpr(23,5) E2250: There is no overloaded version of 'Q' that can be called with these arguments
+OverloadUnitOrderReversed.dpr(24,5) E2010: Incompatible types: 'Boolean' and 'string'

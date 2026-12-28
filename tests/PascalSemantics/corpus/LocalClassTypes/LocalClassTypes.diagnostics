@@ -1,0 +1,22 @@
+LocalClassTypes.dpr(19,3) E2059: Local class, interface or object types not allowed
+LocalClassTypes.dpr(26,5) E2059: Local class, interface or object types not allowed
+LocalClassTypes.dpr(37,10) E2059: Local class, interface or object types not allowed
+LocalClassTypes.dpr(39,5) E2059: Local class, interface or object types not allowed
+LocalClassTypes.dpr(42,5) E2059: Local class, interface or object types not allowed
+LocalClassTypes.dpr(45,18) E2059: Local class, interface or object types not allowed
+LocalClassTypes.dpr(47,21) E2059: Local class, interface or object types not allowed
+LocalClassTypes.dpr(49,15) E2059: Local class, interface or object types not allowed
+LocalClassTypes.dpr(51,18) E2059: Local class, interface or object types not allowed
+LocalClassTypes.dpr(53,20) E2059: Local class, interface or object types not allowed
+LocalClassTypes.dpr(56,3) E2059: Local class, interface or object types not allowed
+LocalClassTypes.dpr(58,3) E2059: Local class, interface or object types not allowed
+LocalClassTypes.dpr(60,3) E2059: Local class, interface or object types not allowed
+LocalClassTypes.dpr(66,3) E2594: Parameterized type can not be declared in procedure local scope
+LocalClassTypes.dpr(67,3) E2059: Local class, interface or object types not allowed
+LocalClassTypes.dpr(68,3) E2594: Parameterized type can not be declared in procedure local scope
+LocalClassTypes.dpr(71,3) E2594: Parameterized type can not be declared in procedure local scope
+LocalClassTypes.dpr(72,3) E2594: Parameterized type can not be declared in procedure local scope
+LocalClassTypes.dpr(81,5) E2059: Local class, interface or object types not allowed
+LocalClassTypes.dpr(91,5) E2059: Local class, interface or object types not allowed
+LocalClassTypes.dpr(93,8) E2059: Local class, interface or object types not allowed
+LocalClassTypes.dpr(91,15) E2065: Unsatisfied forward or external declaration: 'TX.M'

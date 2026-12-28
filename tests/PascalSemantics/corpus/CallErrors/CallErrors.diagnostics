@@ -1,0 +1,15 @@
+CallErrors.dpr(61,3) E2250: There is no overloaded version of 'Show' that can be called with these arguments
+CallErrors.dpr(62,3) E2251: Ambiguous overloaded call to 'Both'
+CallErrors.dpr(63,14) E2034: Too many actual parameters
+CallErrors.dpr(64,3) E2035: Not enough actual parameters
+CallErrors.dpr(65,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallErrors.dpr(66,10) E2033: Types of actual and formal var parameters must be identical: Integer and Word
+CallErrors.dpr(67,10) E2197: Constant object cannot be passed as var parameter
+CallErrors.dpr(68,9) W1012: Constant expression violates subrange bounds
+CallErrors.dpr(69,8) E2089: Invalid typecast
+CallErrors.dpr(70,17) E2015: Operator not applicable to this operand type
+CallErrors.dpr(71,13) E2015: Operator not applicable to this operand type
+CallErrors.dpr(72,12) E2008: Incompatible types
+CallErrors.dpr(73,11) E2054: Illegal type in Write/Writeln statement
+CallErrors.dpr(74,8) E2003: Undeclared identifier: 'Missing'
+CallErrors.dpr(75,3) E2251: Ambiguous overloaded call to 'Pick'

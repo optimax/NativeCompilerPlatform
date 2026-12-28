@@ -1,0 +1,20 @@
+FlowDeclaredNeverUsed.dpr(24,3) H2164: Variable 'A' is declared but never used in 'Unused1'
+FlowDeclaredNeverUsed.dpr(25,3) H2164: Variable 'S' is declared but never used in 'Unused1'
+FlowDeclaredNeverUsed.dpr(26,3) H2164: Variable 'R' is declared but never used in 'Unused1'
+FlowDeclaredNeverUsed.dpr(27,3) H2164: Variable 'O' is declared but never used in 'Unused1'
+FlowDeclaredNeverUsed.dpr(28,3) H2164: Variable 'D' is declared but never used in 'Unused1'
+FlowDeclaredNeverUsed.dpr(29,3) H2164: Variable 'Arr' is declared but never used in 'Unused1'
+FlowDeclaredNeverUsed.dpr(30,3) H2164: Variable 'P' is declared but never used in 'Unused1'
+FlowDeclaredNeverUsed.dpr(36,6) H2164: Variable 'J' is declared but never used in 'Unused2'
+FlowDeclaredNeverUsed.dpr(36,9) H2164: Variable 'K' is declared but never used in 'Unused2'
+FlowDeclaredNeverUsed.dpr(44,3) H2164: Variable 'Q' is declared but never used in 'Unused3'
+FlowDeclaredNeverUsed.dpr(55,5) H2164: Variable 'NestedVar' is declared but never used in 'Nested'
+FlowDeclaredNeverUsed.dpr(51,3) H2164: Variable 'OuterVar' is declared but never used in 'Outer'
+FlowDeclaredNeverUsed.dpr(65,3) H2164: Variable 'MV' is declared but never used in 'TFoo.M'
+FlowDeclaredNeverUsed.dpr(71,3) H2164: Variable 'CV' is declared but never used in 'TFoo.CM'
+FlowDeclaredNeverUsed.dpr(78,7) H2077: Value assigned to 'IW' never used
+FlowDeclaredNeverUsed.dpr(80,1) H2164: Variable 'IV' is declared but never used in 'InlineVars'
+FlowDeclaredNeverUsed.dpr(87,3) H2077: Value assigned to 'WV' never used
+FlowDeclaredNeverUsed.dpr(93,3) H2077: Value assigned to 'GOnlyWritten' never used
+FlowDeclaredNeverUsed.dpr(97,1) H2164: Variable 'MainInline' is declared but never used in 'FlowDeclaredNeverUsed'
+FlowDeclaredNeverUsed.dpr(18,3) H2164: Variable 'GUnused' is declared but never used in 'FlowDeclaredNeverUsed'

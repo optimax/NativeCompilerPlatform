@@ -1,0 +1,52 @@
+InterfaceClassMembers.dpr(21,5) E2029: 'END' expected but 'CLASS' found
+InterfaceClassMembers.dpr(35,5) E2029: 'END' expected but 'CLASS' found
+InterfaceClassMembers.dpr(45,5) E2029: 'END' expected but 'CLASS' found
+InterfaceClassMembers.dpr(57,5) E2029: 'END' expected but 'CLASS' found
+InterfaceClassMembers.dpr(66,5) E2029: 'END' expected but 'CLASS' found
+InterfaceClassMembers.dpr(75,5) E2029: 'END' expected but 'CLASS' found
+InterfaceClassMembers.dpr(89,5) E2029: 'END' expected but 'CLASS' found
+InterfaceClassMembers.dpr(96,5) E2229: A dispinterface type requires an interface identification
+InterfaceClassMembers.dpr(97,5) E2029: 'END' expected but 'CLASS' found
+InterfaceClassMembers.dpr(105,5) E2029: 'END' expected but 'CLASS' found
+InterfaceClassMembers.dpr(117,5) E2086: Type 'IOper' is not yet completely defined
+InterfaceClassMembers.dpr(28,3) E2291: Missing implementation of interface method IProc.B
+InterfaceClassMembers.dpr(124,5) E2029: 'END' expected but 'CLASS' found
+InterfaceClassMembers.dpr(131,5) E2029: 'END' expected but 'CLASS' found
+InterfaceClassMembers.dpr(132,5) E2029: ';' expected but 'VAR' found
+InterfaceClassMembers.dpr(143,5) E2029: 'END' expected but 'CLASS' found
+InterfaceClassMembers.dpr(144,5) E2029: ';' expected but 'CONST' found
+InterfaceClassMembers.dpr(155,5) E2029: 'END' expected but 'CLASS' found
+InterfaceClassMembers.dpr(156,5) E2029: ';' expected but 'CONSTRUCTOR' found
+InterfaceClassMembers.dpr(158,5) E2003: Undeclared identifier: 'Create'
+InterfaceClassMembers.dpr(164,5) E2029: 'END' expected but 'CLASS' found
+InterfaceClassMembers.dpr(165,5) E2029: ';' expected but 'DESTRUCTOR' found
+InterfaceClassMembers.dpr(167,5) E2003: Undeclared identifier: 'Destroy'
+InterfaceClassMembers.dpr(173,5) E2029: 'END' expected but 'CLASS' found
+InterfaceClassMembers.dpr(174,5) E2029: ';' expected but 'TYPE' found
+InterfaceClassMembers.dpr(185,5) E2029: 'END' expected but 'CLASS' found
+InterfaceClassMembers.dpr(188,35) E2086: Type 'IFwd' is not yet completely defined
+InterfaceClassMembers.dpr(195,5) E2029: 'END' expected but 'CLASS' found
+InterfaceClassMembers.dpr(200,25) E2003: Undeclared identifier: 'IMissing'
+InterfaceClassMembers.dpr(201,20) E2003: Undeclared identifier: 'TMissing'
+InterfaceClassMembers.dpr(202,5) E2029: 'END' expected but 'CLASS' found
+InterfaceClassMembers.dpr(207,32) E2228: A dispinterface type cannot have an ancestor interface
+InterfaceClassMembers.dpr(208,5) E2229: A dispinterface type requires an interface identification
+InterfaceClassMembers.dpr(209,5) E2029: 'END' expected but 'CLASS' found
+InterfaceClassMembers.dpr(216,5) E2029: 'END' expected but 'CLASS' found
+InterfaceClassMembers.dpr(220,5) E2004: Identifier redeclared: 'IAgain'
+InterfaceClassMembers.dpr(228,5) E2029: 'END' expected but 'CLASS' found
+InterfaceClassMembers.dpr(232,5) E2029: 'END' expected but 'CLASS' found
+InterfaceClassMembers.dpr(236,5) E2029: ';' expected but 'CONST' found
+InterfaceClassMembers.dpr(187,5) E2086: Type 'IFwd' is not yet completely defined
+InterfaceClassMembers.dpr(197,5) E2086: Type 'IEnd' is not yet completely defined
+InterfaceClassMembers.dpr(204,5) E2086: Type 'IHeritage' is not yet completely defined
+InterfaceClassMembers.dpr(211,5) E2086: Type 'IDispAncestor' is not yet completely defined
+InterfaceClassMembers.dpr(228,12) E2086: Type 'ILine' is not yet completely defined
+InterfaceClassMembers.dpr(236,5) E2086: Type 'IConstParams' is not yet completely defined
+InterfaceClassMembers.dpr(222,3) E2291: Missing implementation of interface method IAgain.Z
+InterfaceClassMembers.dpr(238,5) E2029: '=' expected but ',' found
+InterfaceClassMembers.dpr(239,5) E2003: Undeclared identifier: 'R'
+InterfaceClassMembers.dpr(240,5) E2029: ';' expected but ':' found
+InterfaceClassMembers.dpr(242,5) E2029: '=' expected but ')' found
+InterfaceClassMembers.dpr(245,5) E2026: Constant expression expected
+InterfaceClassMembers.dpr(241,5) E2004: Identifier redeclared: 'TCls'

@@ -1,0 +1,18 @@
+FieldsAfterMethods.dpr(17,5) E2169: Field definition not allowed after methods or properties
+FieldsAfterMethods.dpr(20,5) E2169: Field definition not allowed after methods or properties
+FieldsAfterMethods.dpr(23,5) E2169: Field definition not allowed after methods or properties
+FieldsAfterMethods.dpr(43,15) E2037: Declaration of 'V' differs from previous declaration
+FieldsAfterMethods.dpr(43,18) E2169: Field definition not allowed after methods or properties
+FieldsAfterMethods.dpr(45,37) E2029: 'END' expected but 'INLINE' found
+FieldsAfterMethods.dpr(52,5) E2169: Field definition not allowed after methods or properties
+FieldsAfterMethods.dpr(58,5) E2169: Field definition not allowed after methods or properties
+FieldsAfterMethods.dpr(61,5) E2169: Field definition not allowed after methods or properties
+FieldsAfterMethods.dpr(61,43) E2169: Field definition not allowed after methods or properties
+FieldsAfterMethods.dpr(63,5) E2169: Field definition not allowed after methods or properties
+FieldsAfterMethods.dpr(69,5) E2169: Field definition not allowed after methods or properties
+FieldsAfterMethods.dpr(71,5) E2169: Field definition not allowed after methods or properties
+FieldsAfterMethods.dpr(75,5) E2169: Field definition not allowed after methods or properties
+FieldsAfterMethods.dpr(33,15) H2219: Private symbol 'M5' declared but never used
+FieldsAfterMethods.dpr(35,5) H2219: Private symbol 'K' declared but never used
+FieldsAfterMethods.dpr(73,5) H2219: Private symbol 'D' declared but never used
+FieldsAfterMethods.dpr(74,20) H2219: Private symbol 'Add' declared but never used

@@ -1,0 +1,30 @@
+RecordVirtualOtherDirective.dpr(11,18) E2379: Virtual methods not allowed in record types
+RecordVirtualOtherDirective.dpr(11,34) E2029: ',' or ':' expected but ';' found
+RecordVirtualOtherDirective.dpr(12,5) E2058: Class, interface and object types only allowed in type section
+RecordVirtualOtherDirective.dpr(15,6) E2029: ',' or ':' expected but '=' found
+RecordVirtualOtherDirective.dpr(16,5) E2433: Method declarations not allowed in anonymous record or local record type
+RecordVirtualOtherDirective.dpr(16,18) E2379: Virtual methods not allowed in record types
+RecordVirtualOtherDirective.dpr(16,32) E2029: ',' or ':' expected but ';' found
+RecordVirtualOtherDirective.dpr(17,5) E2058: Class, interface and object types only allowed in type section
+RecordVirtualOtherDirective.dpr(17,36) E2168: Field or method identifier expected
+RecordVirtualOtherDirective.dpr(19,6) E2029: ',' or ':' expected but '=' found
+RecordVirtualOtherDirective.dpr(20,5) E2433: Method declarations not allowed in anonymous record or local record type
+RecordVirtualOtherDirective.dpr(20,18) E2379: Virtual methods not allowed in record types
+RecordVirtualOtherDirective.dpr(20,32) E2029: ',' or ':' expected but ';' found
+RecordVirtualOtherDirective.dpr(21,5) E2058: Class, interface and object types only allowed in type section
+RecordVirtualOtherDirective.dpr(23,6) E2029: ',' or ':' expected but '=' found
+RecordVirtualOtherDirective.dpr(24,5) E2433: Method declarations not allowed in anonymous record or local record type
+RecordVirtualOtherDirective.dpr(24,18) E2379: Virtual methods not allowed in record types
+RecordVirtualOtherDirective.dpr(24,32) E2029: ',' or ':' expected but ';' found
+RecordVirtualOtherDirective.dpr(25,5) E2058: Class, interface and object types only allowed in type section
+RecordVirtualOtherDirective.dpr(25,20) E2029: ',' or ':' expected but identifier 'Add' found
+RecordVirtualOtherDirective.dpr(25,33) E2029: ';' expected but ':' found
+RecordVirtualOtherDirective.dpr(26,3) E2029: Type expected but 'END' found
+RecordVirtualOtherDirective.dpr(30,1) E2029: 'END' expected but 'BEGIN' found
+RecordVirtualOtherDirective.dpr(31,3) E2003: Undeclared identifier: 'Z'
+RecordVirtualOtherDirective.dpr(11,15) E2065: Unsatisfied forward or external declaration: 'TR.A'
+RecordVirtualOtherDirective.dpr(13,15) E2065: Unsatisfied forward or external declaration: ':TR.:1.D'
+RecordVirtualOtherDirective.dpr(16,15) E2065: Unsatisfied forward or external declaration: ':TR.:2.A'
+RecordVirtualOtherDirective.dpr(20,15) E2065: Unsatisfied forward or external declaration: '::TR.:2.:2.A'
+RecordVirtualOtherDirective.dpr(21,23) E2065: Unsatisfied forward or external declaration: ':::TR.:2.:2.:1.Create'
+RecordVirtualOtherDirective.dpr(24,15) E2065: Unsatisfied forward or external declaration: ':::TR.:2.:2.:2.A'

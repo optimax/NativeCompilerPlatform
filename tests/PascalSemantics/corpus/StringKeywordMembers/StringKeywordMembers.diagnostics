@@ -1,0 +1,10 @@
+StringKeywordMembers.dpr(25,14) E2029: '(' expected but '.' found
+StringKeywordMembers.dpr(26,14) E2029: '(' expected but '.' found
+StringKeywordMembers.dpr(27,9) E2029: '(' expected but '.' found
+StringKeywordMembers.dpr(28,21) E2029: '(' expected but '.' found
+StringKeywordMembers.dpr(29,14) E2029: '(' expected but '.' found
+StringKeywordMembers.dpr(30,14) E2029: '(' expected but '.' found
+StringKeywordMembers.dpr(30,29) E2029: '(' expected but '.' found
+StringKeywordMembers.dpr(31,18) E2671: Record, object, class type, or type helper required
+StringKeywordMembers.dpr(32,19) E2671: Record, object, class type, or type helper required
+StringKeywordMembers.dpr(34,9) E2029: '(' expected but '.' found

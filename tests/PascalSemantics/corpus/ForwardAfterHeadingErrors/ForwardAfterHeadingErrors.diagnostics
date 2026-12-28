@@ -1,0 +1,9 @@
+ForwardAfterHeadingErrors.dpr(6,24) E2029: Identifier expected but ')' found
+ForwardAfterHeadingErrors.dpr(10,8) E2010: Incompatible types: 'Integer' and 'Char'
+ForwardAfterHeadingErrors.dpr(13,13) E2029: Identifier expected but ':' found
+ForwardAfterHeadingErrors.dpr(13,24) E2070: Unknown directive: 'forward'
+ForwardAfterHeadingErrors.dpr(17,8) E2010: Incompatible types: 'Integer' and 'Char'
+ForwardAfterHeadingErrors.dpr(20,10) E2023: Function needs result type
+ForwardAfterHeadingErrors.dpr(25,15) E2067: Missing parameter type
+ForwardAfterHeadingErrors.dpr(25,27) E2070: Unknown directive: 'forward'
+ForwardAfterHeadingErrors.dpr(26,11) E2065: Unsatisfied forward or external declaration: 'S'

@@ -1,0 +1,2 @@
+UnitEndAtEndOfFile.pas(10,1) E2029: '.' expected but end of file found
+EndOfFileUnitEnd.dpr(9,3) F2063: Could not compile used unit 'UnitEndAtEndOfFile.pas'

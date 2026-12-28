@@ -1,0 +1,32 @@
+StringLengthInParameters.dpr(14,28) E2029: ';', ')' or '=' expected but '[' found
+StringLengthInParameters.dpr(15,27) E2029: ';', ')' or '=' expected but '[' found
+StringLengthInParameters.dpr(16,41) E2029: ';', ')' or '=' expected but '[' found
+StringLengthInParameters.dpr(17,25) E2029: ';' expected but '[' found
+StringLengthInParameters.dpr(18,38) E2029: ';' expected but '[' found
+StringLengthInParameters.dpr(19,32) E2029: ';', ')' or '=' expected but '[' found
+StringLengthInParameters.dpr(20,28) E2029: ';', ')' or '=' expected but '(' found
+StringLengthInParameters.dpr(21,30) E2029: ';', ')' or '=' expected but identifier 'X' found
+StringLengthInParameters.dpr(22,25) E2029: ';', ')' or '=' expected but identifier 'Y' found
+StringLengthInParameters.dpr(23,35) E2029: ';', ')' or '=' expected but identifier 'X' found
+StringLengthInParameters.dpr(27,26) E2029: ';', ')' or '=' expected but '[' found
+StringLengthInParameters.dpr(31,25) E2029: ';', ')' or '=' expected but '[' found
+StringLengthInParameters.dpr(33,23) E2029: ';', ')' or '=' expected but '[' found
+StringLengthInParameters.dpr(37,27) E2029: ';', ')' or '=' expected but '[' found
+StringLengthInParameters.dpr(41,29) E2029: ';', ')' or '=' expected but '[' found
+StringLengthInParameters.dpr(45,27) E2029: ';', ')' or '=' expected but '[' found
+StringLengthInParameters.dpr(49,26) E2029: ';', ')' or '=' expected but '[' found
+StringLengthInParameters.dpr(53,23) E2029: ';', ')' or '=' expected but '[' found
+StringLengthInParameters.dpr(57,23) E2029: ';', ')' or '=' expected but '[' found
+StringLengthInParameters.dpr(61,32) E2029: ';', ')' or '=' expected but '[' found
+StringLengthInParameters.dpr(65,20) E2029: ';' expected but '[' found
+StringLengthInParameters.dpr(69,22) E2029: ';', ')' or '=' expected but '[' found
+StringLengthInParameters.dpr(69,34) E2029: ';' expected but '[' found
+StringLengthInParameters.dpr(73,23) E2029: ';', ')' or '=' expected but '[' found
+StringLengthInParameters.dpr(78,23) E2029: ';', ')' or '=' expected but '[' found
+StringLengthInParameters.dpr(78,42) E2029: ';' expected but ')' found
+StringLengthInParameters.dpr(82,24) E2029: ';', ')' or '=' expected but '[' found
+StringLengthInParameters.dpr(82,45) E2029: '=' expected but ')' found
+StringLengthInParameters.dpr(86,25) E2029: ';', ')' or '=' expected but '[' found
+StringLengthInParameters.dpr(90,24) E2029: ';', ')' or '=' expected but '[' found
+StringLengthInParameters.dpr(95,24) E2029: ';', ')' or '=' expected but '[' found
+StringLengthInParameters.dpr(97,27) E2029: ';', ')' or '=' expected but '[' found

@@ -1,0 +1,16 @@
+SystemFileMemoryArgumentsTooFew.dpr(22,14) E2008: Incompatible types
+SystemFileMemoryArgumentsTooFew.dpr(25,8) E2008: Incompatible types
+SystemFileMemoryArgumentsTooFew.dpr(28,16) E2197: Constant object cannot be passed as var parameter
+SystemFileMemoryArgumentsTooFew.dpr(31,19) E2008: Incompatible types
+SystemFileMemoryArgumentsTooFew.dpr(34,3) E2035: Not enough actual parameters
+SystemFileMemoryArgumentsTooFew.dpr(37,14) E2008: Incompatible types
+SystemFileMemoryArgumentsTooFew.dpr(40,3) E2035: Not enough actual parameters
+SystemFileMemoryArgumentsTooFew.dpr(43,3) E2035: Not enough actual parameters
+SystemFileMemoryArgumentsTooFew.dpr(46,3) E2035: Not enough actual parameters
+SystemFileMemoryArgumentsTooFew.dpr(49,3) E2035: Not enough actual parameters
+SystemFileMemoryArgumentsTooFew.dpr(52,11) E2197: Constant object cannot be passed as var parameter
+SystemFileMemoryArgumentsTooFew.dpr(55,3) E2035: Not enough actual parameters
+SystemFileMemoryArgumentsTooFew.dpr(58,3) E2035: Not enough actual parameters
+SystemFileMemoryArgumentsTooFew.dpr(61,3) E2035: Not enough actual parameters
+SystemFileMemoryArgumentsTooFew.dpr(64,3) E2035: Not enough actual parameters
+SystemFileMemoryArgumentsTooFew.dpr(67,3) E2035: Not enough actual parameters

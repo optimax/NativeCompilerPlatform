@@ -1,0 +1,9 @@
+CharArraysComparedErrors.dpr(28,11) E2015: Operator not applicable to this operand type
+CharArraysComparedErrors.dpr(29,11) E2015: Operator not applicable to this operand type
+CharArraysComparedErrors.dpr(30,11) E2015: Operator not applicable to this operand type
+CharArraysComparedErrors.dpr(33,10) E2015: Operator not applicable to this operand type
+CharArraysComparedErrors.dpr(34,10) E2015: Operator not applicable to this operand type
+CharArraysComparedErrors.dpr(36,11) E2015: Operator not applicable to this operand type
+CharArraysComparedErrors.dpr(40,10) E2008: Incompatible types
+CharArraysComparedErrors.dpr(48,11) E2015: Operator not applicable to this operand type
+CharArraysComparedErrors.dpr(49,11) E2015: Operator not applicable to this operand type

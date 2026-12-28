@@ -1,0 +1,35 @@
+CaseSelectorOrdinalErrors.dpr(39,8) E2001: Ordinal type required
+CaseSelectorOrdinalErrors.dpr(42,8) E2001: Ordinal type required
+CaseSelectorOrdinalErrors.dpr(45,8) E2001: Ordinal type required
+CaseSelectorOrdinalErrors.dpr(48,8) E2001: Ordinal type required
+CaseSelectorOrdinalErrors.dpr(51,8) E2001: Ordinal type required
+CaseSelectorOrdinalErrors.dpr(54,8) E2001: Ordinal type required
+CaseSelectorOrdinalErrors.dpr(56,5) E2010: Incompatible types: 'Integer' and 'Char'
+CaseSelectorOrdinalErrors.dpr(57,5) E2026: Constant expression expected
+CaseSelectorOrdinalErrors.dpr(59,8) E2001: Ordinal type required
+CaseSelectorOrdinalErrors.dpr(60,5) W1012: Constant expression violates subrange bounds
+CaseSelectorOrdinalErrors.dpr(62,8) E2001: Ordinal type required
+CaseSelectorOrdinalErrors.dpr(64,5) E2010: Incompatible types: 'Integer' and 'TE'
+CaseSelectorOrdinalErrors.dpr(65,5) E2010: Incompatible types: 'Integer' and 'Boolean'
+CaseSelectorOrdinalErrors.dpr(66,5) E2010: Incompatible types: 'Integer' and 'Double'
+CaseSelectorOrdinalErrors.dpr(68,8) E2001: Ordinal type required
+CaseSelectorOrdinalErrors.dpr(69,8) E2030: Duplicate case label
+CaseSelectorOrdinalErrors.dpr(71,8) E2001: Ordinal type required
+CaseSelectorOrdinalErrors.dpr(74,8) E2001: Ordinal type required
+CaseSelectorOrdinalErrors.dpr(75,5) E2010: Incompatible types: 'Integer' and 'string'
+CaseSelectorOrdinalErrors.dpr(78,8) E2001: Ordinal type required
+CaseSelectorOrdinalErrors.dpr(80,5) E2010: Incompatible types: 'Integer' and 'Char'
+CaseSelectorOrdinalErrors.dpr(82,10) E2010: Incompatible types: 'Integer' and 'Char'
+CaseSelectorOrdinalErrors.dpr(84,8) E2001: Ordinal type required
+CaseSelectorOrdinalErrors.dpr(87,8) E2001: Ordinal type required
+CaseSelectorOrdinalErrors.dpr(88,5) E2010: Incompatible types: 'Integer' and 'Char'
+CaseSelectorOrdinalErrors.dpr(90,8) E2001: Ordinal type required
+CaseSelectorOrdinalErrors.dpr(91,5) W1012: Constant expression violates subrange bounds
+CaseSelectorOrdinalErrors.dpr(93,8) E2001: Ordinal type required
+CaseSelectorOrdinalErrors.dpr(96,8) E2001: Ordinal type required
+CaseSelectorOrdinalErrors.dpr(97,5) E2010: Incompatible types: 'Integer' and 'TE'
+CaseSelectorOrdinalErrors.dpr(99,8) E2001: Ordinal type required
+CaseSelectorOrdinalErrors.dpr(102,8) E2001: Ordinal type required
+CaseSelectorOrdinalErrors.dpr(103,5) E2010: Incompatible types: 'Integer' and 'Char'
+CaseSelectorOrdinalErrors.dpr(105,8) E2001: Ordinal type required
+CaseSelectorOrdinalErrors.dpr(106,8) E2030: Duplicate case label

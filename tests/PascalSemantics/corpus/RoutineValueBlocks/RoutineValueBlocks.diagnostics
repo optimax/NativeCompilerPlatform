@@ -1,0 +1,27 @@
+RoutineValueBlocks.dpr(18,3) E2029: '=' expected but 'PROCEDURE' found
+RoutineValueBlocks.dpr(20,5) E2003: Undeclared identifier: 'Lost1'
+RoutineValueBlocks.dpr(22,3) E2066: Missing operator or semicolon
+RoutineValueBlocks.dpr(23,5) E2003: Undeclared identifier: 'Lost2'
+RoutineValueBlocks.dpr(25,3) E2066: Missing operator or semicolon
+RoutineValueBlocks.dpr(26,5) E2003: Undeclared identifier: 'Lost3'
+RoutineValueBlocks.dpr(28,7) E2003: Undeclared identifier: 'Lost4'
+RoutineValueBlocks.dpr(30,3) E2029: '=' expected but 'PROCEDURE' found
+RoutineValueBlocks.dpr(35,3) E2029: Declaration expected but identifier 'Y1' found
+RoutineValueBlocks.dpr(38,18) E2029: '=' expected but 'PROCEDURE' found
+RoutineValueBlocks.dpr(39,3) E2029: Declaration expected but identifier 'Y2' found
+RoutineValueBlocks.dpr(42,10) E2029: '=' expected but 'FUNCTION' found
+RoutineValueBlocks.dpr(43,3) E2029: Declaration expected but identifier 'Y3' found
+RoutineValueBlocks.dpr(46,10) E2029: '=' expected but 'PROCEDURE' found
+RoutineValueBlocks.dpr(47,3) E2029: Declaration expected but identifier 'Y4' found
+RoutineValueBlocks.dpr(50,10) E2029: '=' expected but 'VAR' found
+RoutineValueBlocks.dpr(51,6) E2029: ',' or ':' expected but '=' found
+RoutineValueBlocks.dpr(54,15) E2029: '=' expected but 'CONST' found
+RoutineValueBlocks.dpr(59,3) E2029: '=' expected but 'PROCEDURE' found
+RoutineValueBlocks.dpr(60,3) E2029: Identifier expected but ';' found
+RoutineValueBlocks.dpr(61,6) E2029: ';' expected but '=' found
+RoutineValueBlocks.dpr(64,3) E2003: Undeclared identifier: 'Lost5'
+RoutineValueBlocks.dpr(65,11) E2003: Undeclared identifier: 'Y1'
+RoutineValueBlocks.dpr(65,23) E2003: Undeclared identifier: 'Y4'
+RoutineValueBlocks.dpr(65,39) E2054: Illegal type in Write/Writeln statement
+RoutineValueBlocks.dpr(70,4) E2029: ';' expected but '.' found
+RoutineValueBlocks.dpr(72,1) E2029: Declaration expected but end of file found

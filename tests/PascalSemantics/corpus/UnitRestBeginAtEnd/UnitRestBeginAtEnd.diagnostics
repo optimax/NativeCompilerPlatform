@@ -1,0 +1,4 @@
+RestBeginUnit.pas(8,4) E2029: '.' expected but ';' found
+RestBeginUnit.pas(10,3) E2003: Undeclared identifier: 'X'
+RestBeginUnit.pas(12,1) E2029: Statement expected but end of file found
+UnitRestBeginAtEnd.dpr(9,3) F2063: Could not compile used unit 'RestBeginUnit.pas'

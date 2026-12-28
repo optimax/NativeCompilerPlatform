@@ -1,0 +1,7 @@
+PrivateNeverUsedSwitch.dpr(33,18) E2209: Field declarations not allowed in interface type
+PrivateNeverUsedSwitch.dpr(17,5) H2219: Private symbol 'F5' declared but never used
+PrivateNeverUsedSwitch.dpr(18,5) H2219: Private symbol 'F6' declared but never used
+PrivateNeverUsedSwitch.dpr(23,15) H2219: Private symbol 'M4' declared but never used
+PrivateNeverUsedSwitch.dpr(27,14) H2219: Private symbol 'P2' declared but never used
+PrivateNeverUsedSwitch.dpr(28,14) H2219: Private symbol 'P3' declared but never used
+PrivateNeverUsedSwitch.dpr(34,5) H2219: Private symbol 'X2' declared but never used

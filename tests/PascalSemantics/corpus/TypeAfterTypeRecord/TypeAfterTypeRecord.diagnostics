@@ -1,0 +1,3 @@
+TypeAfterTypeRecord.dpr(10,13) E2029: Identifier expected but 'RECORD' found
+TypeAfterTypeRecord.dpr(10,30) E2029: '=' expected but ';' found
+TypeAfterTypeRecord.dpr(15,3) E2004: Identifier redeclared: 'X'

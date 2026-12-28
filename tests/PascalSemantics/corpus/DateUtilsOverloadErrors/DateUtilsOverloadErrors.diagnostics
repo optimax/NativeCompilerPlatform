@@ -1,0 +1,9 @@
+DateUtilsOverloadErrors.dpr(13,8) E2250: There is no overloaded version of 'RFC822ToDate' that can be called with these arguments
+DateUtilsOverloadErrors.dpr(14,8) E2250: There is no overloaded version of 'ISO8601ToDate' that can be called with these arguments
+DateUtilsOverloadErrors.dpr(15,3) E2250: There is no overloaded version of 'TryRFC822ToDate' that can be called with these arguments
+DateUtilsOverloadErrors.dpr(16,3) E2250: There is no overloaded version of 'TryISO8601ToDate' that can be called with these arguments
+DateUtilsOverloadErrors.dpr(17,8) E2250: There is no overloaded version of 'StartOfADay' that can be called with these arguments
+DateUtilsOverloadErrors.dpr(18,8) E2250: There is no overloaded version of 'EndOfADay' that can be called with these arguments
+DateUtilsOverloadErrors.dpr(20,8) E2250: There is no overloaded version of 'StartOfADay' that can be called with these arguments
+DateUtilsOverloadErrors.dpr(21,31) E2034: Too many actual parameters
+DateUtilsOverloadErrors.dpr(22,21) E2010: Incompatible types: 'TDateTime' and 'TObject'

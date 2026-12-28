@@ -1,0 +1,6 @@
+FlowSwitches.dpr(3,53) E2029: Declaration expected but 'AND' found
+FlowSwitches.dpr(4,8) E2052: Unterminated string
+FlowSwitches.dpr(5,14) E2038: Illegal character in input file: '"' (#$22)
+FlowSwitches.dpr(5,81) E2038: Illegal character in input file: '"' (#$22)
+FlowSwitches.dpr(5,111) E2038: Illegal character in input file: '}' (#$7D)
+FlowSwitches.dpr(58,11) E2003: Undeclared identifier: 'Exception'

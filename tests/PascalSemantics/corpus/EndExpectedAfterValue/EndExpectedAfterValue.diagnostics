@@ -1,0 +1,5 @@
+EndExpectedAfterValue.dpr(12,8) E2029: Expression expected but ')' found
+EndExpectedAfterValue.dpr(14,3) E2029: ';' expected but 'IF' found
+EndExpectedAfterValue.dpr(17,4) E2029: '.' expected but ';' found
+EndExpectedAfterValue.dpr(23,8) E2010: Incompatible types: 'Integer' and 'Char'
+EndExpectedAfterValue.dpr(30,8) E2010: Incompatible types: 'Integer' and 'Char'

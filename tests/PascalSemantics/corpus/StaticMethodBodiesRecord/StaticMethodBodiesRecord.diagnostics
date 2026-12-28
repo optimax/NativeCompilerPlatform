@@ -1,0 +1,16 @@
+StaticMethodBodiesRecord.dpr(20,21) E2398: Class methods in record types must be static
+StaticMethodBodiesRecord.dpr(21,15) E2376: STATIC can only be used on non-virtual class methods
+StaticMethodBodiesRecord.dpr(26,15) E2376: STATIC can only be used on non-virtual class methods
+StaticMethodBodiesRecord.dpr(31,15) E2376: STATIC can only be used on non-virtual class methods
+StaticMethodBodiesRecord.dpr(35,14) E2037: Declaration of 'CM' differs from previous declaration
+StaticMethodBodiesRecord.dpr(36,20) E2037: Declaration of 'IM' differs from previous declaration
+StaticMethodBodiesRecord.dpr(37,14) E2037: Declaration of 'R1' differs from previous declaration
+StaticMethodBodiesRecord.dpr(39,14) E2037: Declaration of 'RC' differs from previous declaration
+StaticMethodBodiesRecord.dpr(40,19) E2037: Declaration of 'HS' differs from previous declaration
+StaticMethodBodiesRecord.dpr(42,20) E2037: Declaration of 'RHS' differs from previous declaration
+StaticMethodBodiesRecord.dpr(15,21) E2065: Unsatisfied forward or external declaration: 'TC.CM'
+StaticMethodBodiesRecord.dpr(16,15) E2065: Unsatisfied forward or external declaration: 'TC.IM'
+StaticMethodBodiesRecord.dpr(20,21) E2065: Unsatisfied forward or external declaration: 'TR.R1'
+StaticMethodBodiesRecord.dpr(22,21) E2065: Unsatisfied forward or external declaration: 'TR.RC'
+StaticMethodBodiesRecord.dpr(26,15) E2065: Unsatisfied forward or external declaration: 'THelper.HS'
+StaticMethodBodiesRecord.dpr(31,15) E2065: Unsatisfied forward or external declaration: 'TRHelper.RHS'

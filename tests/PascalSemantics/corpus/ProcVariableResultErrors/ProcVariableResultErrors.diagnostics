@@ -1,0 +1,8 @@
+ProcVariableResultErrors.dpr(51,8) E2010: Incompatible types: 'Pointer' and 'procedure, untyped pointer or untyped parameter'
+ProcVariableResultErrors.dpr(52,8) E2010: Incompatible types: 'Pointer' and 'Integer'
+ProcVariableResultErrors.dpr(53,8) E2035: Not enough actual parameters
+ProcVariableResultErrors.dpr(54,11) E2033: Types of actual and formal var parameters must be identical: Pointer and Procedure
+ProcVariableResultErrors.dpr(55,8) E2035: Not enough actual parameters
+ProcVariableResultErrors.dpr(56,8) E2035: Not enough actual parameters
+ProcVariableResultErrors.dpr(57,8) E2089: Invalid typecast
+ProcVariableResultErrors.dpr(58,8) E2089: Invalid typecast

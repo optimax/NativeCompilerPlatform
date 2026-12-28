@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- The pinned Roslyn (upstream/roslyn-pin.json); override with -p:RoslynPackageVersion=... -->
+    <RoslynPackageVersion Condition="'$(RoslynPackageVersion)' == ''">5.9.0</RoslynPackageVersion>
+  </PropertyGroup>
+  <!-- The reference parser is the Roslyn package, unless -p:RoslynBinDir=<folder> names Roslyn assemblies
+       built elsewhere (from the pinned source, or reduced), which then replace it. -->
+  <ItemGroup Condition="'$(RoslynBinDir)' == ''">
+    <PackageReference Include="Microsoft.CodeAnalysis.CSharp" Version="$(RoslynPackageVersion)" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(RoslynBinDir)' != ''">
+    <Reference Include="Microsoft.CodeAnalysis" HintPath="$(RoslynBinDir)\Microsoft.CodeAnalysis.dll" />
+    <Reference Include="Microsoft.CodeAnalysis.CSharp" HintPath="$(RoslynBinDir)\Microsoft.CodeAnalysis.CSharp.dll" />
+  </ItemGroup>
+</Project>

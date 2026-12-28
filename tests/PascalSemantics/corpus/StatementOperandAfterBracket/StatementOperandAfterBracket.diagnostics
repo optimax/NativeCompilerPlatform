@@ -1,0 +1,63 @@
+StatementOperandAfterBracket.dpr(18,23) E2029: ')' expected but ',' found
+StatementOperandAfterBracket.dpr(19,5) E2029: ')' expected but ']' found
+StatementOperandAfterBracket.dpr(20,5) E2066: Missing operator or semicolon
+StatementOperandAfterBracket.dpr(28,5) E2010: Incompatible types: 'Integer' and 'Char'
+StatementOperandAfterBracket.dpr(30,5) E2054: Illegal type in Write/Writeln statement
+StatementOperandAfterBracket.dpr(31,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementOperandAfterBracket.dpr(36,23) E2029: ')' expected but ',' found
+StatementOperandAfterBracket.dpr(37,5) E2029: ')' expected but ']' found
+StatementOperandAfterBracket.dpr(38,5) E2066: Missing operator or semicolon
+StatementOperandAfterBracket.dpr(42,5) E2010: Incompatible types: 'Integer' and 'Char'
+StatementOperandAfterBracket.dpr(45,5) E2054: Illegal type in Write/Writeln statement
+StatementOperandAfterBracket.dpr(46,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementOperandAfterBracket.dpr(53,23) E2029: ')' expected but ',' found
+StatementOperandAfterBracket.dpr(54,5) E2029: ')' expected but ']' found
+StatementOperandAfterBracket.dpr(55,5) E2066: Missing operator or semicolon
+StatementOperandAfterBracket.dpr(57,5) E2054: Illegal type in Write/Writeln statement
+StatementOperandAfterBracket.dpr(58,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementOperandAfterBracket.dpr(64,23) E2029: ')' expected but ',' found
+StatementOperandAfterBracket.dpr(65,5) E2029: ')' expected but ']' found
+StatementOperandAfterBracket.dpr(66,5) E2066: Missing operator or semicolon
+StatementOperandAfterBracket.dpr(72,5) E2054: Illegal type in Write/Writeln statement
+StatementOperandAfterBracket.dpr(73,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementOperandAfterBracket.dpr(80,23) E2029: ')' expected but ',' found
+StatementOperandAfterBracket.dpr(81,5) E2029: ')' expected but ']' found
+StatementOperandAfterBracket.dpr(82,5) E2066: Missing operator or semicolon
+StatementOperandAfterBracket.dpr(92,5) E2054: Illegal type in Write/Writeln statement
+StatementOperandAfterBracket.dpr(93,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementOperandAfterBracket.dpr(98,23) E2029: ')' expected but ',' found
+StatementOperandAfterBracket.dpr(99,5) E2029: ')' expected but ']' found
+StatementOperandAfterBracket.dpr(100,5) E2066: Missing operator or semicolon
+StatementOperandAfterBracket.dpr(110,5) E2054: Illegal type in Write/Writeln statement
+StatementOperandAfterBracket.dpr(112,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementOperandAfterBracket.dpr(117,23) E2029: ')' expected but ',' found
+StatementOperandAfterBracket.dpr(118,5) E2029: ')' expected but ']' found
+StatementOperandAfterBracket.dpr(119,5) E2066: Missing operator or semicolon
+StatementOperandAfterBracket.dpr(129,5) E2054: Illegal type in Write/Writeln statement
+StatementOperandAfterBracket.dpr(133,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementOperandAfterBracket.dpr(138,23) E2029: ')' expected but ',' found
+StatementOperandAfterBracket.dpr(139,5) E2029: ')' expected but 'THEN' found
+StatementOperandAfterBracket.dpr(140,5) E2066: Missing operator or semicolon
+StatementOperandAfterBracket.dpr(150,5) E2054: Illegal type in Write/Writeln statement
+StatementOperandAfterBracket.dpr(151,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementOperandAfterBracket.dpr(156,22) E2029: ')' expected but ',' found
+StatementOperandAfterBracket.dpr(157,5) E2029: ')' expected but ']' found
+StatementOperandAfterBracket.dpr(158,5) E2066: Missing operator or semicolon
+StatementOperandAfterBracket.dpr(168,5) E2008: Incompatible types
+StatementOperandAfterBracket.dpr(169,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementOperandAfterBracket.dpr(174,22) E2029: ')' expected but ',' found
+StatementOperandAfterBracket.dpr(175,5) E2029: ')' expected but ']' found
+StatementOperandAfterBracket.dpr(176,5) E2066: Missing operator or semicolon
+StatementOperandAfterBracket.dpr(182,5) E2008: Incompatible types
+StatementOperandAfterBracket.dpr(183,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementOperandAfterBracket.dpr(188,26) E2029: ')' expected but ',' found
+StatementOperandAfterBracket.dpr(189,5) E2029: ')' expected but ']' found
+StatementOperandAfterBracket.dpr(190,5) E2066: Missing operator or semicolon
+StatementOperandAfterBracket.dpr(200,5) E2008: Incompatible types
+StatementOperandAfterBracket.dpr(201,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementOperandAfterBracket.dpr(206,27) E2029: ')' expected but ',' found
+StatementOperandAfterBracket.dpr(207,5) E2029: ')' expected but ']' found
+StatementOperandAfterBracket.dpr(208,5) E2066: Missing operator or semicolon
+StatementOperandAfterBracket.dpr(215,5) E2008: Incompatible types
+StatementOperandAfterBracket.dpr(216,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementOperandAfterBracket.dpr(222,8) E2010: Incompatible types: 'Integer' and 'Char'

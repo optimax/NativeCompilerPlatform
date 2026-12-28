@@ -1,0 +1,4 @@
+AsmInitializationUnit.pas(17,3) E1025: Unsupported language feature: 'ASM'
+AsmInitializationUnit.pas(17,3) E2029: 'END' expected but 'ASM' found
+AsmInitializationUnit.pas(19,6) W1011: Text after final 'END.' - ignored by compiler
+AsmStatementUnitInitialization.dpr(8,3) F2063: Could not compile used unit 'AsmInitializationUnit.pas'

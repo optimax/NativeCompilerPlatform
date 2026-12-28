@@ -1,0 +1,8 @@
+# Parser corpus: the snapshots record each file's SHA-256 and character offsets, so its bytes must never change.
+tests/Parser/corpus/** -text
+# Shell scripts must keep LF, or Bash fails on the carriage returns.
+*.sh text eol=lf
+# The clean-machine check: cmd reads batch files with CRLF, and fc /b compares the expected outputs byte for byte.
+*.cmd text eol=crlf
+*.bat text eol=crlf
+tests/SelfHost/clean-machine/programs/**/*.expected -text

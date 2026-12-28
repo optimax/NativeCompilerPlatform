@@ -1,0 +1,15 @@
+ShortStringLengths.dpr(16,15) E2056: String literals may have at most 255 elements
+ShortStringLengths.dpr(17,15) E2056: String literals may have at most 255 elements
+ShortStringLengths.dpr(19,15) E2056: String literals may have at most 255 elements
+ShortStringLengths.dpr(20,15) E2056: String literals may have at most 255 elements
+ShortStringLengths.dpr(21,15) E2013: Type of expression must be INTEGER
+ShortStringLengths.dpr(22,15) E2013: Type of expression must be INTEGER
+ShortStringLengths.dpr(23,15) E2013: Type of expression must be INTEGER
+ShortStringLengths.dpr(24,15) E2013: Type of expression must be INTEGER
+ShortStringLengths.dpr(26,16) E2056: String literals may have at most 255 elements
+ShortStringLengths.dpr(27,9) E2029: Type expected but real constant found
+ShortStringLengths.dpr(28,9) E2029: Type expected but real constant found
+ShortStringLengths.dpr(29,12) E2010: Incompatible types: 'Int64' and 'Char'
+ShortStringLengths.dpr(30,10) E2029: Identifier expected but real constant found
+ShortStringLengths.dpr(33,13) E2013: Type of expression must be INTEGER
+ShortStringLengths.dpr(34,13) E2056: String literals may have at most 255 elements

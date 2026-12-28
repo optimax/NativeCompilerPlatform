@@ -1,0 +1,45 @@
+TypeNameConstantValue.dpr(18,24) E2029: '(' expected but ';' found
+TypeNameConstantValue.dpr(19,3) E2026: Constant expression expected
+TypeNameConstantValue.dpr(21,13) E2029: '(' expected but ';' found
+TypeNameConstantValue.dpr(22,3) E2026: Constant expression expected
+TypeNameConstantValue.dpr(24,12) E2029: '(' expected but ';' found
+TypeNameConstantValue.dpr(25,3) E2026: Constant expression expected
+TypeNameConstantValue.dpr(27,12) E2029: '(' expected but ';' found
+TypeNameConstantValue.dpr(28,3) E2026: Constant expression expected
+TypeNameConstantValue.dpr(30,21) E2029: '=' expected but identifier 'Integer' found
+TypeNameConstantValue.dpr(30,40) E2029: '(' expected but ';' found
+TypeNameConstantValue.dpr(31,3) E2026: Constant expression expected
+TypeNameConstantValue.dpr(33,40) E2029: '(' expected but '+' found
+TypeNameConstantValue.dpr(33,82) E2026: Constant expression expected
+TypeNameConstantValue.dpr(37,5) E2029: '(' expected but '-' found
+TypeNameConstantValue.dpr(41,5) E2026: Constant expression expected
+TypeNameConstantValue.dpr(44,40) E2029: '(' expected but '+' found
+TypeNameConstantValue.dpr(44,61) E2003: Undeclared identifier: 'Lost8'
+TypeNameConstantValue.dpr(47,40) E2029: '(' expected but '*' found
+TypeNameConstantValue.dpr(47,61) E2066: Missing operator or semicolon
+TypeNameConstantValue.dpr(50,25) E2029: '(' expected but ';' found
+TypeNameConstantValue.dpr(51,3) E2026: Constant expression expected
+TypeNameConstantValue.dpr(51,18) E2010: Incompatible types: 'Integer' and 'Char'
+TypeNameConstantValue.dpr(54,25) E2029: '(' expected but ';' found
+TypeNameConstantValue.dpr(55,3) E2026: Constant expression expected
+TypeNameConstantValue.dpr(59,16) E2029: '(' expected but ';' found
+TypeNameConstantValue.dpr(60,1) E2066: Missing operator or semicolon
+TypeNameConstantValue.dpr(61,10) E2010: Incompatible types: 'Integer' and 'Char'
+TypeNameConstantValue.dpr(66,16) E2029: '(' expected but ';' found
+TypeNameConstantValue.dpr(67,1) E2026: Constant expression expected
+TypeNameConstantValue.dpr(70,10) E2010: Incompatible types: 'Integer' and 'Char'
+TypeNameConstantValue.dpr(75,25) E2029: '(' expected but ';' found
+TypeNameConstantValue.dpr(76,1) E2026: Constant expression expected
+TypeNameConstantValue.dpr(83,16) E2029: '(' expected but ';' found
+TypeNameConstantValue.dpr(84,1) E2026: Constant expression expected
+TypeNameConstantValue.dpr(93,10) E2010: Incompatible types: 'Integer' and 'Char'
+TypeNameConstantValue.dpr(94,10) E2010: Incompatible types: 'Integer' and 'Char'
+TypeNameConstantValue.dpr(95,10) E2010: Incompatible types: 'Integer' and 'Char'
+TypeNameConstantValue.dpr(96,10) E2010: Incompatible types: 'Integer' and 'Char'
+TypeNameConstantValue.dpr(97,10) E2010: Incompatible types: 'Integer' and 'Char'
+TypeNameConstantValue.dpr(98,10) E2010: Incompatible types: 'Integer' and 'Char'
+TypeNameConstantValue.dpr(99,10) E2010: Incompatible types: 'Integer' and 'Char'
+TypeNameConstantValue.dpr(100,10) E2010: Incompatible types: 'Integer' and 'Char'
+TypeNameConstantValue.dpr(101,10) E2010: Incompatible types: 'Integer' and 'Char'
+TypeNameConstantValue.dpr(107,16) E2029: '(' expected but ';' found
+TypeNameConstantValue.dpr(109,1) E2066: Missing operator or semicolon

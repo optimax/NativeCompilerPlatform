@@ -1,0 +1,16 @@
+# The names of Delphi's Winapi.WinSpool that the VCL names, Delphi's names (TO-DO-PAS "Compile VCL: The Other Windows
+# Units the VCL Uses"); what each needs is declared with it.
+
+ClosePrinter
+DocumentProperties
+EnumPrinters
+GetDefaultPrinter
+GetPrinter
+OpenPrinter
+PPrinterInfo4
+PPrinterInfo5
+TPrinterInfo4
+TPrinterInfo5
+PRINTER_ENUM_CONNECTIONS
+PRINTER_ENUM_LOCAL
+SetPrinter

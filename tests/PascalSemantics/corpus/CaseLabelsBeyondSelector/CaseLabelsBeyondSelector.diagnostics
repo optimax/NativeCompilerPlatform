@@ -1,0 +1,16 @@
+CaseLabelsBeyondSelector.dpr(22,5) W1012: Constant expression violates subrange bounds
+CaseLabelsBeyondSelector.dpr(23,5) W1012: Constant expression violates subrange bounds
+CaseLabelsBeyondSelector.dpr(25,10) W1012: Constant expression violates subrange bounds
+CaseLabelsBeyondSelector.dpr(25,5) E2011: Low bound exceeds high bound
+CaseLabelsBeyondSelector.dpr(28,5) W1012: Constant expression violates subrange bounds
+CaseLabelsBeyondSelector.dpr(29,5) W1012: Constant expression violates subrange bounds
+CaseLabelsBeyondSelector.dpr(33,5) W1012: Constant expression violates subrange bounds
+CaseLabelsBeyondSelector.dpr(34,5) W1012: Constant expression violates subrange bounds
+CaseLabelsBeyondSelector.dpr(34,5) E2011: Low bound exceeds high bound
+CaseLabelsBeyondSelector.dpr(37,5) W1012: Constant expression violates subrange bounds
+CaseLabelsBeyondSelector.dpr(38,5) E2011: Low bound exceeds high bound
+CaseLabelsBeyondSelector.dpr(41,5) W1012: Constant expression violates subrange bounds
+CaseLabelsBeyondSelector.dpr(42,5) W1012: Constant expression violates subrange bounds
+CaseLabelsBeyondSelector.dpr(45,5) W1012: Constant expression violates subrange bounds
+CaseLabelsBeyondSelector.dpr(46,5) W1012: Constant expression violates subrange bounds
+CaseLabelsBeyondSelector.dpr(47,5) W1012: Constant expression violates subrange bounds

@@ -1,0 +1,25 @@
+MemberVariantConstantName.dpr(18,18) E2071: This type cannot be initialized
+MemberVariantConstantName.dpr(19,3) E2029: Expression expected but 'END' found
+MemberVariantConstantName.dpr(23,18) E2071: This type cannot be initialized
+MemberVariantConstantName.dpr(24,5) E2003: Undeclared identifier: 'W'
+MemberVariantConstantName.dpr(29,18) E2071: This type cannot be initialized
+MemberVariantConstantName.dpr(31,15) E2026: Constant expression expected
+MemberVariantConstantName.dpr(36,18) E2071: This type cannot be initialized
+MemberVariantConstantName.dpr(38,15) E2026: Constant expression expected
+MemberVariantConstantName.dpr(43,18) E2071: This type cannot be initialized
+MemberVariantConstantName.dpr(48,15) E2071: This type cannot be initialized
+MemberVariantConstantName.dpr(49,3) E2029: Expression expected but 'END' found
+MemberVariantConstantName.dpr(53,18) E2071: This type cannot be initialized
+MemberVariantConstantName.dpr(54,3) E2003: Undeclared identifier: 'public'
+MemberVariantConstantName.dpr(55,5) E2029: ';' expected but 'PROCEDURE' found
+MemberVariantConstantName.dpr(60,18) E2071: This type cannot be initialized
+MemberVariantConstantName.dpr(61,3) E2029: Expression expected but 'END' found
+MemberVariantConstantName.dpr(65,18) E2071: This type cannot be initialized
+MemberVariantConstantName.dpr(66,5) E2003: Undeclared identifier: 'W1'
+MemberVariantConstantName.dpr(71,18) E2071: This type cannot be initialized
+MemberVariantConstantName.dpr(72,3) E2029: Expression expected but 'END' found
+MemberVariantConstantName.dpr(76,18) E2071: This type cannot be initialized
+MemberVariantConstantName.dpr(77,3) E2029: Expression expected but 'END' found
+MemberVariantConstantName.dpr(83,20) E2071: This type cannot be initialized
+MemberVariantConstantName.dpr(89,21) E2071: This type cannot be initialized
+MemberVariantConstantName.dpr(90,5) E2003: Undeclared identifier: 'W2'

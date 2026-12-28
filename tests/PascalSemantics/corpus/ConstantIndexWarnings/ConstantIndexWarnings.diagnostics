@@ -1,0 +1,16 @@
+ConstantIndexWarnings.dpr(39,10) W1012: Constant expression violates subrange bounds
+ConstantIndexWarnings.dpr(40,5) W1012: Constant expression violates subrange bounds
+ConstantIndexWarnings.dpr(41,12) W1012: Constant expression violates subrange bounds
+ConstantIndexWarnings.dpr(42,11) W1012: Constant expression violates subrange bounds
+ConstantIndexWarnings.dpr(43,10) W1012: Constant expression violates subrange bounds
+ConstantIndexWarnings.dpr(44,10) W1012: Constant expression violates subrange bounds
+ConstantIndexWarnings.dpr(45,16) W1012: Constant expression violates subrange bounds
+ConstantIndexWarnings.dpr(46,13) W1012: Constant expression violates subrange bounds
+ConstantIndexWarnings.dpr(47,16) W1012: Constant expression violates subrange bounds
+ConstantIndexWarnings.dpr(48,13) W1012: Constant expression violates subrange bounds
+ConstantIndexWarnings.dpr(49,15) W1012: Constant expression violates subrange bounds
+ConstantIndexWarnings.dpr(50,16) W1012: Constant expression violates subrange bounds
+ConstantIndexWarnings.dpr(51,15) E1012: Constant expression violates subrange bounds
+ConstantIndexWarnings.dpr(52,15) E1012: Constant expression violates subrange bounds
+ConstantIndexWarnings.dpr(53,15) E1012: Constant expression violates subrange bounds
+ConstantIndexWarnings.dpr(54,19) E1012: Constant expression violates subrange bounds

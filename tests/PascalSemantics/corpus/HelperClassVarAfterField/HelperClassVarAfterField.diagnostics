@@ -1,0 +1,4 @@
+HelperClassVarAfterField.dpr(17,5) E2599: Field definition not allowed in helper type
+HelperClassVarAfterField.dpr(18,11) E2029: ';' expected but 'VAR' found
+HelperClassVarAfterField.dpr(21,6) E2029: '.' expected but ';' found
+HelperClassVarAfterField.dpr(25,6) W1011: Text after final 'END.' - ignored by compiler

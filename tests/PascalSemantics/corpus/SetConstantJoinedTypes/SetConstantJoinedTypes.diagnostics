@@ -1,0 +1,19 @@
+SetConstantJoinedTypes.dpr(17,17) E2001: Ordinal type required
+SetConstantJoinedTypes.dpr(18,9) E2001: Ordinal type required
+SetConstantJoinedTypes.dpr(19,14) E2010: Incompatible types: 'AnsiChar' and 'Integer'
+SetConstantJoinedTypes.dpr(20,12) E2010: Incompatible types: 'Integer' and 'AnsiChar'
+SetConstantJoinedTypes.dpr(21,14) E2010: Incompatible types: 'AnsiChar' and 'Integer'
+SetConstantJoinedTypes.dpr(22,14) E2010: Incompatible types: 'AnsiChar' and 'Integer'
+SetConstantJoinedTypes.dpr(23,14) E2010: Incompatible types: 'TColor' and 'Integer'
+SetConstantJoinedTypes.dpr(24,17) E2010: Incompatible types: 'Integer' and 'AnsiChar'
+SetConstantJoinedTypes.dpr(25,10) E2098: Division by zero
+SetConstantJoinedTypes.dpr(26,10) E2098: Division by zero
+SetConstantJoinedTypes.dpr(34,8) E2010: Incompatible types: 'string' and 'Set'
+SetConstantJoinedTypes.dpr(35,8) E2010: Incompatible types: 'string' and 'Set'
+SetConstantJoinedTypes.dpr(36,8) E2010: Incompatible types: 'string' and 'Set'
+SetConstantJoinedTypes.dpr(37,8) E2010: Incompatible types: 'string' and 'Set'
+SetConstantJoinedTypes.dpr(38,8) E2010: Incompatible types: 'string' and 'Set'
+SetConstantJoinedTypes.dpr(39,8) E2010: Incompatible types: 'string' and 'Set'
+SetConstantJoinedTypes.dpr(40,8) E2010: Incompatible types: 'string' and 'Set'
+SetConstantJoinedTypes.dpr(43,10) E2010: Incompatible types: 'Integer' and 'AnsiChar'
+SetConstantJoinedTypes.dpr(44,12) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.

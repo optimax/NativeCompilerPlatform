@@ -1,0 +1,9 @@
+NewBareTryUnit.pas(20,6) E2029: '(' expected but ';' found
+NewBareTryUnit.pas(21,3) E2029: Identifier expected but 'INHERITED' found
+NewBareTryUnit.pas(21,3) E2029: ';' expected but 'INHERITED' found
+NewBareTryUnit.pas(23,4) E2029: '.' expected but ';' found
+NewBareTryUnit.pas(27,6) E2029: '(' expected but ';' found
+NewBareTryUnit.pas(28,3) E2029: Identifier expected but 'TRY' found
+NewBareTryUnit.pas(28,3) E2029: ';' expected but 'TRY' found
+NewBareTryUnit.pas(31,6) W1011: Text after final 'END.' - ignored by compiler
+NewBareTryInUnit.dpr(11,6) F2063: Could not compile used unit 'NewBareTryUnit.pas'

@@ -1,0 +1,4 @@
+ClassOfAfterUnit.dpr(14,38) E2003: Undeclared identifier: 'TLater'
+ClassOfAfterUnit.dpr(15,3) E2005: 'ClassOfAfterUnit' is not a type identifier
+ClassOfAfterUnit.dpr(18,40) E2003: Undeclared identifier: 'TNope'
+ClassOfAfterUnit.dpr(20,1) E2005: 'ClassOfAfterUnit' is not a type identifier

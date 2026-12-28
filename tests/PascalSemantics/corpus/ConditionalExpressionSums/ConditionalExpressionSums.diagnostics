@@ -1,0 +1,30 @@
+ConditionalExpressionSums.dpr(27,26) E2010: Incompatible types: 'string' and 'Single'
+ConditionalExpressionSums.dpr(28,26) E2010: Incompatible types: 'string' and 'Currency'
+ConditionalExpressionSums.dpr(29,26) E2010: Incompatible types: 'string' and 'Comp'
+ConditionalExpressionSums.dpr(30,26) E2010: Incompatible types: 'string' and 'Byte'
+ConditionalExpressionSums.dpr(31,26) E2010: Incompatible types: 'string' and 'Integer'
+ConditionalExpressionSums.dpr(32,26) E2010: Incompatible types: 'string' and 'Integer'
+ConditionalExpressionSums.dpr(33,26) E2010: Incompatible types: 'string' and 'Integer'
+ConditionalExpressionSums.dpr(34,43) W1024: Combining signed and unsigned types - widened both operands
+ConditionalExpressionSums.dpr(34,26) E2010: Incompatible types: 'string' and 'Int64'
+ConditionalExpressionSums.dpr(35,44) W1024: Combining signed and unsigned types - widened both operands
+ConditionalExpressionSums.dpr(35,26) E2010: Incompatible types: 'string' and 'Int64'
+ConditionalExpressionSums.dpr(36,27) E2010: Incompatible types: 'string' and 'Int64'
+ConditionalExpressionSums.dpr(37,46) W1073: Combining signed type and unsigned 64-bit type - treated as an unsigned type
+ConditionalExpressionSums.dpr(37,27) E2010: Incompatible types: 'string' and 'Int64'
+ConditionalExpressionSums.dpr(38,27) E2010: Incompatible types: 'string' and 'Integer'
+ConditionalExpressionSums.dpr(39,27) E2010: Incompatible types: 'string' and 'Integer'
+ConditionalExpressionSums.dpr(40,27) E2010: Incompatible types: 'string' and 'Integer'
+ConditionalExpressionSums.dpr(41,27) E2010: Incompatible types: 'string' and 'Integer'
+ConditionalExpressionSums.dpr(42,27) E2010: Incompatible types: 'string' and 'Double'
+ConditionalExpressionSums.dpr(43,27) E2010: Incompatible types: 'string' and 'Double'
+ConditionalExpressionSums.dpr(44,27) E2010: Incompatible types: 'string' and 'Comp'
+ConditionalExpressionSums.dpr(45,46) W1073: Combining signed type and unsigned 64-bit type - treated as an unsigned type
+ConditionalExpressionSums.dpr(45,27) E2010: Incompatible types: 'string' and 'Int64'
+ConditionalExpressionSums.dpr(46,27) E2010: Incompatible types: 'string' and 'Integer'
+ConditionalExpressionSums.dpr(47,27) E2010: Incompatible types: 'string' and 'Cardinal'
+ConditionalExpressionSums.dpr(48,27) E2010: Incompatible types: 'string' and 'Double'
+ConditionalExpressionSums.dpr(50,8) W1024: Combining signed and unsigned types - widened both operands
+ConditionalExpressionSums.dpr(50,10) E2010: Incompatible types: 'string' and 'Int64'
+ConditionalExpressionSums.dpr(52,8) W1073: Combining signed type and unsigned 64-bit type - treated as an unsigned type
+ConditionalExpressionSums.dpr(52,9) E2010: Incompatible types: 'string' and 'Int64'

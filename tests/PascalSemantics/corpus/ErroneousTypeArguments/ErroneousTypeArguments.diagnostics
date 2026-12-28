@@ -1,0 +1,25 @@
+ErroneousTypeArguments.dpr(13,19) E2010: Incompatible types: 'Int64' and 'Char'
+ErroneousTypeArguments.dpr(15,24) E2003: Undeclared identifier: 'TMissing5'
+ErroneousTypeArguments.dpr(18,24) E2003: Undeclared identifier: 'TMissing'
+ErroneousTypeArguments.dpr(19,24) E2003: Undeclared identifier: 'TMissing2'
+ErroneousTypeArguments.dpr(20,26) E2003: Undeclared identifier: 'TMissing3'
+ErroneousTypeArguments.dpr(21,20) E2003: Undeclared identifier: 'TMissing4'
+ErroneousTypeArguments.dpr(24,35) E2003: Undeclared identifier: 'TMissing7'
+ErroneousTypeArguments.dpr(25,25) E2005: 'TMissing5' is not a type identifier
+ErroneousTypeArguments.dpr(27,24) E2003: Undeclared identifier: 'TMissing9'
+ErroneousTypeArguments.dpr(31,9) E2033: Types of actual and formal var parameters must be identical: Integer and erroneous type
+ErroneousTypeArguments.dpr(32,9) E2033: Types of actual and formal var parameters must be identical: erroneous type and Integer
+ErroneousTypeArguments.dpr(39,6) E2003: Undeclared identifier: 'TMissing8'
+ErroneousTypeArguments.dpr(44,9) E2033: Types of actual and formal var parameters must be identical: erroneous type and Integer
+ErroneousTypeArguments.dpr(45,9) E2033: Types of actual and formal var parameters must be identical: erroneous type and string
+ErroneousTypeArguments.dpr(46,9) E2197: Constant object cannot be passed as var parameter
+ErroneousTypeArguments.dpr(47,9) E2033: Types of actual and formal var parameters must be identical: erroneous type and Integer
+ErroneousTypeArguments.dpr(50,9) E2033: Types of actual and formal var parameters must be identical: TBad and Integer
+ErroneousTypeArguments.dpr(51,9) E2033: Types of actual and formal var parameters must be identical: Integer and erroneous type
+ErroneousTypeArguments.dpr(53,7) E2033: Types of actual and formal var parameters must be identical: erroneous type and Integer
+ErroneousTypeArguments.dpr(54,11) E2010: Incompatible types: 'array of erroneous type' and 'array of Integer'
+ErroneousTypeArguments.dpr(55,9) E2033: Types of actual and formal var parameters must be identical: erroneous type and Integer
+ErroneousTypeArguments.dpr(56,9) E2033: Types of actual and formal var parameters must be identical: erroneous type and array of Integer
+ErroneousTypeArguments.dpr(57,9) E2033: Types of actual and formal var parameters must be identical: erroneous type and TCls
+ErroneousTypeArguments.dpr(58,9) E2197: Constant object cannot be passed as var parameter
+ErroneousTypeArguments.dpr(59,9) E2197: Constant object cannot be passed as var parameter

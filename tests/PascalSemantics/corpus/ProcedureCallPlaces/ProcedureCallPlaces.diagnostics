@@ -1,0 +1,74 @@
+ProcedureCallPlaces.dpr(37,8) E2025: Procedure cannot have a result type
+ProcedureCallPlaces.dpr(42,8) E2025: Procedure cannot have a result type
+ProcedureCallPlaces.dpr(49,8) E2025: Procedure cannot have a result type
+ProcedureCallPlaces.dpr(63,8) E2025: Procedure cannot have a result type
+ProcedureCallPlaces.dpr(68,8) E2025: Procedure cannot have a result type
+ProcedureCallPlaces.dpr(74,10) E2025: Procedure cannot have a result type
+ProcedureCallPlaces.dpr(96,17) E2036: Variable required
+ProcedureCallPlaces.dpr(97,17) E2008: Incompatible types
+ProcedureCallPlaces.dpr(98,17) E2008: Incompatible types
+ProcedureCallPlaces.dpr(99,17) E2036: Variable required
+ProcedureCallPlaces.dpr(100,17) E2036: Variable required
+ProcedureCallPlaces.dpr(101,17) E2036: Variable required
+ProcedureCallPlaces.dpr(102,17) E2036: Variable required
+ProcedureCallPlaces.dpr(103,17) E2036: Variable required
+ProcedureCallPlaces.dpr(104,17) E2036: Variable required
+ProcedureCallPlaces.dpr(105,17) E2036: Variable required
+ProcedureCallPlaces.dpr(106,17) E2036: Variable required
+ProcedureCallPlaces.dpr(107,17) E2036: Variable required
+ProcedureCallPlaces.dpr(108,17) E2036: Variable required
+ProcedureCallPlaces.dpr(109,17) E2008: Incompatible types
+ProcedureCallPlaces.dpr(110,17) E2008: Incompatible types
+ProcedureCallPlaces.dpr(115,13) E2008: Incompatible types
+ProcedureCallPlaces.dpr(116,13) E2008: Incompatible types
+ProcedureCallPlaces.dpr(117,12) E2008: Incompatible types
+ProcedureCallPlaces.dpr(118,13) E2008: Incompatible types
+ProcedureCallPlaces.dpr(119,13) E2008: Incompatible types
+ProcedureCallPlaces.dpr(120,13) E2035: Not enough actual parameters
+ProcedureCallPlaces.dpr(121,13) E2035: Not enough actual parameters
+ProcedureCallPlaces.dpr(126,8) E2018: Record, object or class type required
+ProcedureCallPlaces.dpr(127,8) E2018: Record, object or class type required
+ProcedureCallPlaces.dpr(128,8) E2018: Record, object or class type required
+ProcedureCallPlaces.dpr(129,8) E2018: Record, object or class type required
+ProcedureCallPlaces.dpr(130,8) E2035: Not enough actual parameters
+ProcedureCallPlaces.dpr(131,8) E2035: Not enough actual parameters
+ProcedureCallPlaces.dpr(132,8) E2018: Record, object or class type required
+ProcedureCallPlaces.dpr(133,8) E2018: Record, object or class type required
+ProcedureCallPlaces.dpr(134,8) E2018: Record, object or class type required
+ProcedureCallPlaces.dpr(136,9) E2021: Class type required
+ProcedureCallPlaces.dpr(137,9) E2021: Class type required
+ProcedureCallPlaces.dpr(138,9) E2021: Class type required
+ProcedureCallPlaces.dpr(139,9) E2021: Class type required
+ProcedureCallPlaces.dpr(140,9) E2035: Not enough actual parameters
+ProcedureCallPlaces.dpr(141,9) E2035: Not enough actual parameters
+ProcedureCallPlaces.dpr(142,9) E2021: Class type required
+ProcedureCallPlaces.dpr(143,9) E2021: Class type required
+ProcedureCallPlaces.dpr(144,9) E2021: Class type required
+ProcedureCallPlaces.dpr(145,9) E2021: Class type required
+ProcedureCallPlaces.dpr(146,9) E2021: Class type required
+ProcedureCallPlaces.dpr(147,9) E2021: Class type required
+ProcedureCallPlaces.dpr(148,9) E2021: Class type required
+ProcedureCallPlaces.dpr(149,9) E2021: Class type required
+ProcedureCallPlaces.dpr(150,9) E2021: Class type required
+ProcedureCallPlaces.dpr(154,9) E2089: Invalid typecast
+ProcedureCallPlaces.dpr(155,9) E2089: Invalid typecast
+ProcedureCallPlaces.dpr(156,9) E2089: Invalid typecast
+ProcedureCallPlaces.dpr(157,9) E2089: Invalid typecast
+ProcedureCallPlaces.dpr(158,9) E2089: Invalid typecast
+ProcedureCallPlaces.dpr(159,9) E2089: Invalid typecast
+ProcedureCallPlaces.dpr(160,9) E2089: Invalid typecast
+ProcedureCallPlaces.dpr(161,9) E2089: Invalid typecast
+ProcedureCallPlaces.dpr(162,9) E2089: Invalid typecast
+ProcedureCallPlaces.dpr(163,9) E2089: Invalid typecast
+ProcedureCallPlaces.dpr(164,9) E2089: Invalid typecast
+ProcedureCallPlaces.dpr(165,9) E2089: Invalid typecast
+ProcedureCallPlaces.dpr(166,9) E2089: Invalid typecast
+ProcedureCallPlaces.dpr(167,9) E2089: Invalid typecast
+ProcedureCallPlaces.dpr(168,9) E2089: Invalid typecast
+ProcedureCallPlaces.dpr(169,8) E2089: Invalid typecast
+ProcedureCallPlaces.dpr(170,8) E2035: Not enough actual parameters
+ProcedureCallPlaces.dpr(178,8) E2025: Procedure cannot have a result type
+ProcedureCallPlaces.dpr(179,8) E2025: Procedure cannot have a result type
+ProcedureCallPlaces.dpr(180,8) E2025: Procedure cannot have a result type
+ProcedureCallPlaces.dpr(181,8) E2025: Procedure cannot have a result type
+ProcedureCallPlaces.dpr(182,8) E2025: Procedure cannot have a result type

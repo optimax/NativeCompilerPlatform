@@ -1,0 +1,22 @@
+none
+tracked one 1
+other EOther
+exception
+anything
+freed 1
+guarded 2
+again inner freed 2
+handled inner;
+finally 1;body 2;finally 2;finally 3;before exit;exit finally;
+try;finally;caught through;
+second freed 1
+ExceptObject ETracked
+kept kept freed 1
+freed 2 outside TRUE
+destroyed fragile;constructor cannot make;
+fragile
+EDivByZero: Division by zero
+EInvalidCast: Invalid class typecast
+EAbstractError: Abstract Error
+EAbort: Operation aborted
+exit 1

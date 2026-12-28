@@ -1,0 +1,29 @@
+SystemArgumentsBeforeE2035.dpr(16,11) E2008: Incompatible types
+SystemArgumentsBeforeE2035.dpr(20,7) E2008: Incompatible types
+SystemArgumentsBeforeE2035.dpr(21,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035.dpr(24,15) E2008: Incompatible types
+SystemArgumentsBeforeE2035.dpr(25,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035.dpr(28,10) E2008: Incompatible types
+SystemArgumentsBeforeE2035.dpr(29,5) E2035: Not enough actual parameters
+SystemArgumentsBeforeE2035.dpr(30,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035.dpr(33,10) E2008: Incompatible types
+SystemArgumentsBeforeE2035.dpr(34,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035.dpr(37,14) E2035: Not enough actual parameters
+SystemArgumentsBeforeE2035.dpr(38,3) E2008: Incompatible types
+SystemArgumentsBeforeE2035.dpr(39,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035.dpr(42,13) E2035: Not enough actual parameters
+SystemArgumentsBeforeE2035.dpr(43,3) E2008: Incompatible types
+SystemArgumentsBeforeE2035.dpr(44,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035.dpr(47,11) E2008: Incompatible types
+SystemArgumentsBeforeE2035.dpr(48,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035.dpr(51,11) E2008: Incompatible types
+SystemArgumentsBeforeE2035.dpr(52,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035.dpr(55,11) E2008: Incompatible types
+SystemArgumentsBeforeE2035.dpr(59,10) E2008: Incompatible types
+SystemArgumentsBeforeE2035.dpr(60,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035.dpr(63,7) E2008: Incompatible types
+SystemArgumentsBeforeE2035.dpr(64,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035.dpr(67,3) E2035: Not enough actual parameters
+SystemArgumentsBeforeE2035.dpr(68,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035.dpr(71,13) E2008: Incompatible types
+SystemArgumentsBeforeE2035.dpr(72,8) E2010: Incompatible types: 'Integer' and 'Char'

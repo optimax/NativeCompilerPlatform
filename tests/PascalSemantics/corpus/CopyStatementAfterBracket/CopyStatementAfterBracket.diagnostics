@@ -1,0 +1,15 @@
+CopyStatementAfterBracket.dpr(17,21) E2029: ')' expected but ',' found
+CopyStatementAfterBracket.dpr(18,5) E2008: Incompatible types
+CopyStatementAfterBracket.dpr(25,5) E2010: Incompatible types: 'Integer' and 'Char'
+CopyStatementAfterBracket.dpr(26,8) E2010: Incompatible types: 'Integer' and 'Char'
+CopyStatementAfterBracket.dpr(31,21) E2029: ')' expected but ',' found
+CopyStatementAfterBracket.dpr(32,5) E2008: Incompatible types
+CopyStatementAfterBracket.dpr(43,5) E2008: Incompatible types
+CopyStatementAfterBracket.dpr(44,8) E2010: Incompatible types: 'Integer' and 'Char'
+CopyStatementAfterBracket.dpr(49,21) E2029: ')' expected but ',' found
+CopyStatementAfterBracket.dpr(50,5) E2008: Incompatible types
+CopyStatementAfterBracket.dpr(57,8) E2010: Incompatible types: 'Integer' and 'Char'
+CopyStatementAfterBracket.dpr(62,21) E2029: ')' expected but ',' found
+CopyStatementAfterBracket.dpr(63,5) E2008: Incompatible types
+CopyStatementAfterBracket.dpr(70,8) E2010: Incompatible types: 'Integer' and 'Char'
+CopyStatementAfterBracket.dpr(75,8) E2010: Incompatible types: 'Integer' and 'Char'

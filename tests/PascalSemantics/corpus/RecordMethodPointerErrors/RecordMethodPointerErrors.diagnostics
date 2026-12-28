@@ -1,0 +1,6 @@
+RecordMethodPointerErrors.dpr(52,8) E2010: Incompatible types: 'TShow' and 'Procedure'
+RecordMethodPointerErrors.dpr(53,8) E2009: Incompatible types: 'regular procedure and method pointer'
+RecordMethodPointerErrors.dpr(54,8) E2009: Incompatible types: 'Parameter lists differ'
+RecordMethodPointerErrors.dpr(55,8) E2010: Incompatible types: 'TProcM' and 'Procedure of object'
+RecordMethodPointerErrors.dpr(56,8) E2009: Incompatible types: 'method pointer and regular procedure'
+RecordMethodPointerErrors.dpr(59,9) E2036: Variable required

@@ -1,0 +1,5 @@
+VariantDynamicArrayErrors.dpr(57,8) E2010: Incompatible types: 'array of Integer' and 'Variant'
+VariantDynamicArrayErrors.dpr(58,10) E2033: Types of actual and formal var parameters must be identical: TDyn and Variant
+VariantDynamicArrayErrors.dpr(59,3) E2251: Ambiguous overloaded call to 'Over'
+VariantDynamicArrayErrors.dpr(60,3) E2251: Ambiguous overloaded call to 'Over2'
+VariantDynamicArrayErrors.dpr(61,3) E2251: Ambiguous overloaded call to 'Over3'

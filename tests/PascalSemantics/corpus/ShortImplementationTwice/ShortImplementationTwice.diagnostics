@@ -1,0 +1,17 @@
+ShortImplementationTwice.dpr(22,14) E2037: Declaration of 'B' differs from previous declaration
+ShortImplementationTwice.dpr(27,14) E2037: Declaration of 'B' differs from previous declaration
+ShortImplementationTwice.dpr(28,1) E2004: Identifier redeclared: 'Result'
+ShortImplementationTwice.dpr(32,14) E2037: Declaration of 'B' differs from previous declaration
+ShortImplementationTwice.dpr(33,1) E2004: Identifier redeclared: 'Result'
+ShortImplementationTwice.dpr(37,13) E2037: Declaration of 'D' differs from previous declaration
+ShortImplementationTwice.dpr(42,13) E2037: Declaration of 'D' differs from previous declaration
+ShortImplementationTwice.dpr(47,14) E2037: Declaration of 'E' differs from previous declaration
+ShortImplementationTwice.dpr(54,14) E2037: Declaration of 'E' differs from previous declaration
+ShortImplementationTwice.dpr(55,1) E2004: Identifier redeclared: 'Result'
+ShortImplementationTwice.dpr(56,3) E2004: Identifier redeclared: 'K'
+ShortImplementationTwice.dpr(63,11) E2037: Declaration of 'F' differs from previous declaration
+ShortImplementationTwice.dpr(67,11) E2004: Identifier redeclared: 'F'
+ShortImplementationTwice.dpr(72,8) E2010: Incompatible types: 'Integer' and 'Char'
+ShortImplementationTwice.dpr(14,14) E2065: Unsatisfied forward or external declaration: 'TC.B'
+ShortImplementationTwice.dpr(15,15) E2065: Unsatisfied forward or external declaration: 'TC.D'
+ShortImplementationTwice.dpr(16,14) E2065: Unsatisfied forward or external declaration: 'TC.E'

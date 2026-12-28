@@ -1,0 +1,12 @@
+EnumerationAmongFieldNames.dpr(15,7) E2029: ',' or ':' expected but identifier 'W' found
+EnumerationAmongFieldNames.dpr(15,24) E2029: ';' expected but ':' found
+EnumerationAmongFieldNames.dpr(16,3) E2029: Type expected but 'END' found
+EnumerationAmongFieldNames.dpr(19,13) E2029: '..' expected but ';' found
+EnumerationAmongFieldNames.dpr(21,7) E2029: '..' expected but ';' found
+EnumerationAmongFieldNames.dpr(22,9) E2029: '..' expected but ';' found
+EnumerationAmongFieldNames.dpr(23,10) E2029: '..' expected but ';' found
+EnumerationAmongFieldNames.dpr(25,8) E2010: Incompatible types: 'Enumeration' and 'Char'
+EnumerationAmongFieldNames.dpr(26,8) E2010: Incompatible types: 'Byte' and 'Char'
+EnumerationAmongFieldNames.dpr(27,8) E2010: Incompatible types: 'Integer' and 'Char'
+EnumerationAmongFieldNames.dpr(28,8) E2010: Incompatible types: 'Char' and 'Integer'
+EnumerationAmongFieldNames.dpr(29,8) E2010: Incompatible types: 'Boolean' and 'Char'

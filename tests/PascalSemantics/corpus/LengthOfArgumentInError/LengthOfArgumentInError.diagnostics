@@ -1,0 +1,36 @@
+LengthOfArgumentInError.dpr(66,15) E2016: Array type required
+LengthOfArgumentInError.dpr(66,8) E2010: Incompatible types: 'Integer' and 'Length'
+LengthOfArgumentInError.dpr(71,17) E2008: Incompatible types
+LengthOfArgumentInError.dpr(71,8) E2010: Incompatible types: 'Integer' and 'Length'
+LengthOfArgumentInError.dpr(76,15) E2193: Slice standard function only allowed as open array argument
+LengthOfArgumentInError.dpr(76,8) E2010: Incompatible types: 'Integer' and 'Length'
+LengthOfArgumentInError.dpr(81,15) E2016: Array type required
+LengthOfArgumentInError.dpr(81,8) E2010: Incompatible types: 'string' and 'Length'
+LengthOfArgumentInError.dpr(86,11) E2003: Undeclared identifier: 'Foo'
+LengthOfArgumentInError.dpr(86,4) E2014: Statement expected, but expression of type 'Length' found
+LengthOfArgumentInError.dpr(91,19) E2003: Undeclared identifier: 'Foo'
+LengthOfArgumentInError.dpr(91,12) E2008: Incompatible types
+LengthOfArgumentInError.dpr(96,20) E2003: Undeclared identifier: 'Foo'
+LengthOfArgumentInError.dpr(96,13) E2008: Incompatible types
+LengthOfArgumentInError.dpr(101,24) E2008: Incompatible types
+LengthOfArgumentInError.dpr(101,8) E2250: There is no overloaded version of 'IntToStr' that can be called with these arguments
+LengthOfArgumentInError.dpr(106,19) E2016: Array type required
+LengthOfArgumentInError.dpr(106,12) E2008: Incompatible types
+LengthOfArgumentInError.dpr(111,21) E2008: Incompatible types
+LengthOfArgumentInError.dpr(111,12) E2008: Incompatible types
+LengthOfArgumentInError.dpr(116,18) E2016: Array type required
+LengthOfArgumentInError.dpr(116,11) E2054: Illegal type in Write/Writeln statement
+LengthOfArgumentInError.dpr(121,15) E2016: Array type required
+LengthOfArgumentInError.dpr(121,21) E2008: Incompatible types
+LengthOfArgumentInError.dpr(126,10) E2016: Array type required
+LengthOfArgumentInError.dpr(126,3) E2014: Statement expected, but expression of type 'Length' found
+LengthOfArgumentInError.dpr(131,24) E2016: Array type required
+LengthOfArgumentInError.dpr(131,8) E2250: There is no overloaded version of 'IntToStr' that can be called with these arguments
+LengthOfArgumentInError.dpr(136,25) E2016: Array type required
+LengthOfArgumentInError.dpr(136,8) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+LengthOfArgumentInError.dpr(136,12) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+LengthOfArgumentInError.dpr(136,18) E2035: Not enough actual parameters
+LengthOfArgumentInError.dpr(141,15) E2193: Slice standard function only allowed as open array argument
+LengthOfArgumentInError.dpr(141,8) E2010: Incompatible types: 'Integer' and 'Length'
+LengthOfArgumentInError.dpr(146,25) E2193: Slice standard function only allowed as open array argument
+LengthOfArgumentInError.dpr(151,15) E2193: Slice standard function only allowed as open array argument

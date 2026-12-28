@@ -1,0 +1,7 @@
+RoundTruncOperatorTypes.dpr(38,3) E2014: Statement expected, but expression of type 'Int64' found
+RoundTruncOperatorTypes.dpr(39,3) E2014: Statement expected, but expression of type 'Int64' found
+RoundTruncOperatorTypes.dpr(45,8) E2010: Incompatible types: 'string' and 'Int64'
+RoundTruncOperatorTypes.dpr(46,8) E2010: Incompatible types: 'Integer' and 'string'
+RoundTruncOperatorTypes.dpr(47,8) E2010: Incompatible types: 'string' and 'Int64'
+RoundTruncOperatorTypes.dpr(48,14) E2015: Operator not applicable to this operand type
+RoundTruncOperatorTypes.dpr(50,8) E2010: Incompatible types: 'string' and 'Integer'

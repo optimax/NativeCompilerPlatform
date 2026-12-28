@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The backend: HNIR to native code through LLVM's C API (Plan §9.2), and the link step. It references HNIR only:
+       no frontend, no Roslyn (invariant 11). LLVM-C.dll comes from the pinned toolchain (Toolchain.cs). -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>NativeCompiler.Llvm</RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\NativeCompiler.HNIR\NativeCompiler.HNIR.csproj" />
+  </ItemGroup>
+</Project>

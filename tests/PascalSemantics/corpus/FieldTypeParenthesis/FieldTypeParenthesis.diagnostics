@@ -1,0 +1,19 @@
+FieldTypeParenthesis.dpr(15,16) E2029: ';' expected but '(' found
+FieldTypeParenthesis.dpr(19,16) E2029: ';' expected but '(' found
+FieldTypeParenthesis.dpr(23,16) E2029: ';' expected but '(' found
+FieldTypeParenthesis.dpr(26,11) E2029: ';' expected but '(' found
+FieldTypeParenthesis.dpr(29,16) E2029: ';' expected but '(' found
+FieldTypeParenthesis.dpr(32,16) E2029: ';' expected but '(' found
+FieldTypeParenthesis.dpr(36,16) E2029: ';' expected but '(' found
+FieldTypeParenthesis.dpr(41,16) E2029: ';' expected but '(' found
+FieldTypeParenthesis.dpr(45,16) E2029: ';' expected but '(' found
+FieldTypeParenthesis.dpr(53,11) E2010: Incompatible types: 'Integer' and 'Char'
+FieldTypeParenthesis.dpr(54,11) E2010: Incompatible types: 'Integer' and 'Char'
+FieldTypeParenthesis.dpr(56,11) E2010: Incompatible types: 'Integer' and 'Char'
+FieldTypeParenthesis.dpr(57,11) E2010: Incompatible types: 'TE' and 'Integer'
+FieldTypeParenthesis.dpr(58,11) E2010: Incompatible types: 'Integer' and 'Char'
+FieldTypeParenthesis.dpr(60,11) E2010: Incompatible types: 'Integer' and 'Pointer'
+FieldTypeParenthesis.dpr(61,11) E2010: Incompatible types: 'Integer' and 'Pointer'
+FieldTypeParenthesis.dpr(62,10) E2010: Incompatible types: 'Integer' and 'Char'
+FieldTypeParenthesis.dpr(63,6) E2096: Method identifier expected
+FieldTypeParenthesis.dpr(64,10) E2010: Incompatible types: 'Integer' and 'Char'

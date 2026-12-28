@@ -1,0 +1,14 @@
+ReadIllegalTypesMore.dpr(26,10) E2055: Illegal type in Read/Readln statement
+ReadIllegalTypesMore.dpr(31,10) E2055: Illegal type in Read/Readln statement
+ReadIllegalTypesMore.dpr(32,8) E2010: Incompatible types: 'Integer' and 'Char'
+ReadIllegalTypesMore.dpr(37,8) E2055: Illegal type in Read/Readln statement
+ReadIllegalTypesMore.dpr(38,8) E2010: Incompatible types: 'Integer' and 'Char'
+ReadIllegalTypesMore.dpr(43,10) E2064: Left side cannot be assigned to
+ReadIllegalTypesMore.dpr(54,13) E2055: Illegal type in Read/Readln statement
+ReadIllegalTypesMore.dpr(55,8) E2010: Incompatible types: 'Integer' and 'Char'
+ReadIllegalTypesMore.dpr(61,5) E2055: Illegal type in Read/Readln statement
+ReadIllegalTypesMore.dpr(62,5) E2055: Illegal type in Read/Readln statement
+ReadIllegalTypesMore.dpr(67,10) E2055: Illegal type in Read/Readln statement
+ReadIllegalTypesMore.dpr(68,8) E2010: Incompatible types: 'Integer' and 'Char'
+ReadIllegalTypesMore.dpr(73,10) E2055: Illegal type in Read/Readln statement
+ReadIllegalTypesMore.dpr(74,13) E2055: Illegal type in Read/Readln statement

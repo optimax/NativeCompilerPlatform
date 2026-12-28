@@ -1,0 +1,758 @@
+Program
+  program
+  Calculator
+  ;
+  UsesClause
+    uses
+    UsesItem(QualifiedName(System . SysUtils))
+    ,
+    UsesItem(QualifiedName(System . Math))
+    ,
+    UsesItem(QualifiedName(QualifiedName(System . Generics) . Collections))
+    ;
+  TypeSection
+    type
+    TypeDeclaration
+      TTokenKind
+      =
+      EnumType
+        (
+        EnumMember(tkNumber)
+        ,
+        EnumMember(tkName)
+        ,
+        EnumMember(tkPlus)
+        ,
+        EnumMember(tkMinus)
+        ,
+        EnumMember(tkStar)
+        ,
+        EnumMember(tkSlash)
+        ,
+        EnumMember(tkCaret)
+        ,
+        EnumMember(tkOpen)
+        ,
+        EnumMember(tkClose)
+        ,
+        EnumMember(tkAssign)
+        ,
+        EnumMember(tkEnd)
+        )
+      ;
+    TypeDeclaration
+      TToken
+      =
+      RecordType
+        record
+        VarDeclaration(Kind : TTokenKind ;)
+        VarDeclaration(Text : StringType(string) ;)
+        VarDeclaration(Value : Double ;)
+        end
+      ;
+    TypeDeclaration
+      ECalcError
+      =
+      ClassType
+        class
+        Heritage(( Exception ))
+        Visibility(private)
+        VarDeclaration(FPosition : Integer ;)
+        Visibility(public)
+        RoutineDeclaration
+          RoutineHeading
+            constructor
+            Create
+            ParameterList(( Parameter(const Msg : StringType(string)) ; Parameter(APosition : Integer) ))
+            ;
+        PropertyDeclaration(property Position : Integer DirectiveSpecifier(read FPosition) ;)
+        end
+      ;
+    TypeDeclaration
+      TScanner
+      =
+      ClassType
+        class
+        Visibility(private)
+        VarDeclaration(FText : StringType(string) ;)
+        VarDeclaration(FPos : Integer ;)
+        VarDeclaration(FToken : TToken ;)
+        RoutineDeclaration(RoutineHeading(procedure SkipBlanks ;))
+        Visibility(public)
+        RoutineDeclaration
+          RoutineHeading(constructor Create ParameterList(( Parameter(const AText : StringType(string)) )) ;)
+        RoutineDeclaration(RoutineHeading(procedure Next ;))
+        PropertyDeclaration(property Token : TToken DirectiveSpecifier(read FToken) ;)
+        PropertyDeclaration(property Position : Integer DirectiveSpecifier(read FPos) ;)
+        end
+      ;
+    TypeDeclaration
+      TCalculator
+      =
+      ClassType
+        class
+        Visibility(private)
+        VarDeclaration(FScanner : TScanner ;)
+        VarDeclaration
+          FVariables
+          :
+          GenericName(TDictionary TypeArgumentList(< StringType(string) , Double >))
+          ;
+        RoutineDeclaration(RoutineHeading(function Expression : Double ;))
+        RoutineDeclaration(RoutineHeading(function Term : Double ;))
+        RoutineDeclaration(RoutineHeading(function Factor : Double ;))
+        RoutineDeclaration(RoutineHeading(function Primary : Double ;))
+        RoutineDeclaration(RoutineHeading(procedure Expect ParameterList(( Parameter(Kind : TTokenKind) )) ;))
+        Visibility(public)
+        RoutineDeclaration(RoutineHeading(constructor Create ;))
+        RoutineDeclaration(RoutineHeading(destructor Destroy ;) RoutineDirective(override ;))
+        RoutineDeclaration
+          RoutineHeading
+            function
+            Evaluate
+            ParameterList(( Parameter(const Line : StringType(string)) ))
+            :
+            Double
+            ;
+        end
+      ;
+  ConstSection
+    const
+    ConstDeclaration
+      Operators
+      :
+      SetType(set of Char)
+      =
+      SetConstructor([ '+' , '-' , '*' , '/' , '^' , '(' , ')' , '=' ])
+      ;
+    ConstDeclaration(Prompt = '> ' ;)
+  RoutineDeclaration
+    RoutineHeading
+      constructor
+      QualifiedName(ECalcError . Create)
+      ParameterList(( Parameter(const Msg : StringType(string)) ; Parameter(APosition : Integer) ))
+      ;
+    RoutineBody
+      Compound
+        begin
+        Expression
+          Invocation
+            Inherited(inherited CreateFmt)
+            ArgumentList(( '%s at %d' , SetConstructor([ Msg , APosition ]) ))
+        ;
+        Assignment(FPosition := APosition)
+        ;
+        Empty
+        end
+      ;
+  RoutineDeclaration
+    RoutineHeading
+      constructor
+      QualifiedName(TScanner . Create)
+      ParameterList(( Parameter(const AText : StringType(string)) ))
+      ;
+    RoutineBody
+      Compound
+        begin
+        Expression(Inherited(inherited Create))
+        ;
+        Assignment(FText := AText)
+        ;
+        Assignment(FPos := 1)
+        ;
+        Expression(Next)
+        ;
+        Empty
+        end
+      ;
+  RoutineDeclaration
+    RoutineHeading(procedure QualifiedName(TScanner . SkipBlanks) ;)
+    RoutineBody
+      Compound
+        begin
+        While
+          while
+          Binary
+            Parenthesized(( Binary(FPos <= Invocation(Length ArgumentList(( FText )))) ))
+            and
+            Parenthesized(( Binary(Index(FText [ FPos ]) <= ' ') ))
+          do
+          Expression(Invocation(Inc ArgumentList(( FPos ))))
+        ;
+        Empty
+        end
+      ;
+  RoutineDeclaration
+    RoutineHeading(procedure QualifiedName(TScanner . Next) ;)
+    RoutineBody
+      VarSection(var VarDeclaration(Start : Integer ;) VarDeclaration(C : Char ;))
+      Compound
+        begin
+        Expression(SkipBlanks)
+        ;
+        Assignment(FToken := Invocation(Default ArgumentList(( TToken ))))
+        ;
+        If
+          if
+          Binary(FPos > Invocation(Length ArgumentList(( FText ))))
+          then
+          Compound(begin Assignment(MemberAccess(FToken . Kind) := tkEnd) ; Expression(Exit) ; Empty end)
+        ;
+        Assignment(Start := FPos)
+        ;
+        Assignment(C := Index(FText [ FPos ]))
+        ;
+        Case
+          case
+          C
+          of
+          CaseItem
+            Range('0' .. '9')
+            ,
+            '.'
+            :
+            Compound
+              begin
+              While
+                while
+                Binary
+                  Parenthesized(( Binary(FPos <= Invocation(Length ArgumentList(( FText )))) ))
+                  and
+                  Invocation
+                    CharInSet
+                    ArgumentList(( Index(FText [ FPos ]) , SetConstructor([ Range('0' .. '9') , '.' ]) ))
+                do
+                Expression(Invocation(Inc ArgumentList(( FPos ))))
+              ;
+              Assignment(MemberAccess(FToken . Kind) := tkNumber)
+              ;
+              Assignment
+                MemberAccess(FToken . Text)
+                :=
+                Invocation(Copy ArgumentList(( FText , Start , Binary(FPos - Start) )))
+              ;
+              If
+                if
+                Unary
+                  not
+                  Invocation
+                    TryStrToFloat
+                    ArgumentList
+                      (
+                      MemberAccess(FToken . Text)
+                      ,
+                      MemberAccess(FToken . Value)
+                      ,
+                      MemberAccess(TFormatSettings . Invariant)
+                      )
+                then
+                Raise
+                  raise
+                  Invocation
+                    MemberAccess(ECalcError . Create)
+                    ArgumentList(( Binary('Bad number ' + MemberAccess(FToken . Text)) , Start ))
+              ;
+              Empty
+              end
+            ;
+          CaseItem
+            Range('a' .. 'z')
+            ,
+            Range('A' .. 'Z')
+            ,
+            '_'
+            :
+            Compound
+              begin
+              Repeat
+                repeat
+                Expression(Invocation(Inc ArgumentList(( FPos ))))
+                ;
+                Empty
+                until
+                Binary
+                  Parenthesized(( Binary(FPos > Invocation(Length ArgumentList(( FText )))) ))
+                  or
+                  Unary
+                    not
+                    Invocation
+                      CharInSet
+                      ArgumentList
+                        (
+                        Index(FText [ FPos ])
+                        ,
+                        SetConstructor([ Range('a' .. 'z') , Range('A' .. 'Z') , '_' , Range('0' .. '9') ])
+                        )
+              ;
+              Assignment(MemberAccess(FToken . Kind) := tkName)
+              ;
+              Assignment
+                MemberAccess(FToken . Text)
+                :=
+                Invocation(Copy ArgumentList(( FText , Start , Binary(FPos - Start) )))
+              ;
+              Empty
+              end
+            ;
+          else
+          If
+            if
+            Unary(not Parenthesized(( Binary(C in Operators) )))
+            then
+            Raise
+              raise
+              Invocation
+                MemberAccess(ECalcError . Create)
+                ArgumentList(( Binary('Unexpected ' + Invocation(QuotedStr ArgumentList(( C )))) , Start ))
+          ;
+          Expression(Invocation(Inc ArgumentList(( FPos ))))
+          ;
+          Assignment(MemberAccess(FToken . Text) := C)
+          ;
+          Assignment
+            MemberAccess(FToken . Kind)
+            :=
+            Conditional
+              if
+              Binary(C = '+')
+              then
+              tkPlus
+              else
+              Conditional
+                if
+                Binary(C = '-')
+                then
+                tkMinus
+                else
+                Conditional
+                  if
+                  Binary(C = '*')
+                  then
+                  tkStar
+                  else
+                  Conditional
+                    if
+                    Binary(C = '/')
+                    then
+                    tkSlash
+                    else
+                    Conditional
+                      if
+                      Binary(C = '^')
+                      then
+                      tkCaret
+                      else
+                      Conditional
+                        if
+                        Binary(C = '(')
+                        then
+                        tkOpen
+                        else
+                        Conditional(if Binary(C = ')') then tkClose else tkAssign)
+          ;
+          Empty
+          end
+        ;
+        Empty
+        end
+      ;
+  RoutineDeclaration
+    RoutineHeading(constructor QualifiedName(TCalculator . Create) ;)
+    RoutineBody
+      Compound
+        begin
+        Expression(Inherited(inherited))
+        ;
+        Assignment
+          FVariables
+          :=
+          MemberAccess(GenericName(TDictionary TypeArgumentList(< StringType(string) , Double >)) . Create)
+        ;
+        Expression(Invocation(MemberAccess(FVariables . Add) ArgumentList(( 'pi' , Pi ))))
+        ;
+        Expression
+          Invocation
+            MemberAccess(FVariables . Add)
+            ArgumentList(( 'e' , Invocation(Exp ArgumentList(( 1 ))) ))
+        ;
+        Empty
+        end
+      ;
+  RoutineDeclaration
+    RoutineHeading(destructor QualifiedName(TCalculator . Destroy) ;)
+    RoutineBody
+      Compound
+        begin
+        Expression(MemberAccess(FVariables . Free))
+        ;
+        Expression(MemberAccess(FScanner . Free))
+        ;
+        Expression(Inherited(inherited Destroy))
+        ;
+        Empty
+        end
+      ;
+  RoutineDeclaration
+    RoutineHeading
+      procedure
+      QualifiedName(TCalculator . Expect)
+      ParameterList(( Parameter(Kind : TTokenKind) ))
+      ;
+    RoutineBody
+      Compound
+        begin
+        If
+          if
+          Binary(MemberAccess(MemberAccess(FScanner . Token) . Kind) <> Kind)
+          then
+          Raise
+            raise
+            Invocation
+              MemberAccess(ECalcError . Create)
+              ArgumentList
+                (
+                Binary('Unexpected ' + MemberAccess(MemberAccess(FScanner . Token) . Text))
+                ,
+                MemberAccess(FScanner . Position)
+                )
+        ;
+        Expression(MemberAccess(FScanner . Next))
+        ;
+        Empty
+        end
+      ;
+  RoutineDeclaration
+    RoutineHeading(function QualifiedName(TCalculator . Expression) : Double ;)
+    RoutineBody
+      Compound
+        begin
+        Assignment(Result := Term)
+        ;
+        While
+          while
+          Binary(MemberAccess(MemberAccess(FScanner . Token) . Kind) in SetConstructor([ tkPlus , tkMinus ]))
+          do
+          If
+            if
+            Binary(MemberAccess(MemberAccess(FScanner . Token) . Kind) = tkPlus)
+            then
+            Compound
+              begin
+              Expression(MemberAccess(FScanner . Next))
+              ;
+              Assignment(Result := Binary(Result + Term))
+              ;
+              Empty
+              end
+            else
+            Compound
+              begin
+              Expression(MemberAccess(FScanner . Next))
+              ;
+              Assignment(Result := Binary(Result - Term))
+              ;
+              Empty
+              end
+        ;
+        Empty
+        end
+      ;
+  RoutineDeclaration
+    RoutineHeading(function QualifiedName(TCalculator . Term) : Double ;)
+    RoutineBody
+      VarSection(var VarDeclaration(Divisor : Double ;))
+      Compound
+        begin
+        Assignment(Result := Factor)
+        ;
+        While
+          while
+          Binary(MemberAccess(MemberAccess(FScanner . Token) . Kind) in SetConstructor([ tkStar , tkSlash ]))
+          do
+          Compound
+            begin
+            InlineVar(var Multiply := Binary(MemberAccess(MemberAccess(FScanner . Token) . Kind) = tkStar))
+            ;
+            Expression(MemberAccess(FScanner . Next))
+            ;
+            If
+              if
+              Multiply
+              then
+              Assignment(Result := Binary(Result * Factor))
+              else
+              Compound
+                begin
+                Assignment(Divisor := Factor)
+                ;
+                If
+                  if
+                  Invocation(IsZero ArgumentList(( Divisor )))
+                  then
+                  Raise
+                    raise
+                    Invocation
+                      MemberAccess(ECalcError . Create)
+                      ArgumentList(( 'Division by zero' , MemberAccess(FScanner . Position) ))
+                ;
+                Assignment(Result := Binary(Result / Divisor))
+                ;
+                Empty
+                end
+            ;
+            Empty
+            end
+        ;
+        Empty
+        end
+      ;
+  RoutineDeclaration
+    RoutineHeading(function QualifiedName(TCalculator . Factor) : Double ;)
+    RoutineBody
+      Compound
+        begin
+        Assignment(Result := Primary)
+        ;
+        If
+          if
+          Binary(MemberAccess(MemberAccess(FScanner . Token) . Kind) = tkCaret)
+          then
+          Compound
+            begin
+            Expression(MemberAccess(FScanner . Next))
+            ;
+            Assignment(Result := Invocation(Power ArgumentList(( Result , Factor ))))
+            ;
+            Empty
+            end
+        ;
+        Empty
+        end
+      ;
+  RoutineDeclaration
+    RoutineHeading(function QualifiedName(TCalculator . Primary) : Double ;)
+    RoutineBody
+      VarSection(var VarDeclaration(Name : StringType(string) ;))
+      Compound
+        begin
+        Case
+          case
+          MemberAccess(MemberAccess(FScanner . Token) . Kind)
+          of
+          CaseItem
+            tkNumber
+            :
+            Compound
+              begin
+              Assignment(Result := MemberAccess(MemberAccess(FScanner . Token) . Value))
+              ;
+              Expression(MemberAccess(FScanner . Next))
+              ;
+              Empty
+              end
+            ;
+          CaseItem
+            tkName
+            :
+            Compound
+              begin
+              Assignment(Name := MemberAccess(MemberAccess(FScanner . Token) . Text))
+              ;
+              Expression(MemberAccess(FScanner . Next))
+              ;
+              If
+                if
+                Unary(not Invocation(MemberAccess(FVariables . TryGetValue) ArgumentList(( Name , Result ))))
+                then
+                Raise
+                  raise
+                  Invocation
+                    MemberAccess(ECalcError . Create)
+                    ArgumentList(( Binary('Unknown ' + Name) , MemberAccess(FScanner . Position) ))
+              ;
+              Empty
+              end
+            ;
+          CaseItem
+            tkMinus
+            :
+            Compound
+              begin
+              Expression(MemberAccess(FScanner . Next))
+              ;
+              Assignment(Result := Unary(- Primary))
+              ;
+              Empty
+              end
+            ;
+          CaseItem
+            tkOpen
+            :
+            Compound
+              begin
+              Expression(MemberAccess(FScanner . Next))
+              ;
+              Assignment(Result := Expression)
+              ;
+              Expression(Invocation(Expect ArgumentList(( tkClose ))))
+              ;
+              Empty
+              end
+            ;
+          else
+          Raise
+            raise
+            Invocation
+              MemberAccess(ECalcError . Create)
+              ArgumentList(( 'Expression expected' , MemberAccess(FScanner . Position) ))
+          ;
+          Empty
+          end
+        ;
+        Empty
+        end
+      ;
+  RoutineDeclaration
+    RoutineHeading
+      function
+      QualifiedName(TCalculator . Evaluate)
+      ParameterList(( Parameter(const Line : StringType(string)) ))
+      :
+      Double
+      ;
+    RoutineBody
+      VarSection(var VarDeclaration(Target : StringType(string) ;))
+      Compound
+        begin
+        Expression(Invocation(FreeAndNil ArgumentList(( FScanner ))))
+        ;
+        Assignment(FScanner := Invocation(MemberAccess(TScanner . Create) ArgumentList(( Line ))))
+        ;
+        Assignment(Target := '')
+        ;
+        If
+          if
+          Binary(MemberAccess(MemberAccess(FScanner . Token) . Kind) = tkName)
+          then
+          Compound
+            begin
+            InlineVar(var Saved := MemberAccess(MemberAccess(FScanner . Token) . Text))
+            ;
+            InlineVar
+              var
+              Rest
+              :=
+              MemberAccess
+                Invocation(Copy ArgumentList(( Line , MemberAccess(FScanner . Position) , MaxInt )))
+                .
+                TrimLeft
+            ;
+            If
+              if
+              Invocation(MemberAccess(Rest . StartsWith) ArgumentList(( '=' )))
+              then
+              Compound
+                begin
+                Assignment(Target := Saved)
+                ;
+                Expression(MemberAccess(FScanner . Next))
+                ;
+                Expression(Invocation(Expect ArgumentList(( tkAssign ))))
+                ;
+                Empty
+                end
+              else
+              Compound
+                begin
+                Expression(Invocation(FreeAndNil ArgumentList(( FScanner ))))
+                ;
+                Assignment(FScanner := Invocation(MemberAccess(TScanner . Create) ArgumentList(( Line ))))
+                ;
+                Empty
+                end
+            ;
+            Empty
+            end
+        ;
+        Assignment(Result := Expression)
+        ;
+        Expression(Invocation(Expect ArgumentList(( tkEnd ))))
+        ;
+        If
+          if
+          Binary(Target <> '')
+          then
+          Expression(Invocation(MemberAccess(FVariables . AddOrSetValue) ArgumentList(( Target , Result ))))
+        ;
+        Empty
+        end
+      ;
+  VarSection(var VarDeclaration(Calc : TCalculator ;) VarDeclaration(Line : StringType(string) ;))
+  Compound
+    begin
+    Assignment(Calc := MemberAccess(TCalculator . Create))
+    ;
+    Try
+      try
+      While
+        while
+        Unary(not Eof)
+        do
+        Compound
+          begin
+          Expression(Invocation(Write ArgumentList(( Prompt ))))
+          ;
+          Expression(Invocation(ReadLn ArgumentList(( Line ))))
+          ;
+          If(if MemberAccess(MemberAccess(Line . Trim) . IsEmpty) then Expression(Continue))
+          ;
+          If
+            if
+            Invocation(SameText ArgumentList(( MemberAccess(Line . Trim) , 'quit' )))
+            then
+            Expression(Break)
+          ;
+          Try
+            try
+            Expression
+              Invocation
+                WriteLn
+                ArgumentList
+                  (
+                  Invocation
+                    FloatToStr
+                    ArgumentList(( Invocation(MemberAccess(Calc . Evaluate) ArgumentList(( Line ))) ))
+                  )
+            ;
+            Empty
+            ExceptClause
+              except
+              ExceptionHandler
+                on
+                E
+                :
+                ECalcError
+                do
+                Expression(Invocation(WriteLn ArgumentList(( 'Error: ' , MemberAccess(E . Message) ))))
+                ;
+              ExceptionHandler
+                on
+                E
+                :
+                EMathError
+                do
+                Expression(Invocation(WriteLn ArgumentList(( 'Math error: ' , MemberAccess(E . Message) ))))
+                ;
+            end
+          ;
+          Empty
+          end
+      ;
+      Empty
+      FinallyClause(finally Expression(MemberAccess(Calc . Free)) ; Empty)
+      end
+    ;
+    Empty
+    end
+  .
+  

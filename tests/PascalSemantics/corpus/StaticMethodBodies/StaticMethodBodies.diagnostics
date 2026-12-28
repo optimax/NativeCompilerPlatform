@@ -1,0 +1,26 @@
+StaticMethodBodies.dpr(15,15) E2376: STATIC can only be used on non-virtual class methods
+StaticMethodBodies.dpr(16,15) E2376: STATIC can only be used on non-virtual class methods
+StaticMethodBodies.dpr(17,15) E2376: STATIC can only be used on non-virtual class methods
+StaticMethodBodies.dpr(18,14) E2376: STATIC can only be used on non-virtual class methods
+StaticMethodBodies.dpr(20,15) E2376: STATIC can only be used on non-virtual class methods
+StaticMethodBodies.dpr(20,15) E2376: STATIC can only be used on non-virtual class methods
+StaticMethodBodies.dpr(21,15) E2376: STATIC can only be used on non-virtual class methods
+StaticMethodBodies.dpr(22,15) E2376: STATIC can only be used on non-virtual class methods
+StaticMethodBodies.dpr(23,15) E2376: STATIC can only be used on non-virtual class methods
+StaticMethodBodies.dpr(26,14) E2037: Declaration of 'S1' differs from previous declaration
+StaticMethodBodies.dpr(28,14) E2037: Declaration of 'S3' differs from previous declaration
+StaticMethodBodies.dpr(29,13) E2037: Declaration of 'S4' differs from previous declaration
+StaticMethodBodies.dpr(33,14) E2037: Declaration of 'CS' differs from previous declaration
+StaticMethodBodies.dpr(34,14) E2037: Declaration of 'VS' differs from previous declaration
+StaticMethodBodies.dpr(38,3) E2037: Declaration of 'S5' differs from previous declaration
+StaticMethodBodies.dpr(40,14) E2037: Declaration of 'S6' differs from previous declaration
+StaticMethodBodies.dpr(41,14) E2037: Declaration of 'S7' differs from previous declaration
+StaticMethodBodies.dpr(41,34) E2003: Undeclared identifier: 'Missing2'
+StaticMethodBodies.dpr(15,15) E2065: Unsatisfied forward or external declaration: 'TC.S1'
+StaticMethodBodies.dpr(17,15) E2065: Unsatisfied forward or external declaration: 'TC.S3'
+StaticMethodBodies.dpr(18,14) E2065: Unsatisfied forward or external declaration: 'TC.S4'
+StaticMethodBodies.dpr(19,21) E2065: Unsatisfied forward or external declaration: 'TC.CS'
+StaticMethodBodies.dpr(20,15) E2065: Unsatisfied forward or external declaration: 'TC.VS'
+StaticMethodBodies.dpr(21,15) E2065: Unsatisfied forward or external declaration: 'TC.S5'
+StaticMethodBodies.dpr(22,15) E2065: Unsatisfied forward or external declaration: 'TC.S6'
+StaticMethodBodies.dpr(23,15) E2065: Unsatisfied forward or external declaration: 'TC.S7'

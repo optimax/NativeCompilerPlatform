@@ -1,0 +1,9 @@
+TryEndedEarly.dpr(17,12) E2125: EXCEPT or FINALLY expected
+TryEndedEarly.dpr(27,12) E2125: EXCEPT or FINALLY expected
+TryEndedEarly.dpr(28,5) E2066: Missing operator or semicolon
+TryEndedEarly.dpr(29,12) E2010: Incompatible types: 'Integer' and 'Char'
+TryEndedEarly.dpr(36,12) E2125: EXCEPT or FINALLY expected
+TryEndedEarly.dpr(41,3) E2029: Declaration expected but identifier 'I' found
+TryEndedEarly.dpr(42,4) E2029: '.' expected but ';' found
+TryEndedEarly.dpr(46,8) E2010: Incompatible types: 'Integer' and 'Char'
+TryEndedEarly.dpr(50,8) E2010: Incompatible types: 'Integer' and 'Char'

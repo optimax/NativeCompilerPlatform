@@ -1,0 +1,12 @@
+ObjectTypeDeclarations.dpr(22,20) E2029: 'END' expected but ';' found
+ObjectTypeDeclarations.dpr(23,3) E2004: Identifier redeclared: 'TForward'
+ObjectTypeDeclarations.dpr(27,25) E2029: 'END' expected but ';' found
+ObjectTypeDeclarations.dpr(30,5) E2474: Record type required
+ObjectTypeDeclarations.dpr(34,3) E2021: Class type required
+ObjectTypeDeclarations.dpr(38,11) E2123: PROCEDURE, FUNCTION, PROPERTY, or VAR expected
+ObjectTypeDeclarations.dpr(38,23) E2029: ',' or ':' expected but '(' found
+ObjectTypeDeclarations.dpr(38,41) E2029: ';' expected but ':' found
+ObjectTypeDeclarations.dpr(38,53) E2029: ',' or ':' expected but ';' found
+ObjectTypeDeclarations.dpr(39,3) E2029: Type expected but 'END' found
+ObjectTypeDeclarations.dpr(45,16) E2037: Declaration of 'TOperators' differs from previous declaration
+ObjectTypeDeclarations.dpr(51,17) E2508: Type parameters not allowed on this type

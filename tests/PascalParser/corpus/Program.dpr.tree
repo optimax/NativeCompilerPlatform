@@ -1,0 +1,82 @@
+Program
+  program
+  Corpus
+  ProgramParameterList(( Input , Output ))
+  ;
+  UsesClause
+    uses
+    UsesItem(QualifiedName(System . SysUtils))
+    ,
+    UsesItem(Shapes in 'Shapes.pas')
+    ,
+    UsesItem(QualifiedName(Generics . Collections))
+    ;
+  LabelSection(label 10 , Done ;)
+  ConstSection
+    const
+    ConstDeclaration(Answer = 42 ;)
+    ConstDeclaration(Greeting = Binary('Hello, ' + 'World!') ;)
+    ConstDeclaration(Mask = Binary($FF and Unary(not $0F)) ;)
+    ConstDeclaration(Ratio : Double = 1.5 ;)
+    ConstDeclaration(Big = 1_000_000 ;)
+    ConstDeclaration(Bits = %1010_1010 ;)
+  ConstSection(resourcestring ConstDeclaration(SError = 'Something failed: %s' ;))
+  TypeSection
+    type
+    TypeDeclaration(TColor = EnumType(( EnumMember(Red) , EnumMember(Green = 5) , EnumMember(Blue) )) ;)
+    TypeDeclaration(TColors = SetType(set of TColor) ;)
+    TypeDeclaration(TDigit = SubrangeType(0 .. 9) ;)
+    TypeDeclaration
+      TCallback
+      =
+      ProceduralType(procedure ParameterList(( Parameter(const Message : StringType(string)) )) of object)
+      ;
+  VarSection
+    var
+    VarDeclaration(Counter : Integer = 0 ;)
+    VarDeclaration(Names : ArrayType(array of StringType(string)) ;)
+    VarDeclaration(Current : TColor ;)
+  VarSection(threadvar VarDeclaration(Depth : Integer ;))
+  RoutineDeclaration
+    RoutineHeading(procedure Report ParameterList(( Parameter(const Message : StringType(string)) )) ;)
+    RoutineDirective(forward ;)
+  RoutineDeclaration
+    RoutineHeading(function Twice ParameterList(( Parameter(X : Integer) )) : Integer ;)
+    RoutineBody(Compound(begin Assignment(Result := Binary(X * 2)) ; Empty end) ;)
+  RoutineDeclaration
+    RoutineHeading(procedure Report ParameterList(( Parameter(const Message : StringType(string)) )) ;)
+    RoutineBody
+      VarSection(var VarDeclaration(Line : StringType(string) ;))
+      Compound
+        begin
+        Assignment
+          Line
+          :=
+          Invocation(Format ArgumentList(( '[%d] %s' , SetConstructor([ Counter , Message ]) )))
+        ;
+        Expression(Invocation(WriteLn ArgumentList(( Line ))))
+        ;
+        Expression(Invocation(Inc ArgumentList(( Counter ))))
+        ;
+        Empty
+        end
+      ;
+  Compound
+    begin
+    Expression(Invocation(Report ArgumentList(( Greeting ))))
+    ;
+    If(if Binary(Invocation(Twice ArgumentList(( Answer ))) > 80) then Goto(goto Done))
+    ;
+    Labeled(10 : Expression(Invocation(Report ArgumentList(( 'never' )))))
+    ;
+    Labeled(Done : Assignment(Current := Blue))
+    ;
+    Expression
+      Invocation
+        WriteLn
+        ArgumentList(( Argument(Invocation(Ord ArgumentList(( Current ))) : 4) , Argument(Ratio : 8 : 2) ))
+    ;
+    Empty
+    end
+  .
+  

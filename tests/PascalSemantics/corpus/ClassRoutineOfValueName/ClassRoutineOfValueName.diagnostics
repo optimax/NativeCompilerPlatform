@@ -1,0 +1,11 @@
+ClassRoutineOfValueName.dpr(18,16) E2037: Declaration of 'C' differs from previous declaration
+ClassRoutineOfValueName.dpr(19,17) E2004: Identifier redeclared: 'V'
+ClassRoutineOfValueName.dpr(20,16) E2004: Identifier redeclared: 'EA'
+ClassRoutineOfValueName.dpr(21,16) E2037: Declaration of 'V' differs from previous declaration
+ClassRoutineOfValueName.dpr(22,13) E2037: Declaration of 'C' differs from previous declaration
+ClassRoutineOfValueName.dpr(23,12) E2037: Declaration of 'C' differs from previous declaration
+ClassRoutineOfValueName.dpr(24,13) E2037: Declaration of 'EA' differs from previous declaration
+ClassRoutineOfValueName.dpr(25,16) E2037: Declaration of 'EB' differs from previous declaration
+ClassRoutineOfValueName.dpr(26,18) E2037: Declaration of 'V' differs from previous declaration
+ClassRoutineOfValueName.dpr(27,19) E2037: Declaration of 'V' differs from previous declaration
+ClassRoutineOfValueName.dpr(32,8) E2003: Undeclared identifier: 'Gone'

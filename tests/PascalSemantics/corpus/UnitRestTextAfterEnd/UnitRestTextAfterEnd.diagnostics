@@ -1,0 +1,4 @@
+RestTextUnit.pas(11,4) E2029: '.' expected but ';' found
+RestTextUnit.pas(15,3) E2003: Undeclared identifier: 'X'
+RestTextUnit.pas(17,4) W1011: Text after final 'END.' - ignored by compiler
+UnitRestTextAfterEnd.dpr(9,3) F2063: Could not compile used unit 'RestTextUnit.pas'

@@ -1,0 +1,10 @@
+HelperFieldUndeclared.dpr(14,5) E2599: Field definition not allowed in helper type
+HelperFieldUndeclared.dpr(16,30) E2168: Field or method identifier expected
+HelperFieldUndeclared.dpr(19,5) E2599: Field definition not allowed in helper type
+HelperFieldUndeclared.dpr(20,36) E2168: Field or method identifier expected
+HelperFieldUndeclared.dpr(23,5) E2599: Field definition not allowed in helper type
+HelperFieldUndeclared.dpr(23,18) E2029: 'END' expected but ';' found
+HelperFieldUndeclared.dpr(29,13) E2003: Undeclared identifier: 'F'
+HelperFieldUndeclared.dpr(34,3) E2003: Undeclared identifier: 'F'
+HelperFieldUndeclared.dpr(35,8) E2003: Undeclared identifier: 'G'
+HelperFieldUndeclared.dpr(41,8) E2003: Undeclared identifier: 'Gone'

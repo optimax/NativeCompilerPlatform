@@ -1,0 +1,40 @@
+LengthRefusedSystemFunctions.dpr(64,19) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(64,12) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(69,20) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(69,13) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(74,20) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(74,13) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(79,20) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(79,13) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(84,19) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(84,12) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(89,19) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(89,12) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(94,21) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(94,14) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(99,21) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(99,14) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(104,20) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(104,8) E2250: There is no overloaded version of 'Sqrt' that can be called with these arguments
+LengthRefusedSystemFunctions.dpr(109,22) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(109,8) E2250: There is no overloaded version of 'UpCase' that can be called with these arguments
+LengthRefusedSystemFunctions.dpr(114,19) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(114,12) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(119,19) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(119,12) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(124,19) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(124,8) E2250: There is no overloaded version of 'Int' that can be called with these arguments
+LengthRefusedSystemFunctions.dpr(129,18) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(129,11) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(134,18) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(134,11) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(139,22) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(139,8) E2010: Incompatible types: 'Boolean' and 'Integer'
+LengthRefusedSystemFunctions.dpr(144,19) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(144,12) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(149,19) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(149,12) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(154,20) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(154,13) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(159,19) E2008: Incompatible types
+LengthRefusedSystemFunctions.dpr(159,8) E2250: There is no overloaded version of 'Sin' that can be called with these arguments

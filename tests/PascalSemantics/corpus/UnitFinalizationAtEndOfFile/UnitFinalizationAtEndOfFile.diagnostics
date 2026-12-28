@@ -1,0 +1,4 @@
+FinalizationAtEndUnit.pas(8,1) E2029: Declaration expected but 'FINALIZATION' found
+FinalizationAtEndUnit.pas(9,3) E2003: Undeclared identifier: 'X'
+FinalizationAtEndUnit.pas(11,1) E2029: Statement expected but end of file found
+UnitFinalizationAtEndOfFile.dpr(9,3) F2063: Could not compile used unit 'FinalizationAtEndUnit.pas'

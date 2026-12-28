@@ -1,0 +1,24 @@
+StaticMethodBodyScope.dpr(16,15) E2376: STATIC can only be used on non-virtual class methods
+StaticMethodBodyScope.dpr(17,15) E2376: STATIC can only be used on non-virtual class methods
+StaticMethodBodyScope.dpr(27,14) E2037: Declaration of 'S1' differs from previous declaration
+StaticMethodBodyScope.dpr(30,3) E2003: Undeclared identifier: 'CV'
+StaticMethodBodyScope.dpr(31,3) E2003: Undeclared identifier: 'COther'
+StaticMethodBodyScope.dpr(32,3) E2003: Undeclared identifier: 'F'
+StaticMethodBodyScope.dpr(33,3) E2003: Undeclared identifier: 'Other'
+StaticMethodBodyScope.dpr(34,3) E2003: Undeclared identifier: 'Self'
+StaticMethodBodyScope.dpr(36,14) E2037: Declaration of 'S2' differs from previous declaration
+StaticMethodBodyScope.dpr(40,14) E2037: Declaration of 'C1' differs from previous declaration
+StaticMethodBodyScope.dpr(43,3) E2003: Undeclared identifier: 'CV'
+StaticMethodBodyScope.dpr(44,3) E2003: Undeclared identifier: 'COther'
+StaticMethodBodyScope.dpr(45,3) E2003: Undeclared identifier: 'F'
+StaticMethodBodyScope.dpr(46,3) E2003: Undeclared identifier: 'Other'
+StaticMethodBodyScope.dpr(47,8) E2124: Instance member 'F' inaccessible here
+StaticMethodBodyScope.dpr(49,20) E2037: Declaration of 'I1' differs from previous declaration
+StaticMethodBodyScope.dpr(52,3) E2003: Undeclared identifier: 'CV'
+StaticMethodBodyScope.dpr(53,3) E2003: Undeclared identifier: 'COther'
+StaticMethodBodyScope.dpr(54,3) E2003: Undeclared identifier: 'F'
+StaticMethodBodyScope.dpr(55,3) E2003: Undeclared identifier: 'Other'
+StaticMethodBodyScope.dpr(16,15) E2065: Unsatisfied forward or external declaration: 'TC.S1'
+StaticMethodBodyScope.dpr(17,15) E2065: Unsatisfied forward or external declaration: 'TC.S2'
+StaticMethodBodyScope.dpr(18,21) E2065: Unsatisfied forward or external declaration: 'TC.C1'
+StaticMethodBodyScope.dpr(19,15) E2065: Unsatisfied forward or external declaration: 'TC.I1'

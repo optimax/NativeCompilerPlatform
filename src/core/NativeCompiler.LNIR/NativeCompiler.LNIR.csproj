@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- LNIR (Plan §8A.4): lowerings from HNIR toward the backend. Its first pass makes lifetimes explicit. Like HNIR,
+       it must not reference Roslyn or any frontend (invariant 11). -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>NativeCompiler.Lnir</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\NativeCompiler.HNIR\NativeCompiler.HNIR.csproj" />
+  </ItemGroup>
+</Project>

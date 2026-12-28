@@ -1,0 +1,41 @@
+GenericInstanceParameters.dpr(99,13) E2010: Incompatible types: 'TArray<T>' and 'TArray<Integer>'
+GenericInstanceParameters.dpr(100,13) E2010: Incompatible types: 'TArray<T>' and 'array of Integer'
+GenericInstanceParameters.dpr(101,13) E2010: Incompatible types: 'TArray<T>' and 'TMy<Integer>'
+GenericInstanceParameters.dpr(102,13) E2010: Incompatible types: 'TArray<T>' and 'TArray<string>'
+GenericInstanceParameters.dpr(103,13) E2010: Incompatible types: 'TArray<T>' and 'Integer'
+GenericInstanceParameters.dpr(104,13) E2010: Incompatible types: 'TArray<T>' and 'string'
+GenericInstanceParameters.dpr(105,13) E2010: Incompatible types: 'T' and 'Integer'
+GenericInstanceParameters.dpr(106,9) E2531: Method 'Arr' requires explicit type argument(s)
+GenericInstanceParameters.dpr(107,9) E2531: Method 'Arr' requires explicit type argument(s)
+GenericInstanceParameters.dpr(108,14) E2010: Incompatible types: 'TArray<T>' and 'TArray<Integer>'
+GenericInstanceParameters.dpr(109,17) E2010: Incompatible types: 'TArray<T>' and 'TArray<Integer>'
+GenericInstanceParameters.dpr(110,14) E2010: Incompatible types: 'TArray<T>' and 'TArray<Integer>'
+GenericInstanceParameters.dpr(111,14) E2010: Incompatible types: 'TArray<T>' and 'TArray<Integer>'
+GenericInstanceParameters.dpr(112,14) E2010: Incompatible types: 'TArray<T>' and 'TArray<Integer>'
+GenericInstanceParameters.dpr(113,14) E2010: Incompatible types: 'TArray<T>' and 'TArray<Integer>'
+GenericInstanceParameters.dpr(120,13) E2010: Incompatible types: 'TBox<T>' and 'TBox<Integer>'
+GenericInstanceParameters.dpr(121,13) E2010: Incompatible types: 'TBox<T>' and 'TBar'
+GenericInstanceParameters.dpr(122,13) E2010: Incompatible types: 'TBox<T>' and 'Integer'
+GenericInstanceParameters.dpr(123,9) E2531: Method 'Box' requires explicit type argument(s)
+GenericInstanceParameters.dpr(124,14) E2010: Incompatible types: 'TBox<T>' and 'TBox<Integer>'
+GenericInstanceParameters.dpr(125,16) E2010: Incompatible types: 'TBox<TArray<T>>' and 'TBox<TArray<Integer>>'
+GenericInstanceParameters.dpr(126,12) E2010: Incompatible types: 'TMy<T>' and 'TMy<Integer>'
+GenericInstanceParameters.dpr(127,12) E2010: Incompatible types: 'TMy<T>' and 'TArray<Integer>'
+GenericInstanceParameters.dpr(128,13) E2010: Incompatible types: 'TRec<T>' and 'TRec<Integer>'
+GenericInstanceParameters.dpr(129,12) E2010: Incompatible types: 'TFunc<T>' and 'TFunc<Integer>'
+GenericInstanceParameters.dpr(130,12) E2010: Incompatible types: 'TProc<T>' and 'TProc<Integer>'
+GenericInstanceParameters.dpr(131,16) E2033: Types of actual and formal var parameters must be identical: TArray<T> and TArray<Integer>
+GenericInstanceParameters.dpr(132,16) E2033: Types of actual and formal var parameters must be identical: TBox<T> and TBox<Integer>
+GenericInstanceParameters.dpr(133,16) E2033: Types of actual and formal var parameters must be identical: TArray<T> and TArray<Integer>
+GenericInstanceParameters.dpr(134,9) E2531: Method 'Make' requires explicit type argument(s)
+GenericInstanceParameters.dpr(135,9) E2531: Method 'ArrInt' requires explicit type argument(s)
+GenericInstanceParameters.dpr(136,16) E2010: Incompatible types: 'TArray<U>' and 'TArray<Integer>'
+GenericInstanceParameters.dpr(137,9) E2531: Method 'Two' requires explicit type argument(s)
+GenericInstanceParameters.dpr(138,18) E2010: Incompatible types: 'TArray<U>' and 'Integer'
+GenericInstanceParameters.dpr(141,9) E2250: There is no overloaded version of 'Ov' that can be called with these arguments
+GenericInstanceParameters.dpr(143,9) E2250: There is no overloaded version of 'Ov2' that can be called with these arguments
+GenericInstanceParameters.dpr(145,9) E2531: Method 'Ov3' requires explicit type argument(s)
+GenericInstanceParameters.dpr(146,9) E2531: Method 'Ov4' requires explicit type argument(s)
+GenericInstanceParameters.dpr(147,9) E2250: There is no overloaded version of 'Ov5' that can be called with these arguments
+GenericInstanceParameters.dpr(148,9) E2531: Method 'Ov5' requires explicit type argument(s)
+GenericInstanceParameters.dpr(149,9) E2250: There is no overloaded version of 'Ov6' that can be called with these arguments

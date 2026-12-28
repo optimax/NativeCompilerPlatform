@@ -1,0 +1,18 @@
+StatementErrors.dpr(29,8) E2010: Incompatible types: 'string' and 'Integer'
+StatementErrors.dpr(40,5) E2127: 'GOTO Inside' leads into or out of TRY statement, FOR-IN statement whose enumerator has destructor, or a block containing local variable
+StatementErrors.dpr(42,1) E2127: 'GOTO Outside' leads into or out of TRY statement, FOR-IN statement whose enumerator has destructor, or a block containing local variable
+StatementErrors.dpr(53,8) E2010: Incompatible types: 'Integer' and 'string'
+StatementErrors.dpr(54,3) E2064: Left side cannot be assigned to
+StatementErrors.dpr(55,3) E2129: Cannot assign to a read-only property
+StatementErrors.dpr(56,8) E2130: Cannot read a write-only property
+StatementErrors.dpr(57,6) E2012: Type of expression must be BOOLEAN
+StatementErrors.dpr(59,7) E2032: For loop control variable must have ordinal type
+StatementErrors.dpr(61,8) E2001: Ordinal type required
+StatementErrors.dpr(65,5) E2010: Incompatible types: 'Integer' and 'Char'
+StatementErrors.dpr(67,3) E2014: Statement expected, but expression of type 'Integer' found
+StatementErrors.dpr(68,3) E2097: BREAK or CONTINUE outside of loop
+StatementErrors.dpr(69,8) E2016: Array type required
+StatementErrors.dpr(70,8) E2149: Class does not have a default property
+StatementErrors.dpr(71,8) E2017: Pointer type required
+StatementErrors.dpr(72,9) E2036: Variable required
+StatementErrors.dpr(76,24) E2012: Type of expression must be BOOLEAN

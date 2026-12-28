@@ -1,0 +1,13 @@
+FunctionNamesInProceduralLists.dpr(72,10) E2035: Not enough actual parameters
+FunctionNamesInProceduralLists.dpr(73,10) E2035: Not enough actual parameters
+FunctionNamesInProceduralLists.dpr(74,11) E2035: Not enough actual parameters
+FunctionNamesInProceduralLists.dpr(75,10) E2035: Not enough actual parameters
+FunctionNamesInProceduralLists.dpr(76,10) E2035: Not enough actual parameters
+FunctionNamesInProceduralLists.dpr(77,10) E2250: There is no overloaded version of 'HO' that can be called with these arguments
+FunctionNamesInProceduralLists.dpr(78,10) E2010: Incompatible types: 'TPN' and 'Integer'
+FunctionNamesInProceduralLists.dpr(79,11) E2010: Incompatible types: 'TFN' and 'Integer'
+FunctionNamesInProceduralLists.dpr(80,10) E2009: Incompatible types: 'Parameter lists differ'
+FunctionNamesInProceduralLists.dpr(81,14) E2035: Not enough actual parameters
+FunctionNamesInProceduralLists.dpr(82,11) E2035: Not enough actual parameters
+FunctionNamesInProceduralLists.dpr(83,9) E2010: Incompatible types: 'TPN' and 'Procedure'
+FunctionNamesInProceduralLists.dpr(84,9) E2010: Incompatible types: 'TPN' and 'Procedure'

@@ -1,0 +1,9 @@
+<footer class="ncp">
+  <div class="wrap">
+    <p>&copy; 2026 Optimax Technologies Inc. Native Compiler Platform is open source under the
+      <a href="https://nativecompiler.org/license.html">MIT License with Compiled-Program Exception</a>.
+      Visit <a href="https://nativecompiler.org/">nativecompiler.org</a> for downloads and documentation.</p>
+    <p><%= site.t("forum.poweredBy") %></p>
+  </div>
+</footer>
+<script type="module" src="/js/ncp.js"></script>

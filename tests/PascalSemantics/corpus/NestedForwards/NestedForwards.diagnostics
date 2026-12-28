@@ -1,0 +1,13 @@
+NestedForwards.dpr(25,8) E2010: Incompatible types: 'Integer' and 'Char'
+NestedForwards.dpr(17,13) E2065: Unsatisfied forward or external declaration: 'Inner'
+NestedForwards.dpr(19,5) E2065: Unsatisfied forward or external declaration: 'Inner2'
+NestedForwards.dpr(33,15) E2065: Unsatisfied forward or external declaration: 'Deepest'
+NestedForwards.dpr(37,13) E2267: Previous declaration of 'Lost' was not marked with the 'overload' directive
+NestedForwards.dpr(36,13) E2065: Unsatisfied forward or external declaration: 'Lost'
+NestedForwards.dpr(47,8) E2010: Incompatible types: 'Integer' and 'Char'
+NestedForwards.dpr(43,13) E2065: Unsatisfied forward or external declaration: 'InMethod'
+NestedForwards.dpr(53,5) E2059: Local class, interface or object types not allowed
+NestedForwards.dpr(53,15) E2065: Unsatisfied forward or external declaration: 'TLocal.Local'
+NestedForwards.dpr(55,13) E2065: Unsatisfied forward or external declaration: 'Nested'
+NestedForwards.dpr(63,8) E2010: Incompatible types: 'Integer' and 'Char'
+NestedForwards.dpr(29,11) E2065: Unsatisfied forward or external declaration: 'Never'

@@ -1,0 +1,2 @@
+ClassRoutineOutsideClassU.pas(7,17) E2003: Undeclared identifier: 'InUnit'
+ClassRoutineOutsideClassInUnit.dpr(9,3) F2063: Could not compile used unit 'ClassRoutineOutsideClassU.pas'

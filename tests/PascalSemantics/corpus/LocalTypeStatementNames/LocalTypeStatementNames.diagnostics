@@ -1,0 +1,56 @@
+LocalTypeStatementNames.dpr(52,3) E2014: Statement expected, but expression of type 'TC.TN.NM.TNL' found
+LocalTypeStatementNames.dpr(53,3) E2014: Statement expected, but expression of type ':TC.TN.:1' found
+LocalTypeStatementNames.dpr(62,3) E2014: Statement expected, but expression of type 'TC.TN.KM(Integer).TKL' found
+LocalTypeStatementNames.dpr(81,5) E2014: Statement expected, but expression of type 'TC.Meth.MInner.TMI' found
+LocalTypeStatementNames.dpr(82,5) E2014: Statement expected, but expression of type ':TC.:3' found
+LocalTypeStatementNames.dpr(83,10) E2010: Incompatible types: 'Integer' and ':TC.:3'
+LocalTypeStatementNames.dpr(87,3) E2014: Statement expected, but expression of type 'TC.Meth.TML' found
+LocalTypeStatementNames.dpr(88,3) E2014: Statement expected, but expression of type 'TC.Meth.TME' found
+LocalTypeStatementNames.dpr(89,3) E2014: Statement expected, but expression of type ':TC.:2' found
+LocalTypeStatementNames.dpr(90,8) E2010: Incompatible types: 'Integer' and 'TML'
+LocalTypeStatementNames.dpr(91,8) E2010: Incompatible types: 'Integer' and ':TC.:2'
+LocalTypeStatementNames.dpr(100,3) E2014: Statement expected, but expression of type 'TC.CM.TCL' found
+LocalTypeStatementNames.dpr(109,3) E2014: Statement expected, but expression of type 'TC.OM(Integer).TOM1' found
+LocalTypeStatementNames.dpr(124,12) E2010: Incompatible types: 'Integer' and ':TR.:2'
+LocalTypeStatementNames.dpr(130,10) E2010: Incompatible types: 'Integer' and ':TR.:3'
+LocalTypeStatementNames.dpr(136,8) E2010: Incompatible types: 'Integer' and ':TR.:4'
+LocalTypeStatementNames.dpr(175,5) E2014: Statement expected, but expression of type 'LocalTypeStatementNames.Local.Inner.TIR' found
+LocalTypeStatementNames.dpr(176,5) E2014: Statement expected, but expression of type 'LocalTypeStatementNames.Local.Inner.:1' found
+LocalTypeStatementNames.dpr(177,5) E2014: Statement expected, but expression of type 'LocalTypeStatementNames.Local.TLR' found
+LocalTypeStatementNames.dpr(181,3) E2014: Statement expected, but expression of type 'LocalTypeStatementNames.Local.TLR' found
+LocalTypeStatementNames.dpr(182,3) E2014: Statement expected, but expression of type 'LocalTypeStatementNames.Local.TLE' found
+LocalTypeStatementNames.dpr(183,3) E2014: Statement expected, but expression of type 'LocalTypeStatementNames.Local.TLS' found
+LocalTypeStatementNames.dpr(184,3) E2014: Statement expected, but expression of type 'LocalTypeStatementNames.Local.TLA' found
+LocalTypeStatementNames.dpr(185,3) E2014: Statement expected, but expression of type 'LocalTypeStatementNames.Local.TLP' found
+LocalTypeStatementNames.dpr(186,3) E2014: Statement expected, but expression of type 'LocalTypeStatementNames.Local.TLSR' found
+LocalTypeStatementNames.dpr(187,3) E2014: Statement expected, but expression of type 'LocalTypeStatementNames.Local.TLSA' found
+LocalTypeStatementNames.dpr(188,3) E2014: Statement expected, but expression of type 'TG' found
+LocalTypeStatementNames.dpr(189,3) E2014: Statement expected, but expression of type 'LocalTypeStatementNames.Local.:1' found
+LocalTypeStatementNames.dpr(190,3) E2014: Statement expected, but expression of type 'LocalTypeStatementNames.Local.:2' found
+LocalTypeStatementNames.dpr(191,3) E2014: Statement expected, but expression of type 'array of LocalTypeStatementNames.Local.TLR' found
+LocalTypeStatementNames.dpr(192,3) E2014: Statement expected, but expression of type 'array[0..1] of LocalTypeStatementNames.Local.TLR' found
+LocalTypeStatementNames.dpr(193,3) E2014: Statement expected, but expression of type ':TLR2.:1' found
+LocalTypeStatementNames.dpr(194,3) E2014: Statement expected, but expression of type ':TLR2.:2' found
+LocalTypeStatementNames.dpr(195,3) E2014: Statement expected, but expression of type 'Pointer' found
+LocalTypeStatementNames.dpr(196,3) E2014: Statement expected, but expression of type 'ShortString' found
+LocalTypeStatementNames.dpr(197,3) E2014: Statement expected, but expression of type 'Set' found
+LocalTypeStatementNames.dpr(198,3) E2014: Statement expected, but expression of type 'LocalTypeStatementNames.Local.TLR' found
+LocalTypeStatementNames.dpr(199,3) E2014: Statement expected, but expression of type 'LocalTypeStatementNames.Local.TLR' found
+LocalTypeStatementNames.dpr(200,3) E2014: Statement expected, but expression of type 'LocalTypeStatementNames.Local.TLE' found
+LocalTypeStatementNames.dpr(201,3) E2014: Statement expected, but expression of type 'LocalTypeStatementNames.Local.TLE' found
+LocalTypeStatementNames.dpr(202,8) E2010: Incompatible types: 'Integer' and 'TLR'
+LocalTypeStatementNames.dpr(203,8) E2010: Incompatible types: 'Integer' and 'TLE'
+LocalTypeStatementNames.dpr(204,8) E2010: Incompatible types: 'Integer' and ':1'
+LocalTypeStatementNames.dpr(205,9) E2010: Incompatible types: 'TLR' and 'Integer'
+LocalTypeStatementNames.dpr(214,3) E2014: Statement expected, but expression of type 'LocalTypeStatementNames.Ov(Integer,string,array of Integer,TG,Pointer).T2' found
+LocalTypeStatementNames.dpr(223,3) E2014: Statement expected, but expression of type 'LocalTypeStatementNames.Ov().T3' found
+LocalTypeStatementNames.dpr(233,3) E2014: Statement expected, but expression of type 'LocalTypeStatementNames.Ov(TC.TN,PWideChar,Int64,array of TVarRec,ShortString,TArray<Integer>).T4' found
+LocalTypeStatementNames.dpr(234,3) E2014: Statement expected, but expression of type 'LocalTypeStatementNames.Ov(TC.TN,PWideChar,Int64,array of TVarRec,ShortString,TArray<Integer>).:1' found
+LocalTypeStatementNames.dpr(244,3) E2014: Statement expected, but expression of type 'LocalTypeStatementNames.Ov(procedure, untyped pointer or untyped parameter,procedure, untyped pointer or untyped parameter,procedure, untyped pointer or untyped parameter).T5' found
+LocalTypeStatementNames.dpr(259,5) E2014: Statement expected, but expression of type 'LocalTypeStatementNames.Plain.Nest(Integer).T7' found
+LocalTypeStatementNames.dpr(267,3) E2014: Statement expected, but expression of type 'LocalTypeStatementNames.Plain.T6' found
+LocalTypeStatementNames.dpr(274,3) E2014: Statement expected, but expression of type 'TG' found
+LocalTypeStatementNames.dpr(275,3) E2014: Statement expected, but expression of type 'TUG' found
+LocalTypeStatementNames.dpr(276,3) E2014: Statement expected, but expression of type ':1' found
+LocalTypeStatementNames.dpr(277,8) E2010: Incompatible types: 'Integer' and ':TC.:1'
+LocalTypeStatementNames.dpr(278,8) E2010: Incompatible types: 'Integer' and ':TR.:1'

@@ -1,0 +1,15 @@
+RecordRealOperatorTies.dpr(55,8) E2010: Incompatible types: 'Comp' and 'TSC'
+RecordRealOperatorTies.dpr(56,8) E2010: Incompatible types: 'Currency' and 'TEK'
+RecordRealOperatorTies.dpr(57,8) E2010: Incompatible types: 'Single' and 'TCK'
+RecordRealOperatorTies.dpr(58,8) E2010: Incompatible types: 'Double' and 'TCK'
+RecordRealOperatorTies.dpr(59,8) E2010: Incompatible types: 'Extended' and 'TCK'
+RecordRealOperatorTies.dpr(60,8) E2010: Incompatible types: 'Currency' and 'TSEK'
+RecordRealOperatorTies.dpr(61,8) E2010: Incompatible types: 'Comp' and 'TR48C'
+RecordRealOperatorTies.dpr(62,8) E2010: Incompatible types: 'Currency' and 'TQL'
+RecordRealOperatorTies.dpr(63,8) E2010: Incompatible types: 'Comp' and 'TQL'
+RecordRealOperatorTies.dpr(64,12) E2008: Incompatible types
+RecordRealOperatorTies.dpr(65,12) E2008: Incompatible types
+RecordRealOperatorTies.dpr(66,8) E2250: There is no overloaded version of 'Sqrt' that can be called with these arguments
+RecordRealOperatorTies.dpr(67,8) E2250: There is no overloaded version of 'Frac' that can be called with these arguments
+RecordRealOperatorTies.dpr(68,8) E2089: Invalid typecast
+RecordRealOperatorTies.dpr(69,8) E2089: Invalid typecast

@@ -1,0 +1,21 @@
+PropertyAccessorNotMember.dpr(35,31) E2168: Field or method identifier expected
+PropertyAccessorNotMember.dpr(36,31) E2168: Field or method identifier expected
+PropertyAccessorNotMember.dpr(37,31) E2168: Field or method identifier expected
+PropertyAccessorNotMember.dpr(38,40) E2168: Field or method identifier expected
+PropertyAccessorNotMember.dpr(39,40) E2168: Field or method identifier expected
+PropertyAccessorNotMember.dpr(40,31) E2168: Field or method identifier expected
+PropertyAccessorNotMember.dpr(41,31) E2168: Field or method identifier expected
+PropertyAccessorNotMember.dpr(42,31) E2168: Field or method identifier expected
+PropertyAccessorNotMember.dpr(43,31) E2168: Field or method identifier expected
+PropertyAccessorNotMember.dpr(44,32) E2168: Field or method identifier expected
+PropertyAccessorNotMember.dpr(45,32) E2168: Field or method identifier expected
+PropertyAccessorNotMember.dpr(46,32) E2168: Field or method identifier expected
+PropertyAccessorNotMember.dpr(46,47) E2168: Field or method identifier expected
+PropertyAccessorNotMember.dpr(48,7) E2168: Field or method identifier expected
+PropertyAccessorNotMember.dpr(51,32) E2168: Field or method identifier expected
+PropertyAccessorNotMember.dpr(73,8) E2130: Cannot read a write-only property
+PropertyAccessorNotMember.dpr(74,3) E2129: Cannot assign to a read-only property
+PropertyAccessorNotMember.dpr(76,3) E2129: Cannot assign to a read-only property
+PropertyAccessorNotMember.dpr(77,8) E2130: Cannot read a write-only property
+PropertyAccessorNotMember.dpr(78,3) E2129: Cannot assign to a read-only property
+PropertyAccessorNotMember.dpr(80,8) E2130: Cannot read a write-only property

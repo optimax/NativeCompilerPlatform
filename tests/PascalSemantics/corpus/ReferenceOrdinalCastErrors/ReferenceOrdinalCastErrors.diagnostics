@@ -1,0 +1,41 @@
+ReferenceOrdinalCastErrors.dpr(58,8) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(59,10) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(60,9) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(61,9) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(62,9) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(67,10) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(68,10) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(69,10) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(74,9) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(75,10) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(87,10) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(88,9) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(90,10) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(93,8) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(94,8) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(95,8) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(96,9) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(97,8) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(99,8) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(101,9) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(103,10) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(105,9) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(115,8) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(116,8) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(117,9) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(118,9) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(119,8) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(120,9) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(121,9) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(122,10) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(129,3) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(131,3) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(133,3) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(135,3) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(136,3) E2035: Not enough actual parameters
+ReferenceOrdinalCastErrors.dpr(137,8) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(139,8) E2089: Invalid typecast
+ReferenceOrdinalCastErrors.dpr(140,8) E2035: Not enough actual parameters
+ReferenceOrdinalCastErrors.dpr(141,3) E2064: Left side cannot be assigned to
+ReferenceOrdinalCastErrors.dpr(142,3) E2064: Left side cannot be assigned to
+ReferenceOrdinalCastErrors.dpr(143,3) E2064: Left side cannot be assigned to

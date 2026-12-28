@@ -1,0 +1,34 @@
+SystemArgumentsBeforeE2035Partial.dpr(19,3) E2035: Not enough actual parameters
+SystemArgumentsBeforeE2035Partial.dpr(20,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035Partial.dpr(23,15) E2008: Incompatible types
+SystemArgumentsBeforeE2035Partial.dpr(24,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035Partial.dpr(27,11) E2197: Constant object cannot be passed as var parameter
+SystemArgumentsBeforeE2035Partial.dpr(28,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035Partial.dpr(31,16) E2008: Incompatible types
+SystemArgumentsBeforeE2035Partial.dpr(32,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035Partial.dpr(35,3) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+SystemArgumentsBeforeE2035Partial.dpr(36,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035Partial.dpr(39,7) E2064: Left side cannot be assigned to
+SystemArgumentsBeforeE2035Partial.dpr(40,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035Partial.dpr(43,14) E2008: Incompatible types
+SystemArgumentsBeforeE2035Partial.dpr(44,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035Partial.dpr(47,8) E2008: Incompatible types
+SystemArgumentsBeforeE2035Partial.dpr(48,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035Partial.dpr(51,13) E2008: Incompatible types
+SystemArgumentsBeforeE2035Partial.dpr(52,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035Partial.dpr(55,10) E2008: Incompatible types
+SystemArgumentsBeforeE2035Partial.dpr(56,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035Partial.dpr(59,14) E2008: Incompatible types
+SystemArgumentsBeforeE2035Partial.dpr(60,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035Partial.dpr(63,10) E2008: Incompatible types
+SystemArgumentsBeforeE2035Partial.dpr(64,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035Partial.dpr(67,14) E2008: Incompatible types
+SystemArgumentsBeforeE2035Partial.dpr(68,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035Partial.dpr(71,3) E2035: Not enough actual parameters
+SystemArgumentsBeforeE2035Partial.dpr(72,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035Partial.dpr(75,3) E2035: Not enough actual parameters
+SystemArgumentsBeforeE2035Partial.dpr(76,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035Partial.dpr(79,3) E2035: Not enough actual parameters
+SystemArgumentsBeforeE2035Partial.dpr(80,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035Partial.dpr(83,10) E2008: Incompatible types
+SystemArgumentsBeforeE2035Partial.dpr(84,8) E2010: Incompatible types: 'Integer' and 'Char'

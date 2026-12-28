@@ -1,0 +1,5 @@
+InterfaceFieldsInUnitUnit.pas(7,30) E2168: Field or method identifier expected
+InterfaceFieldsInUnitUnit.pas(7,46) E2029: ',' or ':' expected but ';' found
+InterfaceFieldsInUnitUnit.pas(7,36) H2219: Private symbol 'deprecated' declared but never used
+InterfaceFieldsInUnitUnit.pas(8,5) H2219: Private symbol 'X' declared but never used
+InterfaceFieldsInUnit.dpr(11,3) F2063: Could not compile used unit 'InterfaceFieldsInUnitUnit.pas'

@@ -1,0 +1,23 @@
+CutOperatorFarAlong.dpr(13,31) E2671: Record, object, class type, or type helper required
+CutOperatorFarAlong.dpr(13,31) E2029: ',' or ')' expected but identifier 'Y' found
+CutOperatorFarAlong.dpr(13,31) E2014: Statement expected, but expression of type 'Integer' found
+CutOperatorFarAlong.dpr(21,34) E2671: Record, object, class type, or type helper required
+CutOperatorFarAlong.dpr(21,34) E2029: ',' or ')' expected but identifier 'Y' found
+CutOperatorFarAlong.dpr(21,47) E2029: ':=' expected but ':' found
+CutOperatorFarAlong.dpr(29,33) E2671: Record, object, class type, or type helper required
+CutOperatorFarAlong.dpr(29,33) E2029: ',' or ')' expected but identifier 'Y' found
+CutOperatorFarAlong.dpr(29,33) E2014: Statement expected, but expression of type 'Integer' found
+CutOperatorFarAlong.dpr(37,31) E2671: Record, object, class type, or type helper required
+CutOperatorFarAlong.dpr(37,31) E2029: ',' or ')' expected but identifier 'Y' found
+CutOperatorFarAlong.dpr(37,31) E2014: Statement expected, but expression of type 'Integer' found
+CutOperatorFarAlong.dpr(38,8) E2010: Incompatible types: 'Integer' and 'Char'
+CutOperatorFarAlong.dpr(45,31) E2671: Record, object, class type, or type helper required
+CutOperatorFarAlong.dpr(45,31) E2029: ',' or ')' expected but identifier 'Y' found
+CutOperatorFarAlong.dpr(45,44) E2029: ':=' expected but '=' found
+CutOperatorFarAlong.dpr(53,31) E2671: Record, object, class type, or type helper required
+CutOperatorFarAlong.dpr(53,31) E2029: ',' or ')' expected but identifier 'Y' found
+CutOperatorFarAlong.dpr(53,49) E2029: 'END' expected but ')' found
+CutOperatorFarAlong.dpr(61,31) E2671: Record, object, class type, or type helper required
+CutOperatorFarAlong.dpr(61,31) E2029: ',' or ')' expected but identifier 'Y' found
+CutOperatorFarAlong.dpr(61,44) E2029: ':=' expected but ':' found
+CutOperatorFarAlong.dpr(69,8) E2010: Incompatible types: 'Integer' and 'Char'

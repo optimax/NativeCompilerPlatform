@@ -1,0 +1,36 @@
+StatementValueBeforeEquals.dpr(17,5) E2029: ':=' expected but '=' found
+StatementValueBeforeEquals.dpr(20,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementValueBeforeEquals.dpr(26,5) E2014: Statement expected, but expression of type 'Integer' found
+StatementValueBeforeEquals.dpr(27,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementValueBeforeEquals.dpr(35,5) E2014: Statement expected, but expression of type 'Integer' found
+StatementValueBeforeEquals.dpr(36,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementValueBeforeEquals.dpr(44,5) E2014: Statement expected, but expression of type 'Integer' found
+StatementValueBeforeEquals.dpr(45,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementValueBeforeEquals.dpr(51,5) E2066: Missing operator or semicolon
+StatementValueBeforeEquals.dpr(52,5) E2014: Statement expected, but expression of type 'Integer' found
+StatementValueBeforeEquals.dpr(53,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementValueBeforeEquals.dpr(59,5) E2066: Missing operator or semicolon
+StatementValueBeforeEquals.dpr(60,5) E2029: ':=' expected but '=' found
+StatementValueBeforeEquals.dpr(63,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementValueBeforeEquals.dpr(71,5) E2014: Statement expected, but expression of type 'Boolean' found
+StatementValueBeforeEquals.dpr(72,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementValueBeforeEquals.dpr(82,5) E2014: Statement expected, but expression of type 'Boolean' found
+StatementValueBeforeEquals.dpr(83,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementValueBeforeEquals.dpr(89,5) E2029: ':=' expected but '=' found
+StatementValueBeforeEquals.dpr(91,5) E2066: Missing operator or semicolon
+StatementValueBeforeEquals.dpr(94,5) E2010: Incompatible types: 'Integer' and 'Char'
+StatementValueBeforeEquals.dpr(95,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementValueBeforeEquals.dpr(105,5) E2008: Incompatible types
+StatementValueBeforeEquals.dpr(106,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementValueBeforeEquals.dpr(112,5) E2029: ':=' expected but '=' found
+StatementValueBeforeEquals.dpr(115,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementValueBeforeEquals.dpr(121,5) E2029: ':=' expected but '=' found
+StatementValueBeforeEquals.dpr(124,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementValueBeforeEquals.dpr(132,5) E2015: Operator not applicable to this operand type
+StatementValueBeforeEquals.dpr(133,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementValueBeforeEquals.dpr(139,5) E2029: ':=' expected but '=' found
+StatementValueBeforeEquals.dpr(145,5) E2010: Incompatible types: 'Integer' and 'Char'
+StatementValueBeforeEquals.dpr(146,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementValueBeforeEquals.dpr(152,5) E2029: ':=' expected but '=' found
+StatementValueBeforeEquals.dpr(155,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementValueBeforeEquals.dpr(160,8) E2010: Incompatible types: 'Integer' and 'Char'

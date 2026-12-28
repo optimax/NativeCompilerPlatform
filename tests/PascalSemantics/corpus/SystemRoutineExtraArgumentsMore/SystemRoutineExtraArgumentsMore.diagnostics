@@ -1,0 +1,23 @@
+SystemRoutineExtraArgumentsMore.dpr(19,37) E2029: ')' expected but ',' found
+SystemRoutineExtraArgumentsMore.dpr(20,45) E2029: ')' expected but ',' found
+SystemRoutineExtraArgumentsMore.dpr(21,49) E2029: ')' expected but ',' found
+SystemRoutineExtraArgumentsMore.dpr(22,32) E2029: ')' expected but ',' found
+SystemRoutineExtraArgumentsMore.dpr(23,49) E2029: ')' expected but ',' found
+SystemRoutineExtraArgumentsMore.dpr(24,33) E2029: ')' expected but ',' found
+SystemRoutineExtraArgumentsMore.dpr(25,45) E2029: ')' expected but ',' found
+SystemRoutineExtraArgumentsMore.dpr(26,30) E2029: ')' expected but number found
+SystemRoutineExtraArgumentsMore.dpr(27,43) E2029: ')' expected but ',' found
+SystemRoutineExtraArgumentsMore.dpr(29,41) E2034: Too many actual parameters
+SystemRoutineExtraArgumentsMore.dpr(29,50) E2010: Incompatible types: 'Integer' and 'Char'
+SystemRoutineExtraArgumentsMore.dpr(30,38) E2034: Too many actual parameters
+SystemRoutineExtraArgumentsMore.dpr(30,47) E2010: Incompatible types: 'Integer' and 'Char'
+SystemRoutineExtraArgumentsMore.dpr(31,37) E2034: Too many actual parameters
+SystemRoutineExtraArgumentsMore.dpr(31,46) E2010: Incompatible types: 'Integer' and 'Char'
+SystemRoutineExtraArgumentsMore.dpr(32,37) E2034: Too many actual parameters
+SystemRoutineExtraArgumentsMore.dpr(32,46) E2010: Incompatible types: 'Integer' and 'Char'
+SystemRoutineExtraArgumentsMore.dpr(33,28) E2091: Segment/Offset pairs not supported
+SystemRoutineExtraArgumentsMore.dpr(33,44) E2010: Incompatible types: 'Integer' and 'Char'
+SystemRoutineExtraArgumentsMore.dpr(34,48) E2010: Incompatible types: 'Integer' and 'Char'
+SystemRoutineExtraArgumentsMore.dpr(36,38) E2029: ')' expected but ',' found
+SystemRoutineExtraArgumentsMore.dpr(38,33) E2029: ')' expected but ',' found
+SystemRoutineExtraArgumentsMore.dpr(41,16) E2029: ')' expected but ',' found

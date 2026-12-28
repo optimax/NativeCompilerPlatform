@@ -1,0 +1,5 @@
+NestedEnumErrors.dpr(17,6) E2003: Undeclared identifier: 'TKind'
+NestedEnumErrors.dpr(18,6) E2003: Undeclared identifier: 'TShade'
+NestedEnumErrors.dpr(20,15) E2003: Undeclared identifier: 'mTwo'
+NestedEnumErrors.dpr(22,15) E2003: Undeclared identifier: 'hA'
+NestedEnumErrors.dpr(23,15) E2003: Undeclared identifier: 'TMode'

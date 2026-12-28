@@ -1,0 +1,3 @@
+FlowAfterError.dpr(13,3) H2077: Value assigned to 'B' never used
+FlowAfterError.dpr(10,3) H2164: Variable 'A' is declared but never used in 'Before'
+FlowAfterError.dpr(23,8) E2010: Incompatible types: 'Integer' and 'Char'

@@ -1,0 +1,8 @@
+NewDisposeFirstArguments.dpr(28,7) E2008: Incompatible types
+NewDisposeFirstArguments.dpr(34,7) E2008: Incompatible types
+NewDisposeFirstArguments.dpr(40,11) E2008: Incompatible types
+NewDisposeFirstArguments.dpr(46,15) E2029: ')' expected but ',' found
+NewDisposeFirstArguments.dpr(52,7) E2003: Undeclared identifier: 'Missing'
+NewDisposeFirstArguments.dpr(59,12) E2467: Record or object type required
+NewDisposeFirstArguments.dpr(61,3) E2029: Declaration expected but identifier 'I' found
+NewDisposeFirstArguments.dpr(62,4) E2029: '.' expected but ';' found

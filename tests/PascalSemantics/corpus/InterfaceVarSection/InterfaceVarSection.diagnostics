@@ -1,0 +1,2 @@
+InterfaceVarSection.dpr(13,3) E2029: 'END' expected but 'VAR' found
+InterfaceVarSection.dpr(14,6) E2029: '.' expected but ';' found

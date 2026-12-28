@@ -1,0 +1,6 @@
+ReadUntypedAndFiles.dpr(14,10) E2055: Illegal type in Read/Readln statement
+ReadUntypedAndFiles.dpr(15,8) E2010: Incompatible types: 'Integer' and 'Char'
+ReadUntypedAndFiles.dpr(20,13) E2055: Illegal type in Read/Readln statement
+ReadUntypedAndFiles.dpr(25,12) E2010: Incompatible types: 'Integer' and 'Pointer'
+ReadUntypedAndFiles.dpr(35,13) E2055: Illegal type in Read/Readln statement
+ReadUntypedAndFiles.dpr(36,8) E2010: Incompatible types: 'Integer' and 'Char'

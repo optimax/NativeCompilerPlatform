@@ -1,0 +1,87 @@
+UndeclaredLengthRefused.dpr(40,8) E2003: Undeclared identifier: 'Foo'
+UndeclaredLengthRefused.dpr(41,15) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(42,19) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(42,10) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(43,15) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(44,16) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(44,8) E2015: Operator not applicable to this operand type
+UndeclaredLengthRefused.dpr(45,15) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(46,19) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(46,10) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(47,18) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(48,13) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(49,16) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(50,19) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(51,22) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(51,8) E2010: Incompatible types: 'Integer' and 'Length'
+UndeclaredLengthRefused.dpr(52,31) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(53,15) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(53,8) E2010: Incompatible types: 'Double' and 'Length'
+UndeclaredLengthRefused.dpr(54,15) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(54,8) E2010: Incompatible types: 'Variant' and 'Length'
+UndeclaredLengthRefused.dpr(55,15) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(55,8) E2010: Incompatible types: 'Pointer' and 'Length'
+UndeclaredLengthRefused.dpr(56,15) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(56,8) E2010: Incompatible types: 'Char' and 'Length'
+UndeclaredLengthRefused.dpr(57,15) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(57,8) E2010: Incompatible types: 'Boolean' and 'Length'
+UndeclaredLengthRefused.dpr(58,15) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(58,8) E2010: Incompatible types: 'TE' and 'Length'
+UndeclaredLengthRefused.dpr(59,15) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(60,19) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(61,24) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(62,21) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(62,12) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(63,15) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(64,19) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(65,37) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(65,30) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(66,54) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(67,37) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(68,22) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(69,17) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(70,15) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(71,17) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(72,23) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(73,15) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(74,19) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(74,8) E2015: Operator not applicable to this operand type
+UndeclaredLengthRefused.dpr(75,10) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(75,3) E2014: Statement expected, but expression of type 'Length' found
+UndeclaredLengthRefused.dpr(76,12) E2250: There is no overloaded version of 'UpCase' that can be called with these arguments
+UndeclaredLengthRefused.dpr(77,8) E2250: There is no overloaded version of 'UpCase' that can be called with these arguments
+UndeclaredLengthRefused.dpr(78,11) E2250: There is no overloaded version of 'UpCase' that can be called with these arguments
+UndeclaredLengthRefused.dpr(79,8) E2250: There is no overloaded version of 'UpCase' that can be called with these arguments
+UndeclaredLengthRefused.dpr(80,6) E2250: There is no overloaded version of 'UpCase' that can be called with these arguments
+UndeclaredLengthRefused.dpr(81,3) E2250: There is no overloaded version of 'UpCase' that can be called with these arguments
+UndeclaredLengthRefused.dpr(82,8) E2250: There is no overloaded version of 'UpCase' that can be called with these arguments
+UndeclaredLengthRefused.dpr(82,8) E2010: Incompatible types: 'Double' and 'AnsiChar'
+UndeclaredLengthRefused.dpr(83,8) E2250: There is no overloaded version of 'UpCase' that can be called with these arguments
+UndeclaredLengthRefused.dpr(84,8) E2250: There is no overloaded version of 'UpCase' that can be called with these arguments
+UndeclaredLengthRefused.dpr(84,8) E2010: Incompatible types: 'TE' and 'AnsiChar'
+UndeclaredLengthRefused.dpr(85,49) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+UndeclaredLengthRefused.dpr(87,32) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+UndeclaredLengthRefused.dpr(90,33) W1058: Implicit string cast with potential data loss from 'WideString' to 'ShortString'
+UndeclaredLengthRefused.dpr(93,8) W1057: Implicit string cast from 'PAnsiChar' to 'string'
+UndeclaredLengthRefused.dpr(95,15) E2003: Undeclared identifier: 'CA'
+UndeclaredLengthRefused.dpr(96,32) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+UndeclaredLengthRefused.dpr(98,32) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(100,36) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+UndeclaredLengthRefused.dpr(101,32) E2008: Incompatible types
+UndeclaredLengthRefused.dpr(102,8) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+UndeclaredLengthRefused.dpr(103,8) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+UndeclaredLengthRefused.dpr(103,45) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+UndeclaredLengthRefused.dpr(104,8) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+UndeclaredLengthRefused.dpr(104,12) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+UndeclaredLengthRefused.dpr(105,8) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+UndeclaredLengthRefused.dpr(106,8) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+UndeclaredLengthRefused.dpr(106,12) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+UndeclaredLengthRefused.dpr(107,8) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+UndeclaredLengthRefused.dpr(108,8) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+UndeclaredLengthRefused.dpr(109,8) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+UndeclaredLengthRefused.dpr(109,12) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+UndeclaredLengthRefused.dpr(111,8) E2250: There is no overloaded version of 'UpCase' that can be called with these arguments
+UndeclaredLengthRefused.dpr(111,8) E2010: Incompatible types: 'Char' and 'AnsiChar'
+UndeclaredLengthRefused.dpr(112,9) E2250: There is no overloaded version of 'UpCase' that can be called with these arguments
+UndeclaredLengthRefused.dpr(113,8) E2250: There is no overloaded version of 'StringOfChar' that can be called with these arguments
+UndeclaredLengthRefused.dpr(114,8) E2250: There is no overloaded version of 'StringOfChar' that can be called with these arguments

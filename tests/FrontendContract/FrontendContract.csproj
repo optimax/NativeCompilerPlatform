@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Smoke test of the frontend contract (M2A): a console program that returns 1 if any check fails. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\frontends\csharp\NativeCSharp.Frontend\NativeCSharp.Frontend.csproj" />
+    <!-- ncs's tool, for the checks of the platform's command line (section 6). -->
+    <ProjectReference Include="..\..\src\frontends\csharp\NativeCSharp.Compiler\NativeCSharp.Compiler.csproj" />
+    <!-- npas, run in this process as PascalExecution runs it, for the checks that a build reads each library once (section 7). -->
+    <ProjectReference Include="..\..\src\frontends\pascal\NativePascal.Compiler\NativePascal.Compiler.csproj" />
+    <!-- ncp, the combined multi-language driver (section 104). -->
+    <ProjectReference Include="..\..\src\NativeCompiler.Compiler\NativeCompiler.Compiler.csproj" />
+  </ItemGroup>
+</Project>

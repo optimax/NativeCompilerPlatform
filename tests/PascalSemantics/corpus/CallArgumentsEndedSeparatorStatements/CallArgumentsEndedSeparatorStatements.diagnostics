@@ -1,0 +1,18 @@
+CallArgumentsEndedSeparatorStatements.dpr(16,14) E2035: Not enough actual parameters
+CallArgumentsEndedSeparatorStatements.dpr(17,5) E2029: ')' expected but ':=' found
+CallArgumentsEndedSeparatorStatements.dpr(18,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedSeparatorStatements.dpr(19,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedSeparatorStatements.dpr(24,14) E2035: Not enough actual parameters
+CallArgumentsEndedSeparatorStatements.dpr(25,3) E2008: Incompatible types
+CallArgumentsEndedSeparatorStatements.dpr(26,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedSeparatorStatements.dpr(31,14) E2035: Not enough actual parameters
+CallArgumentsEndedSeparatorStatements.dpr(32,4) E2029: ')' expected but ';' found
+CallArgumentsEndedSeparatorStatements.dpr(33,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedSeparatorStatements.dpr(38,14) E2035: Not enough actual parameters
+CallArgumentsEndedSeparatorStatements.dpr(39,3) E2008: Incompatible types
+CallArgumentsEndedSeparatorStatements.dpr(40,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedSeparatorStatements.dpr(45,14) E2035: Not enough actual parameters
+CallArgumentsEndedSeparatorStatements.dpr(46,1) E2029: Expression expected but 'END' found
+CallArgumentsEndedSeparatorStatements.dpr(50,14) E2035: Not enough actual parameters
+CallArgumentsEndedSeparatorStatements.dpr(51,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedSeparatorStatements.dpr(55,8) E2010: Incompatible types: 'Integer' and 'Char'

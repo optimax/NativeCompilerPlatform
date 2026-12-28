@@ -1,0 +1,65 @@
+ConditionalAfterBracket.dpr(19,5) E2029: ')' expected but ']' found
+ConditionalAfterBracket.dpr(20,5) E2066: Missing operator or semicolon
+ConditionalAfterBracket.dpr(26,5) E2029: 'END' expected but ')' found
+ConditionalAfterBracket.dpr(38,5) E2029: ')' expected but ']' found
+ConditionalAfterBracket.dpr(39,5) E2066: Missing operator or semicolon
+ConditionalAfterBracket.dpr(49,5) E2010: Incompatible types: 'Integer' and 'Char'
+ConditionalAfterBracket.dpr(50,8) E2010: Incompatible types: 'Integer' and 'Char'
+ConditionalAfterBracket.dpr(56,5) E2029: ')' expected but ']' found
+ConditionalAfterBracket.dpr(57,5) E2066: Missing operator or semicolon
+ConditionalAfterBracket.dpr(63,5) E2010: Incompatible types: 'Integer' and 'Procedure'
+ConditionalAfterBracket.dpr(67,5) E2010: Incompatible types: 'Integer' and 'Char'
+ConditionalAfterBracket.dpr(68,8) E2010: Incompatible types: 'Integer' and 'Char'
+ConditionalAfterBracket.dpr(73,20) E2029: ')' expected but ',' found
+ConditionalAfterBracket.dpr(74,5) E2029: ')' expected but ']' found
+ConditionalAfterBracket.dpr(75,5) E2066: Missing operator or semicolon
+ConditionalAfterBracket.dpr(81,5) E2029: 'END' expected but ')' found
+ConditionalAfterBracket.dpr(92,20) E2029: ')' expected but ',' found
+ConditionalAfterBracket.dpr(93,5) E2029: ')' expected but ']' found
+ConditionalAfterBracket.dpr(94,5) E2066: Missing operator or semicolon
+ConditionalAfterBracket.dpr(104,5) E2010: Incompatible types: 'Integer' and 'Char'
+ConditionalAfterBracket.dpr(105,8) E2010: Incompatible types: 'Integer' and 'Char'
+ConditionalAfterBracket.dpr(110,20) E2029: ')' expected but ',' found
+ConditionalAfterBracket.dpr(111,5) E2029: ')' expected but ']' found
+ConditionalAfterBracket.dpr(112,5) E2066: Missing operator or semicolon
+ConditionalAfterBracket.dpr(118,5) E2010: Incompatible types: 'Char' and 'Integer'
+ConditionalAfterBracket.dpr(122,5) E2010: Incompatible types: 'Integer' and 'Char'
+ConditionalAfterBracket.dpr(123,8) E2010: Incompatible types: 'Integer' and 'Char'
+ConditionalAfterBracket.dpr(128,20) E2029: ')' expected but ',' found
+ConditionalAfterBracket.dpr(129,5) E2029: ')' expected but ']' found
+ConditionalAfterBracket.dpr(130,5) E2066: Missing operator or semicolon
+ConditionalAfterBracket.dpr(138,5) E2029: 'END' expected but ']' found
+ConditionalAfterBracket.dpr(149,20) E2029: ')' expected but ',' found
+ConditionalAfterBracket.dpr(150,5) E2029: ')' expected but ']' found
+ConditionalAfterBracket.dpr(151,5) E2066: Missing operator or semicolon
+ConditionalAfterBracket.dpr(157,5) E2029: 'END' expected but ',' found
+ConditionalAfterBracket.dpr(170,20) E2029: ')' expected but ',' found
+ConditionalAfterBracket.dpr(171,5) E2029: ')' expected but ']' found
+ConditionalAfterBracket.dpr(172,5) E2066: Missing operator or semicolon
+ConditionalAfterBracket.dpr(179,8) E2010: Incompatible types: 'Integer' and 'Char'
+ConditionalAfterBracket.dpr(184,20) E2029: ')' expected but ',' found
+ConditionalAfterBracket.dpr(185,5) E2029: ')' expected but ']' found
+ConditionalAfterBracket.dpr(186,5) E2066: Missing operator or semicolon
+ConditionalAfterBracket.dpr(190,5) E2029: 'ELSE' expected but ';' found
+ConditionalAfterBracket.dpr(200,3) E2010: Incompatible types: 'Char' and 'Integer'
+ConditionalAfterBracket.dpr(201,5) E2029: ')' expected but ']' found
+ConditionalAfterBracket.dpr(202,5) E2066: Missing operator or semicolon
+ConditionalAfterBracket.dpr(206,5) E2014: Statement expected, but expression of type 'Char' found
+ConditionalAfterBracket.dpr(210,5) E2010: Incompatible types: 'Integer' and 'Char'
+ConditionalAfterBracket.dpr(211,8) E2010: Incompatible types: 'Integer' and 'Char'
+ConditionalAfterBracket.dpr(216,20) E2029: ')' expected but ',' found
+ConditionalAfterBracket.dpr(217,5) E2029: ')' expected but ']' found
+ConditionalAfterBracket.dpr(218,5) E2066: Missing operator or semicolon
+ConditionalAfterBracket.dpr(221,5) E2029: Expression expected but 'BEGIN' found
+ConditionalAfterBracket.dpr(222,5) E2029: Expression expected but 'END' found
+ConditionalAfterBracket.dpr(224,3) E2029: Declaration expected but identifier 'J' found
+ConditionalAfterBracket.dpr(225,4) E2029: '.' expected but ';' found
+ConditionalAfterBracket.dpr(229,20) E2029: ')' expected but ',' found
+ConditionalAfterBracket.dpr(230,5) E2029: ')' expected but ']' found
+ConditionalAfterBracket.dpr(231,5) E2066: Missing operator or semicolon
+ConditionalAfterBracket.dpr(235,5) E2029: 'ELSE' expected but ';' found
+ConditionalAfterBracket.dpr(244,3) E2010: Incompatible types: 'Integer' and 'Procedure'
+ConditionalAfterBracket.dpr(244,64) E2003: Undeclared identifier: 'AbsIfSemi'
+ConditionalAfterBracket.dpr(245,8) E2010: Incompatible types: 'Integer' and 'Char'
+ConditionalAfterBracket.dpr(246,4) E2029: ';' expected but '.' found
+ConditionalAfterBracket.dpr(248,1) E2029: Declaration expected but end of file found

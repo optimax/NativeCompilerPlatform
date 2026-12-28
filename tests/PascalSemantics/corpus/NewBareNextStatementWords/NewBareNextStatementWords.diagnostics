@@ -1,0 +1,31 @@
+NewBareNextStatementWords.dpr(17,26) E2029: '(' expected but ';' found
+NewBareNextStatementWords.dpr(18,3) E2029: Identifier expected but 'IF' found
+NewBareNextStatementWords.dpr(18,27) E2010: Incompatible types: 'Integer' and 'Char'
+NewBareNextStatementWords.dpr(19,29) E2029: '(' expected but ';' found
+NewBareNextStatementWords.dpr(20,3) E2029: Identifier expected but 'WHILE' found
+NewBareNextStatementWords.dpr(20,28) E2010: Incompatible types: 'Integer' and 'Char'
+NewBareNextStatementWords.dpr(21,27) E2029: '(' expected but ';' found
+NewBareNextStatementWords.dpr(22,3) E2029: Identifier expected but 'FOR' found
+NewBareNextStatementWords.dpr(22,9) W1019: For loop control variable must be simple local variable
+NewBareNextStatementWords.dpr(22,26) E2010: Incompatible types: 'Integer' and 'Char'
+NewBareNextStatementWords.dpr(23,30) E2029: '(' expected but ';' found
+NewBareNextStatementWords.dpr(24,3) E2029: Identifier expected but 'REPEAT' found
+NewBareNextStatementWords.dpr(24,24) E2010: Incompatible types: 'Integer' and 'Char'
+NewBareNextStatementWords.dpr(25,28) E2029: '(' expected but ';' found
+NewBareNextStatementWords.dpr(26,3) E2029: Identifier expected but 'CASE' found
+NewBareNextStatementWords.dpr(26,25) E2010: Incompatible types: 'Integer' and 'Char'
+NewBareNextStatementWords.dpr(27,28) E2029: '(' expected but ';' found
+NewBareNextStatementWords.dpr(28,3) E2029: Identifier expected but 'WITH' found
+NewBareNextStatementWords.dpr(28,17) E2010: Incompatible types: 'Integer' and 'Char'
+NewBareNextStatementWords.dpr(29,29) E2029: '(' expected but ';' found
+NewBareNextStatementWords.dpr(30,3) E2029: Identifier expected but 'RAISE' found
+NewBareNextStatementWords.dpr(30,16) E2010: Incompatible types: 'Integer' and 'Char'
+NewBareNextStatementWords.dpr(31,31) E2029: '(' expected but ';' found
+NewBareNextStatementWords.dpr(32,3) E2029: Identifier expected but string constant found
+NewBareNextStatementWords.dpr(32,17) E2010: Incompatible types: 'Integer' and 'Char'
+NewBareNextStatementWords.dpr(33,30) E2029: '(' expected but ';' found
+NewBareNextStatementWords.dpr(34,3) E2029: Identifier expected but number found
+NewBareNextStatementWords.dpr(34,15) E2010: Incompatible types: 'Integer' and 'Char'
+NewBareNextStatementWords.dpr(35,27) E2029: '(' expected but ';' found
+NewBareNextStatementWords.dpr(36,3) E2029: Identifier expected but 'NIL' found
+NewBareNextStatementWords.dpr(36,17) E2010: Incompatible types: 'Integer' and 'Char'

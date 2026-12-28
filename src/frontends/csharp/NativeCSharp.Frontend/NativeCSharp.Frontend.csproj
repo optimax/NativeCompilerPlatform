@@ -1,0 +1,50 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The Native C# frontend: the only place that may reference Roslyn (Plan §10). For now it uses the pinned
+       Roslyn package (upstream/roslyn-pin.json); the source-built Roslyn takes its place in later milestones. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>NativeCSharp.Frontend</RootNamespace>
+    <RoslynPackageVersion Condition="'$(RoslynPackageVersion)' == ''">5.9.0</RoslynPackageVersion>
+  </PropertyGroup>
+  <!-- As the harnesses' (tests/Parser/ParserCompatibility): the Roslyn package, unless -p:RoslynBinDir=<folder> names Roslyn
+       assemblies built elsewhere, which then replace it (tools/RoslynDependencyAudit/run-compiler-audit.sh). -->
+  <ItemGroup Condition="'$(RoslynBinDir)' == ''">
+    <PackageReference Include="Microsoft.CodeAnalysis.CSharp" Version="$(RoslynPackageVersion)" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(RoslynBinDir)' != ''">
+    <Reference Include="Microsoft.CodeAnalysis" HintPath="$(RoslynBinDir)\Microsoft.CodeAnalysis.dll" />
+    <Reference Include="Microsoft.CodeAnalysis.CSharp" HintPath="$(RoslynBinDir)\Microsoft.CodeAnalysis.CSharp.dll" />
+  </ItemGroup>
+  <!-- The .NET assemblies a build binds against by default (CSharpFrontend.ReferencesOf, RuntimePackFolder): those of Microsoft's
+       runtime pack of one pinned version, whatever .NET builds and runs Stage 0, restored into the NuGet cache as the SDK restores
+       a runtime pack (PackageDownload) and copied, with the pack's license and notices, into runtime-pack beside the compiler in
+       this project's output and in every project that references it. RuntimePackVersion is the one place the version is pinned;
+       the root implementation.md (section 3, and its trap "The runtime pack's version is what ncs binds against") says what
+       changing it changes. -->
+  <PropertyGroup>
+    <RuntimePackVersion>10.0.12</RuntimePackVersion>
+    <RuntimePackRoot>$([MSBuild]::EnsureTrailingSlash('$(NuGetPackageRoot)'))microsoft.netcore.app.runtime.win-x64/$(RuntimePackVersion)/</RuntimePackRoot>
+    <RuntimePackLib>$(RuntimePackRoot)runtimes/win-x64/lib/net10.0/</RuntimePackLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageDownload Include="Microsoft.NETCore.App.Runtime.win-x64" Version="[$(RuntimePackVersion)]" />
+    <None Include="$(RuntimePackLib)System.Private.CoreLib.dll;$(RuntimePackLib)System.Runtime.dll;$(RuntimePackLib)System.Linq.dll" Link="runtime-pack\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" Visible="false" />
+    <None Include="$(RuntimePackLib)System.Security.Cryptography.dll" Link="runtime-pack\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" Visible="false" />
+    <None Include="$(RuntimePackRoot)LICENSE.TXT;$(RuntimePackRoot)THIRD-PARTY-NOTICES.TXT" Link="runtime-pack\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" Visible="false" />
+  </ItemGroup>
+  <!-- The platform for what it names for every tool: the core's source and cache folders (NativeCoreFolders; the "Across" draft's
+       section 8.10). The platform references no frontend (its implementation.md), so this is no cycle. -->
+  <!-- The linker for the stamps a link writes (LinkStamps), which the core's cache leaves out of the compiler's content
+       (NativeCoreLibrary); the platform references it too. -->
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\core\NativeCompiler.Platform\NativeCompiler.Platform.csproj" />
+    <ProjectReference Include="..\..\..\core\NativeCompiler.Linker\NativeCompiler.Linker.csproj" />
+    <ProjectReference Include="..\..\..\core\NativeCompiler.FrontendContract\NativeCompiler.FrontendContract.csproj" />
+    <ProjectReference Include="..\..\..\core\NativeCompiler.HNIR\NativeCompiler.HNIR.csproj" />
+    <ProjectReference Include="..\..\..\core\NativeCompiler.Modules\NativeCompiler.Modules.csproj" />
+    <ProjectReference Include="..\..\..\core\NativeCompiler.Helpers\NativeCompiler.Helpers.csproj" />
+    <ProjectReference Include="..\NativeCSharp.Helpers\NativeCSharp.Helpers.csproj" />
+  </ItemGroup>
+</Project>

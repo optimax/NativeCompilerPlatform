@@ -1,0 +1,37 @@
+InitializeCountErrors.dpr(22,3) E2197: Constant object cannot be passed as var parameter
+InitializeCountErrors.dpr(24,3) E2197: Constant object cannot be passed as var parameter
+InitializeCountErrors.dpr(25,3) E2197: Constant object cannot be passed as var parameter
+InitializeCountErrors.dpr(27,3) E2197: Constant object cannot be passed as var parameter
+InitializeCountErrors.dpr(51,15) E2008: Incompatible types
+InitializeCountErrors.dpr(52,15) E2008: Incompatible types
+InitializeCountErrors.dpr(53,15) E2008: Incompatible types
+InitializeCountErrors.dpr(54,15) E2008: Incompatible types
+InitializeCountErrors.dpr(55,15) E2008: Incompatible types
+InitializeCountErrors.dpr(56,15) E2008: Incompatible types
+InitializeCountErrors.dpr(57,15) E2008: Incompatible types
+InitializeCountErrors.dpr(58,17) E2008: Incompatible types
+InitializeCountErrors.dpr(59,17) E2008: Incompatible types
+InitializeCountErrors.dpr(60,17) E2008: Incompatible types
+InitializeCountErrors.dpr(61,17) E2008: Incompatible types
+InitializeCountErrors.dpr(63,5) E2008: Incompatible types
+InitializeCountErrors.dpr(63,8) H2243: Expression needs no Initialize/Finalize
+InitializeCountErrors.dpr(64,15) E2008: Incompatible types
+InitializeCountErrors.dpr(64,18) H2243: Expression needs no Initialize/Finalize
+InitializeCountErrors.dpr(65,3) E2197: Constant object cannot be passed as var parameter
+InitializeCountErrors.dpr(66,5) E2008: Incompatible types
+InitializeCountErrors.dpr(67,3) E2197: Constant object cannot be passed as var parameter
+InitializeCountErrors.dpr(68,3) E2197: Constant object cannot be passed as var parameter
+InitializeCountErrors.dpr(68,20) H2243: Expression needs no Initialize/Finalize
+InitializeCountErrors.dpr(69,3) E2197: Constant object cannot be passed as var parameter
+InitializeCountErrors.dpr(70,5) E2008: Incompatible types
+InitializeCountErrors.dpr(70,8) H2243: Expression needs no Initialize/Finalize
+InitializeCountErrors.dpr(71,3) E2197: Constant object cannot be passed as var parameter
+InitializeCountErrors.dpr(71,17) E2008: Incompatible types
+InitializeCountErrors.dpr(72,3) E2197: Constant object cannot be passed as var parameter
+InitializeCountErrors.dpr(74,5) E2197: Constant object cannot be passed as var parameter
+InitializeCountErrors.dpr(75,3) E2197: Constant object cannot be passed as var parameter
+InitializeCountErrors.dpr(77,3) E2197: Constant object cannot be passed as var parameter
+InitializeCountErrors.dpr(78,3) E2197: Constant object cannot be passed as var parameter
+InitializeCountErrors.dpr(81,5) E2008: Incompatible types
+InitializeCountErrors.dpr(81,8) H2243: Expression needs no Initialize/Finalize
+InitializeCountErrors.dpr(83,6) H2243: Expression needs no Initialize/Finalize

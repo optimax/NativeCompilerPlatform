@@ -1,0 +1,24 @@
+ConcatArrayErrors.dpr(30,8) E2010: Incompatible types: 'string' and 'TInts'
+ConcatArrayErrors.dpr(31,8) E2010: Incompatible types: 'Integer' and 'TInts'
+ConcatArrayErrors.dpr(32,8) E2010: Incompatible types: 'string' and 'array of Integer'
+ConcatArrayErrors.dpr(33,8) E2010: Incompatible types: 'string' and 'TArray<Integer>'
+ConcatArrayErrors.dpr(34,8) E2010: Incompatible types: 'string' and 'TInts'
+ConcatArrayErrors.dpr(35,8) E2010: Incompatible types: 'string' and 'TInts'
+ConcatArrayErrors.dpr(36,18) E2010: Incompatible types: 'TInts' and 'TArray<Integer>'
+ConcatArrayErrors.dpr(37,18) E2010: Incompatible types: 'TInts' and 'TInts2'
+ConcatArrayErrors.dpr(38,18) E2010: Incompatible types: 'TInts' and 'array of Integer'
+ConcatArrayErrors.dpr(39,18) E2010: Incompatible types: 'TInts' and 'TArray<string>'
+ConcatArrayErrors.dpr(40,18) E2008: Incompatible types
+ConcatArrayErrors.dpr(41,18) E2008: Incompatible types
+ConcatArrayErrors.dpr(42,18) E2010: Incompatible types: 'string' and 'TInts'
+ConcatArrayErrors.dpr(43,18) E2008: Incompatible types
+ConcatArrayErrors.dpr(44,8) E2010: Incompatible types: 'TArray<Integer>' and 'TInts'
+ConcatArrayErrors.dpr(45,8) E2010: Incompatible types: 'array of Integer' and 'TInts'
+ConcatArrayErrors.dpr(46,8) E2010: Incompatible types: 'TInts' and 'TArray<Integer>'
+ConcatArrayErrors.dpr(47,18) E2010: Incompatible types: 'Integer' and 'Char'
+ConcatArrayErrors.dpr(48,18) E2010: Incompatible types: 'Integer' and 'Char'
+ConcatArrayErrors.dpr(49,18) E2010: Incompatible types: 'string' and 'TInts'
+ConcatArrayErrors.dpr(50,20) E2008: Incompatible types
+ConcatArrayErrors.dpr(51,21) E2008: Incompatible types
+ConcatArrayErrors.dpr(52,18) E2008: Incompatible types
+ConcatArrayErrors.dpr(53,20) E2008: Incompatible types

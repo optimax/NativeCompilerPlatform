@@ -1,0 +1,13 @@
+ClassRoutineOutsideClassFar.dpr(8,17) E2003: Undeclared identifier: 'V1'
+ClassRoutineOutsideClassFar.dpr(8,34) E2070: Unknown directive: 'virtual'
+ClassRoutineOutsideClassFar.dpr(12,17) E2003: Undeclared identifier: 'V2'
+ClassRoutineOutsideClassFar.dpr(12,34) E2070: Unknown directive: 'message'
+ClassRoutineOutsideClassFar.dpr(16,17) E2003: Undeclared identifier: 'V3'
+ClassRoutineOutsideClassFar.dpr(16,34) E2070: Unknown directive: 'static'
+ClassRoutineOutsideClassFar.dpr(20,17) E2003: Undeclared identifier: 'V6'
+ClassRoutineOutsideClassFar.dpr(24,18) E2003: Undeclared identifier: 'Done'
+ClassRoutineOutsideClassFar.dpr(28,7) E2357: PROCEDURE, FUNCTION, or CONSTRUCTOR expected
+ClassRoutineOutsideClassFar.dpr(31,19) E2003: Undeclared identifier: 'Nested'
+ClassRoutineOutsideClassFar.dpr(35,9) E2010: Incompatible types: 'Integer' and 'Char'
+ClassRoutineOutsideClassFar.dpr(38,7) E2357: PROCEDURE, FUNCTION, or CONSTRUCTOR expected
+ClassRoutineOutsideClassFar.dpr(43,8) E2010: Incompatible types: 'Integer' and 'Char'

@@ -1,0 +1,7 @@
+ForwardClassLaterSection.dpr(14,3) E2086: Type 'TA' is not yet completely defined
+ForwardClassLaterSection.dpr(15,3) E2086: Type 'IA' is not yet completely defined
+ForwardClassLaterSection.dpr(30,5) E2004: Identifier redeclared: 'TA'
+ForwardClassLaterSection.dpr(37,29) E2029: 'END' expected but ';' found
+ForwardClassLaterSection.dpr(50,11) E2003: Undeclared identifier: 'Create'
+ForwardClassLaterSection.dpr(51,5) E2003: Undeclared identifier: 'Free'
+ForwardClassLaterSection.dpr(53,5) E2003: Undeclared identifier: 'F'

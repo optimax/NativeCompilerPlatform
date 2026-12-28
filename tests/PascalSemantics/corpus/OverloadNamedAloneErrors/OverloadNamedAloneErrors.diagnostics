@@ -1,0 +1,7 @@
+OverloadNamedAloneErrors.dpr(103,8) E2010: Incompatible types: 'TGetter' and 'Procedure of object'
+OverloadNamedAloneErrors.dpr(105,9) E2009: Incompatible types: 'Parameter lists differ'
+OverloadNamedAloneErrors.dpr(106,14) E2010: Incompatible types: 'TGetter' and 'Procedure of object'
+OverloadNamedAloneErrors.dpr(113,8) E2010: Incompatible types: 'TGetter' and 'Procedure of object'
+OverloadNamedAloneErrors.dpr(114,9) E2009: Incompatible types: 'Parameter lists differ'
+OverloadNamedAloneErrors.dpr(115,14) E2010: Incompatible types: 'TGetter' and 'Procedure of object'
+OverloadNamedAloneErrors.dpr(116,12) E2009: Incompatible types: 'Parameter lists differ'

@@ -1,0 +1,29 @@
+CallArgumentsEndedStatementWordsMore.dpr(18,14) E2035: Not enough actual parameters
+CallArgumentsEndedStatementWordsMore.dpr(19,12) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedStatementWordsMore.dpr(19,28) E2008: Incompatible types
+CallArgumentsEndedStatementWordsMore.dpr(20,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedStatementWordsMore.dpr(23,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedStatementWordsMore.dpr(26,14) E2035: Not enough actual parameters
+CallArgumentsEndedStatementWordsMore.dpr(27,23) E2008: Incompatible types
+CallArgumentsEndedStatementWordsMore.dpr(28,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedStatementWordsMore.dpr(31,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedStatementWordsMore.dpr(34,14) E2035: Not enough actual parameters
+CallArgumentsEndedStatementWordsMore.dpr(35,3) E2075: This form of method call only allowed in methods of derived types
+CallArgumentsEndedStatementWordsMore.dpr(36,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedStatementWordsMore.dpr(39,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedStatementWordsMore.dpr(42,14) E2035: Not enough actual parameters
+CallArgumentsEndedStatementWordsMore.dpr(43,23) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedStatementWordsMore.dpr(44,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedStatementWordsMore.dpr(47,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedStatementWordsMore.dpr(50,14) E2035: Not enough actual parameters
+CallArgumentsEndedStatementWordsMore.dpr(51,15) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedStatementWordsMore.dpr(51,28) E2008: Incompatible types
+CallArgumentsEndedStatementWordsMore.dpr(52,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedStatementWordsMore.dpr(55,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedStatementWordsMore.dpr(58,14) E2035: Not enough actual parameters
+CallArgumentsEndedStatementWordsMore.dpr(59,3) E2029: Expression expected but 'BEGIN' found
+CallArgumentsEndedStatementWordsMore.dpr(59,14) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedStatementWordsMore.dpr(60,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedStatementWordsMore.dpr(63,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedStatementWordsMore.dpr(66,11) E2008: Incompatible types
+CallArgumentsEndedStatementWordsMore.dpr(70,8) E2010: Incompatible types: 'Integer' and 'Char'

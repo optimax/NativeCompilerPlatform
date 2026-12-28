@@ -1,0 +1,45 @@
+ExtraArgumentNextArgument.dpr(19,5) E2029: ')' expected but ',' found
+ExtraArgumentNextArgument.dpr(20,5) E2008: Incompatible types
+ExtraArgumentNextArgument.dpr(22,5) E2029: 'END' expected but ',' found
+ExtraArgumentNextArgument.dpr(32,5) E2029: ')' expected but ',' found
+ExtraArgumentNextArgument.dpr(33,5) E2008: Incompatible types
+ExtraArgumentNextArgument.dpr(35,5) E2029: 'END' expected but ')' found
+ExtraArgumentNextArgument.dpr(43,5) E2029: ')' expected but ',' found
+ExtraArgumentNextArgument.dpr(44,5) E2008: Incompatible types
+ExtraArgumentNextArgument.dpr(48,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentNextArgument.dpr(54,5) E2029: ')' expected but ',' found
+ExtraArgumentNextArgument.dpr(55,5) E2035: Not enough actual parameters
+ExtraArgumentNextArgument.dpr(56,5) E2008: Incompatible types
+ExtraArgumentNextArgument.dpr(57,5) E2029: 'END' expected but ',' found
+ExtraArgumentNextArgument.dpr(69,5) E2029: ')' expected but ',' found
+ExtraArgumentNextArgument.dpr(70,5) E2008: Incompatible types
+ExtraArgumentNextArgument.dpr(72,5) E2029: 'END' expected but ',' found
+ExtraArgumentNextArgument.dpr(82,5) E2029: ')' expected but ',' found
+ExtraArgumentNextArgument.dpr(83,5) E2035: Not enough actual parameters
+ExtraArgumentNextArgument.dpr(84,5) E2008: Incompatible types
+ExtraArgumentNextArgument.dpr(86,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentNextArgument.dpr(92,5) E2029: ')' expected but ',' found
+ExtraArgumentNextArgument.dpr(93,5) E2008: Incompatible types
+ExtraArgumentNextArgument.dpr(94,5) E2035: Not enough actual parameters
+ExtraArgumentNextArgument.dpr(95,5) E2029: 'END' expected but ',' found
+ExtraArgumentNextArgument.dpr(107,5) E2029: ')' expected but ',' found
+ExtraArgumentNextArgument.dpr(108,5) E2035: Not enough actual parameters
+ExtraArgumentNextArgument.dpr(110,5) E2029: 'END' expected but ',' found
+ExtraArgumentNextArgument.dpr(120,5) E2029: ')' expected but ',' found
+ExtraArgumentNextArgument.dpr(121,5) E2008: Incompatible types
+ExtraArgumentNextArgument.dpr(123,5) E2029: 'END' expected but ',' found
+ExtraArgumentNextArgument.dpr(133,5) E2029: ')' expected but ',' found
+ExtraArgumentNextArgument.dpr(134,5) E2197: Constant object cannot be passed as var parameter
+ExtraArgumentNextArgument.dpr(135,5) E2035: Not enough actual parameters
+ExtraArgumentNextArgument.dpr(136,5) E2029: 'END' expected but ',' found
+ExtraArgumentNextArgument.dpr(148,5) E2029: ')' expected but ',' found
+ExtraArgumentNextArgument.dpr(149,5) E2008: Incompatible types
+ExtraArgumentNextArgument.dpr(150,5) E2035: Not enough actual parameters
+ExtraArgumentNextArgument.dpr(151,5) E2029: 'END' expected but ',' found
+ExtraArgumentNextArgument.dpr(163,5) E2029: ')' expected but ',' found
+ExtraArgumentNextArgument.dpr(164,5) E2035: Not enough actual parameters
+ExtraArgumentNextArgument.dpr(165,5) E2008: Incompatible types
+ExtraArgumentNextArgument.dpr(166,5) E2008: Incompatible types
+ExtraArgumentNextArgument.dpr(175,21) E2029: ')' expected but ',' found
+ExtraArgumentNextArgument.dpr(181,18) E2029: ')' expected but ',' found
+ExtraArgumentNextArgument.dpr(188,8) E2010: Incompatible types: 'Integer' and 'Char'

@@ -1,0 +1,8 @@
+NilOverloadTies.dpr(41,3) E2251: Ambiguous overloaded call to 'Pointers'
+NilOverloadTies.dpr(42,3) E2251: Ambiguous overloaded call to 'Procs'
+NilOverloadTies.dpr(43,3) E2251: Ambiguous overloaded call to 'Reference'
+NilOverloadTies.dpr(44,3) E2251: Ambiguous overloaded call to 'Classes'
+NilOverloadTies.dpr(45,3) E2251: Ambiguous overloaded call to 'Interfaces'
+NilOverloadTies.dpr(46,3) E2251: Ambiguous overloaded call to 'ClassRefs'
+NilOverloadTies.dpr(47,3) E2251: Ambiguous overloaded call to 'Arrays'
+NilOverloadTies.dpr(48,3) E2251: Ambiguous overloaded call to 'References'

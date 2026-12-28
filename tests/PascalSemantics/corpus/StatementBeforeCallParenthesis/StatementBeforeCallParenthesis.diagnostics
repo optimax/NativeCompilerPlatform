@@ -1,0 +1,23 @@
+StatementBeforeCallParenthesis.dpr(16,16) E2029: ',' or ')' expected but ':=' found
+StatementBeforeCallParenthesis.dpr(17,5) E2014: Statement expected, but expression of type 'Char' found
+StatementBeforeCallParenthesis.dpr(23,13) E2029: ',' or ')' expected but ']' found
+StatementBeforeCallParenthesis.dpr(24,5) E2010: Incompatible types: 'Integer' and 'Char'
+StatementBeforeCallParenthesis.dpr(30,14) E2029: ')' expected but ']' found
+StatementBeforeCallParenthesis.dpr(31,5) E2010: Incompatible types: 'Integer' and 'Char'
+StatementBeforeCallParenthesis.dpr(37,13) E2029: ',' or ')' expected but ']' found
+StatementBeforeCallParenthesis.dpr(38,5) E2014: Statement expected, but expression of type 'Char' found
+StatementBeforeCallParenthesis.dpr(44,14) E2029: ')' expected but ']' found
+StatementBeforeCallParenthesis.dpr(45,5) E2010: Incompatible types: 'Integer' and 'Char'
+StatementBeforeCallParenthesis.dpr(51,16) E2029: ')' expected but ',' found
+StatementBeforeCallParenthesis.dpr(52,5) E2014: Statement expected, but expression of type 'Integer' found
+StatementBeforeCallParenthesis.dpr(58,21) E2029: ')' expected but ',' found
+StatementBeforeCallParenthesis.dpr(65,21) E2029: ')' expected but ',' found
+StatementBeforeCallParenthesis.dpr(72,13) E2029: ',' or ')' expected but ']' found
+StatementBeforeCallParenthesis.dpr(73,5) E2029: 'END' expected but ')' found
+StatementBeforeCallParenthesis.dpr(79,14) E2029: ')' expected but ']' found
+StatementBeforeCallParenthesis.dpr(80,5) E2029: 'END' expected but ')' found
+StatementBeforeCallParenthesis.dpr(86,16) E2029: ',' or ')' expected but ':=' found
+StatementBeforeCallParenthesis.dpr(87,5) E2014: Statement expected, but expression of type 'Integer' found
+StatementBeforeCallParenthesis.dpr(93,13) E2029: ',' or ')' expected but ']' found
+StatementBeforeCallParenthesis.dpr(94,5) E2014: Statement expected, but expression of type 'Integer' found
+StatementBeforeCallParenthesis.dpr(100,8) E2010: Incompatible types: 'Integer' and 'Char'

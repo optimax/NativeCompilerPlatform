@@ -1,0 +1,37 @@
+DynamicArrayUndeclaredElement.dpr(17,26) E2003: Undeclared identifier: 'Lost1'
+DynamicArrayUndeclaredElement.dpr(17,25) E2026: Constant expression expected
+DynamicArrayUndeclaredElement.dpr(19,23) E2003: Undeclared identifier: 'Lost2'
+DynamicArrayUndeclaredElement.dpr(19,22) E2026: Constant expression expected
+DynamicArrayUndeclaredElement.dpr(21,24) E2003: Undeclared identifier: 'Lost3'
+DynamicArrayUndeclaredElement.dpr(21,23) E2026: Constant expression expected
+DynamicArrayUndeclaredElement.dpr(23,25) E2003: Undeclared identifier: 'Lost4'
+DynamicArrayUndeclaredElement.dpr(23,24) E2026: Constant expression expected
+DynamicArrayUndeclaredElement.dpr(25,27) E2003: Undeclared identifier: 'Lost5'
+DynamicArrayUndeclaredElement.dpr(25,26) E2026: Constant expression expected
+DynamicArrayUndeclaredElement.dpr(27,26) E2003: Undeclared identifier: 'Lost6'
+DynamicArrayUndeclaredElement.dpr(27,25) E2026: Constant expression expected
+DynamicArrayUndeclaredElement.dpr(29,30) E2003: Undeclared identifier: 'Lost7'
+DynamicArrayUndeclaredElement.dpr(29,25) E2026: Constant expression expected
+DynamicArrayUndeclaredElement.dpr(31,27) E2003: Undeclared identifier: 'Lost8'
+DynamicArrayUndeclaredElement.dpr(31,25) E2026: Constant expression expected
+DynamicArrayUndeclaredElement.dpr(33,29) E2003: Undeclared identifier: 'Lost9'
+DynamicArrayUndeclaredElement.dpr(33,25) E2026: Constant expression expected
+DynamicArrayUndeclaredElement.dpr(35,27) E2003: Undeclared identifier: 'Lost10'
+DynamicArrayUndeclaredElement.dpr(35,26) E2026: Constant expression expected
+DynamicArrayUndeclaredElement.dpr(37,33) E2003: Undeclared identifier: 'Lost11'
+DynamicArrayUndeclaredElement.dpr(37,26) E2026: Constant expression expected
+DynamicArrayUndeclaredElement.dpr(40,6) E2003: Undeclared identifier: 'Lost12'
+DynamicArrayUndeclaredElement.dpr(43,6) E2026: Constant expression expected
+DynamicArrayUndeclaredElement.dpr(47,5) E2003: Undeclared identifier: 'Lost13'
+DynamicArrayUndeclaredElement.dpr(49,6) E2026: Constant expression expected
+DynamicArrayUndeclaredElement.dpr(51,43) E2003: Undeclared identifier: 'Lost14'
+DynamicArrayUndeclaredElement.dpr(51,42) E2026: Constant expression expected
+DynamicArrayUndeclaredElement.dpr(53,23) E2003: Undeclared identifier: 'Lost15'
+DynamicArrayUndeclaredElement.dpr(55,26) E2003: Undeclared identifier: 'Lost16'
+DynamicArrayUndeclaredElement.dpr(57,21) E2003: Undeclared identifier: 'Lost17'
+DynamicArrayUndeclaredElement.dpr(59,25) E2003: Undeclared identifier: 'Lost18'
+DynamicArrayUndeclaredElement.dpr(61,26) E2003: Undeclared identifier: 'Lost19'
+DynamicArrayUndeclaredElement.dpr(63,31) E2008: Incompatible types
+DynamicArrayUndeclaredElement.dpr(65,30) E2015: Operator not applicable to this operand type
+DynamicArrayUndeclaredElement.dpr(68,26) E2003: Undeclared identifier: 'Lost20'
+DynamicArrayUndeclaredElement.dpr(68,25) E2026: Constant expression expected

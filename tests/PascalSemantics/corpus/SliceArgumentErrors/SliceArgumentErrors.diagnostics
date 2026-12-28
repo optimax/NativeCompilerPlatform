@@ -1,0 +1,11 @@
+SliceArgumentErrors.dpr(29,14) E2016: Array type required
+SliceArgumentErrors.dpr(30,14) E2016: Array type required
+SliceArgumentErrors.dpr(31,14) E2016: Array type required
+SliceArgumentErrors.dpr(32,17) E2010: Incompatible types: 'Int64' and 'Char'
+SliceArgumentErrors.dpr(33,17) E2010: Incompatible types: 'Int64' and 'Double'
+SliceArgumentErrors.dpr(34,17) E2010: Incompatible types: 'Int64' and 'string'
+SliceArgumentErrors.dpr(35,8) E2010: Incompatible types: 'array of Integer' and 'array[1..3] of Byte'
+SliceArgumentErrors.dpr(36,13) E2010: Incompatible types: 'array of TVarRec' and 'TA'
+SliceArgumentErrors.dpr(37,14) E2003: Undeclared identifier: 'Nope1'
+SliceArgumentErrors.dpr(38,17) E2003: Undeclared identifier: 'Nope2'
+SliceArgumentErrors.dpr(39,11) E2003: Undeclared identifier: 'Missing'

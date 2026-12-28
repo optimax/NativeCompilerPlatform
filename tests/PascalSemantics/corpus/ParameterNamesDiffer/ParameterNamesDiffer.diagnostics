@@ -1,0 +1,56 @@
+ParameterNamesUnit.pas(51,15) E2252: Method 'P1' with identical parameters already exists
+ParameterNamesUnit.pas(53,15) E2252: Method 'P2' with identical parameters already exists
+ParameterNamesUnit.pas(55,15) E2252: Method 'P3' with identical parameters already exists
+ParameterNamesUnit.pas(60,11) E2037: Declaration of 'F' differs from previous declaration
+ParameterNamesUnit.pas(62,11) E2003: Undeclared identifier: 'B'
+ParameterNamesUnit.pas(65,11) E2037: Declaration of 'G' differs from previous declaration
+ParameterNamesUnit.pas(67,3) E2064: Left side cannot be assigned to
+ParameterNamesUnit.pas(70,10) E2037: Declaration of 'H' differs from previous declaration
+ParameterNamesUnit.pas(75,11) E2037: Declaration of 'K' differs from previous declaration
+ParameterNamesUnit.pas(79,11) E2037: Declaration of 'N' differs from previous declaration
+ParameterNamesUnit.pas(81,11) E2003: Undeclared identifier: 'B'
+ParameterNamesUnit.pas(84,11) E2037: Declaration of 'N' differs from previous declaration
+ParameterNamesUnit.pas(86,11) E2003: Undeclared identifier: 'B'
+ParameterNamesUnit.pas(94,11) E2037: Declaration of 'E' differs from previous declaration
+ParameterNamesUnit.pas(118,11) E2037: Declaration of 'FF' differs from previous declaration
+ParameterNamesUnit.pas(120,11) E2003: Undeclared identifier: 'B'
+ParameterNamesUnit.pas(123,11) E2037: Declaration of 'FG' differs from previous declaration
+ParameterNamesUnit.pas(125,14) E2003: Undeclared identifier: 'C'
+ParameterNamesUnit.pas(128,11) E2037: Declaration of 'FH' differs from previous declaration
+ParameterNamesUnit.pas(140,11) E2037: Declaration of 'FK3' differs from previous declaration
+ParameterNamesUnit.pas(160,11) E2037: Declaration of 'FG4' differs from previous declaration
+ParameterNamesUnit.pas(164,11) E2037: Declaration of 'FG5' differs from previous declaration
+ParameterNamesUnit.pas(168,11) E2037: Declaration of 'FT4' differs from previous declaration
+ParameterNamesUnit.pas(173,11) E2037: Declaration of 'FO' differs from previous declaration
+ParameterNamesUnit.pas(175,3) E2064: Left side cannot be assigned to
+ParameterNamesUnit.pas(184,4) E2037: Declaration of 'FP' differs from previous declaration
+ParameterNamesUnit.pas(186,11) E2003: Undeclared identifier: 'B'
+ParameterNamesUnit.pas(189,14) E2037: Declaration of 'M1' differs from previous declaration
+ParameterNamesUnit.pas(191,11) E2003: Undeclared identifier: 'B'
+ParameterNamesUnit.pas(194,14) E2037: Declaration of 'M2' differs from previous declaration
+ParameterNamesUnit.pas(196,3) E2064: Left side cannot be assigned to
+ParameterNamesUnit.pas(199,13) E2037: Declaration of 'M3' differs from previous declaration
+ParameterNamesUnit.pas(204,14) E2037: Declaration of 'M4' differs from previous declaration
+ParameterNamesUnit.pas(209,14) E2037: Declaration of 'M5' differs from previous declaration
+ParameterNamesUnit.pas(213,14) E2037: Declaration of 'M6' differs from previous declaration
+ParameterNamesUnit.pas(215,11) E2003: Undeclared identifier: 'B'
+ParameterNamesUnit.pas(218,14) E2037: Declaration of 'M6' differs from previous declaration
+ParameterNamesUnit.pas(220,11) E2003: Undeclared identifier: 'B'
+ParameterNamesUnit.pas(223,20) E2037: Declaration of 'M7' differs from previous declaration
+ParameterNamesUnit.pas(225,11) E2003: Undeclared identifier: 'B'
+ParameterNamesUnit.pas(228,16) E2037: Declaration of 'Create' differs from previous declaration
+ParameterNamesUnit.pas(230,11) E2003: Undeclared identifier: 'B'
+ParameterNamesUnit.pas(233,14) E2037: Declaration of 'M8' differs from previous declaration
+ParameterNamesUnit.pas(235,11) E2003: Undeclared identifier: 'B'
+ParameterNamesUnit.pas(242,14) E2037: Declaration of 'M10' differs from previous declaration
+ParameterNamesUnit.pas(246,14) E2037: Declaration of 'M11' differs from previous declaration
+ParameterNamesUnit.pas(248,3) E2064: Left side cannot be assigned to
+ParameterNamesUnit.pas(255,14) E2037: Declaration of 'M12' differs from previous declaration
+ParameterNamesUnit.pas(268,14) E2037: Declaration of 'M1' differs from previous declaration
+ParameterNamesUnit.pas(270,11) E2003: Undeclared identifier: 'B'
+ParameterNamesUnit.pas(273,19) E2037: Declaration of 'Add' differs from previous declaration
+ParameterNamesUnit.pas(275,11) E2003: Undeclared identifier: 'X'
+ParameterNamesUnit.pas(51,15) E2065: Unsatisfied forward or external declaration: 'TKeys.P1'
+ParameterNamesUnit.pas(53,15) E2065: Unsatisfied forward or external declaration: 'TKeys.P2'
+ParameterNamesUnit.pas(55,15) E2065: Unsatisfied forward or external declaration: 'TKeys.P3'
+ParameterNamesDiffer.dpr(10,3) F2063: Could not compile used unit 'ParameterNamesUnit.pas'

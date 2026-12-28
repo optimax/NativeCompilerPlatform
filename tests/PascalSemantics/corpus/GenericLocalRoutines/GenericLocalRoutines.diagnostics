@@ -1,0 +1,12 @@
+GenericLocalRoutines.dpr(40,13) E2570: Local procedure in generic method or method of generic type is not supported
+GenericLocalRoutines.dpr(50,12) E2570: Local procedure in generic method or method of generic type is not supported
+GenericLocalRoutines.dpr(62,13) E2570: Local procedure in generic method or method of generic type is not supported
+GenericLocalRoutines.dpr(73,13) E2570: Local procedure in generic method or method of generic type is not supported
+GenericLocalRoutines.dpr(75,15) E2570: Local procedure in generic method or method of generic type is not supported
+GenericLocalRoutines.dpr(83,13) E2570: Local procedure in generic method or method of generic type is not supported
+GenericLocalRoutines.dpr(95,5) E2570: Local procedure in generic method or method of generic type is not supported
+GenericLocalRoutines.dpr(100,5) E2570: Local procedure in generic method or method of generic type is not supported
+GenericLocalRoutines.dpr(112,13) E2570: Local procedure in generic method or method of generic type is not supported
+GenericLocalRoutines.dpr(114,5) E2003: Undeclared identifier: 'Missing'
+GenericLocalRoutines.dpr(148,13) E2570: Local procedure in generic method or method of generic type is not supported
+GenericLocalRoutines.dpr(158,13) E2570: Local procedure in generic method or method of generic type is not supported

@@ -1,0 +1,38 @@
+OutsideBase.pas(11,5) H2219: Private symbol 'FPrivate' declared but never used
+OutsideBase.pas(12,15) H2219: Private symbol 'PrivM' declared but never used
+OutsideBase.pas(14,5) H2219: Private symbol 'FStrict' declared but never used
+VisibilityFromOutside.dpr(39,3) E2003: Undeclared identifier: 'FPrivate'
+VisibilityFromOutside.dpr(40,3) E2003: Undeclared identifier: 'FStrict'
+VisibilityFromOutside.dpr(41,8) E2361: Cannot access private symbol TBase.FPrivate
+VisibilityFromOutside.dpr(42,8) E2361: Cannot access private symbol TBase.FStrict
+VisibilityFromOutside.dpr(43,3) E2003: Undeclared identifier: 'PrivM'
+VisibilityFromOutside.dpr(48,9) E2362: Cannot access protected symbol TBase.FProtected
+VisibilityFromOutside.dpr(49,9) E2362: Cannot access protected symbol TBase.FStrictProtected
+VisibilityFromOutside.dpr(50,5) E2362: Cannot access protected symbol TBase.FProtected
+VisibilityFromOutside.dpr(51,5) E2362: Cannot access protected symbol TBase.FStrictProtected
+VisibilityFromOutside.dpr(54,9) E2362: Cannot access protected symbol TBase.Hidden
+VisibilityFromOutside.dpr(64,9) E2361: Cannot access private symbol TBase.FPrivate
+VisibilityFromOutside.dpr(65,9) E2361: Cannot access private symbol TBase.FStrict
+VisibilityFromOutside.dpr(75,16) E2362: Cannot access protected symbol TBase.FStrictProtected
+VisibilityFromOutside.dpr(77,18) E2362: Cannot access protected symbol TBase.FStrictProtected
+VisibilityFromOutside.dpr(78,9) E2362: Cannot access protected symbol TBase.ClassHidden
+VisibilityFromOutside.dpr(79,9) E2362: Cannot access protected symbol TBase.ClassStrict
+VisibilityFromOutside.dpr(81,5) E2362: Cannot access protected symbol TBase.ClassHidden
+VisibilityFromOutside.dpr(82,5) E2362: Cannot access protected symbol TBase.ClassStrict
+VisibilityFromOutside.dpr(83,17) E2003: Undeclared identifier: 'FStrict'
+VisibilityFromOutside.dpr(84,17) E2003: Undeclared identifier: 'PrivM'
+VisibilityFromOutside.dpr(98,5) E2362: Cannot access protected symbol TBase.FStrictProtected
+VisibilityFromOutside.dpr(103,13) E2003: Undeclared identifier: 'FPrivate'
+VisibilityFromOutside.dpr(104,13) E2003: Undeclared identifier: 'FStrict'
+VisibilityFromOutside.dpr(105,13) E2003: Undeclared identifier: 'FProtected'
+VisibilityFromOutside.dpr(106,13) E2003: Undeclared identifier: 'FStrictProtected'
+VisibilityFromOutside.dpr(107,9) E2362: Cannot access protected symbol TBase.ClassHidden
+VisibilityFromOutside.dpr(108,9) E2362: Cannot access protected symbol TBase.ClassStrict
+VisibilityFromOutside.dpr(117,13) E2003: Undeclared identifier: 'FStrict'
+VisibilityFromOutside.dpr(118,13) E2003: Undeclared identifier: 'FProtected'
+VisibilityFromOutside.dpr(119,13) E2003: Undeclared identifier: 'Hidden'
+VisibilityFromOutside.dpr(121,20) E2003: Undeclared identifier: 'FStrictProtected'
+VisibilityFromOutside.dpr(123,12) E2362: Cannot access protected symbol TBase.FStrictProtected
+VisibilityFromOutside.dpr(124,9) E2362: Cannot access protected symbol TBase.ClassHidden
+VisibilityFromOutside.dpr(125,9) E2362: Cannot access protected symbol TBase.ClassStrict
+VisibilityFromOutside.dpr(127,9) E2362: Cannot access protected symbol TBase.ClassStrict

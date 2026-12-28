@@ -1,0 +1,5 @@
+FlowByReference.dpr(45,3) H2077: Value assigned to 'X' never used
+FlowByReference.dpr(56,10) W1057: Implicit string cast from 'ShortString' to 'string'
+FlowByReference.dpr(64,8) W1036: Variable 'X' might not have been initialized
+FlowByReference.dpr(71,8) W1036: Variable 'X' might not have been initialized
+FlowByReference.dpr(80,8) W1036: Variable 'X' might not have been initialized

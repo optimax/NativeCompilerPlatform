@@ -1,0 +1,7 @@
+ClassSealedErrors.dpr(20,20) E2353: Cannot extend sealed class 'TSealed'
+ClassSealedErrors.dpr(23,3) E2353: Cannot extend sealed class 'TDerived'
+ClassSealedErrors.dpr(26,3) E2353: Cannot extend sealed class 'TSealed'
+ClassSealedErrors.dpr(30,3) E2353: Cannot extend sealed class 'TSealed'
+ClassSealedErrors.dpr(33,5) E2353: Cannot extend sealed class 'TSealed'
+ClassSealedErrors.dpr(38,18) E2353: Cannot extend sealed class 'TSealed'
+ClassSealedErrors.dpr(44,3) E2353: Cannot extend sealed class 'TForward'

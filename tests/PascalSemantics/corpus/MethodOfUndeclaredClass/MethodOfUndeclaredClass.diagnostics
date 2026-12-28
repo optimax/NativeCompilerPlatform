@@ -1,0 +1,17 @@
+MethodOfUndeclaredClass.dpr(19,16) E2029: ';' expected but '.' found
+MethodOfUndeclaredClass.dpr(23,8) E2010: Incompatible types: 'Integer' and 'Char'
+MethodOfUndeclaredClass.dpr(24,3) E2003: Undeclared identifier: 'Self'
+MethodOfUndeclaredClass.dpr(27,10) E2023: Function needs result type
+MethodOfUndeclaredClass.dpr(30,3) E2003: Undeclared identifier: 'X'
+MethodOfUndeclaredClass.dpr(33,10) E2023: Function needs result type
+MethodOfUndeclaredClass.dpr(38,17) E2029: ';' expected but '.' found
+MethodOfUndeclaredClass.dpr(40,3) E2003: Undeclared identifier: 'X'
+MethodOfUndeclaredClass.dpr(43,17) E2029: ';' expected but '.' found
+MethodOfUndeclaredClass.dpr(47,17) E2029: ';' expected but '.' found
+MethodOfUndeclaredClass.dpr(51,17) E2029: ';' expected but '.' found
+MethodOfUndeclaredClass.dpr(54,3) E2003: Undeclared identifier: 'Y'
+MethodOfUndeclaredClass.dpr(63,11) E2004: Identifier redeclared: 'TNope'
+MethodOfUndeclaredClass.dpr(69,8) E2010: Incompatible types: 'Integer' and 'Char'
+MethodOfUndeclaredClass.dpr(70,3) E2003: Undeclared identifier: 'M'
+MethodOfUndeclaredClass.dpr(71,4) E2029: ';' expected but '.' found
+MethodOfUndeclaredClass.dpr(73,1) E2029: Declaration expected but end of file found

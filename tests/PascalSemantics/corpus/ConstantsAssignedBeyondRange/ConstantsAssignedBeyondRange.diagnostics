@@ -1,0 +1,39 @@
+ConstantsAssignedBeyondRange.dpr(23,14) W1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(24,16) W1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(28,14) W1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(29,16) W1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(30,17) W1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(42,13) W1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(47,8) W1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(50,31) W1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(50,48) W1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(57,14) W1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(57,14) E2026: Constant expression expected
+ConstantsAssignedBeyondRange.dpr(61,16) W1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(61,16) E2026: Constant expression expected
+ConstantsAssignedBeyondRange.dpr(63,29) W1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(63,29) E2026: Constant expression expected
+ConstantsAssignedBeyondRange.dpr(65,8) W1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(71,8) W1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(72,8) W1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(73,8) W1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(74,8) W1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(78,8) W1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(79,8) W1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(80,8) W1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(81,8) W1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(82,8) W1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(83,8) W1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(84,8) W1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(87,17) W1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(88,12) W1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(89,17) W1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(90,12) W1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(91,17) W1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(92,9) E1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(93,8) E1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(94,8) W1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(95,8) W1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(96,8) W1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(97,8) W1012: Constant expression violates subrange bounds
+ConstantsAssignedBeyondRange.dpr(98,8) W1012: Constant expression violates subrange bounds

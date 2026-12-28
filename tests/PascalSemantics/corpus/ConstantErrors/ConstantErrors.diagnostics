@@ -1,0 +1,19 @@
+ConstantErrors.dpr(17,18) E2026: Constant expression expected
+ConstantErrors.dpr(18,15) E2026: Constant expression expected
+ConstantErrors.dpr(19,18) E2026: Constant expression expected
+ConstantErrors.dpr(20,15) E2098: Division by zero
+ConstantErrors.dpr(21,17) E2098: Division by zero
+ConstantErrors.dpr(22,24) E2099: Overflow in conversion or arithmetic operation
+ConstantErrors.dpr(23,13) E2008: Incompatible types
+ConstantErrors.dpr(24,15) E2015: Operator not applicable to this operand type
+ConstantErrors.dpr(25,16) E2008: Incompatible types
+ConstantErrors.dpr(26,17) W1012: Constant expression violates subrange bounds
+ConstantErrors.dpr(27,19) W1012: Constant expression violates subrange bounds
+ConstantErrors.dpr(28,18) E2010: Incompatible types: 'Char' and 'string'
+ConstantErrors.dpr(29,21) E2010: Incompatible types: 'Integer' and 'Char'
+ConstantErrors.dpr(30,41) E2072: Number of elements (2) differs from declaration (3)
+ConstantErrors.dpr(31,10) E2003: Undeclared identifier: 'Missing'
+ConstantErrors.dpr(31,23) E2098: Division by zero
+ConstantErrors.dpr(36,5) E2026: Constant expression expected
+ConstantErrors.dpr(37,8) E2026: Constant expression expected
+ConstantErrors.dpr(39,14) E2098: Division by zero

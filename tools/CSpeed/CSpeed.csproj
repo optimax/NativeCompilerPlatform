@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Native C# against C and against .NET's Native AOT (TO-DO "Tools: A Benchmark of Native C# Against C", and "Tools:
+       Native C# Against .NET's Native AOT"): the programs of programs\, written alike in C# and in C, built at -O2 by ncs and
+       by the pinned toolchain's clang-cl, the C# again by Native AOT, run in turns pass by pass, and their median times
+       compared. The C programs link as ncs's do, by NativeCompiler.Linker. See README.md. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="programs\**" />
+    <None Remove="programs\**" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\core\NativeCompiler.Linker\NativeCompiler.Linker.csproj" />
+  </ItemGroup>
+</Project>

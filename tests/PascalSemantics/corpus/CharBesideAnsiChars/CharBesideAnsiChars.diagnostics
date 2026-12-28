@@ -1,0 +1,24 @@
+CharBesideAnsiChars.dpr(28,11) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+CharBesideAnsiChars.dpr(29,14) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+CharBesideAnsiChars.dpr(30,14) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+CharBesideAnsiChars.dpr(31,11) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+CharBesideAnsiChars.dpr(32,13) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+CharBesideAnsiChars.dpr(33,10) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+CharBesideAnsiChars.dpr(34,13) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+CharBesideAnsiChars.dpr(35,10) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+CharBesideAnsiChars.dpr(37,7) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+CharBesideAnsiChars.dpr(39,5) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+CharBesideAnsiChars.dpr(41,5) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+CharBesideAnsiChars.dpr(42,13) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+CharBesideAnsiChars.dpr(43,14) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+CharBesideAnsiChars.dpr(44,13) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+CharBesideAnsiChars.dpr(45,13) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+CharBesideAnsiChars.dpr(45,8) W1057: Implicit string cast from 'AnsiString' to 'string'
+CharBesideAnsiChars.dpr(47,7) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+CharBesideAnsiChars.dpr(49,5) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+CharBesideAnsiChars.dpr(50,13) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+CharBesideAnsiChars.dpr(46,3) H2077: Value assigned to 'B' never used
+CharBesideAnsiChars.dpr(35,3) H2077: Value assigned to 'B' never used
+CharBesideAnsiChars.dpr(34,3) H2077: Value assigned to 'B' never used
+CharBesideAnsiChars.dpr(33,3) H2077: Value assigned to 'B' never used
+CharBesideAnsiChars.dpr(32,3) H2077: Value assigned to 'B' never used

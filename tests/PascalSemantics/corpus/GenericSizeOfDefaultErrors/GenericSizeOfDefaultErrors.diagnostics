@@ -1,0 +1,5 @@
+GenericSizeOfDefaultErrors.dpr(10,32) E2010: Incompatible types: 'string' and 'Int64'
+GenericSizeOfDefaultErrors.dpr(14,34) E2010: Incompatible types: 'Boolean' and 'Int64'
+GenericSizeOfDefaultErrors.dpr(22,38) E2026: Constant expression expected
+GenericSizeOfDefaultErrors.dpr(26,19) E2037: Declaration of 'Other' differs from previous declaration
+GenericSizeOfDefaultErrors.dpr(30,38) E2026: Constant expression expected

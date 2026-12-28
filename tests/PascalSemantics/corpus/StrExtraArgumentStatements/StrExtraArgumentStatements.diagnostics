@@ -1,0 +1,30 @@
+StrExtraArgumentStatements.dpr(28,5) E2029: ')' expected but ',' found
+StrExtraArgumentStatements.dpr(29,5) W1057: Implicit string cast from 'ShortString' to 'string'
+StrExtraArgumentStatements.dpr(29,5) E2066: Missing operator or semicolon
+StrExtraArgumentStatements.dpr(30,5) E2014: Statement expected, but expression of type 'string' found
+StrExtraArgumentStatements.dpr(45,5) E2029: ')' expected but ',' found
+StrExtraArgumentStatements.dpr(46,5) E2066: Missing operator or semicolon
+StrExtraArgumentStatements.dpr(47,5) E2014: Statement expected, but expression of type 'ShortString' found
+StrExtraArgumentStatements.dpr(58,6) E2029: ')' expected but ',' found
+StrExtraArgumentStatements.dpr(59,5) W1057: Implicit string cast from 'ShortString' to 'string'
+StrExtraArgumentStatements.dpr(59,5) E2066: Missing operator or semicolon
+StrExtraArgumentStatements.dpr(69,6) E2029: ')' expected but ',' found
+StrExtraArgumentStatements.dpr(70,5) W1057: Implicit string cast from 'ShortString' to 'string'
+StrExtraArgumentStatements.dpr(70,5) E2066: Missing operator or semicolon
+StrExtraArgumentStatements.dpr(71,5) E2014: Statement expected, but expression of type 'string' found
+StrExtraArgumentStatements.dpr(81,6) E2029: ')' expected but ',' found
+StrExtraArgumentStatements.dpr(82,5) W1057: Implicit string cast from 'ShortString' to 'string'
+StrExtraArgumentStatements.dpr(82,5) E2066: Missing operator or semicolon
+StrExtraArgumentStatements.dpr(83,5) E2029: 'END' expected but ')' found
+StrExtraArgumentStatements.dpr(93,6) E2029: ')' expected but ',' found
+StrExtraArgumentStatements.dpr(94,5) W1057: Implicit string cast from 'ShortString' to 'string'
+StrExtraArgumentStatements.dpr(94,5) E2066: Missing operator or semicolon
+StrExtraArgumentStatements.dpr(95,5) E2014: Statement expected, but expression of type 'string' found
+StrExtraArgumentStatements.dpr(106,5) E2029: ')' expected but ',' found
+StrExtraArgumentStatements.dpr(107,5) E2066: Missing operator or semicolon
+StrExtraArgumentStatements.dpr(108,5) E2014: Statement expected, but expression of type 'string' found
+StrExtraArgumentStatements.dpr(119,11) E2029: ')' expected but ',' found
+StrExtraArgumentStatements.dpr(119,10) W1057: Implicit string cast from 'ShortString' to 'string'
+StrExtraArgumentStatements.dpr(119,13) E2066: Missing operator or semicolon
+StrExtraArgumentStatements.dpr(119,27) E2014: Statement expected, but expression of type 'string' found
+StrExtraArgumentStatements.dpr(125,8) E2010: Incompatible types: 'Integer' and 'Char'

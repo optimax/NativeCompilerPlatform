@@ -1,0 +1,65 @@
+ProceduralTypeDirectives.dpr(15,34) E2029: ';' expected but 'OF' found
+ProceduralTypeDirectives.dpr(18,52) E2029: ';' expected but 'OF' found
+ProceduralTypeDirectives.dpr(21,34) E2029: ';' expected but 'OF' found
+ProceduralTypeDirectives.dpr(22,15) E2029: '=' expected but ';' found
+ProceduralTypeDirectives.dpr(25,34) E2029: ';' expected but 'OF' found
+ProceduralTypeDirectives.dpr(25,52) E2029: '=' expected but ';' found
+ProceduralTypeDirectives.dpr(28,34) E2029: ';' expected but 'OF' found
+ProceduralTypeDirectives.dpr(31,43) E2029: ';' expected but 'OF' found
+ProceduralTypeDirectives.dpr(34,35) E2029: ';' expected but 'OF' found
+ProceduralTypeDirectives.dpr(34,51) E2029: '=' expected but ';' found
+ProceduralTypeDirectives.dpr(37,43) E2029: ';' expected but 'OF' found
+ProceduralTypeDirectives.dpr(37,63) E2029: '=' expected but ';' found
+ProceduralTypeDirectives.dpr(40,44) E1030: Invalid compiler directive: 'DEPRECATED'
+ProceduralTypeDirectives.dpr(42,40) E1030: Invalid compiler directive: 'DEPRECATED'
+ProceduralTypeDirectives.dpr(44,50) E1030: Invalid compiler directive: 'DEPRECATED'
+ProceduralTypeDirectives.dpr(46,22) E1030: Invalid compiler directive: 'PLATFORM'
+ProceduralTypeDirectives.dpr(48,22) E1030: Invalid compiler directive: 'EXPERIMENTAL'
+ProceduralTypeDirectives.dpr(50,30) E1030: Invalid compiler directive: 'DEPRECATED'
+ProceduralTypeDirectives.dpr(52,35) E1030: Invalid compiler directive: 'DEPRECATED'
+ProceduralTypeDirectives.dpr(55,5) E1030: Invalid compiler directive: 'DEPRECATED'
+ProceduralTypeDirectives.dpr(57,22) E1030: Invalid compiler directive: 'DEPRECATED'
+ProceduralTypeDirectives.dpr(57,33) E1030: Invalid compiler directive: 'PLATFORM'
+ProceduralTypeDirectives.dpr(59,23) E1030: Invalid compiler directive: 'DEPRECATED'
+ProceduralTypeDirectives.dpr(61,23) E1030: Invalid compiler directive: 'DEPRECATED'
+ProceduralTypeDirectives.dpr(63,33) E1030: Invalid compiler directive: 'PLATFORM'
+ProceduralTypeDirectives.dpr(65,32) E1030: Invalid compiler directive: 'DEPRECATED'
+ProceduralTypeDirectives.dpr(67,23) E1030: Invalid compiler directive: 'DEPRECATED'
+ProceduralTypeDirectives.dpr(67,34) E1030: Invalid compiler directive: 'LIBRARY'
+ProceduralTypeDirectives.dpr(69,31) E1030: Invalid compiler directive: 'LIBRARY'
+ProceduralTypeDirectives.dpr(71,23) E1030: Invalid compiler directive: 'DEPRECATED'
+ProceduralTypeDirectives.dpr(73,40) E1030: Invalid compiler directive: 'DEPRECATED'
+ProceduralTypeDirectives.dpr(75,33) E1030: Invalid compiler directive: 'DEPRECATED'
+ProceduralTypeDirectives.dpr(75,44) E1030: Invalid compiler directive: 'LIBRARY'
+ProceduralTypeDirectives.dpr(77,23) E1030: Invalid compiler directive: 'INLINE'
+ProceduralTypeDirectives.dpr(79,23) E1030: Invalid compiler directive: 'LOCAL'
+ProceduralTypeDirectives.dpr(81,23) E1030: Invalid compiler directive: 'UNSAFE'
+ProceduralTypeDirectives.dpr(83,23) E1030: Invalid compiler directive: 'NORETURN'
+ProceduralTypeDirectives.dpr(93,29) E1030: Invalid compiler directive: 'DEPRECATED'
+ProceduralTypeDirectives.dpr(95,59) E2029: '=' expected but ';' found
+ProceduralTypeDirectives.dpr(98,49) E2029: '=' expected but ';' found
+ProceduralTypeDirectives.dpr(101,37) E2029: '=' expected but ';' found
+ProceduralTypeDirectives.dpr(105,12) E2029: '=' expected but ';' found
+ProceduralTypeDirectives.dpr(106,11) E2029: '=' expected but ';' found
+ProceduralTypeDirectives.dpr(109,66) E2029: '=' expected but ';' found
+ProceduralTypeDirectives.dpr(112,30) E2029: ';' expected but 'OF' found
+ProceduralTypeDirectives.dpr(115,38) E2029: ';' expected but 'OF' found
+ProceduralTypeDirectives.dpr(115,56) E2029: '=' expected but ';' found
+ProceduralTypeDirectives.dpr(118,30) E2029: ';' expected but 'OF' found
+ProceduralTypeDirectives.dpr(119,15) E2029: '=' expected but ';' found
+ProceduralTypeDirectives.dpr(124,14) E2029: '=' expected but ';' found
+ProceduralTypeDirectives.dpr(128,12) E2029: '=' expected but ';' found
+ProceduralTypeDirectives.dpr(132,10) E2029: '=' expected but ';' found
+ProceduralTypeDirectives.dpr(136,12) E2029: '=' expected but ';' found
+ProceduralTypeDirectives.dpr(140,12) E2029: '=' expected but ';' found
+ProceduralTypeDirectives.dpr(152,17) E1030: Invalid compiler directive: 'DEPRECATED'
+ProceduralTypeDirectives.dpr(153,27) E1030: Invalid compiler directive: 'PLATFORM'
+ProceduralTypeDirectives.dpr(154,23) E1030: Invalid compiler directive: 'EXPERIMENTAL'
+ProceduralTypeDirectives.dpr(156,11) E2029: ',' or ':' expected but ';' found
+ProceduralTypeDirectives.dpr(158,7) W1001: Symbol 'TLib1' is specific to a library
+ProceduralTypeDirectives.dpr(159,7) W1000: Symbol 'TLib2' is deprecated: 'old'
+ProceduralTypeDirectives.dpr(160,7) W1001: Symbol 'TLib3' is specific to a library
+ProceduralTypeDirectives.dpr(161,7) W1001: Symbol 'TLib4' is specific to a library
+ProceduralTypeDirectives.dpr(162,7) W1001: Symbol 'TLib5' is specific to a library
+ProceduralTypeDirectives.dpr(167,19) E1030: Invalid compiler directive: 'DEPRECATED'
+ProceduralTypeDirectives.dpr(169,14) E2029: ',' or ':' expected but ';' found

@@ -1,0 +1,25 @@
+HelperTypeAfterMissingEnd.dpr(19,5) E2599: Field definition not allowed in helper type
+HelperTypeAfterMissingEnd.dpr(19,19) E2029: 'END' expected but ';' found
+HelperTypeAfterMissingEnd.dpr(24,5) E2599: Field definition not allowed in helper type
+HelperTypeAfterMissingEnd.dpr(25,5) E2599: Field definition not allowed in helper type
+HelperTypeAfterMissingEnd.dpr(30,5) E2599: Field definition not allowed in helper type
+HelperTypeAfterMissingEnd.dpr(35,5) E2599: Field definition not allowed in helper type
+HelperTypeAfterMissingEnd.dpr(36,5) E2599: Field definition not allowed in helper type
+HelperTypeAfterMissingEnd.dpr(41,5) E2599: Field definition not allowed in helper type
+HelperTypeAfterMissingEnd.dpr(41,19) E2029: 'END' expected but ';' found
+HelperTypeAfterMissingEnd.dpr(42,5) E2599: Field definition not allowed in helper type
+HelperTypeAfterMissingEnd.dpr(42,19) E2029: 'END' expected but ';' found
+HelperTypeAfterMissingEnd.dpr(47,5) E2599: Field definition not allowed in helper type
+HelperTypeAfterMissingEnd.dpr(48,5) E2029: 'END' expected but '=' found
+HelperTypeAfterMissingEnd.dpr(53,5) E2599: Field definition not allowed in helper type
+HelperTypeAfterMissingEnd.dpr(53,19) E2029: 'END' expected but ':' found
+HelperTypeAfterMissingEnd.dpr(58,5) E2599: Field definition not allowed in helper type
+HelperTypeAfterMissingEnd.dpr(58,23) E2599: Field definition not allowed in helper type
+HelperTypeAfterMissingEnd.dpr(63,5) E2599: Field definition not allowed in helper type
+HelperTypeAfterMissingEnd.dpr(63,16) E2029: 'END' expected but ';' found
+HelperTypeAfterMissingEnd.dpr(68,5) E2599: Field definition not allowed in helper type
+HelperTypeAfterMissingEnd.dpr(68,18) E2599: Field definition not allowed in helper type
+HelperTypeAfterMissingEnd.dpr(68,30) E2029: 'END' expected but ';' found
+HelperTypeAfterMissingEnd.dpr(73,5) E2599: Field definition not allowed in helper type
+HelperTypeAfterMissingEnd.dpr(73,19) E2029: 'END' expected but ';' found
+HelperTypeAfterMissingEnd.dpr(103,8) E2010: Incompatible types: 'Integer' and 'Char'

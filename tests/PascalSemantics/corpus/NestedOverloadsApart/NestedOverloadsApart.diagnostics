@@ -1,0 +1,7 @@
+NestedOverloadsApart.dpr(47,3) E2250: There is no overloaded version of 'Foo' that can be called with these arguments
+NestedOverloadsApart.dpr(49,3) E2250: There is no overloaded version of 'Bar' that can be called with these arguments
+NestedOverloadsApart.dpr(51,3) E2250: There is no overloaded version of 'Baz' that can be called with these arguments
+NestedOverloadsApart.dpr(64,5) E2250: There is no overloaded version of 'Q' that can be called with these arguments
+NestedOverloadsApart.dpr(66,5) E2250: There is no overloaded version of 'P' that can be called with these arguments
+NestedOverloadsApart.dpr(67,10) E2009: Incompatible types: 'Parameter lists differ'
+NestedOverloadsApart.dpr(69,5) E2250: There is no overloaded version of 'UQ' that can be called with these arguments

@@ -1,0 +1,23 @@
+VariantValueStartsDeclaration.dpr(15,17) E2071: This type cannot be initialized
+VariantValueStartsDeclaration.dpr(17,3) E2003: Undeclared identifier: 'X1'
+VariantValueStartsDeclaration.dpr(15,17) E2004: Identifier redeclared: 'K'
+VariantValueStartsDeclaration.dpr(17,5) E2029: ';' expected but ':' found
+VariantValueStartsDeclaration.dpr(19,17) E2071: This type cannot be initialized
+VariantValueStartsDeclaration.dpr(21,3) E2003: Undeclared identifier: 'X2'
+VariantValueStartsDeclaration.dpr(23,14) E2071: This type cannot be initialized
+VariantValueStartsDeclaration.dpr(25,3) E2003: Undeclared identifier: 'X3'
+VariantValueStartsDeclaration.dpr(23,14) E2004: Identifier redeclared: 'K'
+VariantValueStartsDeclaration.dpr(27,17) E2071: This type cannot be initialized
+VariantValueStartsDeclaration.dpr(29,20) E2071: This type cannot be initialized
+VariantValueStartsDeclaration.dpr(31,17) E2071: This type cannot be initialized
+VariantValueStartsDeclaration.dpr(33,17) E2071: This type cannot be initialized
+VariantValueStartsDeclaration.dpr(35,17) E2071: This type cannot be initialized
+VariantValueStartsDeclaration.dpr(37,17) E2071: This type cannot be initialized
+VariantValueStartsDeclaration.dpr(37,36) E2029: '=' expected but ';' found
+VariantValueStartsDeclaration.dpr(39,3) E2003: Undeclared identifier: 'X4'
+VariantValueStartsDeclaration.dpr(41,17) E2071: This type cannot be initialized
+VariantValueStartsDeclaration.dpr(43,17) E2003: Undeclared identifier: 'Lost2'
+VariantValueStartsDeclaration.dpr(46,17) E2071: This type cannot be initialized
+VariantValueStartsDeclaration.dpr(48,17) E2196: Cannot initialize multiple variables
+VariantValueStartsDeclaration.dpr(52,17) E2071: This type cannot be initialized
+VariantValueStartsDeclaration.dpr(54,3) E2003: Undeclared identifier: 'L2'

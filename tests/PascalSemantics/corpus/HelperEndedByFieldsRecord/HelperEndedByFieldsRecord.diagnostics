@@ -1,0 +1,13 @@
+HelperEndedByFieldsRecord.dpr(18,5) E2599: Field definition not allowed in helper type
+HelperEndedByFieldsRecord.dpr(19,5) E2599: Field definition not allowed in helper type
+HelperEndedByFieldsRecord.dpr(20,5) E2599: Field definition not allowed in helper type
+HelperEndedByFieldsRecord.dpr(28,5) E2599: Field definition not allowed in helper type
+HelperEndedByFieldsRecord.dpr(36,5) E2599: Field definition not allowed in helper type
+HelperEndedByFieldsRecord.dpr(36,16) E2029: 'END' expected but ':' found
+HelperEndedByFieldsRecord.dpr(43,5) E2599: Field definition not allowed in helper type
+HelperEndedByFieldsRecord.dpr(50,15) E2003: Undeclared identifier: 'B1'
+HelperEndedByFieldsRecord.dpr(52,15) E2003: Undeclared identifier: 'B2'
+HelperEndedByFieldsRecord.dpr(54,15) E2003: Undeclared identifier: 'B3'
+HelperEndedByFieldsRecord.dpr(56,15) E2003: Undeclared identifier: 'B4'
+HelperEndedByFieldsRecord.dpr(61,8) E2010: Incompatible types: 'Integer' and 'Char'
+HelperEndedByFieldsRecord.dpr(44,15) E2065: Unsatisfied forward or external declaration: 'TH4.C'

@@ -1,0 +1,13 @@
+HelperFieldsReadOn.dpr(17,5) E2599: Field definition not allowed in helper type
+HelperFieldsReadOn.dpr(21,5) E2599: Field definition not allowed in helper type
+HelperFieldsReadOn.dpr(22,7) E2029: 'END' expected but '(' found
+HelperFieldsReadOn.dpr(22,21) E2029: 'END' expected but ')' found
+HelperFieldsReadOn.dpr(25,5) E2599: Field definition not allowed in helper type
+HelperFieldsReadOn.dpr(26,7) E2599: Field definition not allowed in helper type
+HelperFieldsReadOn.dpr(29,5) E2599: Field definition not allowed in helper type
+HelperFieldsReadOn.dpr(30,29) E2394: Parameterless constructors not allowed on record types
+HelperFieldsReadOn.dpr(33,5) E2599: Field definition not allowed in helper type
+HelperFieldsReadOn.dpr(34,11) E2599: Field definition not allowed in helper type
+HelperFieldsReadOn.dpr(34,23) E2029: 'END' expected but '(' found
+HelperFieldsReadOn.dpr(34,35) E2599: Field definition not allowed in helper type
+HelperFieldsReadOn.dpr(48,8) E2003: Undeclared identifier: 'Gone'

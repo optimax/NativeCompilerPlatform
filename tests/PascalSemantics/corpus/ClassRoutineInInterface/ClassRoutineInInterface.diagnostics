@@ -1,0 +1,3 @@
+ClassRoutineInInterfaceU.pas(5,17) E2003: Undeclared identifier: 'InInterface'
+ClassRoutineInInterfaceU.pas(9,17) E2037: Declaration of 'InInterface' differs from previous declaration
+ClassRoutineInInterface.dpr(9,3) F2063: Could not compile used unit 'ClassRoutineInInterfaceU.pas'

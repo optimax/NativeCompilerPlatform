@@ -1,0 +1,19 @@
+package CorpusPackage;
+{ A package (TO-DO-PAS "Aster: The Parser"). Written for these checks. }
+
+{$R *.res}
+{$DESCRIPTION 'Corpus package'}
+{$RUNONLY}
+{$IMPLICITBUILD ON}
+{$LIBSUFFIX AUTO}
+
+requires
+  rtl,
+  vcl;
+
+contains
+  Corpus.Types in 'Types.pas',
+  Corpus.Classes in 'Classes.pas',
+  Corpus.Constants;
+
+end.

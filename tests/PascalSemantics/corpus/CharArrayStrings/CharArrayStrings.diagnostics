@@ -1,0 +1,33 @@
+CharArrayStrings.dpr(57,13) W1058: Implicit string cast with potential data loss from 'Char' to 'AnsiString'
+CharArrayStrings.dpr(62,8) W1057: Implicit string cast from 'AnsiChar' to 'string'
+CharArrayStrings.dpr(67,13) E2008: Incompatible types
+CharArrayStrings.dpr(97,8) W1057: Implicit string cast from 'AnsiChar' to 'string'
+CharArrayStrings.dpr(98,8) W1057: Implicit string cast from 'AnsiChar' to 'string'
+CharArrayStrings.dpr(99,8) W1057: Implicit string cast from 'TMyAnsi' to 'string'
+CharArrayStrings.dpr(100,8) W1057: Implicit string cast from 'AnsiChar' to 'string'
+CharArrayStrings.dpr(101,8) W1057: Implicit string cast from 'AnsiChar' to 'string'
+CharArrayStrings.dpr(102,9) W1057: Implicit string cast from 'AnsiChar' to 'WideString'
+CharArrayStrings.dpr(103,11) W1058: Implicit string cast with potential data loss from 'Char' to 'AnsiString'
+CharArrayStrings.dpr(104,11) W1058: Implicit string cast with potential data loss from 'Char' to 'AnsiString'
+CharArrayStrings.dpr(105,11) W1058: Implicit string cast with potential data loss from 'TLow' to 'AnsiString'
+CharArrayStrings.dpr(106,9) W1057: Implicit string cast from 'Char' to 'UTF8String'
+CharArrayStrings.dpr(107,9) W1058: Implicit string cast with potential data loss from 'Char' to 'RawByteString'
+CharArrayStrings.dpr(108,8) W1058: Implicit string cast with potential data loss from 'Char' to 'TCyrillic'
+CharArrayStrings.dpr(109,9) W1057: Implicit string cast from 'AnsiChar' to 'string'
+CharArrayStrings.dpr(110,9) W1058: Implicit string cast with potential data loss from 'Char' to 'AnsiString'
+CharArrayStrings.dpr(111,9) E2008: Incompatible types
+CharArrayStrings.dpr(112,9) E2008: Incompatible types
+CharArrayStrings.dpr(113,9) E2008: Incompatible types
+CharArrayStrings.dpr(114,9) E2008: Incompatible types
+CharArrayStrings.dpr(115,9) E2008: Incompatible types
+CharArrayStrings.dpr(116,9) E2008: Incompatible types
+CharArrayStrings.dpr(117,10) E2008: Incompatible types
+CharArrayStrings.dpr(118,10) E2008: Incompatible types
+CharArrayStrings.dpr(119,9) E2008: Incompatible types
+CharArrayStrings.dpr(120,9) E2008: Incompatible types
+CharArrayStrings.dpr(121,9) E2008: Incompatible types
+CharArrayStrings.dpr(122,9) E2008: Incompatible types
+CharArrayStrings.dpr(123,9) E2008: Incompatible types
+CharArrayStrings.dpr(124,10) E2008: Incompatible types
+CharArrayStrings.dpr(125,10) E2008: Incompatible types
+CharArrayStrings.dpr(126,9) E2008: Incompatible types

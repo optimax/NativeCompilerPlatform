@@ -1,0 +1,3 @@
+FinalDotMissing.dpr(16,8) E2010: Incompatible types: 'Integer' and 'Char'
+FinalDotMissing.dpr(20,1) E2029: '.' expected but 'PROCEDURE' found
+FinalDotMissing.dpr(8,11) E2065: Unsatisfied forward or external declaration: 'Fwd'

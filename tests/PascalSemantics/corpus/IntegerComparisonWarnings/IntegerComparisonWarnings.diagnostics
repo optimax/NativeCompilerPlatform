@@ -1,0 +1,123 @@
+IntegerComparisonWarnings.dpr(43,12) W1024: Combining signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(44,12) W1024: Combining signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(45,12) W1024: Combining signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(46,12) W1024: Combining signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(47,14) W1024: Combining signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(48,14) W1024: Combining signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(50,13) W1024: Combining signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(51,14) W1024: Combining signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(52,12) W1024: Combining signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(53,12) W1024: Combining signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(57,15) W1024: Combining signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(58,27) W1024: Combining signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(61,12) W1024: Combining signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(62,21) W1024: Combining signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(64,13) W1024: Combining signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(67,25) W1024: Combining signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(69,16) W1024: Combining signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(71,17) W1024: Combining signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(78,5) W1024: Combining signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(80,7) W1024: Combining signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(82,8) W1024: Combining signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(85,12) W1023: Comparing signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(86,12) W1023: Comparing signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(87,12) W1023: Comparing signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(88,12) W1023: Comparing signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(94,12) W1023: Comparing signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(96,12) W1023: Comparing signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(97,12) W1023: Comparing signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(98,12) W1023: Comparing signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(99,12) W1023: Comparing signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(103,13) W1023: Comparing signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(106,12) W1023: Comparing signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(107,21) W1023: Comparing signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(108,12) W1023: Comparing signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(109,16) W1023: Comparing signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(110,22) W1023: Comparing signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(111,15) W1023: Comparing signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(112,16) W1023: Comparing signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(115,13) W1023: Comparing signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(116,13) W1023: Comparing signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(117,13) W1023: Comparing signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(118,13) W1023: Comparing signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(119,12) W1024: Combining signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(125,5) W1023: Comparing signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(127,6) W1023: Comparing signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(130,13) W1022: Comparison always evaluates to True
+IntegerComparisonWarnings.dpr(130,13) W1023: Comparing signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(131,13) W1022: Comparison always evaluates to True
+IntegerComparisonWarnings.dpr(132,12) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(135,14) W1022: Comparison always evaluates to True
+IntegerComparisonWarnings.dpr(135,14) W1023: Comparing signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(136,12) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(137,12) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(138,12) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(139,13) W1022: Comparison always evaluates to True
+IntegerComparisonWarnings.dpr(140,12) W1022: Comparison always evaluates to True
+IntegerComparisonWarnings.dpr(141,12) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(142,13) W1022: Comparison always evaluates to True
+IntegerComparisonWarnings.dpr(143,13) W1022: Comparison always evaluates to True
+IntegerComparisonWarnings.dpr(144,21) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(145,12) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(146,15) W1022: Comparison always evaluates to True
+IntegerComparisonWarnings.dpr(147,14) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(149,18) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(151,17) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(152,13) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(153,12) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(154,12) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(154,12) W1023: Comparing signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(155,12) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(156,13) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(156,13) W1023: Comparing signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(157,12) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(158,12) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(160,12) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(161,12) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(161,12) W1023: Comparing signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(162,12) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(163,23) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(164,24) W1022: Comparison always evaluates to True
+IntegerComparisonWarnings.dpr(165,13) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(166,12) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(166,12) W1023: Comparing signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(167,12) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(167,12) W1023: Comparing signed and unsigned types - widened both operands
+IntegerComparisonWarnings.dpr(168,14) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(169,16) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(179,7) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(181,5) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(182,10) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(183,14) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(187,12) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(189,13) W1022: Comparison always evaluates to True
+IntegerComparisonWarnings.dpr(190,12) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(191,12) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(192,12) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(197,13) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(199,12) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(200,14) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(201,13) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(202,13) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(203,13) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(207,13) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(208,13) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(209,13) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(210,13) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(211,13) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(212,13) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(213,13) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(214,14) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(215,13) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(216,13) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(217,13) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(218,13) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(219,14) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(220,13) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(221,13) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(222,13) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(223,13) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(224,13) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(225,13) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(226,13) W1021: Comparison always evaluates to False
+IntegerComparisonWarnings.dpr(227,14) W1021: Comparison always evaluates to False

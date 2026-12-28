@@ -1,0 +1,3 @@
+StatementExpressionBeforeEnd.dpr(12,3) E2014: Statement expected, but expression of type 'Integer' found
+StatementExpressionBeforeEnd.dpr(16,24) E2066: Missing operator or semicolon
+StatementExpressionBeforeEnd.dpr(17,8) E2010: Incompatible types: 'Integer' and 'Char'

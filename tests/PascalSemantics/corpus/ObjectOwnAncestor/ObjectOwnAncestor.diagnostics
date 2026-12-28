@@ -1,0 +1,4 @@
+ObjectOwnAncestor.dpr(10,17) E2086: Type 'TObj' is not yet completely defined
+ObjectOwnAncestor.dpr(15,5) E2086: Type 'TObj2' is not yet completely defined
+ObjectOwnAncestor.dpr(17,25) E2086: Type 'TObj3' is not yet completely defined
+ObjectOwnAncestor.dpr(18,25) E2086: Type 'TObj4' is not yet completely defined

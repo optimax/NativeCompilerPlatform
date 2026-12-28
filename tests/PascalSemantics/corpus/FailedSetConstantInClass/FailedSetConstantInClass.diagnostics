@@ -1,0 +1,5 @@
+FailedSetConstantInClass.dpr(13,11) E2001: Ordinal type required
+FailedSetConstantInClass.dpr(20,11) W1012: Constant expression violates subrange bounds
+FailedSetConstantInClass.dpr(20,11) E1012: Constant expression violates subrange bounds
+FailedSetConstantInClass.dpr(29,8) E2010: Incompatible types: 'string' and 'Set'
+FailedSetConstantInClass.dpr(36,8) E2010: Incompatible types: 'string' and 'Set'

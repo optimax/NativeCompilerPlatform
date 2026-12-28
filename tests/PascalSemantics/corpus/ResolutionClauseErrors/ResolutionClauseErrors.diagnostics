@@ -1,0 +1,7 @@
+ResolutionClauseErrors.dpr(38,15) E2003: Undeclared identifier: 'IFoo'
+ResolutionClauseErrors.dpr(44,15) E2003: Undeclared identifier: 'INever'
+ResolutionClauseErrors.dpr(50,15) E2003: Undeclared identifier: 'IMissing'
+ResolutionClauseErrors.dpr(56,20) E2003: Undeclared identifier: 'Nope'
+ResolutionClauseErrors.dpr(62,15) E2003: Undeclared identifier: 'IFoo'
+ResolutionClauseErrors.dpr(68,15) E2003: Undeclared identifier: 'TBase'
+ResolutionClauseErrors.dpr(61,3) E2291: Missing implementation of interface method IFoo.Foo

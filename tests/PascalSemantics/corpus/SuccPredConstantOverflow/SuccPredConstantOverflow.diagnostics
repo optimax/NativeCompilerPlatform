@@ -1,0 +1,12 @@
+SuccPredConstantOverflow.dpr(14,13) E2099: Overflow in conversion or arithmetic operation
+SuccPredConstantOverflow.dpr(15,13) E2099: Overflow in conversion or arithmetic operation
+SuccPredConstantOverflow.dpr(16,13) E2099: Overflow in conversion or arithmetic operation
+SuccPredConstantOverflow.dpr(17,13) E2099: Overflow in conversion or arithmetic operation
+SuccPredConstantOverflow.dpr(18,13) E2099: Overflow in conversion or arithmetic operation
+SuccPredConstantOverflow.dpr(19,13) E2099: Overflow in conversion or arithmetic operation
+SuccPredConstantOverflow.dpr(20,13) E2099: Overflow in conversion or arithmetic operation
+SuccPredConstantOverflow.dpr(32,8) W1012: Constant expression violates subrange bounds
+SuccPredConstantOverflow.dpr(33,8) W1012: Constant expression violates subrange bounds
+SuccPredConstantOverflow.dpr(34,8) W1012: Constant expression violates subrange bounds
+SuccPredConstantOverflow.dpr(35,8) W1012: Constant expression violates subrange bounds
+SuccPredConstantOverflow.dpr(36,8) W1012: Constant expression violates subrange bounds

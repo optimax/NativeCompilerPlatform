@@ -1,0 +1,12 @@
+FieldAfterSection.dpr(16,15) E2029: '=' expected but ';' found
+FieldAfterSection.dpr(17,15) E2029: '=' expected but ';' found
+FieldAfterSection.dpr(23,6) E2029: '=' expected but ':' found
+FieldAfterSection.dpr(24,7) E2029: '=' expected but ':' found
+FieldAfterSection.dpr(30,15) E2029: '=' expected but ';' found
+FieldAfterSection.dpr(32,6) E2029: '=' expected but ':' found
+FieldAfterSection.dpr(37,15) E2029: '=' expected but ';' found
+FieldAfterSection.dpr(39,6) E2029: '=' expected but ':' found
+FieldAfterSection.dpr(44,15) E2029: '=' expected but ';' found
+FieldAfterSection.dpr(49,6) E2029: '=' expected but ':' found
+FieldAfterSection.dpr(69,7) E2029: '=' expected but ':' found
+FieldAfterSection.dpr(72,16) E2029: '=' expected but ';' found

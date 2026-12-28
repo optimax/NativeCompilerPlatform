@@ -1,0 +1,11 @@
+LocalQualifiedRoutine.dpr(20,15) E2029: ';' expected but '.' found
+LocalQualifiedRoutine.dpr(21,14) E2029: ';' expected but '.' found
+LocalQualifiedRoutine.dpr(22,13) E2004: Identifier redeclared: 'C'
+LocalQualifiedRoutine.dpr(32,5) E2599: Field definition not allowed in helper type
+LocalQualifiedRoutine.dpr(32,19) E2029: 'END' expected but ';' found
+LocalQualifiedRoutine.dpr(36,13) E2029: ';' expected but '.' found
+LocalQualifiedRoutine.dpr(37,11) E2004: Identifier redeclared: 'TH'
+LocalQualifiedRoutine.dpr(42,8) E2010: Incompatible types: 'Integer' and 'Char'
+LocalQualifiedRoutine.dpr(43,4) E2029: ';' expected but '.' found
+LocalQualifiedRoutine.dpr(45,1) E2029: Declaration expected but end of file found
+LocalQualifiedRoutine.dpr(31,15) E2065: Unsatisfied forward or external declaration: 'TH.A'

@@ -1,0 +1,27 @@
+GenericMethodConstraintErrors.dpr(51,22) E2029: ',', ';' or '>' expected but ':' found
+GenericMethodConstraintErrors.dpr(55,8) E2010: Incompatible types: 'Integer' and 'Char'
+GenericMethodConstraintErrors.dpr(57,3) E2003: Undeclared identifier: 'Missing1'
+GenericMethodConstraintErrors.dpr(60,22) E2029: ',', ';' or '>' expected but ':' found
+GenericMethodConstraintErrors.dpr(62,3) E2003: Undeclared identifier: 'Missing2'
+GenericMethodConstraintErrors.dpr(65,22) E2029: ',', ';' or '>' expected but ':' found
+GenericMethodConstraintErrors.dpr(67,3) E2003: Undeclared identifier: 'Missing3'
+GenericMethodConstraintErrors.dpr(70,22) E2029: ',', ';' or '>' expected but ':' found
+GenericMethodConstraintErrors.dpr(75,22) E2029: ',', ';' or '>' expected but ':' found
+GenericMethodConstraintErrors.dpr(80,22) E2029: ',', ';' or '>' expected but ':' found
+GenericMethodConstraintErrors.dpr(80,49) E2029: ',', ';' or '>' expected but ':' found
+GenericMethodConstraintErrors.dpr(83,3) E2003: Undeclared identifier: 'Missing6'
+GenericMethodConstraintErrors.dpr(86,22) E2029: ',', ';' or '>' expected but ':' found
+GenericMethodConstraintErrors.dpr(88,3) E2003: Undeclared identifier: 'Missing7'
+GenericMethodConstraintErrors.dpr(91,22) E2029: ',', ';' or '>' expected but ':' found
+GenericMethodConstraintErrors.dpr(104,18) E2037: Declaration of 'Q1<T:TBase>' differs from previous declaration
+GenericMethodConstraintErrors.dpr(109,18) E2037: Declaration of 'Q2<T>' differs from previous declaration
+GenericMethodConstraintErrors.dpr(34,15) E2065: Unsatisfied forward or external declaration: 'TPlain.A<T>'
+GenericMethodConstraintErrors.dpr(35,15) E2065: Unsatisfied forward or external declaration: 'TPlain.B<T:class>'
+GenericMethodConstraintErrors.dpr(36,15) E2065: Unsatisfied forward or external declaration: 'TPlain.C<T:record>'
+GenericMethodConstraintErrors.dpr(37,15) E2065: Unsatisfied forward or external declaration: 'TPlain.D<T:constructor>'
+GenericMethodConstraintErrors.dpr(38,15) E2065: Unsatisfied forward or external declaration: 'TPlain.E<T:class,constructor>'
+GenericMethodConstraintErrors.dpr(39,15) E2065: Unsatisfied forward or external declaration: 'TPlain.F<T:TBase,IShow,IMore>'
+GenericMethodConstraintErrors.dpr(40,15) E2065: Unsatisfied forward or external declaration: 'TPlain.G<T;U:IShow>'
+GenericMethodConstraintErrors.dpr(41,15) E2065: Unsatisfied forward or external declaration: 'TPlain.H<T,U:IShow>'
+GenericMethodConstraintErrors.dpr(42,15) E2065: Unsatisfied forward or external declaration: 'TPlain.I<T:IShow;U:TBase>'
+GenericMethodConstraintErrors.dpr(43,14) E2065: Unsatisfied forward or external declaration: 'TPlain.J<T>'

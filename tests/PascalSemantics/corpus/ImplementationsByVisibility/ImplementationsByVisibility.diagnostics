@@ -1,0 +1,56 @@
+ImplementationsByVisibility.dpr(17,20) E2252: Method 'Create' with identical parameters already exists
+ImplementationsByVisibility.dpr(24,20) E2252: Method 'Create' with identical parameters already exists
+ImplementationsByVisibility.dpr(31,17) E2252: Method 'Create' with identical parameters already exists
+ImplementationsByVisibility.dpr(38,20) E2252: Method 'Create' with identical parameters already exists
+ImplementationsByVisibility.dpr(45,20) E2252: Method 'Create' with identical parameters already exists
+ImplementationsByVisibility.dpr(51,20) E2252: Method 'Create' with identical parameters already exists
+ImplementationsByVisibility.dpr(58,14) E2252: Method 'M' with identical parameters already exists
+ImplementationsByVisibility.dpr(66,15) E2252: Method 'M' with identical parameters already exists
+ImplementationsByVisibility.dpr(73,15) E2252: Method 'M' with identical parameters already exists
+ImplementationsByVisibility.dpr(80,15) E2252: Method 'M' with identical parameters already exists
+ImplementationsByVisibility.dpr(88,15) E2252: Method 'M' with identical parameters already exists
+ImplementationsByVisibility.dpr(96,15) E2252: Method 'M' with identical parameters already exists
+ImplementationsByVisibility.dpr(97,15) E2252: Method 'M' with identical parameters already exists
+ImplementationsByVisibility.dpr(104,15) E2252: Method 'M' with identical parameters already exists
+ImplementationsByVisibility.dpr(106,15) E2252: Method 'M' with identical parameters already exists
+ImplementationsByVisibility.dpr(113,15) E2252: Method 'M' with identical parameters already exists
+ImplementationsByVisibility.dpr(115,15) E2252: Method 'M' with identical parameters already exists
+ImplementationsByVisibility.dpr(116,15) E2252: Method 'M' with identical parameters already exists
+ImplementationsByVisibility.dpr(123,15) E2252: Method 'M' with identical parameters already exists
+ImplementationsByVisibility.dpr(124,15) E2252: Method 'M' with identical parameters already exists
+ImplementationsByVisibility.dpr(127,16) E2037: Declaration of 'Create' differs from previous declaration
+ImplementationsByVisibility.dpr(136,16) E2037: Declaration of 'Create' differs from previous declaration
+ImplementationsByVisibility.dpr(138,16) E2037: Declaration of 'Create' differs from previous declaration
+ImplementationsByVisibility.dpr(141,19) E2037: Declaration of 'Create' differs from previous declaration
+ImplementationsByVisibility.dpr(142,16) E2037: Declaration of 'Create' differs from previous declaration
+ImplementationsByVisibility.dpr(145,19) E2037: Declaration of 'Create' differs from previous declaration
+ImplementationsByVisibility.dpr(146,14) E2037: Declaration of 'M' differs from previous declaration
+ImplementationsByVisibility.dpr(15,17) E2065: Unsatisfied forward or external declaration: 'TC.Create'
+ImplementationsByVisibility.dpr(22,17) E2065: Unsatisfied forward or external declaration: 'T1.Create'
+ImplementationsByVisibility.dpr(31,17) E2065: Unsatisfied forward or external declaration: 'T2.Create'
+ImplementationsByVisibility.dpr(38,20) E2065: Unsatisfied forward or external declaration: 'T3.Create'
+ImplementationsByVisibility.dpr(43,17) E2065: Unsatisfied forward or external declaration: 'T4.Create'
+ImplementationsByVisibility.dpr(51,20) E2065: Unsatisfied forward or external declaration: 'T5.Create'
+ImplementationsByVisibility.dpr(56,15) E2065: Unsatisfied forward or external declaration: 'T6.M'
+ImplementationsByVisibility.dpr(66,15) E2065: Unsatisfied forward or external declaration: 'V1.M'
+ImplementationsByVisibility.dpr(71,15) E2065: Unsatisfied forward or external declaration: 'V2.M'
+ImplementationsByVisibility.dpr(78,15) E2065: Unsatisfied forward or external declaration: 'V3.M'
+ImplementationsByVisibility.dpr(88,15) E2065: Unsatisfied forward or external declaration: 'V4.M'
+ImplementationsByVisibility.dpr(94,15) E2065: Unsatisfied forward or external declaration: 'V5.M'
+ImplementationsByVisibility.dpr(97,15) E2065: Unsatisfied forward or external declaration: 'V5.M'
+ImplementationsByVisibility.dpr(102,15) E2065: Unsatisfied forward or external declaration: 'V6.M'
+ImplementationsByVisibility.dpr(104,15) E2065: Unsatisfied forward or external declaration: 'V6.M'
+ImplementationsByVisibility.dpr(111,15) E2065: Unsatisfied forward or external declaration: 'V7.M'
+ImplementationsByVisibility.dpr(113,15) E2065: Unsatisfied forward or external declaration: 'V7.M'
+ImplementationsByVisibility.dpr(116,15) E2065: Unsatisfied forward or external declaration: 'V7.M'
+ImplementationsByVisibility.dpr(123,15) E2065: Unsatisfied forward or external declaration: 'V8.M'
+ImplementationsByVisibility.dpr(124,15) E2065: Unsatisfied forward or external declaration: 'V8.M'
+ImplementationsByVisibility.dpr(15,17) H2219: Private symbol 'Create' declared but never used
+ImplementationsByVisibility.dpr(22,17) H2219: Private symbol 'Create' declared but never used
+ImplementationsByVisibility.dpr(31,17) H2219: Private symbol 'Create' declared but never used
+ImplementationsByVisibility.dpr(38,20) H2219: Private symbol 'Create' declared but never used
+ImplementationsByVisibility.dpr(56,15) H2219: Private symbol 'M' declared but never used
+ImplementationsByVisibility.dpr(64,15) H2219: Private symbol 'M' declared but never used
+ImplementationsByVisibility.dpr(66,15) H2219: Private symbol 'M' declared but never used
+ImplementationsByVisibility.dpr(94,15) H2219: Private symbol 'M' declared but never used
+ImplementationsByVisibility.dpr(111,15) H2219: Private symbol 'M' declared but never used

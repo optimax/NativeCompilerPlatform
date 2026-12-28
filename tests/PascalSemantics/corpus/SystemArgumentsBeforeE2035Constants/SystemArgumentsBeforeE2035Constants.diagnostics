@@ -1,0 +1,29 @@
+SystemArgumentsBeforeE2035Constants.dpr(22,13) E2008: Incompatible types
+SystemArgumentsBeforeE2035Constants.dpr(23,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035Constants.dpr(26,13) E2197: Constant object cannot be passed as var parameter
+SystemArgumentsBeforeE2035Constants.dpr(27,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035Constants.dpr(30,11) E2008: Incompatible types
+SystemArgumentsBeforeE2035Constants.dpr(34,17) E2036: Variable required
+SystemArgumentsBeforeE2035Constants.dpr(35,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035Constants.dpr(39,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035Constants.dpr(42,17) E2036: Variable required
+SystemArgumentsBeforeE2035Constants.dpr(43,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035Constants.dpr(46,13) E2008: Incompatible types
+SystemArgumentsBeforeE2035Constants.dpr(47,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035Constants.dpr(50,10) E2008: Incompatible types
+SystemArgumentsBeforeE2035Constants.dpr(51,5) E2035: Not enough actual parameters
+SystemArgumentsBeforeE2035Constants.dpr(52,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035Constants.dpr(55,7) E2008: Incompatible types
+SystemArgumentsBeforeE2035Constants.dpr(56,5) E2035: Not enough actual parameters
+SystemArgumentsBeforeE2035Constants.dpr(57,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035Constants.dpr(60,11) E2008: Incompatible types
+SystemArgumentsBeforeE2035Constants.dpr(61,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035Constants.dpr(64,11) E2008: Incompatible types
+SystemArgumentsBeforeE2035Constants.dpr(65,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035Constants.dpr(68,8) E2035: Not enough actual parameters
+SystemArgumentsBeforeE2035Constants.dpr(69,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035Constants.dpr(72,11) E2008: Incompatible types
+SystemArgumentsBeforeE2035Constants.dpr(76,12) E2197: Constant object cannot be passed as var parameter
+SystemArgumentsBeforeE2035Constants.dpr(77,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemArgumentsBeforeE2035Constants.dpr(80,8) E2036: Variable required
+SystemArgumentsBeforeE2035Constants.dpr(81,8) E2010: Incompatible types: 'Integer' and 'Char'

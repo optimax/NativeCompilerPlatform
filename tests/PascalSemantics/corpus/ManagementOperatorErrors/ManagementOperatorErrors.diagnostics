@@ -1,0 +1,28 @@
+ManagementOperatorErrors.dpr(17,7) E2618: Second parameter of Assign operator must be a const[Ref] or var parameter of the container type
+ManagementOperatorErrors.dpr(24,7) E2618: Second parameter of Assign operator must be a const[Ref] or var parameter of the container type
+ManagementOperatorErrors.dpr(29,57) E2618: Second parameter of Assign operator must be a const[Ref] or var parameter of the container type
+ManagementOperatorErrors.dpr(34,57) E2618: Second parameter of Assign operator must be a const[Ref] or var parameter of the container type
+ManagementOperatorErrors.dpr(39,74) E2618: Second parameter of Assign operator must be a const[Ref] or var parameter of the container type
+ManagementOperatorErrors.dpr(44,70) E2618: Second parameter of Assign operator must be a const[Ref] or var parameter of the container type
+ManagementOperatorErrors.dpr(50,7) E2618: Second parameter of Assign operator must be a const[Ref] or var parameter of the container type
+ManagementOperatorErrors.dpr(56,65) E2618: Second parameter of Assign operator must be a const[Ref] or var parameter of the container type
+ManagementOperatorErrors.dpr(63,7) E2617: First parameter of Assign operator must be a var parameter of the container type
+ManagementOperatorErrors.dpr(68,55) E2617: First parameter of Assign operator must be a var parameter of the container type
+ManagementOperatorErrors.dpr(73,65) E2617: First parameter of Assign operator must be a var parameter of the container type
+ManagementOperatorErrors.dpr(79,7) E2616: Assign operator only allowed in record type and takes two parameters
+ManagementOperatorErrors.dpr(84,71) E2616: Assign operator only allowed in record type and takes two parameters
+ManagementOperatorErrors.dpr(92,7) E2025: Procedure cannot have a result type
+ManagementOperatorErrors.dpr(122,54) E2644: The parameter of Initialize operator must be a out parameter of the container type
+ManagementOperatorErrors.dpr(127,50) E2644: The parameter of Initialize operator must be a out parameter of the container type
+ManagementOperatorErrors.dpr(132,40) E2644: The parameter of Initialize operator must be a out parameter of the container type
+ManagementOperatorErrors.dpr(137,49) E2644: The parameter of Initialize operator must be a out parameter of the container type
+ManagementOperatorErrors.dpr(142,64) E2640: Initialize operator only allowed in record type and takes one out parameter
+ManagementOperatorErrors.dpr(150,7) E2025: Procedure cannot have a result type
+ManagementOperatorErrors.dpr(155,45) E2645: The parameter of Finalize operator must be a var parameter of the container type
+ManagementOperatorErrors.dpr(160,47) E2645: The parameter of Finalize operator must be a var parameter of the container type
+ManagementOperatorErrors.dpr(165,55) E2645: The parameter of Finalize operator must be a var parameter of the container type
+ManagementOperatorErrors.dpr(170,63) E2641: Finalize operator only allowed in record type and takes one var parameter
+ManagementOperatorErrors.dpr(175,52) E2025: Procedure cannot have a result type
+ManagementOperatorErrors.dpr(249,3) E2025: Procedure cannot have a result type
+ManagementOperatorErrors.dpr(304,3) E2025: Procedure cannot have a result type
+ManagementOperatorErrors.dpr(326,59) E2025: Procedure cannot have a result type

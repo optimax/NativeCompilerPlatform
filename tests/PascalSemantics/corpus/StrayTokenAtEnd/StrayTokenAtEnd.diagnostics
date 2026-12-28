@@ -1,0 +1,2 @@
+StrayTokenAtEnd.dpr(10,1) E2029: Declaration expected but ')' found
+StrayTokenAtEnd.dpr(13,1) E2029: '.' expected but end of file found

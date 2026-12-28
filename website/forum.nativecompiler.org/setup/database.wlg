@@ -1,0 +1,74 @@
+// Creates the SQL Server database (NcpForum) and dedicated db_owner login for
+// forum.nativecompiler.org, storing the generated connection string in
+// ..\secrets\forum-database.txt outside the served site folder.
+//
+//   weblingo run database.wlg
+//   weblingo run database.wlg login=sa
+//   weblingo run database.wlg server=localhost\SQLEXPRESS
+
+param login = null;
+param password = null;
+param server = "localhost";
+param name = "NcpForum";
+
+import { write, writeLn, readPassword } from "std:console";
+import fs from "std:fs";
+import crypto from "std:crypto";
+import { Database } from "std:db";
+
+const secrets = "../secrets";
+const secretsFile = secrets + "/forum-database.txt";
+
+function quoted(value) {
+    return "\"" + value.replace("\"", "\"\"") + "\"";
+}
+
+var adminSignIn = "Integrated Security=true;TrustServerCertificate=true";
+if (login != null) {
+    var adminPassword = password;
+    if (adminPassword == null) {
+        write($"{login}'s password: ");
+        adminPassword = await readPassword();
+    }
+    adminSignIn = $"User ID={quoted(login)};Password={quoted(adminPassword)};"
+        + "TrustServerCertificate=true";
+}
+
+using (var master = await Database.open($"sqlserver:Server={server};Database=master;{adminSignIn}")) {
+    if ((await master.query("SELECT DB_ID(@name) AS id", { name: name }))[0]["id"] == null) {
+        await master.execute("""
+            DECLARE @sql NVARCHAR(MAX) = N'CREATE DATABASE ' + QUOTENAME(@name);
+            EXEC (@sql);
+            """, { name: name });
+        writeLn($"Created database {name}.");
+    }
+
+    var hasLogin = (await master.query("SELECT SUSER_ID(@name) AS id", { name: name }))[0]["id"] != null;
+    if (!hasLogin || !(await fs.exists(secretsFile))) {
+        var secret = "Nc!" + crypto.randomBytes(24).toHex();
+        await master.execute("""
+            DECLARE @sql NVARCHAR(MAX) = CASE WHEN SUSER_ID(@name) IS NULL THEN N'CREATE' ELSE N'ALTER' END
+                + N' LOGIN ' + QUOTENAME(@name) + N' WITH PASSWORD = ' + QUOTENAME(@secret, '''')
+                + N', DEFAULT_DATABASE = ' + QUOTENAME(@name);
+            EXEC (@sql);
+            """, { name: name, secret: secret });
+        await fs.makeFolder(secrets);
+        await fs.writeText(secretsFile,
+            $"sqlserver:Server={server};Database={name};User ID={name};Password={secret};TrustServerCertificate=true");
+        writeLn(hasLogin ? $"Rotated password for login {name} in {secretsFile}."
+                         : $"Created login {name}; connection string written to {secretsFile}.");
+    }
+}
+
+using (var db = await Database.open($"sqlserver:Server={server};Database={name};{adminSignIn}")) {
+    await db.execute("""
+        IF USER_ID(@name) IS NULL
+        BEGIN
+            DECLARE @sql NVARCHAR(MAX) = N'CREATE USER ' + QUOTENAME(@name) + N' FOR LOGIN ' + QUOTENAME(@name);
+            EXEC (@sql);
+        END
+        DECLARE @owner NVARCHAR(MAX) = N'ALTER ROLE db_owner ADD MEMBER ' + QUOTENAME(@name);
+        EXEC (@owner);
+        """, { name: name });
+}
+writeLn($"Login {name} owns database {name}; forum configured via {secretsFile}.");

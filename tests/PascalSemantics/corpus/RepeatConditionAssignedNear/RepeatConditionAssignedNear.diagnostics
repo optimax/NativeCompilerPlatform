@@ -1,0 +1,7 @@
+RepeatConditionAssignedNear.dpr(17,11) E2064: Left side cannot be assigned to
+RepeatConditionAssignedNear.dpr(18,8) E2010: Incompatible types: 'Integer' and 'Char'
+RepeatConditionAssignedNear.dpr(25,9) E2012: Type of expression must be BOOLEAN
+RepeatConditionAssignedNear.dpr(26,8) E2010: Incompatible types: 'Integer' and 'Char'
+RepeatConditionAssignedNear.dpr(34,5) E2064: Left side cannot be assigned to
+RepeatConditionAssignedNear.dpr(35,8) E2010: Incompatible types: 'Integer' and 'Char'
+RepeatConditionAssignedNear.dpr(40,8) E2010: Incompatible types: 'Integer' and 'Char'

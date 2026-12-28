@@ -1,0 +1,14 @@
+VariantBesideCharArrays.dpr(21,28) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantBesideCharArrays.dpr(21,28) E2008: Incompatible types
+VariantBesideCharArrays.dpr(22,29) E2008: Incompatible types
+VariantBesideCharArrays.dpr(23,28) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantBesideCharArrays.dpr(23,28) E2008: Incompatible types
+VariantBesideCharArrays.dpr(24,29) E2008: Incompatible types
+VariantBesideCharArrays.dpr(25,35) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantBesideCharArrays.dpr(25,35) E2008: Incompatible types
+VariantBesideCharArrays.dpr(26,36) E2008: Incompatible types
+VariantBesideCharArrays.dpr(27,29) W1058: Implicit string cast with potential data loss from 'OleVariant' to 'ShortString'
+VariantBesideCharArrays.dpr(27,29) E2008: Incompatible types
+VariantBesideCharArrays.dpr(28,29) E2008: Incompatible types
+VariantBesideCharArrays.dpr(29,29) W1058: Implicit string cast with potential data loss from 'OleVariant' to 'ShortString'
+VariantBesideCharArrays.dpr(30,30) W1058: Implicit string cast with potential data loss from 'OleVariant' to 'ShortString'

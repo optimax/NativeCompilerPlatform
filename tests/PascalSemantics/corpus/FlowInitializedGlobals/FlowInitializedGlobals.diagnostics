@@ -1,0 +1,4 @@
+FlowInitializedGlobalsUnit.pas(25,3) H2077: Value assigned to 'UN' never used
+FlowInitializedGlobals.dpr(42,3) H2077: Value assigned to 'X' never used
+FlowInitializedGlobals.dpr(41,7) H2077: Value assigned to 'X' never used
+FlowInitializedGlobals.dpr(38,3) H2077: Value assigned to 'M' never used

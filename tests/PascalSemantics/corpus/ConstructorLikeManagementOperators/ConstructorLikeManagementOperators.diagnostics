@@ -1,0 +1,32 @@
+ConstructorLikeManagementOperators.dpr(16,20) E2442: Inline directive not allowed in constructor or destructor
+ConstructorLikeManagementOperators.dpr(17,20) E2442: Inline directive not allowed in constructor or destructor
+ConstructorLikeManagementOperators.dpr(23,20) E2442: Inline directive not allowed in constructor or destructor
+ConstructorLikeManagementOperators.dpr(24,20) E2442: Inline directive not allowed in constructor or destructor
+ConstructorLikeManagementOperators.dpr(30,20) E2376: STATIC can only be used on non-virtual class methods
+ConstructorLikeManagementOperators.dpr(31,20) E2376: STATIC can only be used on non-virtual class methods
+ConstructorLikeManagementOperators.dpr(37,20) E2376: STATIC can only be used on non-virtual class methods
+ConstructorLikeManagementOperators.dpr(44,30) E2646: Multiple Initialize operator found in TTwice
+ConstructorLikeManagementOperators.dpr(45,5) E2252: Method 'Initialize' with identical parameters already exists
+ConstructorLikeManagementOperators.dpr(46,28) E2647: Multiple Finalize operator found in TTwice
+ConstructorLikeManagementOperators.dpr(47,3) E2252: Method 'Finalize' with identical parameters already exists
+ConstructorLikeManagementOperators.dpr(50,17) E2376: STATIC can only be used on non-virtual class methods
+ConstructorLikeManagementOperators.dpr(52,16) E2442: Inline directive not allowed in constructor or destructor
+ConstructorLikeManagementOperators.dpr(55,15) E2254: Overloaded procedure 'Draw' must be marked with the 'overload' directive
+ConstructorLikeManagementOperators.dpr(56,3) E2252: Method 'Draw' with identical parameters already exists
+ConstructorLikeManagementOperators.dpr(76,24) E2037: Declaration of 'Initialize' differs from previous declaration
+ConstructorLikeManagementOperators.dpr(78,3) E2003: Undeclared identifier: 'V'
+ConstructorLikeManagementOperators.dpr(81,24) E2037: Declaration of 'Finalize' differs from previous declaration
+ConstructorLikeManagementOperators.dpr(85,27) E2037: Declaration of 'Initialize' differs from previous declaration
+ConstructorLikeManagementOperators.dpr(88,3) E2003: Undeclared identifier: 'V'
+ConstructorLikeManagementOperators.dpr(97,1) E2004: Identifier redeclared: 'TTwice.&op_Initialize'
+ConstructorLikeManagementOperators.dpr(106,1) E2004: Identifier redeclared: 'TTwice.&op_Finalize'
+ConstructorLikeManagementOperators.dpr(109,20) E2037: Declaration of 'Create' differs from previous declaration
+ConstructorLikeManagementOperators.dpr(122,1) E2004: Identifier redeclared: 'TShape.Draw'
+ConstructorLikeManagementOperators.dpr(128,8) E2010: Incompatible types: 'Integer' and 'Char'
+ConstructorLikeManagementOperators.dpr(30,20) E2065: Unsatisfied forward or external declaration: 'TStatic.Initialize'
+ConstructorLikeManagementOperators.dpr(31,20) E2065: Unsatisfied forward or external declaration: 'TStatic.Finalize'
+ConstructorLikeManagementOperators.dpr(37,20) E2065: Unsatisfied forward or external declaration: 'TStaticOut.Initialize'
+ConstructorLikeManagementOperators.dpr(44,20) E2065: Unsatisfied forward or external declaration: 'TTwice.Initialize'
+ConstructorLikeManagementOperators.dpr(46,20) E2065: Unsatisfied forward or external declaration: 'TTwice.Finalize'
+ConstructorLikeManagementOperators.dpr(50,17) E2065: Unsatisfied forward or external declaration: 'TShape.Create'
+ConstructorLikeManagementOperators.dpr(55,15) E2065: Unsatisfied forward or external declaration: 'TShape.Draw'

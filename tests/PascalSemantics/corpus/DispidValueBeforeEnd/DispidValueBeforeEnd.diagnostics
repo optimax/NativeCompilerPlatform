@@ -1,0 +1,9 @@
+DispidValueBeforeEnd.dpr(12,15) E2185: Overriding automated virtual method 'A' cannot specify a dispid
+DispidValueBeforeEnd.dpr(12,18) E2169: Field definition not allowed after methods or properties
+DispidValueBeforeEnd.dpr(13,3) E2029: '..' expected but 'END' found
+DispidValueBeforeEnd.dpr(15,15) E2185: Overriding automated virtual method 'A' cannot specify a dispid
+DispidValueBeforeEnd.dpr(15,18) E2169: Field definition not allowed after methods or properties
+DispidValueBeforeEnd.dpr(16,3) E2029: '..' expected but 'END' found
+DispidValueBeforeEnd.dpr(18,15) E2185: Overriding automated virtual method 'A' cannot specify a dispid
+DispidValueBeforeEnd.dpr(18,18) E2599: Field definition not allowed in helper type
+DispidValueBeforeEnd.dpr(28,8) E2003: Undeclared identifier: 'Gone'

@@ -1,0 +1,9 @@
+NewBareParenthesizedMember.dpr(20,6) E2029: '(' expected but ';' found
+NewBareParenthesizedMember.dpr(21,3) E2029: Identifier expected but '(' found
+NewBareParenthesizedMember.dpr(22,8) E2010: Incompatible types: 'Integer' and 'Char'
+NewBareParenthesizedMember.dpr(27,6) E2029: '(' expected but ';' found
+NewBareParenthesizedMember.dpr(28,3) E2029: Identifier expected but '(' found
+NewBareParenthesizedMember.dpr(28,3) E2064: Left side cannot be assigned to
+NewBareParenthesizedMember.dpr(29,8) E2010: Incompatible types: 'Integer' and 'Char'
+NewBareParenthesizedMember.dpr(34,3) E2064: Left side cannot be assigned to
+NewBareParenthesizedMember.dpr(35,8) E2010: Incompatible types: 'Integer' and 'Char'

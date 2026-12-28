@@ -1,0 +1,6 @@
+FinalizationInRoutine.dpr(13,3) E2029: 'END' expected but 'FINALIZATION' found
+FinalizationInRoutine.dpr(13,3) E2029: ';' expected but 'FINALIZATION' found
+FinalizationInRoutine.dpr(15,4) E2029: '.' expected but ';' found
+FinalizationInRoutine.dpr(25,3) E2029: Statement expected but 'INITIALIZATION' found
+FinalizationInRoutine.dpr(25,3) E2029: ';' expected but 'INITIALIZATION' found
+FinalizationInRoutine.dpr(27,4) W1011: Text after final 'END.' - ignored by compiler

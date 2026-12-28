@@ -1,0 +1,4 @@
+AsmStatementInRoutine.dpr(16,5) E1025: Unsupported language feature: 'ASM'
+AsmStatementInRoutine.dpr(16,5) E2029: ';' expected but 'ASM' found
+AsmStatementInRoutine.dpr(18,8) E2029: '.' expected but ';' found
+AsmStatementInRoutine.dpr(21,4) W1011: Text after final 'END.' - ignored by compiler

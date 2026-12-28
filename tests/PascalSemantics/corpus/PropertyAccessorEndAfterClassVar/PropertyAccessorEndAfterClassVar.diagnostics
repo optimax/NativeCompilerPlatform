@@ -1,0 +1,17 @@
+PropertyAccessorEndAfterClassVar.dpr(36,30) E2010: Incompatible types: 'Integer' and 'PInteger'
+PropertyAccessorEndAfterClassVar.dpr(40,34) E2029: ';' expected but '(' found
+PropertyAccessorEndAfterClassVar.dpr(48,30) E2168: Field or method identifier expected
+PropertyAccessorEndAfterClassVar.dpr(52,38) E2459: Class property accessor must not have field selector
+PropertyAccessorEndAfterClassVar.dpr(56,38) E2029: ';' expected but '^' found
+PropertyAccessorEndAfterClassVar.dpr(60,40) E2459: Class property accessor must not have field selector
+PropertyAccessorEndAfterClassVar.dpr(64,36) E2010: Incompatible types: 'Integer' and 'array[0..1] of Integer'
+PropertyAccessorEndAfterClassVar.dpr(68,39) E2029: ';' expected but '^' found
+PropertyAccessorEndAfterClassVar.dpr(72,36) E2008: Incompatible types
+PropertyAccessorEndAfterClassVar.dpr(76,34) E2029: ';' expected but '[' found
+PropertyAccessorEndAfterClassVar.dpr(80,32) E2029: ';' expected but '^' found
+PropertyAccessorEndAfterClassVar.dpr(84,39) E2459: Class property accessor must not have field selector
+PropertyAccessorEndAfterClassVar.dpr(88,39) E2459: Class property accessor must not have field selector
+PropertyAccessorEndAfterClassVar.dpr(89,14) E2023: Function needs result type
+PropertyAccessorEndAfterClassVar.dpr(90,3) E2029: Type expected but 'END' found
+PropertyAccessorEndAfterClassVar.dpr(94,14) E2003: Undeclared identifier: 'F'
+PropertyAccessorEndAfterClassVar.dpr(94,32) E2003: Undeclared identifier: 'Result'

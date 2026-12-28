@@ -1,0 +1,6 @@
+RedeclaredInUnit.dpr(23,3) E2004: Identifier redeclared: 'V'
+RedeclaredInUnit.dpr(24,3) E2004: Identifier redeclared: 'K'
+RedeclaredInUnit.dpr(28,5) E2004: Identifier redeclared: 'TA'
+RedeclaredInUnit.dpr(35,8) E2010: Incompatible types: 'string' and 'Integer'
+RedeclaredInUnit.dpr(36,8) E2010: Incompatible types: 'string' and 'Integer'
+RedeclaredInUnit.dpr(37,5) E2003: Undeclared identifier: 'F'

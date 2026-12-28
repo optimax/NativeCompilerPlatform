@@ -1,0 +1,10 @@
+MemberNamesBeforeClassMethod.dpr(12,5) E2169: Field definition not allowed after methods or properties
+MemberNamesBeforeClassMethod.dpr(13,5) E2058: Class, interface and object types only allowed in type section
+MemberNamesBeforeClassMethod.dpr(17,11) E2003: Undeclared identifier: 'TR'
+MemberNamesBeforeClassMethod.dpr(17,26) E2029: '.' expected but ';' found
+MemberNamesBeforeClassMethod.dpr(18,20) E2003: Undeclared identifier: 'C'
+MemberNamesBeforeClassMethod.dpr(19,14) E2003: Undeclared identifier: 'D'
+MemberNamesBeforeClassMethod.dpr(24,8) E2003: Undeclared identifier: 'Gone'
+MemberNamesBeforeClassMethod.dpr(11,15) E2065: Unsatisfied forward or external declaration: 'TR.A'
+MemberNamesBeforeClassMethod.dpr(13,21) E2065: Unsatisfied forward or external declaration: ':TR.:1.C'
+MemberNamesBeforeClassMethod.dpr(14,15) E2065: Unsatisfied forward or external declaration: ':TR.:1.D'

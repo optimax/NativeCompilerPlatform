@@ -1,0 +1,25 @@
+ConstantComparisons.dpr(13,27) W1022: Comparison always evaluates to True
+ConstantComparisons.dpr(24,15) W1021: Comparison always evaluates to False
+ConstantComparisons.dpr(25,15) W1022: Comparison always evaluates to True
+ConstantComparisons.dpr(26,16) W1023: Comparing signed and unsigned types - widened both operands
+ConstantComparisons.dpr(27,16) W1022: Comparison always evaluates to True
+ConstantComparisons.dpr(27,16) W1022: Comparison always evaluates to True
+ConstantComparisons.dpr(27,16) W1023: Comparing signed and unsigned types - widened both operands
+ConstantComparisons.dpr(28,24) W1022: Comparison always evaluates to True
+ConstantComparisons.dpr(29,16) W1022: Comparison always evaluates to True
+ConstantComparisons.dpr(29,16) W1022: Comparison always evaluates to True
+ConstantComparisons.dpr(29,16) W1023: Comparing signed and unsigned types - widened both operands
+ConstantComparisons.dpr(30,20) W1022: Comparison always evaluates to True
+ConstantComparisons.dpr(32,5) W1022: Comparison always evaluates to True
+ConstantComparisons.dpr(39,24) W1021: Comparison always evaluates to False
+ConstantComparisons.dpr(41,21) W1021: Comparison always evaluates to False
+ConstantComparisons.dpr(42,21) W1022: Comparison always evaluates to True
+ConstantComparisons.dpr(43,24) W1022: Comparison always evaluates to True
+ConstantComparisons.dpr(44,28) W1022: Comparison always evaluates to True
+ConstantComparisons.dpr(45,17) W1022: Comparison always evaluates to True
+ConstantComparisons.dpr(46,17) W1022: Comparison always evaluates to True
+ConstantComparisons.dpr(47,16) W1021: Comparison always evaluates to False
+ConstantComparisons.dpr(48,17) W1022: Comparison always evaluates to True
+ConstantComparisons.dpr(55,21) W1021: Comparison always evaluates to False
+ConstantComparisons.dpr(60,24) W1021: Comparison always evaluates to False
+ConstantComparisons.dpr(60,34) W1021: Comparison always evaluates to False

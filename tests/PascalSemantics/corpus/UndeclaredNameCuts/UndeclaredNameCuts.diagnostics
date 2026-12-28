@@ -1,0 +1,63 @@
+UndeclaredNameCuts.dpr(22,8) E2003: Undeclared identifier: 'Missing'
+UndeclaredNameCuts.dpr(23,16) E2066: Missing operator or semicolon
+UndeclaredNameCuts.dpr(24,11) E2066: Missing operator or semicolon
+UndeclaredNameCuts.dpr(25,11) E2066: Missing operator or semicolon
+UndeclaredNameCuts.dpr(26,11) E2066: Missing operator or semicolon
+UndeclaredNameCuts.dpr(27,19) E2066: Missing operator or semicolon
+UndeclaredNameCuts.dpr(28,19) E2066: Missing operator or semicolon
+UndeclaredNameCuts.dpr(29,18) E2066: Missing operator or semicolon
+UndeclaredNameCuts.dpr(30,16) E2066: Missing operator or semicolon
+UndeclaredNameCuts.dpr(31,16) E2066: Missing operator or semicolon
+UndeclaredNameCuts.dpr(32,22) E2066: Missing operator or semicolon
+UndeclaredNameCuts.dpr(33,16) E2066: Missing operator or semicolon
+UndeclaredNameCuts.dpr(34,16) E2066: Missing operator or semicolon
+UndeclaredNameCuts.dpr(34,23) E2010: Incompatible types: 'Integer' and 'string'
+UndeclaredNameCuts.dpr(38,8) E2010: Incompatible types: 'Integer' and 'Pointer'
+UndeclaredNameCuts.dpr(43,8) E2003: Undeclared identifier: 'Gone'
+UndeclaredNameCuts.dpr(44,8) E2017: Pointer type required
+UndeclaredNameCuts.dpr(45,8) E2017: Pointer type required
+UndeclaredNameCuts.dpr(46,8) E2017: Pointer type required
+UndeclaredNameCuts.dpr(47,8) E2017: Pointer type required
+UndeclaredNameCuts.dpr(48,3) E2017: Pointer type required
+UndeclaredNameCuts.dpr(49,8) E2017: Pointer type required
+UndeclaredNameCuts.dpr(50,8) E2017: Pointer type required
+UndeclaredNameCuts.dpr(51,8) E2017: Pointer type required
+UndeclaredNameCuts.dpr(56,8) E2003: Undeclared identifier: 'Away'
+UndeclaredNameCuts.dpr(56,29) E2066: Missing operator or semicolon
+UndeclaredNameCuts.dpr(57,8) E2003: Undeclared identifier: 'Never'
+UndeclaredNameCuts.dpr(57,8) E2017: Pointer type required
+UndeclaredNameCuts.dpr(58,3) E2003: Undeclared identifier: 'Lost'
+UndeclaredNameCuts.dpr(58,3) E2014: Statement expected, but expression of type 'Integer' found
+UndeclaredNameCuts.dpr(59,13) E2066: Missing operator or semicolon
+UndeclaredNameCuts.dpr(64,8) E2003: Undeclared identifier: 'Lost'
+UndeclaredNameCuts.dpr(65,8) E2010: Incompatible types: 'string' and 'Integer'
+UndeclaredNameCuts.dpr(66,8) E2010: Incompatible types: 'string' and 'Integer'
+UndeclaredNameCuts.dpr(66,8) E2014: Statement expected, but expression of type 'Integer' found
+UndeclaredNameCuts.dpr(67,13) E2066: Missing operator or semicolon
+UndeclaredNameCuts.dpr(67,15) E2015: Operator not applicable to this operand type
+UndeclaredNameCuts.dpr(68,13) E2066: Missing operator or semicolon
+UndeclaredNameCuts.dpr(69,14) E2066: Missing operator or semicolon
+UndeclaredNameCuts.dpr(70,13) E2066: Missing operator or semicolon
+UndeclaredNameCuts.dpr(70,8) E2017: Pointer type required
+UndeclaredNameCuts.dpr(71,13) E2066: Missing operator or semicolon
+UndeclaredNameCuts.dpr(72,13) E2066: Missing operator or semicolon
+UndeclaredNameCuts.dpr(73,13) E2066: Missing operator or semicolon
+UndeclaredNameCuts.dpr(73,13) E2035: Not enough actual parameters
+UndeclaredNameCuts.dpr(74,15) E2066: Missing operator or semicolon
+UndeclaredNameCuts.dpr(76,6) E2066: Missing operator or semicolon
+UndeclaredNameCuts.dpr(78,5) E2014: Statement expected, but expression of type 'Integer' found
+UndeclaredNameCuts.dpr(79,17) E2066: Missing operator or semicolon
+UndeclaredNameCuts.dpr(80,13) E2066: Missing operator or semicolon
+UndeclaredNameCuts.dpr(80,8) E2014: Statement expected, but expression of type 'Integer' found
+UndeclaredNameCuts.dpr(81,17) E2066: Missing operator or semicolon
+UndeclaredNameCuts.dpr(82,13) E2066: Missing operator or semicolon
+UndeclaredNameCuts.dpr(82,21) E2010: Incompatible types: 'Integer' and 'string'
+UndeclaredNameCuts.dpr(87,3) E2003: Undeclared identifier: 'Lost'
+UndeclaredNameCuts.dpr(88,8) E2066: Missing operator or semicolon
+UndeclaredNameCuts.dpr(91,8) E2003: Undeclared identifier: 'Q'
+UndeclaredNameCuts.dpr(92,8) E2003: Undeclared identifier: 'TUnknownClassName'
+UndeclaredNameCuts.dpr(92,26) E2066: Missing operator or semicolon
+UndeclaredNameCuts.dpr(93,26) E2066: Missing operator or semicolon
+UndeclaredNameCuts.dpr(98,3) E2003: Undeclared identifier: 'Lost'
+UndeclaredNameCuts.dpr(99,21) E2066: Missing operator or semicolon
+UndeclaredNameCuts.dpr(100,8) E2010: Incompatible types: 'Integer' and 'string'

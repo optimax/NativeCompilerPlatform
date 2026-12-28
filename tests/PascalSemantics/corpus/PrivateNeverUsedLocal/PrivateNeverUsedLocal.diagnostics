@@ -1,0 +1,8 @@
+PrivateNeverUsedLocal.dpr(19,3) E2059: Local class, interface or object types not allowed
+PrivateNeverUsedLocal.dpr(27,8) E2010: Incompatible types: 'Integer' and 'Char'
+PrivateNeverUsedLocal.dpr(20,5) H2219: Private symbol 'L1' declared but never used
+PrivateNeverUsedLocal.dpr(21,15) H2219: Private symbol 'L2' declared but never used
+PrivateNeverUsedLocal.dpr(21,15) E2065: Unsatisfied forward or external declaration: 'TL.L2'
+PrivateNeverUsedLocal.dpr(22,15) H2219: Private symbol 'L3' declared but never used
+PrivateNeverUsedLocal.dpr(22,15) E2065: Unsatisfied forward or external declaration: 'TL.L3'
+PrivateNeverUsedLocal.dpr(33,3) E2059: Local class, interface or object types not allowed

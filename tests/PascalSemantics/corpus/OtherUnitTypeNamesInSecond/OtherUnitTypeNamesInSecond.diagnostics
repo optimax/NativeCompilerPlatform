@@ -1,0 +1,6 @@
+OtherUnitTypeNames.Second.pas(27,8) E2010: Incompatible types: 'Integer' and 'OtherUnitTypeNamesUnit.TRec'
+OtherUnitTypeNames.Second.pas(28,8) E2010: Incompatible types: 'Integer' and 'TOther'
+OtherUnitTypeNames.Second.pas(29,8) E2010: Incompatible types: 'Integer' and 'OtherUnitTypeNamesUnit.TEnum'
+OtherUnitTypeNames.Second.pas(30,8) E2010: Incompatible types: 'Integer' and ':1'
+OtherUnitTypeNames.Second.pas(31,8) E2010: Incompatible types: 'Integer' and 'OtherUnitTypeNamesUnit.:TB.:2'
+OtherUnitTypeNamesInSecond.dpr(10,3) F2063: Could not compile used unit 'OtherUnitTypeNames.Second.pas'

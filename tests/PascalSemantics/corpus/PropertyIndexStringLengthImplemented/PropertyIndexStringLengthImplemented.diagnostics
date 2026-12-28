@@ -1,0 +1,32 @@
+PropertyIndexStringLengthImplemented.dpr(14,25) E2029: ';', ')' or '=' expected but '[' found
+PropertyIndexStringLengthImplemented.dpr(14,39) E2029: ',' or ':' expected but identifier 'read' found
+PropertyIndexStringLengthImplemented.dpr(15,3) E2029: Type expected but 'END' found
+PropertyIndexStringLengthImplemented.dpr(19,25) E2029: ';', ')' or '=' expected but '[' found
+PropertyIndexStringLengthImplemented.dpr(19,39) E2029: ',' or ':' expected but identifier 'read' found
+PropertyIndexStringLengthImplemented.dpr(20,3) E2029: Type expected but 'END' found
+PropertyIndexStringLengthImplemented.dpr(24,25) E2029: ';', ')' or '=' expected but '[' found
+PropertyIndexStringLengthImplemented.dpr(24,39) E2029: ',' or ':' expected but identifier 'read' found
+PropertyIndexStringLengthImplemented.dpr(25,3) E2029: Type expected but 'END' found
+PropertyIndexStringLengthImplemented.dpr(29,25) E2029: ';', ')' or '=' expected but '[' found
+PropertyIndexStringLengthImplemented.dpr(29,39) E2029: ',' or ':' expected but identifier 'read' found
+PropertyIndexStringLengthImplemented.dpr(30,3) E2029: Type expected but 'END' found
+PropertyIndexStringLengthImplemented.dpr(34,25) E2029: ';', ')' or '=' expected but '[' found
+PropertyIndexStringLengthImplemented.dpr(34,39) E2029: ',' or ':' expected but identifier 'read' found
+PropertyIndexStringLengthImplemented.dpr(35,3) E2029: Type expected but 'END' found
+PropertyIndexStringLengthImplemented.dpr(37,13) E2037: Declaration of 'GetP' differs from previous declaration
+PropertyIndexStringLengthImplemented.dpr(37,34) E2070: Unknown directive: 'N'
+PropertyIndexStringLengthImplemented.dpr(39,3) E2003: Undeclared identifier: 'Result'
+PropertyIndexStringLengthImplemented.dpr(42,13) E2037: Declaration of 'GetQ' differs from previous declaration
+PropertyIndexStringLengthImplemented.dpr(42,34) E2070: Unknown directive: 'N'
+PropertyIndexStringLengthImplemented.dpr(46,8) E2010: Incompatible types: 'Integer' and 'Char'
+PropertyIndexStringLengthImplemented.dpr(49,13) E2037: Declaration of 'GetR' differs from previous declaration
+PropertyIndexStringLengthImplemented.dpr(49,34) E2070: Unknown directive: 'N'
+PropertyIndexStringLengthImplemented.dpr(50,3) E2029: Declaration expected but ':' found
+PropertyIndexStringLengthImplemented.dpr(55,3) E2037: Declaration of 'GetT' differs from previous declaration
+PropertyIndexStringLengthImplemented.dpr(55,20) E2070: Unknown directive: 'N'
+PropertyIndexStringLengthImplemented.dpr(59,13) E2037: Declaration of 'GetU' differs from previous declaration
+PropertyIndexStringLengthImplemented.dpr(13,14) E2065: Unsatisfied forward or external declaration: 'TE.GetP'
+PropertyIndexStringLengthImplemented.dpr(18,14) E2065: Unsatisfied forward or external declaration: 'TF.GetQ'
+PropertyIndexStringLengthImplemented.dpr(23,14) E2065: Unsatisfied forward or external declaration: 'TG.GetR'
+PropertyIndexStringLengthImplemented.dpr(28,14) E2065: Unsatisfied forward or external declaration: 'TH.GetT'
+PropertyIndexStringLengthImplemented.dpr(33,14) E2065: Unsatisfied forward or external declaration: 'TJ.GetU'

@@ -1,0 +1,4 @@
+ReferenceImplementationErrors.dpr(24,19) E2003: Undeclared identifier: 'Run'
+ReferenceImplementationErrors.dpr(16,3) E2291: Missing implementation of interface method TRI.Invoke
+ReferenceImplementationErrors.dpr(19,3) E2003: Undeclared identifier: 'Nope'
+ReferenceImplementationErrors.dpr(29,3) E2291: Missing implementation of interface method TRI.Invoke

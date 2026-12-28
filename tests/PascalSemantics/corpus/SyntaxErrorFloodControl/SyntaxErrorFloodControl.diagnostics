@@ -1,0 +1,13 @@
+SyntaxErrorFloodControl.dpr(14,13) E2029: Expression expected but ';' found
+SyntaxErrorFloodControl.dpr(14,24) E2003: Undeclared identifier: 'M1'
+SyntaxErrorFloodControl.dpr(15,13) E2029: Expression expected but ';' found
+SyntaxErrorFloodControl.dpr(16,8) E2003: Undeclared identifier: 'M3'
+SyntaxErrorFloodControl.dpr(16,26) E2029: Expression expected but ';' found
+SyntaxErrorFloodControl.dpr(17,13) E2029: Expression expected but ';' found
+SyntaxErrorFloodControl.dpr(17,29) E2003: Undeclared identifier: 'M5'
+SyntaxErrorFloodControl.dpr(18,8) E2029: Expression expected but ';' found
+SyntaxErrorFloodControl.dpr(19,8) E2029: Expression expected but ';' found
+SyntaxErrorFloodControl.dpr(20,8) E2029: Expression expected but ';' found
+SyntaxErrorFloodControl.dpr(20,25) E2029: Expression expected but ';' found
+SyntaxErrorFloodControl.dpr(21,8) E2003: Undeclared identifier: 'M6'
+SyntaxErrorFloodControl.dpr(21,20) E2003: Undeclared identifier: 'M7'

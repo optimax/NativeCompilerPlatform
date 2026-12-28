@@ -1,0 +1,16 @@
+CallArgumentsEndedSeparator.dpr(16,14) E2035: Not enough actual parameters
+CallArgumentsEndedSeparator.dpr(17,5) E2029: ')' expected but ':=' found
+CallArgumentsEndedSeparator.dpr(22,8) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+CallArgumentsEndedSeparator.dpr(23,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedSeparator.dpr(28,14) E2035: Not enough actual parameters
+CallArgumentsEndedSeparator.dpr(29,5) E2029: ')' expected but ':=' found
+CallArgumentsEndedSeparator.dpr(34,14) E2029: ')' expected but ';' found
+CallArgumentsEndedSeparator.dpr(35,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedSeparator.dpr(36,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedSeparator.dpr(41,16) E2035: Not enough actual parameters
+CallArgumentsEndedSeparator.dpr(42,5) E2029: ')' expected but ':=' found
+CallArgumentsEndedSeparator.dpr(47,8) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+CallArgumentsEndedSeparator.dpr(48,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedSeparator.dpr(53,14) E2035: Not enough actual parameters
+CallArgumentsEndedSeparator.dpr(54,5) E2029: ')' expected but ':=' found
+CallArgumentsEndedSeparator.dpr(58,8) E2010: Incompatible types: 'Integer' and 'Char'

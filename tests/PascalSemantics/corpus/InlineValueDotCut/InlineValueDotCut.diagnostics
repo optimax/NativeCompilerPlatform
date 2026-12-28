@@ -1,0 +1,45 @@
+InlineValueDotCut.dpr(20,13) E2003: Undeclared identifier: 'Lost1'
+InlineValueDotCut.dpr(20,44) E2066: Missing operator or semicolon
+InlineValueDotCut.dpr(25,22) E2003: Undeclared identifier: 'Lost2'
+InlineValueDotCut.dpr(25,44) E2066: Missing operator or semicolon
+InlineValueDotCut.dpr(26,9) E2010: Incompatible types: 'Integer' and 'Char'
+InlineValueDotCut.dpr(31,14) E2003: Undeclared identifier: 'Lost3'
+InlineValueDotCut.dpr(31,44) E2066: Missing operator or semicolon
+InlineValueDotCut.dpr(31,65) E2010: Incompatible types: 'Integer' and 'Char'
+InlineValueDotCut.dpr(37,22) E2003: Undeclared identifier: 'Lost4'
+InlineValueDotCut.dpr(37,44) E2066: Missing operator or semicolon
+InlineValueDotCut.dpr(37,52) E2010: Incompatible types: 'Integer' and 'Char'
+InlineValueDotCut.dpr(38,9) E2010: Incompatible types: 'Integer' and 'Char'
+InlineValueDotCut.dpr(43,23) E2003: Undeclared identifier: 'Lost5'
+InlineValueDotCut.dpr(43,44) E2066: Missing operator or semicolon
+InlineValueDotCut.dpr(44,9) E2010: Incompatible types: 'Integer' and 'Char'
+InlineValueDotCut.dpr(49,22) E2003: Undeclared identifier: 'Lost6'
+InlineValueDotCut.dpr(49,44) E2066: Missing operator or semicolon
+InlineValueDotCut.dpr(49,65) E2066: Missing operator or semicolon
+InlineValueDotCut.dpr(50,9) E2010: Incompatible types: 'Integer' and 'Char'
+InlineValueDotCut.dpr(55,23) E2003: Undeclared identifier: 'Lost7'
+InlineValueDotCut.dpr(55,44) E2066: Missing operator or semicolon
+InlineValueDotCut.dpr(61,23) E2003: Undeclared identifier: 'Lost8'
+InlineValueDotCut.dpr(61,44) E2066: Missing operator or semicolon
+InlineValueDotCut.dpr(62,9) E2010: Incompatible types: 'Integer' and 'Char'
+InlineValueDotCut.dpr(67,23) E2196: Cannot initialize multiple variables
+InlineValueDotCut.dpr(67,44) E2066: Missing operator or semicolon
+InlineValueDotCut.dpr(68,9) E2010: Incompatible types: 'Integer' and 'Char'
+InlineValueDotCut.dpr(73,23) E2003: Undeclared identifier: 'Lost10'
+InlineValueDotCut.dpr(74,10) E2010: Incompatible types: 'Integer' and 'Char'
+InlineValueDotCut.dpr(79,23) E2003: Undeclared identifier: 'Lost11'
+InlineValueDotCut.dpr(80,5) E2066: Missing operator or semicolon
+InlineValueDotCut.dpr(81,10) E2010: Incompatible types: 'Integer' and 'Char'
+InlineValueDotCut.dpr(86,23) E2003: Undeclared identifier: 'Lost12'
+InlineValueDotCut.dpr(86,44) E2066: Missing operator or semicolon
+InlineValueDotCut.dpr(87,3) E2066: Missing operator or semicolon
+InlineValueDotCut.dpr(92,23) E2003: Undeclared identifier: 'Lost13'
+InlineValueDotCut.dpr(93,10) E2010: Incompatible types: 'Integer' and 'Char'
+InlineValueDotCut.dpr(98,18) E2003: Undeclared identifier: 'Lost14'
+InlineValueDotCut.dpr(98,44) E2029: ')' expected but identifier 'X14' found
+InlineValueDotCut.dpr(103,23) E2003: Undeclared identifier: 'Lost15'
+InlineValueDotCut.dpr(103,44) E2066: Missing operator or semicolon
+InlineValueDotCut.dpr(104,10) E2010: Incompatible types: 'Integer' and 'Char'
+InlineValueDotCut.dpr(108,23) E2003: Undeclared identifier: 'Lost16'
+InlineValueDotCut.dpr(108,44) E2066: Missing operator or semicolon
+InlineValueDotCut.dpr(109,10) E2010: Incompatible types: 'Integer' and 'Char'

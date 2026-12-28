@@ -1,0 +1,17 @@
+VariantFieldTypeParenthesis.dpr(18,9) E2029: ';' expected but '(' found
+VariantFieldTypeParenthesis.dpr(22,9) E2003: Undeclared identifier: 'G'
+VariantFieldTypeParenthesis.dpr(23,9) E2027: Duplicate tag value
+VariantFieldTypeParenthesis.dpr(24,9) E2029: '(' expected but identifier 'Integer' found
+VariantFieldTypeParenthesis.dpr(25,9) E2029: ',' or ':' expected but ')' found
+VariantFieldTypeParenthesis.dpr(31,22) E2029: ';' expected but '(' found
+VariantFieldTypeParenthesis.dpr(31,37) E2029: ',' or ':' expected but ')' found
+VariantFieldTypeParenthesis.dpr(37,17) E2029: ';' expected but '(' found
+VariantFieldTypeParenthesis.dpr(37,32) E2029: ',' or ':' expected but ')' found
+VariantFieldTypeParenthesis.dpr(39,22) E2029: ';' expected but '(' found
+VariantFieldTypeParenthesis.dpr(39,33) E2029: '(' expected but identifier 'Integer' found
+VariantFieldTypeParenthesis.dpr(45,9) E2029: ';' expected but '(' found
+VariantFieldTypeParenthesis.dpr(45,24) E2029: ',' or ':' expected but ')' found
+VariantFieldTypeParenthesis.dpr(54,10) E2010: Incompatible types: 'Byte' and 'Char'
+VariantFieldTypeParenthesis.dpr(55,5) E2003: Undeclared identifier: 'G'
+VariantFieldTypeParenthesis.dpr(56,10) E2010: Incompatible types: 'Byte' and 'Char'
+VariantFieldTypeParenthesis.dpr(57,8) E2010: Incompatible types: 'Integer' and 'Char'

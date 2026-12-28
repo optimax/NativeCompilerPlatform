@@ -1,0 +1,16 @@
+RepeatConditionAssigned.dpr(18,11) E2064: Left side cannot be assigned to
+RepeatConditionAssigned.dpr(18,25) E2015: Operator not applicable to this operand type
+RepeatConditionAssigned.dpr(19,8) E2010: Incompatible types: 'Integer' and 'Char'
+RepeatConditionAssigned.dpr(26,9) E2012: Type of expression must be BOOLEAN
+RepeatConditionAssigned.dpr(26,25) E2015: Operator not applicable to this operand type
+RepeatConditionAssigned.dpr(27,8) E2010: Incompatible types: 'Integer' and 'Char'
+RepeatConditionAssigned.dpr(34,11) E2064: Left side cannot be assigned to
+RepeatConditionAssigned.dpr(34,25) E2015: Operator not applicable to this operand type
+RepeatConditionAssigned.dpr(35,8) E2010: Incompatible types: 'Integer' and 'Char'
+RepeatConditionAssigned.dpr(42,9) E2012: Type of expression must be BOOLEAN
+RepeatConditionAssigned.dpr(42,41) E2015: Operator not applicable to this operand type
+RepeatConditionAssigned.dpr(43,8) E2010: Incompatible types: 'Integer' and 'Char'
+RepeatConditionAssigned.dpr(50,11) E2064: Left side cannot be assigned to
+RepeatConditionAssigned.dpr(50,25) E2015: Operator not applicable to this operand type
+RepeatConditionAssigned.dpr(51,3) E2066: Missing operator or semicolon
+RepeatConditionAssigned.dpr(56,8) E2010: Incompatible types: 'Integer' and 'Char'

@@ -1,0 +1,12 @@
+VariableNamesBeforeType.dpr(16,12) E2007: Constant or type identifier expected
+VariableNamesBeforeType.dpr(17,6) E2007: Constant or type identifier expected
+VariableNamesBeforeType.dpr(18,6) E2003: Undeclared identifier: 'Nope'
+VariableNamesBeforeType.dpr(18,19) E2029: ',' or ':' expected but ';' found
+VariableNamesBeforeType.dpr(19,5) E2029: ',' or ':' expected but identifier 'Integer' found
+VariableNamesBeforeType.dpr(20,6) E2007: Constant or type identifier expected
+VariableNamesBeforeType.dpr(24,16) E2007: Constant or type identifier expected
+VariableNamesBeforeType.dpr(25,7) E2007: Constant or type identifier expected
+VariableNamesBeforeType.dpr(25,20) E2029: ',' or ':' expected but ';' found
+VariableNamesBeforeType.dpr(26,6) E2029: ',' or ':' expected but identifier 'ShortInt' found
+VariableNamesBeforeType.dpr(27,7) E2007: Constant or type identifier expected
+VariableNamesBeforeType.dpr(34,6) E2007: Constant or type identifier expected

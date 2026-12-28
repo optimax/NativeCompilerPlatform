@@ -1,0 +1,6 @@
+RecordVirtualClassOperatorU.pas(7,18) E2379: Virtual methods not allowed in record types
+RecordVirtualClassOperatorU.pas(8,20) E2029: ',' or ':' expected but identifier 'Implicit' found
+RecordVirtualClassOperatorU.pas(8,40) E2029: ';' expected but ':' found
+RecordVirtualClassOperatorU.pas(9,15) E2070: Unknown directive: 'B'
+RecordVirtualClassOperatorU.pas(15,14) E2003: Undeclared identifier: 'B'
+RecordVirtualClassOperatorInUnit.dpr(9,3) F2063: Could not compile used unit 'RecordVirtualClassOperatorU.pas'

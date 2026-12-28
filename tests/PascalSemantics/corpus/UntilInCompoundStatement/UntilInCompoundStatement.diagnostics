@@ -1,0 +1,4 @@
+UntilInCompoundStatement.dpr(13,5) E2029: 'END' expected but 'UNTIL' found
+UntilInCompoundStatement.dpr(15,5) E2066: Missing operator or semicolon
+UntilInCompoundStatement.dpr(17,3) E2029: Declaration expected but identifier 'WriteLn' found
+UntilInCompoundStatement.dpr(18,4) E2029: '.' expected but ';' found

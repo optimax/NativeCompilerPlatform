@@ -1,0 +1,33 @@
+CutNameFarAlongMore.dpr(25,31) E2671: Record, object, class type, or type helper required
+CutNameFarAlongMore.dpr(25,31) E2029: ',' or ')' expected but identifier 'Y' found
+CutNameFarAlongMore.dpr(25,44) E2066: Missing operator or semicolon
+CutNameFarAlongMore.dpr(26,8) E2010: Incompatible types: 'Integer' and 'Char'
+CutNameFarAlongMore.dpr(33,3) E2003: Undeclared identifier: 'Lost'
+CutNameFarAlongMore.dpr(34,32) E2029: ')' expected but identifier 'Y' found
+CutNameFarAlongMore.dpr(34,45) E2029: 'END' expected but ')' found
+CutNameFarAlongMore.dpr(42,14) E2029: '(' expected but ')' found
+CutNameFarAlongMore.dpr(42,34) E2029: ')' expected but identifier 'Y' found
+CutNameFarAlongMore.dpr(43,8) E2010: Incompatible types: 'Integer' and 'Char'
+CutNameFarAlongMore.dpr(50,14) E2029: '(' expected but ')' found
+CutNameFarAlongMore.dpr(50,34) E2029: ')' expected but identifier 'Y' found
+CutNameFarAlongMore.dpr(50,47) E2029: 'END' expected but ',' found
+CutNameFarAlongMore.dpr(58,3) E2003: Undeclared identifier: 'Lost'
+CutNameFarAlongMore.dpr(59,34) E2029: ',' or ')' expected but identifier 'Y' found
+CutNameFarAlongMore.dpr(59,47) E2066: Missing operator or semicolon
+CutNameFarAlongMore.dpr(60,8) E2010: Incompatible types: 'Integer' and 'Char'
+CutNameFarAlongMore.dpr(67,31) E2671: Record, object, class type, or type helper required
+CutNameFarAlongMore.dpr(67,31) E2029: ',' or ')' expected but identifier 'Y' found
+CutNameFarAlongMore.dpr(67,44) E2029: 'END' expected but ']' found
+CutNameFarAlongMore.dpr(75,31) E2671: Record, object, class type, or type helper required
+CutNameFarAlongMore.dpr(75,31) E2029: ',' or ')' expected but identifier 'Y' found
+CutNameFarAlongMore.dpr(75,47) E2003: Undeclared identifier: 'Gone'
+CutNameFarAlongMore.dpr(76,8) E2010: Incompatible types: 'Integer' and 'Char'
+CutNameFarAlongMore.dpr(83,31) E2671: Record, object, class type, or type helper required
+CutNameFarAlongMore.dpr(83,3) E2035: Not enough actual parameters
+CutNameFarAlongMore.dpr(84,8) E2010: Incompatible types: 'Integer' and 'Char'
+CutNameFarAlongMore.dpr(91,31) E2671: Record, object, class type, or type helper required
+CutNameFarAlongMore.dpr(91,31) E2029: ',' or ')' expected but identifier 'Y' found
+CutNameFarAlongMore.dpr(91,44) E2029: 'END' expected but ')' found
+CutNameFarAlongMore.dpr(99,31) E2671: Record, object, class type, or type helper required
+CutNameFarAlongMore.dpr(99,31) E2029: ',' or ')' expected but identifier 'Y' found
+CutNameFarAlongMore.dpr(99,44) E2029: 'END' expected but ')' found

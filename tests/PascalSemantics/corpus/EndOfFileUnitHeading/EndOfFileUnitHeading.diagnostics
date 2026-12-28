@@ -1,0 +1,4 @@
+HeadingAtEndOfFile.pas(5,1) E2029: 'INTERFACE' expected but end of file found
+HeadingAtEndOfFile.pas(6,1) E2029: Declaration expected but end of file found
+HeadingAtEndOfFile.pas(7,1) E2029: Declaration expected but end of file found
+EndOfFileUnitHeading.dpr(9,3) F2063: Could not compile used unit 'HeadingAtEndOfFile.pas'

@@ -1,0 +1,2 @@
+UnimplementedInterfaceElements.dpr(69,11) E2010: Incompatible types: 'IInterface' and 'TPlain'
+UnimplementedInterfaceElements.dpr(74,3) E2250: There is no overloaded version of 'Over2' that can be called with these arguments

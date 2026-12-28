@@ -1,0 +1,714 @@
+Unit
+  unit
+  QualifiedName(Corpus . Inventory)
+  ;
+  InterfaceSection
+    interface
+    UsesClause
+      uses
+      UsesItem(QualifiedName(System . SysUtils))
+      ,
+      UsesItem(QualifiedName(System . Classes))
+      ,
+      UsesItem(QualifiedName(QualifiedName(System . Generics) . Collections))
+      ,
+      UsesItem(QualifiedName(QualifiedName(System . Generics) . Defaults))
+      ;
+    TypeSection
+      type
+      TypeDeclaration(EInventoryError = ClassType(class Heritage(( Exception ))) ;)
+      TypeDeclaration
+        EOutOfStock
+        =
+        ClassType
+          class
+          Heritage(( EInventoryError ))
+          Visibility(private)
+          VarDeclaration(FSku : StringType(string) ;)
+          Visibility(public)
+          RoutineDeclaration
+            RoutineHeading
+              constructor
+              Create
+              ParameterList
+                (
+                Parameter(const ASku : StringType(string))
+                ;
+                Parameter(Wanted , Available : Integer)
+                )
+              ;
+          PropertyDeclaration(property Sku : StringType(string) DirectiveSpecifier(read FSku) ;)
+          end
+        ;
+      TypeDeclaration
+        TCategory
+        =
+        EnumType(( EnumMember(cTools) , EnumMember(cParts) , EnumMember(cSupplies) ))
+        ;
+      TypeDeclaration(TCategories = SetType(set of TCategory) ;)
+      TypeDeclaration
+        TMoney
+        =
+        RecordType
+          record
+          Visibility(strict private)
+          VarDeclaration(FCents : Int64 ;)
+          Visibility(public)
+          RoutineDeclaration
+            RoutineHeading(class function FromCents ParameterList(( Parameter(Cents : Int64) )) : TMoney ;)
+            RoutineDirective(static ;)
+            RoutineDirective(inline ;)
+          RoutineDeclaration
+            RoutineHeading(class operator Add ParameterList(( Parameter(const A , B : TMoney) )) : TMoney ;)
+          RoutineDeclaration
+            RoutineHeading
+              class
+              operator
+              Multiply
+              ParameterList(( Parameter(const A : TMoney) ; Parameter(Count : Integer) ))
+              :
+              TMoney
+              ;
+          RoutineDeclaration
+            RoutineHeading
+              class
+              operator
+              GreaterThan
+              ParameterList(( Parameter(const A , B : TMoney) ))
+              :
+              Boolean
+              ;
+          RoutineDeclaration(RoutineHeading(function ToString : StringType(string) ;))
+          PropertyDeclaration(property Cents : Int64 DirectiveSpecifier(read FCents) ;)
+          end
+        ;
+      TypeDeclaration
+        TItem
+        =
+        ClassType
+          class
+          Visibility(private)
+          VarDeclaration(FSku : StringType(string) ;)
+          VarDeclaration(FName : StringType(string) ;)
+          VarDeclaration(FCategory : TCategory ;)
+          VarDeclaration(FPrice : TMoney ;)
+          VarDeclaration(FQuantity : Integer ;)
+          Visibility(public)
+          RoutineDeclaration
+            RoutineHeading
+              constructor
+              Create
+              ParameterList
+                (
+                Parameter(const ASku , AName : StringType(string))
+                ;
+                Parameter(ACategory : TCategory)
+                ;
+                Parameter(APrice : TMoney)
+                )
+              ;
+          RoutineDeclaration(RoutineHeading(function Value : TMoney ;))
+          PropertyDeclaration(property Sku : StringType(string) DirectiveSpecifier(read FSku) ;)
+          PropertyDeclaration(property Name : StringType(string) DirectiveSpecifier(read FName) ;)
+          PropertyDeclaration(property Category : TCategory DirectiveSpecifier(read FCategory) ;)
+          PropertyDeclaration(property Price : TMoney DirectiveSpecifier(read FPrice) ;)
+          PropertyDeclaration
+            property
+            Quantity
+            :
+            Integer
+            DirectiveSpecifier(read FQuantity)
+            DirectiveSpecifier(write FQuantity)
+            ;
+          end
+        ;
+      TypeDeclaration
+        TStockEvent
+        =
+        ProceduralType
+          procedure
+          ParameterList
+            (
+            Parameter(Sender : TObject)
+            ;
+            Parameter(Item : TItem)
+            ;
+            Parameter(Delta : Integer)
+            )
+          of
+          object
+        ;
+      TypeDeclaration
+        TInventory
+        =
+        ClassType
+          class
+          Visibility(private)
+          VarDeclaration
+            FItems
+            :
+            GenericName(TObjectDictionary TypeArgumentList(< StringType(string) , TItem >))
+            ;
+          VarDeclaration(FOnChange : TStockEvent ;)
+          RoutineDeclaration
+            RoutineHeading
+              function
+              GetItem
+              ParameterList(( Parameter(const Sku : StringType(string)) ))
+              :
+              TItem
+              ;
+          RoutineDeclaration(RoutineHeading(function GetCount : Integer ;))
+          Visibility(protected)
+          RoutineDeclaration
+            RoutineHeading
+              procedure
+              Changed
+              ParameterList(( Parameter(Item : TItem) ; Parameter(Delta : Integer) ))
+              ;
+            RoutineDirective(virtual ;)
+          Visibility(public)
+          RoutineDeclaration(RoutineHeading(constructor Create ;))
+          RoutineDeclaration(RoutineHeading(destructor Destroy ;) RoutineDirective(override ;))
+          RoutineDeclaration(RoutineHeading(procedure Add ParameterList(( Parameter(Item : TItem) )) ;))
+          RoutineDeclaration
+            RoutineHeading
+              procedure
+              Receive
+              ParameterList(( Parameter(const Sku : StringType(string)) ; Parameter(Count : Integer) ))
+              ;
+          RoutineDeclaration
+            RoutineHeading
+              procedure
+              Ship
+              ParameterList(( Parameter(const Sku : StringType(string)) ; Parameter(Count : Integer) ))
+              ;
+          RoutineDeclaration
+            RoutineHeading
+              function
+              Find
+              ParameterList(( Parameter(const Match : GenericName(TPredicate TypeArgumentList(< TItem >))) ))
+              :
+              GenericName(TArray TypeArgumentList(< TItem >))
+              ;
+          RoutineDeclaration
+            RoutineHeading
+              function
+              Total
+              ParameterList
+                (
+                Parameter(Categories : TCategories = SetConstructor([ Range(cTools .. cSupplies) ]))
+                )
+              :
+              TMoney
+              ;
+          RoutineDeclaration(RoutineHeading(function Report : TStrings ;))
+          PropertyDeclaration
+            property
+            Items
+            ParameterList([ Parameter(const Sku : StringType(string)) ])
+            :
+            TItem
+            DirectiveSpecifier(read GetItem)
+            ;
+            RoutineDirective(default ;)
+          PropertyDeclaration(property Count : Integer DirectiveSpecifier(read GetCount) ;)
+          PropertyDeclaration
+            property
+            OnChange
+            :
+            TStockEvent
+            DirectiveSpecifier(read FOnChange)
+            DirectiveSpecifier(write FOnChange)
+            ;
+          end
+        ;
+    ConstSection
+      const
+      ConstDeclaration
+        CategoryNames
+        :
+        ArrayType(array [ TCategory ] of StringType(string))
+        =
+        ArrayConstant(( 'Tools' , 'Parts' , 'Supplies' ))
+        ;
+      ConstDeclaration(LowStock = 5 ;)
+  ImplementationSection
+    implementation
+    RoutineDeclaration
+      RoutineHeading
+        constructor
+        QualifiedName(EOutOfStock . Create)
+        ParameterList
+          (
+          Parameter(const ASku : StringType(string))
+          ;
+          Parameter(Wanted , Available : Integer)
+          )
+        ;
+      RoutineBody
+        Compound
+          begin
+          Expression
+            Invocation
+              Inherited(inherited CreateFmt)
+              ArgumentList(( '%s: %d wanted, %d available' , SetConstructor([ ASku , Wanted , Available ]) ))
+          ;
+          Assignment(FSku := ASku)
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading
+        class
+        function
+        QualifiedName(TMoney . FromCents)
+        ParameterList(( Parameter(Cents : Int64) ))
+        :
+        TMoney
+        ;
+      RoutineBody(Compound(begin Assignment(MemberAccess(Result . FCents) := Cents) ; Empty end) ;)
+    RoutineDeclaration
+      RoutineHeading
+        class
+        operator
+        QualifiedName(TMoney . Add)
+        ParameterList(( Parameter(const A , B : TMoney) ))
+        :
+        TMoney
+        ;
+      RoutineBody
+        Compound
+          begin
+          Assignment
+            Result
+            :=
+            Invocation
+              MemberAccess(TMoney . FromCents)
+              ArgumentList(( Binary(MemberAccess(A . Cents) + MemberAccess(B . Cents)) ))
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading
+        class
+        operator
+        QualifiedName(TMoney . Multiply)
+        ParameterList(( Parameter(const A : TMoney) ; Parameter(Count : Integer) ))
+        :
+        TMoney
+        ;
+      RoutineBody
+        Compound
+          begin
+          Assignment
+            Result
+            :=
+            Invocation
+              MemberAccess(TMoney . FromCents)
+              ArgumentList(( Binary(MemberAccess(A . Cents) * Count) ))
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading
+        class
+        operator
+        QualifiedName(TMoney . GreaterThan)
+        ParameterList(( Parameter(const A , B : TMoney) ))
+        :
+        Boolean
+        ;
+      RoutineBody
+        Compound
+          begin
+          Assignment(Result := Binary(MemberAccess(A . Cents) > MemberAccess(B . Cents)))
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading(function QualifiedName(TMoney . ToString) : StringType(string) ;)
+      RoutineBody
+        Compound
+          begin
+          Assignment
+            Result
+            :=
+            Invocation
+              Format
+              ArgumentList
+                (
+                '%d.%.2d'
+                ,
+                SetConstructor
+                  [
+                  Binary(FCents div 100)
+                  ,
+                  Invocation(Abs ArgumentList(( Binary(FCents mod 100) )))
+                  ]
+                )
+          ;
+          If(if Binary(FCents < 0) then Assignment(Result := Binary('-' + Result)))
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading
+        constructor
+        QualifiedName(TItem . Create)
+        ParameterList
+          (
+          Parameter(const ASku , AName : StringType(string))
+          ;
+          Parameter(ACategory : TCategory)
+          ;
+          Parameter(APrice : TMoney)
+          )
+        ;
+      RoutineBody
+        Compound
+          begin
+          Expression(Inherited(inherited Create))
+          ;
+          Assignment(FSku := ASku)
+          ;
+          Assignment(FName := AName)
+          ;
+          Assignment(FCategory := ACategory)
+          ;
+          Assignment(FPrice := APrice)
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading(function QualifiedName(TItem . Value) : TMoney ;)
+      RoutineBody(Compound(begin Assignment(Result := Binary(FPrice * FQuantity)) ; Empty end) ;)
+    RoutineDeclaration
+      RoutineHeading(constructor QualifiedName(TInventory . Create) ;)
+      RoutineBody
+        Compound
+          begin
+          Expression(Inherited(inherited))
+          ;
+          Assignment
+            FItems
+            :=
+            Invocation
+              MemberAccess
+                GenericName(TObjectDictionary TypeArgumentList(< StringType(string) , TItem >))
+                .
+                Create
+              ArgumentList(( SetConstructor([ doOwnsValues ]) ))
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading(destructor QualifiedName(TInventory . Destroy) ;)
+      RoutineBody
+        Compound(begin Expression(MemberAccess(FItems . Free)) ; Expression(Inherited(inherited)) ; Empty end)
+        ;
+    RoutineDeclaration
+      RoutineHeading
+        function
+        QualifiedName(TInventory . GetItem)
+        ParameterList(( Parameter(const Sku : StringType(string)) ))
+        :
+        TItem
+        ;
+      RoutineBody
+        Compound
+          begin
+          If
+            if
+            Unary(not Invocation(MemberAccess(FItems . TryGetValue) ArgumentList(( Sku , Result ))))
+            then
+            Raise
+              raise
+              Invocation
+                MemberAccess(EInventoryError . CreateFmt)
+                ArgumentList(( 'Unknown item %s' , SetConstructor([ Sku ]) ))
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading(function QualifiedName(TInventory . GetCount) : Integer ;)
+      RoutineBody(Compound(begin Assignment(Result := MemberAccess(FItems . Count)) ; Empty end) ;)
+    RoutineDeclaration
+      RoutineHeading
+        procedure
+        QualifiedName(TInventory . Changed)
+        ParameterList(( Parameter(Item : TItem) ; Parameter(Delta : Integer) ))
+        ;
+      RoutineBody
+        Compound
+          begin
+          If
+            if
+            Invocation(Assigned ArgumentList(( FOnChange )))
+            then
+            Expression(Invocation(FOnChange ArgumentList(( Self , Item , Delta ))))
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading(procedure QualifiedName(TInventory . Add) ParameterList(( Parameter(Item : TItem) )) ;)
+      RoutineBody
+        Compound
+          begin
+          If
+            if
+            Invocation(MemberAccess(FItems . ContainsKey) ArgumentList(( MemberAccess(Item . Sku) )))
+            then
+            Raise
+              raise
+              Invocation
+                MemberAccess(EInventoryError . Create)
+                ArgumentList(( Binary('Duplicate ' + MemberAccess(Item . Sku)) ))
+          ;
+          Expression(Invocation(MemberAccess(FItems . Add) ArgumentList(( MemberAccess(Item . Sku) , Item ))))
+          ;
+          Expression(Invocation(Changed ArgumentList(( Item , MemberAccess(Item . Quantity) ))))
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading
+        procedure
+        QualifiedName(TInventory . Receive)
+        ParameterList(( Parameter(const Sku : StringType(string)) ; Parameter(Count : Integer) ))
+        ;
+      RoutineBody
+        VarSection(var VarDeclaration(Item : TItem ;))
+        Compound
+          begin
+          Expression(Invocation(Assert ArgumentList(( Binary(Count > 0) , 'nothing received' ))))
+          ;
+          Assignment(Item := Index(Items [ Sku ]))
+          ;
+          Assignment(MemberAccess(Item . Quantity) := Binary(MemberAccess(Item . Quantity) + Count))
+          ;
+          Expression(Invocation(Changed ArgumentList(( Item , Count ))))
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading
+        procedure
+        QualifiedName(TInventory . Ship)
+        ParameterList(( Parameter(const Sku : StringType(string)) ; Parameter(Count : Integer) ))
+        ;
+      RoutineBody
+        Compound
+          begin
+          InlineVar(var Item := Index(Items [ Sku ]))
+          ;
+          If
+            if
+            Binary(MemberAccess(Item . Quantity) < Count)
+            then
+            Raise
+              raise
+              Invocation
+                MemberAccess(EOutOfStock . Create)
+                ArgumentList(( Sku , Count , MemberAccess(Item . Quantity) ))
+          ;
+          Assignment(MemberAccess(Item . Quantity) := Binary(MemberAccess(Item . Quantity) - Count))
+          ;
+          Expression(Invocation(Changed ArgumentList(( Item , Unary(- Count) ))))
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading
+        function
+        QualifiedName(TInventory . Find)
+        ParameterList(( Parameter(const Match : GenericName(TPredicate TypeArgumentList(< TItem >))) ))
+        :
+        GenericName(TArray TypeArgumentList(< TItem >))
+        ;
+      RoutineBody
+        VarSection(var VarDeclaration(Found : GenericName(TList TypeArgumentList(< TItem >)) ;))
+        Compound
+          begin
+          Assignment(Found := MemberAccess(GenericName(TList TypeArgumentList(< TItem >)) . Create))
+          ;
+          Try
+            try
+            ForIn
+              for
+              var
+              Item
+              in
+              MemberAccess(FItems . Values)
+              do
+              If
+                if
+                Invocation(Match ArgumentList(( Item )))
+                then
+                Expression(Invocation(MemberAccess(Found . Add) ArgumentList(( Item ))))
+            ;
+            Expression
+              Invocation
+                MemberAccess(Found . Sort)
+                ArgumentList
+                  (
+                  Invocation
+                    MemberAccess(GenericName(TComparer TypeArgumentList(< TItem >)) . Construct)
+                    ArgumentList
+                      (
+                      AnonymousMethod
+                        function
+                        ParameterList(( Parameter(const Left , Right : TItem) ))
+                        :
+                        Integer
+                        Compound
+                          begin
+                          Assignment
+                            Result
+                            :=
+                            Invocation
+                              CompareText
+                              ArgumentList(( MemberAccess(Left . Name) , MemberAccess(Right . Name) ))
+                          ;
+                          Empty
+                          end
+                      )
+                  )
+            ;
+            Assignment(Result := MemberAccess(Found . ToArray))
+            ;
+            Empty
+            FinallyClause(finally Expression(MemberAccess(Found . Free)) ; Empty)
+            end
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading
+        function
+        QualifiedName(TInventory . Total)
+        ParameterList(( Parameter(Categories : TCategories) ))
+        :
+        TMoney
+        ;
+      RoutineBody
+        VarSection(var VarDeclaration(Item : TItem ;))
+        Compound
+          begin
+          Assignment(Result := Invocation(MemberAccess(TMoney . FromCents) ArgumentList(( 0 ))))
+          ;
+          ForIn
+            for
+            Item
+            in
+            MemberAccess(FItems . Values)
+            do
+            If
+              if
+              Binary(MemberAccess(Item . Category) in Categories)
+              then
+              Assignment(Result := Binary(Result + MemberAccess(Item . Value)))
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading(function QualifiedName(TInventory . Report) : TStrings ;)
+      RoutineBody
+        VarSection(var VarDeclaration(Item : TItem ;) VarDeclaration(Line : StringType(string) ;))
+        Compound
+          begin
+          Assignment(Result := MemberAccess(TStringList . Create))
+          ;
+          Try
+            try
+            ForIn
+              for
+              Item
+              in
+              Invocation
+                Find
+                ArgumentList
+                  (
+                  AnonymousMethod
+                    function
+                    ParameterList(( Parameter(const I : TItem) ))
+                    :
+                    Boolean
+                    Compound(begin Assignment(Result := True) end)
+                  )
+              do
+              Compound
+                begin
+                Assignment
+                  Line
+                  :=
+                  Invocation
+                    Format
+                    ArgumentList
+                      (
+                      '%-8s %-20s %-8s %5d %10s'
+                      ,
+                      SetConstructor
+                        [
+                        MemberAccess(Item . Sku)
+                        ,
+                        MemberAccess(Item . Name)
+                        ,
+                        Index(CategoryNames [ MemberAccess(Item . Category) ])
+                        ,
+                        MemberAccess(Item . Quantity)
+                        ,
+                        MemberAccess(MemberAccess(Item . Value) . ToString)
+                        ]
+                      )
+                ;
+                If
+                  if
+                  Binary(MemberAccess(Item . Quantity) < LowStock)
+                  then
+                  Assignment(Line := Binary(Line + ' (low)'))
+                ;
+                Expression(Invocation(MemberAccess(Result . Add) ArgumentList(( Line ))))
+                ;
+                Empty
+                end
+            ;
+            Expression
+              Invocation
+                MemberAccess(Result . Add)
+                ArgumentList
+                  (
+                  Invocation
+                    Format
+                    ArgumentList
+                      (
+                      '%46s %10s'
+                      ,
+                      SetConstructor([ 'Total' , MemberAccess(Total . ToString) ])
+                      )
+                  )
+            ;
+            Empty
+            ExceptClause(except Expression(MemberAccess(Result . Free)) ; Raise(raise) ; Empty)
+            end
+          ;
+          Empty
+          end
+        ;
+  end
+  .
+  

@@ -1,0 +1,26 @@
+ConstantRedeclaredPlace.dpr(25,8) E2003: Undeclared identifier: 'Lost1'
+ConstantRedeclaredPlace.dpr(25,15) E2004: Identifier redeclared: 'K1'
+ConstantRedeclaredPlace.dpr(27,8) E2003: Undeclared identifier: 'Lost2'
+ConstantRedeclaredPlace.dpr(29,3) E2004: Identifier redeclared: 'K3'
+ConstantRedeclaredPlace.dpr(29,20) E2003: Undeclared identifier: 'Lost3'
+ConstantRedeclaredPlace.dpr(31,8) E2003: Undeclared identifier: 'Lost4'
+ConstantRedeclaredPlace.dpr(33,3) E2004: Identifier redeclared: 'K5'
+ConstantRedeclaredPlace.dpr(35,3) E2004: Identifier redeclared: 'K6'
+ConstantRedeclaredPlace.dpr(35,27) E2003: Undeclared identifier: 'Lost6'
+ConstantRedeclaredPlace.dpr(37,5) E2029: '=' expected but ';' found
+ConstantRedeclaredPlace.dpr(40,5) E2029: '=' expected but ';' found
+ConstantRedeclaredPlace.dpr(40,3) E2004: Identifier redeclared: 'K8'
+ConstantRedeclaredPlace.dpr(41,16) E2029: ';' expected but ')' found
+ConstantRedeclaredPlace.dpr(47,16) E2026: Constant expression expected
+ConstantRedeclaredPlace.dpr(53,9) E2003: Undeclared identifier: 'Lost7'
+ConstantRedeclaredPlace.dpr(54,5) E2004: Identifier redeclared: 'M'
+ConstantRedeclaredPlace.dpr(54,20) E2003: Undeclared identifier: 'Lost8'
+ConstantRedeclaredPlace.dpr(59,4) E2029: '=' expected but ';' found
+ConstantRedeclaredPlace.dpr(60,3) E2003: Undeclared identifier: 'X'
+ConstantRedeclaredPlace.dpr(61,4) E2029: '=' expected but ';' found
+ConstantRedeclaredPlace.dpr(62,4) E2029: ';' expected but ':' found
+ConstantRedeclaredPlace.dpr(62,6) E2004: Identifier redeclared: 'Integer'
+ConstantRedeclaredPlace.dpr(68,3) E2029: '=' expected but ';' found
+ConstantRedeclaredPlace.dpr(70,1) E2029: Expression expected but 'BEGIN' found
+ConstantRedeclaredPlace.dpr(67,3) E2004: Identifier redeclared: 'K9'
+ConstantRedeclaredPlace.dpr(70,1) E2029: ';' expected but 'BEGIN' found

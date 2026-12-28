@@ -1,0 +1,6 @@
+UnitBoundAfterSyntaxErrorsUnit.pas(11,3) E2003: Undeclared identifier: 'X'
+UnitBoundAfterSyntaxErrorsUnit.pas(12,3) E2003: Undeclared identifier: 'Y'
+UnitBoundAfterSyntaxErrorsUnit.pas(17,3) E2003: Undeclared identifier: 'Z'
+UnitBoundAfterSyntaxErrorsUnit.pas(20,1) E2029: Declaration expected but 'FINALIZATION' found
+UnitBoundAfterSyntaxErrorsUnit.pas(21,3) E2003: Undeclared identifier: 'W'
+UnitBoundAfterSyntaxErrors.dpr(10,3) F2063: Could not compile used unit 'UnitBoundAfterSyntaxErrorsUnit.pas'

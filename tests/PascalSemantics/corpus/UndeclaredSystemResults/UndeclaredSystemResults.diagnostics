@@ -1,0 +1,58 @@
+UndeclaredSystemResults.dpr(39,8) E2003: Undeclared identifier: 'Foo'
+UndeclaredSystemResults.dpr(40,15) E2008: Incompatible types
+UndeclaredSystemResults.dpr(40,8) E2010: Incompatible types: 'TE' and 'Length'
+UndeclaredSystemResults.dpr(41,13) E2008: Incompatible types
+UndeclaredSystemResults.dpr(42,8) E2010: Incompatible types: 'TE' and 'string'
+UndeclaredSystemResults.dpr(43,8) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+UndeclaredSystemResults.dpr(43,45) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+UndeclaredSystemResults.dpr(43,8) E2010: Incompatible types: 'TE' and 'Integer'
+UndeclaredSystemResults.dpr(44,8) E2250: There is no overloaded version of 'UpCase' that can be called with these arguments
+UndeclaredSystemResults.dpr(44,8) E2010: Incompatible types: 'TE' and 'AnsiChar'
+UndeclaredSystemResults.dpr(45,8) E2010: Incompatible types: 'TE' and 'Integer'
+UndeclaredSystemResults.dpr(47,8) E2010: Incompatible types: 'TE' and 'Double'
+UndeclaredSystemResults.dpr(48,8) E2010: Incompatible types: 'TE' and 'Int64'
+UndeclaredSystemResults.dpr(49,8) E2010: Incompatible types: 'TE' and 'Char'
+UndeclaredSystemResults.dpr(50,8) E2010: Incompatible types: 'TE' and 'Boolean'
+UndeclaredSystemResults.dpr(51,8) E2010: Incompatible types: 'TE' and 'Integer'
+UndeclaredSystemResults.dpr(52,8) E2010: Incompatible types: 'TE' and 'Integer'
+UndeclaredSystemResults.dpr(53,8) E2010: Incompatible types: 'TE' and 'Integer'
+UndeclaredSystemResults.dpr(54,8) E2010: Incompatible types: 'TE' and 'Integer'
+UndeclaredSystemResults.dpr(55,8) E2010: Incompatible types: 'TE' and 'Integer'
+UndeclaredSystemResults.dpr(57,17) E2008: Incompatible types
+UndeclaredSystemResults.dpr(59,32) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+UndeclaredSystemResults.dpr(60,12) E2008: Incompatible types
+UndeclaredSystemResults.dpr(60,8) E2010: Incompatible types: 'TE' and 'Boolean'
+UndeclaredSystemResults.dpr(61,13) E2008: Incompatible types
+UndeclaredSystemResults.dpr(61,8) E2010: Incompatible types: 'TE' and 'Boolean'
+UndeclaredSystemResults.dpr(62,16) E2008: Incompatible types
+UndeclaredSystemResults.dpr(62,8) E2010: Incompatible types: 'TE' and 'Boolean'
+UndeclaredSystemResults.dpr(63,8) E2010: Incompatible types: 'TE' and 'Pointer'
+UndeclaredSystemResults.dpr(64,8) E2010: Incompatible types: 'TE' and 'Pointer'
+UndeclaredSystemResults.dpr(65,17) E2133: TYPEINFO standard function expects a type identifier
+UndeclaredSystemResults.dpr(66,15) E2019: Object type required
+UndeclaredSystemResults.dpr(67,16) E2537: DEFAULT standard function expects a type identifier
+UndeclaredSystemResults.dpr(68,8) E2010: Incompatible types: 'TE' and 'Boolean'
+UndeclaredSystemResults.dpr(69,8) E2010: Incompatible types: 'TE' and 'Boolean'
+UndeclaredSystemResults.dpr(70,8) E2010: Incompatible types: 'TE' and 'TTypeKind'
+UndeclaredSystemResults.dpr(73,8) E2250: There is no overloaded version of 'StringOfChar' that can be called with these arguments
+UndeclaredSystemResults.dpr(73,8) E2010: Incompatible types: 'TE' and 'string'
+UndeclaredSystemResults.dpr(74,8) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+UndeclaredSystemResults.dpr(74,12) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+UndeclaredSystemResults.dpr(74,8) E2010: Incompatible types: 'TE' and 'Integer'
+UndeclaredSystemResults.dpr(75,8) E2010: Incompatible types: 'TE' and 'Length'
+UndeclaredSystemResults.dpr(77,8) E2010: Incompatible types: 'TE' and 'Integer'
+UndeclaredSystemResults.dpr(78,8) E2010: Incompatible types: 'TE' and 'Integer'
+UndeclaredSystemResults.dpr(79,8) E2010: Incompatible types: 'TE' and 'Char'
+UndeclaredSystemResults.dpr(80,8) E2010: Incompatible types: 'TE' and 'Boolean'
+UndeclaredSystemResults.dpr(82,8) E2250: There is no overloaded version of 'UpCase' that can be called with these arguments
+UndeclaredSystemResults.dpr(82,8) E2010: Incompatible types: 'TE' and 'AnsiChar'
+UndeclaredSystemResults.dpr(83,8) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+UndeclaredSystemResults.dpr(83,48) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+UndeclaredSystemResults.dpr(83,8) E2010: Incompatible types: 'TE' and 'Integer'
+UndeclaredSystemResults.dpr(84,8) E2010: Incompatible types: 'TE' and 'Integer'
+UndeclaredSystemResults.dpr(85,8) E2010: Incompatible types: 'TE' and 'Integer'
+UndeclaredSystemResults.dpr(86,17) E2008: Incompatible types
+UndeclaredSystemResults.dpr(87,8) E2010: Incompatible types: 'TE' and 'Integer'
+UndeclaredSystemResults.dpr(88,8) E2010: Incompatible types: 'TE' and 'Int64'
+UndeclaredSystemResults.dpr(89,8) E2010: Incompatible types: 'TE' and 'Double'
+UndeclaredSystemResults.dpr(91,8) E2010: Incompatible types: 'TE' and 'Boolean'

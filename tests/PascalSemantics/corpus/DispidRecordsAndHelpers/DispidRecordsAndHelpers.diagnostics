@@ -1,0 +1,12 @@
+DispidRecordsAndHelpers.dpr(16,15) E2185: Overriding automated virtual method 'O1' cannot specify a dispid
+DispidRecordsAndHelpers.dpr(16,19) E2169: Field definition not allowed after methods or properties
+DispidRecordsAndHelpers.dpr(17,15) E2185: Overriding automated virtual method 'O2' cannot specify a dispid
+DispidRecordsAndHelpers.dpr(17,28) E2169: Field definition not allowed after methods or properties
+DispidRecordsAndHelpers.dpr(21,15) E2185: Overriding automated virtual method 'R1' cannot specify a dispid
+DispidRecordsAndHelpers.dpr(21,19) E2169: Field definition not allowed after methods or properties
+DispidRecordsAndHelpers.dpr(22,15) E2185: Overriding automated virtual method 'R2' cannot specify a dispid
+DispidRecordsAndHelpers.dpr(22,27) E2169: Field definition not allowed after methods or properties
+DispidRecordsAndHelpers.dpr(26,15) E2185: Overriding automated virtual method 'H1' cannot specify a dispid
+DispidRecordsAndHelpers.dpr(26,19) E2599: Field definition not allowed in helper type
+DispidRecordsAndHelpers.dpr(30,15) E2185: Overriding automated virtual method 'H2' cannot specify a dispid
+DispidRecordsAndHelpers.dpr(30,29) E2599: Field definition not allowed in helper type

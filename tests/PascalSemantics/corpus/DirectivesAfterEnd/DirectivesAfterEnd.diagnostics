@@ -1,0 +1,7 @@
+DirectivesAfterEndSpan.pas(14,7) W1011: Text after final 'END.' - ignored by compiler
+DirectivesAfterEndHidden.pas(15,1) W1011: Text after final 'END.' - ignored by compiler
+DirectivesAfterEnd.dpr(16,1) E1030: Invalid compiler directive: '$ENDIF'
+DirectivesAfterEnd.dpr(16,8) W1011: Text after final 'END.' - ignored by compiler
+DirectivesAfterEnd.dpr(16,22) E2012: Type of expression must be BOOLEAN
+DirectivesAfterEnd.dpr(18,3) E2280: Unterminated conditional directive
+DirectivesAfterEnd.dpr(17,1) E2280: Unterminated conditional directive

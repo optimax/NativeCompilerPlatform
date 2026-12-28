@@ -1,0 +1,22 @@
+TypeQueryArguments.dpr(36,3) H2077: Value assigned to 'B' never used
+TypeQueryArguments.dpr(33,3) H2077: Value assigned to 'I' never used
+TypeQueryArguments.dpr(27,3) H2164: Variable 'N' is declared but never used in 'Queries'
+TypeQueryArguments.dpr(28,3) H2164: Variable 'R' is declared but never used in 'Queries'
+TypeQueryArguments.dpr(49,16) E2537: DEFAULT standard function expects a type identifier
+TypeQueryArguments.dpr(50,16) E2537: DEFAULT standard function expects a type identifier
+TypeQueryArguments.dpr(51,16) E2537: DEFAULT standard function expects a type identifier
+TypeQueryArguments.dpr(52,18) E2537: DEFAULT standard function expects a type identifier
+TypeQueryArguments.dpr(54,19) E2537: DEFAULT standard function expects a type identifier
+TypeQueryArguments.dpr(55,18) E2537: DEFAULT standard function expects a type identifier
+TypeQueryArguments.dpr(56,16) E2537: DEFAULT standard function expects a type identifier
+TypeQueryArguments.dpr(57,19) E2537: DEFAULT standard function expects a type identifier
+TypeQueryArguments.dpr(58,16) E2537: DEFAULT standard function expects a type identifier
+TypeQueryArguments.dpr(59,16) E2537: DEFAULT standard function expects a type identifier
+TypeQueryArguments.dpr(60,16) E2537: DEFAULT standard function expects a type identifier
+TypeQueryArguments.dpr(61,16) E2537: DEFAULT standard function expects a type identifier
+TypeQueryArguments.dpr(62,16) E2537: DEFAULT standard function expects a type identifier
+TypeQueryArguments.dpr(63,16) E2537: DEFAULT standard function expects a type identifier
+TypeQueryArguments.dpr(64,16) E2537: DEFAULT standard function expects a type identifier
+TypeQueryArguments.dpr(74,27) E2029: ')' expected but '*' found
+TypeQueryArguments.dpr(83,18) E2029: ')' expected but '+' found
+TypeQueryArguments.dpr(95,29) E2029: ')' expected but 'SHL' found

@@ -1,0 +1,23 @@
+SystemProcedureValuesWithoutParentheses.dpr(23,1) E2029: '(' expected but 'END' found
+SystemProcedureValuesWithoutParentheses.dpr(28,1) E2029: '(' expected but 'END' found
+SystemProcedureValuesWithoutParentheses.dpr(33,1) E2029: '(' expected but 'END' found
+SystemProcedureValuesWithoutParentheses.dpr(38,1) E2029: '(' expected but 'END' found
+SystemProcedureValuesWithoutParentheses.dpr(38,1) H2243: Expression needs no Initialize/Finalize
+SystemProcedureValuesWithoutParentheses.dpr(43,1) E2250: There is no overloaded version of 'UniqueString' that can be called with these arguments
+SystemProcedureValuesWithoutParentheses.dpr(47,17) E2029: '(' expected but ';' found
+SystemProcedureValuesWithoutParentheses.dpr(48,1) E2029: Expression expected but 'END' found
+SystemProcedureValuesWithoutParentheses.dpr(52,14) E2029: '(' expected but ';' found
+SystemProcedureValuesWithoutParentheses.dpr(53,1) E2029: Expression expected but 'END' found
+SystemProcedureValuesWithoutParentheses.dpr(57,11) E2029: '(' expected but ';' found
+SystemProcedureValuesWithoutParentheses.dpr(58,1) E2029: Identifier expected but 'END' found
+SystemProcedureValuesWithoutParentheses.dpr(62,11) E2029: '(' expected but ';' found
+SystemProcedureValuesWithoutParentheses.dpr(67,13) E2029: '(' expected but ';' found
+SystemProcedureValuesWithoutParentheses.dpr(72,18) E2029: '(' expected but ';' found
+SystemProcedureValuesWithoutParentheses.dpr(72,18) H2243: Expression needs no Initialize/Finalize
+SystemProcedureValuesWithoutParentheses.dpr(72,8) E2010: Incompatible types: 'TRec' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValuesWithoutParentheses.dpr(77,16) E2029: '(' expected but ';' found
+SystemProcedureValuesWithoutParentheses.dpr(77,16) H2243: Expression needs no Initialize/Finalize
+SystemProcedureValuesWithoutParentheses.dpr(77,8) E2010: Incompatible types: 'TRec' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValuesWithoutParentheses.dpr(82,8) E2250: There is no overloaded version of 'UniqueString' that can be called with these arguments
+SystemProcedureValuesWithoutParentheses.dpr(87,8) E2010: Incompatible types: 'TRec' and 'Move'
+SystemProcedureValuesWithoutParentheses.dpr(92,6) E2029: '(' expected but ';' found

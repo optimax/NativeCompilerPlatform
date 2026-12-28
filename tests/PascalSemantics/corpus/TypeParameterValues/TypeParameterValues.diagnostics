@@ -1,0 +1,86 @@
+TypeParameterValues.dpr(62,12) E2510: Type 'TObject' is not a valid constraint
+TypeParameterValues.dpr(65,12) E2510: Type 'Integer' is not a valid constraint
+TypeParameterValues.dpr(66,12) E2510: Type 'TRec' is not a valid constraint
+TypeParameterValues.dpr(67,13) E2510: Type 'TEnum' is not a valid constraint
+TypeParameterValues.dpr(68,15) E2510: Type 'TSealed' is not a valid constraint
+TypeParameterValues.dpr(69,10) E2510: Type 'TK' is not a valid constraint
+TypeParameterValues.dpr(87,13) E2010: Incompatible types: 'T' and 'Integer'
+TypeParameterValues.dpr(107,8) E2010: Incompatible types: 'T' and 'Integer'
+TypeParameterValues.dpr(108,8) E2010: Incompatible types: 'T' and 'Integer'
+TypeParameterValues.dpr(109,8) E2010: Incompatible types: 'T' and 'Char'
+TypeParameterValues.dpr(110,8) E2010: Incompatible types: 'T' and 'string'
+TypeParameterValues.dpr(111,8) E2010: Incompatible types: 'T' and 'Double'
+TypeParameterValues.dpr(112,8) E2010: Incompatible types: 'T' and 'Double'
+TypeParameterValues.dpr(113,8) E2010: Incompatible types: 'T' and 'Boolean'
+TypeParameterValues.dpr(114,8) E2010: Incompatible types: 'T' and 'TObject'
+TypeParameterValues.dpr(115,8) E2010: Incompatible types: 'T' and 'TBase'
+TypeParameterValues.dpr(116,8) E2010: Incompatible types: 'T' and 'IFoo'
+TypeParameterValues.dpr(117,8) E2010: Incompatible types: 'T' and 'TRec'
+TypeParameterValues.dpr(118,8) E2010: Incompatible types: 'T' and 'Pointer'
+TypeParameterValues.dpr(119,8) E2010: Incompatible types: 'T' and 'Procedure'
+TypeParameterValues.dpr(120,8) E2010: Incompatible types: 'T' and 'Integer'
+TypeParameterValues.dpr(121,8) E2010: Incompatible types: 'T' and 'Procedure of object'
+TypeParameterValues.dpr(122,8) E2010: Incompatible types: 'T' and 'TProcV'
+TypeParameterValues.dpr(123,8) E2010: Incompatible types: 'T' and 'Integer'
+TypeParameterValues.dpr(124,8) E2010: Incompatible types: 'T' and 'procedure, untyped pointer or untyped parameter'
+TypeParameterValues.dpr(125,8) E2010: Incompatible types: 'T' and 'class of TBase'
+TypeParameterValues.dpr(126,8) E2010: Incompatible types: 'T' and 'procedure, untyped pointer or untyped parameter'
+TypeParameterValues.dpr(129,8) E2010: Incompatible types: 'T' and 'Integer'
+TypeParameterValues.dpr(130,7) E2010: Incompatible types: 'T' and 'Integer'
+TypeParameterValues.dpr(131,7) E2010: Incompatible types: 'T' and 'string'
+TypeParameterValues.dpr(132,7) E2010: Incompatible types: 'T' and 'procedure, untyped pointer or untyped parameter'
+TypeParameterValues.dpr(133,7) E2010: Incompatible types: 'T' and 'procedure, untyped pointer or untyped parameter'
+TypeParameterValues.dpr(134,7) E2010: Incompatible types: 'T' and 'Integer'
+TypeParameterValues.dpr(135,7) E2010: Incompatible types: 'T' and 'Set'
+TypeParameterValues.dpr(137,8) E2015: Operator not applicable to this operand type
+TypeParameterValues.dpr(138,8) E2015: Operator not applicable to this operand type
+TypeParameterValues.dpr(140,8) E2015: Operator not applicable to this operand type
+TypeParameterValues.dpr(141,10) E2015: Operator not applicable to this operand type
+TypeParameterValues.dpr(156,8) E2010: Incompatible types: 'T' and 'Integer'
+TypeParameterValues.dpr(157,8) E2010: Incompatible types: 'T' and 'TObject'
+TypeParameterValues.dpr(158,8) E2010: Incompatible types: 'T' and 'TBase'
+TypeParameterValues.dpr(160,8) E2010: Incompatible types: 'T' and 'PInt'
+TypeParameterValues.dpr(161,8) E2010: Incompatible types: 'T' and 'TClass'
+TypeParameterValues.dpr(163,8) E2010: Incompatible types: 'T' and 'Procedure'
+TypeParameterValues.dpr(164,7) E2010: Incompatible types: 'T' and 'TObject'
+TypeParameterValues.dpr(167,8) E2015: Operator not applicable to this operand type
+TypeParameterValues.dpr(169,8) E2015: Operator not applicable to this operand type
+TypeParameterValues.dpr(194,8) E2010: Incompatible types: 'T' and 'string'
+TypeParameterValues.dpr(195,8) E2010: Incompatible types: 'T' and 'TObject'
+TypeParameterValues.dpr(197,8) E2010: Incompatible types: 'T' and 'Pointer'
+TypeParameterValues.dpr(202,8) E2010: Incompatible types: 'T' and 'TArr'
+TypeParameterValues.dpr(203,8) E2010: Incompatible types: 'T' and 'Variant'
+TypeParameterValues.dpr(204,8) E2010: Incompatible types: 'T' and 'TProcV'
+TypeParameterValues.dpr(206,8) E2010: Incompatible types: 'T' and 'ShortString'
+TypeParameterValues.dpr(208,8) E2010: Incompatible types: 'T' and 'procedure, untyped pointer or untyped parameter'
+TypeParameterValues.dpr(211,7) E2010: Incompatible types: 'T' and 'procedure, untyped pointer or untyped parameter'
+TypeParameterValues.dpr(212,8) E2015: Operator not applicable to this operand type
+TypeParameterValues.dpr(213,8) E2015: Operator not applicable to this operand type
+TypeParameterValues.dpr(235,8) E2010: Incompatible types: 'T' and 'TRec'
+TypeParameterValues.dpr(237,8) E2010: Incompatible types: 'T' and 'IFoo'
+TypeParameterValues.dpr(245,8) E2010: Incompatible types: 'T' and 'procedure, untyped pointer or untyped parameter'
+TypeParameterValues.dpr(246,8) E2010: Incompatible types: 'T' and 'procedure, untyped pointer or untyped parameter'
+TypeParameterValues.dpr(249,7) E2010: Incompatible types: 'T' and 'procedure, untyped pointer or untyped parameter'
+TypeParameterValues.dpr(250,7) E2010: Incompatible types: 'T' and 'TRec'
+TypeParameterValues.dpr(251,8) E2015: Operator not applicable to this operand type
+TypeParameterValues.dpr(264,8) E2010: Incompatible types: 'T' and 'Integer'
+TypeParameterValues.dpr(265,8) E2010: Incompatible types: 'T' and 'TObject'
+TypeParameterValues.dpr(267,8) E2010: Incompatible types: 'T' and 'IFoo'
+TypeParameterValues.dpr(268,8) E2010: Incompatible types: 'T' and 'IBar'
+TypeParameterValues.dpr(269,8) E2010: Incompatible types: 'T' and 'IInterface'
+TypeParameterValues.dpr(272,8) E2015: Operator not applicable to this operand type
+TypeParameterValues.dpr(283,8) E2010: Incompatible types: 'T' and 'TObject'
+TypeParameterValues.dpr(284,8) E2010: Incompatible types: 'T' and 'TBase'
+TypeParameterValues.dpr(285,8) E2010: Incompatible types: 'T' and 'TDer'
+TypeParameterValues.dpr(289,8) E2015: Operator not applicable to this operand type
+TypeParameterValues.dpr(297,8) E2010: Incompatible types: 'T' and 'TObject'
+TypeParameterValues.dpr(298,8) E2010: Incompatible types: 'T' and 'Pointer'
+TypeParameterValues.dpr(299,8) E2015: Operator not applicable to this operand type
+TypeParameterValues.dpr(309,8) E2010: Incompatible types: 'T' and 'Integer'
+TypeParameterValues.dpr(310,8) E2010: Incompatible types: 'T' and 'Procedure'
+TypeParameterValues.dpr(311,10) E2010: Incompatible types: 'T' and 'Integer'
+TypeParameterValues.dpr(319,8) E2010: Incompatible types: 'T' and 'Char'
+TypeParameterValues.dpr(325,10) E2010: Incompatible types: 'T' and 'procedure, untyped pointer or untyped parameter'
+TypeParameterValues.dpr(326,11) E2010: Incompatible types: 'T' and 'procedure, untyped pointer or untyped parameter'
+TypeParameterValues.dpr(327,10) E2010: Incompatible types: 'T' and 'procedure, untyped pointer or untyped parameter'
+TypeParameterValues.dpr(328,10) E2035: Not enough actual parameters

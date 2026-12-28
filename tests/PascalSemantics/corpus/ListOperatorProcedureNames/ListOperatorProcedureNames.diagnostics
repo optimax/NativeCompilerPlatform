@@ -1,0 +1,63 @@
+ListOperatorProcedureNames.dpr(37,15) E2001: Ordinal type required
+ListOperatorProcedureNames.dpr(38,15) E2001: Ordinal type required
+ListOperatorProcedureNames.dpr(39,15) E2001: Ordinal type required
+ListOperatorProcedureNames.dpr(40,18) E2010: Incompatible types: 'Integer' and 'Procedure'
+ListOperatorProcedureNames.dpr(41,15) E2001: Ordinal type required
+ListOperatorProcedureNames.dpr(42,18) E2001: Ordinal type required
+ListOperatorProcedureNames.dpr(43,13) E2001: Ordinal type required
+ListOperatorProcedureNames.dpr(44,13) E2001: Ordinal type required
+ListOperatorProcedureNames.dpr(45,13) E2001: Ordinal type required
+ListOperatorProcedureNames.dpr(46,15) E2001: Ordinal type required
+ListOperatorProcedureNames.dpr(47,21) E2001: Ordinal type required
+ListOperatorProcedureNames.dpr(48,24) E2010: Incompatible types: 'Integer' and 'Procedure'
+ListOperatorProcedureNames.dpr(49,15) E2001: Ordinal type required
+ListOperatorProcedureNames.dpr(50,16) E2001: Ordinal type required
+ListOperatorProcedureNames.dpr(51,15) E2001: Ordinal type required
+ListOperatorProcedureNames.dpr(52,18) E2010: Incompatible types: 'Integer' and 'Procedure'
+ListOperatorProcedureNames.dpr(53,15) E2001: Ordinal type required
+ListOperatorProcedureNames.dpr(54,18) E2010: Incompatible types: 'Integer' and 'Procedure'
+ListOperatorProcedureNames.dpr(55,15) E2001: Ordinal type required
+ListOperatorProcedureNames.dpr(56,15) E2001: Ordinal type required
+ListOperatorProcedureNames.dpr(57,18) E2010: Incompatible types: 'Integer' and 'Randomize'
+ListOperatorProcedureNames.dpr(58,15) E2001: Ordinal type required
+ListOperatorProcedureNames.dpr(59,18) E2010: Incompatible types: 'Integer' and 'Procedure'
+ListOperatorProcedureNames.dpr(60,15) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+ListOperatorProcedureNames.dpr(61,18) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+ListOperatorProcedureNames.dpr(62,15) E2001: Ordinal type required
+ListOperatorProcedureNames.dpr(64,22) E2001: Ordinal type required
+ListOperatorProcedureNames.dpr(65,18) E2001: Ordinal type required
+ListOperatorProcedureNames.dpr(66,25) E2010: Incompatible types: 'TColor' and 'Procedure'
+ListOperatorProcedureNames.dpr(67,16) E2001: Ordinal type required
+ListOperatorProcedureNames.dpr(68,19) E2010: Incompatible types: 'Integer' and 'Procedure'
+ListOperatorProcedureNames.dpr(76,13) E2001: Ordinal type required
+ListOperatorProcedureNames.dpr(77,17) E2001: Ordinal type required
+ListOperatorProcedureNames.dpr(78,18) E2001: Ordinal type required
+ListOperatorProcedureNames.dpr(79,15) E2001: Ordinal type required
+ListOperatorProcedureNames.dpr(86,12) E2001: Ordinal type required
+ListOperatorProcedureNames.dpr(87,15) E2010: Incompatible types: 'Integer' and 'Procedure'
+ListOperatorProcedureNames.dpr(88,15) E2010: Incompatible types: 'Integer' and 'Randomize'
+ListOperatorProcedureNames.dpr(89,18) E2010: Incompatible types: 'Integer' and 'Procedure'
+ListOperatorProcedureNames.dpr(90,18) E2010: Incompatible types: 'Integer' and 'Procedure'
+ListOperatorProcedureNames.dpr(91,21) E2010: Incompatible types: 'Integer' and 'Procedure'
+ListOperatorProcedureNames.dpr(92,18) E2010: Incompatible types: 'Integer' and 'Procedure'
+ListOperatorProcedureNames.dpr(93,18) E2010: Incompatible types: 'Integer' and 'Procedure'
+ListOperatorProcedureNames.dpr(94,12) E2001: Ordinal type required
+ListOperatorProcedureNames.dpr(95,17) E2001: Ordinal type required
+ListOperatorProcedureNames.dpr(96,18) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+ListOperatorProcedureNames.dpr(97,18) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+ListOperatorProcedureNames.dpr(98,16) E2001: Ordinal type required
+ListOperatorProcedureNames.dpr(99,16) E2001: Ordinal type required
+ListOperatorProcedureNames.dpr(100,19) E2001: Ordinal type required
+ListOperatorProcedureNames.dpr(101,19) E2001: Ordinal type required
+ListOperatorProcedureNames.dpr(102,21) E2010: Incompatible types: 'TColor' and 'Procedure'
+ListOperatorProcedureNames.dpr(103,23) E2010: Incompatible types: 'Integer' and 'Procedure'
+ListOperatorProcedureNames.dpr(110,15) E2015: Operator not applicable to this operand type
+ListOperatorProcedureNames.dpr(111,15) E2015: Operator not applicable to this operand type
+ListOperatorProcedureNames.dpr(112,18) E2015: Operator not applicable to this operand type
+ListOperatorProcedureNames.dpr(113,18) E2015: Operator not applicable to this operand type
+ListOperatorProcedureNames.dpr(121,18) E2010: Incompatible types: 'Integer' and 'Procedure'
+ListOperatorProcedureNames.dpr(122,9) E2010: Incompatible types: 'Integer' and 'Procedure'
+ListOperatorProcedureNames.dpr(123,15) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+ListOperatorProcedureNames.dpr(124,18) E2010: Incompatible types: 'Integer' and 'Procedure of object'
+ListOperatorProcedureNames.dpr(125,15) E2010: Incompatible types: 'Integer' and 'Procedure'
+ListOperatorProcedureNames.dpr(126,18) E2010: Incompatible types: 'Integer' and 'Procedure'

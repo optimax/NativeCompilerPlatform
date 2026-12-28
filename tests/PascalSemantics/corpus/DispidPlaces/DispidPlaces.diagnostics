@@ -1,0 +1,21 @@
+DispidPlaces.dpr(19,15) E2185: Overriding automated virtual method 'M1' cannot specify a dispid
+DispidPlaces.dpr(19,19) E2169: Field definition not allowed after methods or properties
+DispidPlaces.dpr(21,15) E2185: Overriding automated virtual method 'M2' cannot specify a dispid
+DispidPlaces.dpr(21,19) E2169: Field definition not allowed after methods or properties
+DispidPlaces.dpr(22,15) E2185: Overriding automated virtual method 'M3' cannot specify a dispid
+DispidPlaces.dpr(22,29) E2169: Field definition not allowed after methods or properties
+DispidPlaces.dpr(23,15) E2185: Overriding automated virtual method 'M4' cannot specify a dispid
+DispidPlaces.dpr(23,28) E2169: Field definition not allowed after methods or properties
+DispidPlaces.dpr(24,15) E2185: Overriding automated virtual method 'M5' cannot specify a dispid
+DispidPlaces.dpr(24,27) E2169: Field definition not allowed after methods or properties
+DispidPlaces.dpr(25,15) E2376: STATIC can only be used on non-virtual class methods
+DispidPlaces.dpr(25,15) E2185: Overriding automated virtual method 'M6' cannot specify a dispid
+DispidPlaces.dpr(26,38) E2169: Field definition not allowed after methods or properties
+DispidPlaces.dpr(27,35) E2169: Field definition not allowed after methods or properties
+DispidPlaces.dpr(28,21) E2003: Undeclared identifier: 'Missing1'
+DispidPlaces.dpr(28,32) E2169: Field definition not allowed after methods or properties
+DispidPlaces.dpr(29,22) E2003: Undeclared identifier: 'Missing2'
+DispidPlaces.dpr(29,45) E2169: Field definition not allowed after methods or properties
+DispidPlaces.dpr(30,3) W1000: Symbol 'AUTOMATED' is deprecated
+DispidPlaces.dpr(28,15) E2065: Unsatisfied forward or external declaration: 'TC.M9'
+DispidPlaces.dpr(29,15) E2065: Unsatisfied forward or external declaration: 'TC.M10'

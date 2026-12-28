@@ -1,0 +1,25 @@
+ForwardsOtherKeys.dpr(13,11) E2267: Previous declaration of 'L1' was not marked with the 'overload' directive
+ForwardsOtherKeys.dpr(15,11) E2267: Previous declaration of 'L2' was not marked with the 'overload' directive
+ForwardsOtherKeys.dpr(17,11) E2254: Overloaded procedure 'L3' must be marked with the 'overload' directive
+ForwardsOtherKeys.dpr(19,10) E2037: Declaration of 'L4' differs from previous declaration
+ForwardsOtherKeys.dpr(21,11) E2037: Declaration of 'L5' differs from previous declaration
+ForwardsOtherKeys.dpr(23,11) E2267: Previous declaration of 'L6' was not marked with the 'overload' directive
+ForwardsOtherKeys.dpr(29,11) E2004: Identifier redeclared: 'L8'
+ForwardsOtherKeys.dpr(33,3) E2267: Previous declaration of 'Q1' was not marked with the 'overload' directive
+ForwardsOtherKeys.dpr(38,3) E2254: Overloaded procedure 'Q2' must be marked with the 'overload' directive
+ForwardsOtherKeys.dpr(48,10) E2023: Function needs result type
+ForwardsOtherKeys.dpr(49,10) E2023: Function needs result type
+ForwardsOtherKeys.dpr(50,10) E2023: Function needs result type
+ForwardsOtherKeys.dpr(52,10) E2023: Function needs result type
+ForwardsOtherKeys.dpr(56,3) E2023: Function needs result type
+ForwardsOtherKeys.dpr(59,10) E2023: Function needs result type
+ForwardsOtherKeys.dpr(62,10) E2267: Previous declaration of 'E1' was not marked with the 'overload' directive
+ForwardsOtherKeys.dpr(71,3) E2035: Not enough actual parameters
+ForwardsOtherKeys.dpr(12,11) E2065: Unsatisfied forward or external declaration: 'L1'
+ForwardsOtherKeys.dpr(14,11) E2065: Unsatisfied forward or external declaration: 'L2'
+ForwardsOtherKeys.dpr(16,11) E2065: Unsatisfied forward or external declaration: 'L3'
+ForwardsOtherKeys.dpr(42,3) E2065: Unsatisfied forward or external declaration: 'Q3'
+ForwardsOtherKeys.dpr(46,3) E2065: Unsatisfied forward or external declaration: 'Q4'
+ForwardsOtherKeys.dpr(49,10) E2065: Unsatisfied forward or external declaration: 'F2'
+ForwardsOtherKeys.dpr(56,5) E2065: Unsatisfied forward or external declaration: 'F5'
+ForwardsOtherKeys.dpr(61,10) E2065: Unsatisfied forward or external declaration: 'E1'

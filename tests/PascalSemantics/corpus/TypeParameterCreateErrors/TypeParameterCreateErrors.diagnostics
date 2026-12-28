@@ -1,0 +1,16 @@
+TypeParameterCreateErrors.dpr(59,3) E2014: Statement expected, but expression of type 'T' found
+TypeParameterCreateErrors.dpr(64,3) E2014: Statement expected, but expression of type 'T' found
+TypeParameterCreateErrors.dpr(72,10) E2003: Undeclared identifier: 'ClassName'
+TypeParameterCreateErrors.dpr(74,10) E2003: Undeclared identifier: 'ClassName'
+TypeParameterCreateErrors.dpr(75,5) E2003: Undeclared identifier: 'Free'
+TypeParameterCreateErrors.dpr(76,12) E2003: Undeclared identifier: 'Free'
+TypeParameterCreateErrors.dpr(86,3) E2014: Statement expected, but expression of type 'T' found
+TypeParameterCreateErrors.dpr(103,3) E2014: Statement expected, but expression of type 'T' found
+TypeParameterCreateErrors.dpr(108,5) E2568: Can't create new instance without CONSTRUCTOR constraint in type parameter declaration
+TypeParameterCreateErrors.dpr(113,15) E2568: Can't create new instance without CONSTRUCTOR constraint in type parameter declaration
+TypeParameterCreateErrors.dpr(118,15) E2568: Can't create new instance without CONSTRUCTOR constraint in type parameter declaration
+TypeParameterCreateErrors.dpr(123,5) E2568: Can't create new instance without CONSTRUCTOR constraint in type parameter declaration
+TypeParameterCreateErrors.dpr(128,15) E2568: Can't create new instance without CONSTRUCTOR constraint in type parameter declaration
+TypeParameterCreateErrors.dpr(135,10) E2568: Can't create new instance without CONSTRUCTOR constraint in type parameter declaration
+TypeParameterCreateErrors.dpr(136,5) E2568: Can't create new instance without CONSTRUCTOR constraint in type parameter declaration
+TypeParameterCreateErrors.dpr(142,15) E2003: Undeclared identifier: 'Create'

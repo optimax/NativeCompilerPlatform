@@ -1,0 +1,57 @@
+FlowPureIntrinsics.dpr(10,21) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+FlowPureIntrinsics.dpr(11,23) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+FlowPureIntrinsics.dpr(20,24) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+FlowPureIntrinsics.dpr(20,17) H2077: Value assigned to 'B' never used
+FlowPureIntrinsics.dpr(20,7) H2077: Value assigned to 'C' never used
+FlowPureIntrinsics.dpr(23,24) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+FlowPureIntrinsics.dpr(23,17) H2077: Value assigned to 'B' never used
+FlowPureIntrinsics.dpr(23,7) H2077: Value assigned to 'C' never used
+FlowPureIntrinsics.dpr(26,24) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+FlowPureIntrinsics.dpr(26,17) H2077: Value assigned to 'B' never used
+FlowPureIntrinsics.dpr(26,7) H2077: Value assigned to 'C' never used
+FlowPureIntrinsics.dpr(29,24) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+FlowPureIntrinsics.dpr(29,17) H2077: Value assigned to 'B' never used
+FlowPureIntrinsics.dpr(29,7) H2077: Value assigned to 'C' never used
+FlowPureIntrinsics.dpr(32,24) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+FlowPureIntrinsics.dpr(32,17) H2077: Value assigned to 'B' never used
+FlowPureIntrinsics.dpr(32,7) H2077: Value assigned to 'C' never used
+FlowPureIntrinsics.dpr(35,24) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+FlowPureIntrinsics.dpr(35,17) H2077: Value assigned to 'B' never used
+FlowPureIntrinsics.dpr(35,7) H2077: Value assigned to 'C' never used
+FlowPureIntrinsics.dpr(38,29) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+FlowPureIntrinsics.dpr(38,17) H2077: Value assigned to 'B' never used
+FlowPureIntrinsics.dpr(38,7) H2077: Value assigned to 'C' never used
+FlowPureIntrinsics.dpr(41,24) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+FlowPureIntrinsics.dpr(41,17) H2077: Value assigned to 'B' never used
+FlowPureIntrinsics.dpr(41,7) H2077: Value assigned to 'C' never used
+FlowPureIntrinsics.dpr(44,17) H2077: Value assigned to 'Y' never used
+FlowPureIntrinsics.dpr(47,17) H2077: Value assigned to 'Y' never used
+FlowPureIntrinsics.dpr(50,17) H2077: Value assigned to 'Y' never used
+FlowPureIntrinsics.dpr(53,17) H2077: Value assigned to 'B' never used
+FlowPureIntrinsics.dpr(53,7) H2077: Value assigned to 'P' never used
+FlowPureIntrinsics.dpr(56,15) H2077: Value assigned to 'J' never used
+FlowPureIntrinsics.dpr(56,7) H2077: Value assigned to 'I' never used
+FlowPureIntrinsics.dpr(59,15) H2077: Value assigned to 'J' never used
+FlowPureIntrinsics.dpr(59,7) H2077: Value assigned to 'I' never used
+FlowPureIntrinsics.dpr(62,17) H2077: Value assigned to 'I' never used
+FlowPureIntrinsics.dpr(62,7) H2077: Value assigned to 'X' never used
+FlowPureIntrinsics.dpr(65,15) H2077: Value assigned to 'J' never used
+FlowPureIntrinsics.dpr(65,7) H2077: Value assigned to 'I' never used
+FlowPureIntrinsics.dpr(68,15) H2077: Value assigned to 'P' never used
+FlowPureIntrinsics.dpr(68,7) H2077: Value assigned to 'I' never used
+FlowPureIntrinsics.dpr(71,17) H2077: Value assigned to 'Y' never used
+FlowPureIntrinsics.dpr(71,7) H2077: Value assigned to 'X' never used
+FlowPureIntrinsics.dpr(74,17) H2077: Value assigned to 'Y' never used
+FlowPureIntrinsics.dpr(77,15) H2077: Value assigned to 'B' never used
+FlowPureIntrinsics.dpr(77,7) H2077: Value assigned to 'I' never used
+FlowPureIntrinsics.dpr(80,17) H2077: Value assigned to 'D' never used
+FlowPureIntrinsics.dpr(83,15) H2077: Value assigned to 'J' never used
+FlowPureIntrinsics.dpr(83,7) H2077: Value assigned to 'I' never used
+FlowPureIntrinsics.dpr(86,15) H2077: Value assigned to 'X' never used
+FlowPureIntrinsics.dpr(86,7) H2077: Value assigned to 'I' never used
+FlowPureIntrinsics.dpr(89,17) H2077: Value assigned to 'Y' never used
+FlowPureIntrinsics.dpr(89,7) H2077: Value assigned to 'X' never used
+FlowPureIntrinsics.dpr(92,17) H2077: Value assigned to 'Y' never used
+FlowPureIntrinsics.dpr(92,7) H2077: Value assigned to 'X' never used
+FlowPureIntrinsics.dpr(95,17) H2077: Value assigned to 'I' never used
+FlowPureIntrinsics.dpr(95,7) H2077: Value assigned to 'X' never used

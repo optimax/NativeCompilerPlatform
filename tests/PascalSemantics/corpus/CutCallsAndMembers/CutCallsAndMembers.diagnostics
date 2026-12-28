@@ -1,0 +1,39 @@
+CutCallsAndMembers.dpr(30,3) E2003: Undeclared identifier: 'Lost'
+CutCallsAndMembers.dpr(31,8) E2066: Missing operator or semicolon
+CutCallsAndMembers.dpr(31,29) E2010: Incompatible types: 'Integer' and 'Char'
+CutCallsAndMembers.dpr(32,8) E2066: Missing operator or semicolon
+CutCallsAndMembers.dpr(33,13) E2066: Missing operator or semicolon
+CutCallsAndMembers.dpr(33,29) E2010: Incompatible types: 'Integer' and 'Char'
+CutCallsAndMembers.dpr(34,8) E2066: Missing operator or semicolon
+CutCallsAndMembers.dpr(34,29) E2010: Incompatible types: 'Integer' and 'Char'
+CutCallsAndMembers.dpr(35,8) E2066: Missing operator or semicolon
+CutCallsAndMembers.dpr(35,26) E2671: Record, object, class type, or type helper required
+CutCallsAndMembers.dpr(36,8) E2066: Missing operator or semicolon
+CutCallsAndMembers.dpr(36,26) E2066: Missing operator or semicolon
+CutCallsAndMembers.dpr(37,13) E2066: Missing operator or semicolon
+CutCallsAndMembers.dpr(37,31) E2671: Record, object, class type, or type helper required
+CutCallsAndMembers.dpr(42,3) E2003: Undeclared identifier: 'Lost'
+CutCallsAndMembers.dpr(43,8) E2066: Missing operator or semicolon
+CutCallsAndMembers.dpr(43,29) E2010: Incompatible types: 'Integer' and 'Char'
+CutCallsAndMembers.dpr(44,8) E2066: Missing operator or semicolon
+CutCallsAndMembers.dpr(44,27) E2003: Undeclared identifier: 'G'
+CutCallsAndMembers.dpr(45,13) E2066: Missing operator or semicolon
+CutCallsAndMembers.dpr(45,26) E2008: Incompatible types
+CutCallsAndMembers.dpr(46,8) E2066: Missing operator or semicolon
+CutCallsAndMembers.dpr(46,3) E2014: Statement expected, but expression of type 'Integer' found
+CutCallsAndMembers.dpr(47,8) E2066: Missing operator or semicolon
+CutCallsAndMembers.dpr(47,3) E2064: Left side cannot be assigned to
+CutCallsAndMembers.dpr(48,8) E2066: Missing operator or semicolon
+CutCallsAndMembers.dpr(48,27) E2066: Missing operator or semicolon
+CutCallsAndMembers.dpr(54,26) E2671: Record, object, class type, or type helper required
+CutCallsAndMembers.dpr(55,13) E2671: Record, object, class type, or type helper required
+CutCallsAndMembers.dpr(60,3) E2003: Undeclared identifier: 'Lost'
+CutCallsAndMembers.dpr(61,8) E2066: Missing operator or semicolon
+CutCallsAndMembers.dpr(61,29) E2010: Incompatible types: 'Integer' and 'Char'
+CutCallsAndMembers.dpr(62,8) E2066: Missing operator or semicolon
+CutCallsAndMembers.dpr(62,29) E2010: Incompatible types: 'Integer' and 'Char'
+CutCallsAndMembers.dpr(66,3) E2003: Undeclared identifier: 'Lost'
+CutCallsAndMembers.dpr(67,8) E2066: Missing operator or semicolon
+CutCallsAndMembers.dpr(67,29) E2010: Incompatible types: 'Integer' and 'Char'
+CutCallsAndMembers.dpr(68,8) E2066: Missing operator or semicolon
+CutCallsAndMembers.dpr(68,29) E2010: Incompatible types: 'Integer' and 'Char'

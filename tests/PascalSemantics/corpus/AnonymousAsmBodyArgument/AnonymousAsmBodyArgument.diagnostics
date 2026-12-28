@@ -1,0 +1,3 @@
+AnonymousAsmBodyArgument.dpr(17,3) E2003: Undeclared identifier: 'Z'
+AnonymousAsmBodyArgument.dpr(18,18) E2029: Declaration expected but 'ASM' found
+AnonymousAsmBodyArgument.dpr(18,18) E2226: Compilation terminated; too many errors

@@ -1,0 +1,40 @@
+GenericConstraintArguments.dpr(71,13) E2513: Type parameter 'T' must have one public parameterless constructor named Create
+GenericConstraintArguments.dpr(81,14) E2513: Type parameter 'T' must have one public parameterless constructor named Create
+GenericConstraintArguments.dpr(88,13) E2010: Incompatible types: 'T' and 'Integer'
+GenericConstraintArguments.dpr(89,13) E2010: Incompatible types: 'T' and 'Integer'
+GenericConstraintArguments.dpr(90,13) E2010: Incompatible types: 'T' and 'TRec'
+GenericConstraintArguments.dpr(91,13) E2010: Incompatible types: 'T' and 'string'
+GenericConstraintArguments.dpr(93,13) E2010: Incompatible types: 'T' and 'IFoo'
+GenericConstraintArguments.dpr(94,13) E2010: Incompatible types: 'T' and 'Byte'
+GenericConstraintArguments.dpr(95,13) E2010: Incompatible types: 'T' and 'Double'
+GenericConstraintArguments.dpr(96,13) E2010: Incompatible types: 'T' and 'Integer'
+GenericConstraintArguments.dpr(97,13) E2010: Incompatible types: 'T' and 'string'
+GenericConstraintArguments.dpr(98,13) E2511: Type parameter 'T' must be a class type
+GenericConstraintArguments.dpr(99,13) E2010: Incompatible types: 'T' and 'TFoo'
+GenericConstraintArguments.dpr(100,13) E2010: Incompatible types: 'T' and 'string'
+GenericConstraintArguments.dpr(101,13) E2010: Incompatible types: 'T' and 'IFoo'
+GenericConstraintArguments.dpr(102,13) E2010: Incompatible types: 'T' and 'array of Integer'
+GenericConstraintArguments.dpr(103,13) E2512: Type parameter 'T' must be a non-nullable value type
+GenericConstraintArguments.dpr(107,14) E2010: Incompatible types: 'T' and 'TRec'
+GenericConstraintArguments.dpr(110,14) E2010: Incompatible types: 'T' and 'IFoo'
+GenericConstraintArguments.dpr(113,14) E2513: Type parameter 'T' must have one public parameterless constructor named Create
+GenericConstraintArguments.dpr(114,14) E2010: Incompatible types: 'T' and 'TFoo'
+GenericConstraintArguments.dpr(115,14) E2010: Incompatible types: 'T' and 'Integer'
+GenericConstraintArguments.dpr(118,14) E2515: Type parameter 'T' is not compatible with type 'TBase'
+GenericConstraintArguments.dpr(119,14) E2010: Incompatible types: 'T' and 'TFoo'
+GenericConstraintArguments.dpr(120,14) E2010: Incompatible types: 'T' and 'Integer'
+GenericConstraintArguments.dpr(123,14) E2514: Type parameter 'T' must support interface 'IFoo'
+GenericConstraintArguments.dpr(124,14) E2010: Incompatible types: 'T' and 'Integer'
+GenericConstraintArguments.dpr(125,17) E2010: Incompatible types: 'T' and 'Integer'
+GenericConstraintArguments.dpr(126,14) E2010: Incompatible types: 'T' and 'Integer'
+GenericConstraintArguments.dpr(127,9) E2532: Couldn't infer generic type argument from different argument types for method 'Cls2'
+GenericConstraintArguments.dpr(128,18) E2010: Incompatible types: 'T' and 'Integer'
+GenericConstraintArguments.dpr(129,17) E2010: Incompatible types: 'T' and 'Integer'
+GenericConstraintArguments.dpr(131,14) E2010: Incompatible types: 'T' and 'Integer'
+GenericConstraintArguments.dpr(132,17) E2010: Incompatible types: 'U' and 'TFoo'
+GenericConstraintArguments.dpr(133,16) E2010: Incompatible types: 'T' and 'Integer'
+GenericConstraintArguments.dpr(134,16) E2010: Incompatible types: 'array of T' and 'array of Integer'
+GenericConstraintArguments.dpr(135,9) E2250: There is no overloaded version of 'OvA' that can be called with these arguments
+GenericConstraintArguments.dpr(136,9) E2250: There is no overloaded version of 'OvC' that can be called with these arguments
+GenericConstraintArguments.dpr(138,9) E2250: There is no overloaded version of 'Ov3' that can be called with these arguments
+GenericConstraintArguments.dpr(139,9) E2250: There is no overloaded version of 'Ov3' that can be called with these arguments

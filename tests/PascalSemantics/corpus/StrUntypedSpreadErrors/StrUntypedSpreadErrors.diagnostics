@@ -1,0 +1,38 @@
+StrUntypedSpreadErrors.dpr(30,5) E2008: Incompatible types
+StrUntypedSpreadErrors.dpr(32,5) E2034: Too many actual parameters
+StrUntypedSpreadErrors.dpr(34,5) E2008: Incompatible types
+StrUntypedSpreadErrors.dpr(35,5) E2008: Incompatible types
+StrUntypedSpreadErrors.dpr(36,5) E2014: Statement expected, but expression of type 'string' found
+StrUntypedSpreadErrors.dpr(45,5) E2008: Incompatible types
+StrUntypedSpreadErrors.dpr(47,5) E2034: Too many actual parameters
+StrUntypedSpreadErrors.dpr(49,5) E2008: Incompatible types
+StrUntypedSpreadErrors.dpr(50,5) E2008: Incompatible types
+StrUntypedSpreadErrors.dpr(51,5) E2014: Statement expected, but expression of type 'ShortString' found
+StrUntypedSpreadErrors.dpr(60,5) E2008: Incompatible types
+StrUntypedSpreadErrors.dpr(62,5) E2034: Too many actual parameters
+StrUntypedSpreadErrors.dpr(64,5) E2008: Incompatible types
+StrUntypedSpreadErrors.dpr(65,5) E2008: Incompatible types
+StrUntypedSpreadErrors.dpr(66,5) E2014: Statement expected, but expression of type 'string' found
+StrUntypedSpreadErrors.dpr(77,5) E2008: Incompatible types
+StrUntypedSpreadErrors.dpr(79,5) E2034: Too many actual parameters
+StrUntypedSpreadErrors.dpr(81,5) E2008: Incompatible types
+StrUntypedSpreadErrors.dpr(82,5) E2008: Incompatible types
+StrUntypedSpreadErrors.dpr(83,8) E2010: Incompatible types: 'Integer' and 'Char'
+StrUntypedSpreadErrors.dpr(90,5) E2008: Incompatible types
+StrUntypedSpreadErrors.dpr(91,5) E2008: Incompatible types
+StrUntypedSpreadErrors.dpr(92,8) E2010: Incompatible types: 'Integer' and 'Char'
+StrUntypedSpreadErrors.dpr(99,5) E2008: Incompatible types
+StrUntypedSpreadErrors.dpr(100,1) E2008: Incompatible types
+StrUntypedSpreadErrors.dpr(106,5) E2008: Incompatible types
+StrUntypedSpreadErrors.dpr(108,5) E2034: Too many actual parameters
+StrUntypedSpreadErrors.dpr(110,5) E2008: Incompatible types
+StrUntypedSpreadErrors.dpr(111,5) E2008: Incompatible types
+StrUntypedSpreadErrors.dpr(112,5) E2014: Statement expected, but expression of type 'string' found
+StrUntypedSpreadErrors.dpr(121,5) E2008: Incompatible types
+StrUntypedSpreadErrors.dpr(122,5) E2008: Incompatible types
+StrUntypedSpreadErrors.dpr(123,8) E2010: Incompatible types: 'Integer' and 'Char'
+StrUntypedSpreadErrors.dpr(130,5) E2008: Incompatible types
+StrUntypedSpreadErrors.dpr(132,5) E2034: Too many actual parameters
+StrUntypedSpreadErrors.dpr(134,5) E2008: Incompatible types
+StrUntypedSpreadErrors.dpr(135,5) E2008: Incompatible types
+StrUntypedSpreadErrors.dpr(136,8) E2010: Incompatible types: 'Integer' and 'Char'

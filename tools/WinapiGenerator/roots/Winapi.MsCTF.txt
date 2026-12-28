@@ -1,0 +1,12 @@
+# The names of Delphi's Winapi.MsCTF that the VCL names, Delphi's names (TO-DO-PAS "Compile VCL: The Other Windows
+# Units the VCL Uses"); what each needs is declared with it.
+
+InputScope
+IS_DEFAULT
+IS_KATAKANA_HALFWIDTH
+IS_KATAKANA_FULLWIDTH
+IS_HIRAGANA
+IS_HANGUL_HALFWIDTH
+IS_HANGUL_FULLWIDTH
+IS_ALPHANUMERIC_HALFWIDTH
+IS_ALPHANUMERIC_FULLWIDTH

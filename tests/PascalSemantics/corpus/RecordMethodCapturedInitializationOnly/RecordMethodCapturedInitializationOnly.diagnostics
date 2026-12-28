@@ -1,0 +1,2 @@
+CapturedInitializationOnly.pas(34,1) E2555: Cannot capture symbol 'L'
+RecordMethodCapturedInitializationOnly.dpr(9,3) F2063: Could not compile used unit 'CapturedInitializationOnly.pas'

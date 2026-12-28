@@ -1,0 +1,45 @@
+PointerArithmeticRule.dpr(88,9) E2010: Incompatible types: 'PWideChar' and 'TDistinctPChar'
+PointerArithmeticRule.dpr(90,8) E2010: Incompatible types: 'Integer' and 'TDistinctPChar'
+PointerArithmeticRule.dpr(91,8) E2010: Incompatible types: 'Integer' and 'PAnsiChar'
+PointerArithmeticRule.dpr(92,8) E2010: Incompatible types: 'Integer' and 'PWideChar'
+PointerArithmeticRule.dpr(124,12) E2015: Operator not applicable to this operand type
+PointerArithmeticRule.dpr(125,11) E2015: Operator not applicable to this operand type
+PointerArithmeticRule.dpr(126,12) E2015: Operator not applicable to this operand type
+PointerArithmeticRule.dpr(127,11) E2015: Operator not applicable to this operand type
+PointerArithmeticRule.dpr(128,12) E2015: Operator not applicable to this operand type
+PointerArithmeticRule.dpr(129,12) E2015: Operator not applicable to this operand type
+PointerArithmeticRule.dpr(130,12) E2015: Operator not applicable to this operand type
+PointerArithmeticRule.dpr(131,12) E2015: Operator not applicable to this operand type
+PointerArithmeticRule.dpr(132,12) E2015: Operator not applicable to this operand type
+PointerArithmeticRule.dpr(133,12) E2015: Operator not applicable to this operand type
+PointerArithmeticRule.dpr(134,12) E2015: Operator not applicable to this operand type
+PointerArithmeticRule.dpr(135,14) E2015: Operator not applicable to this operand type
+PointerArithmeticRule.dpr(136,16) E2015: Operator not applicable to this operand type
+PointerArithmeticRule.dpr(218,8) E2010: Incompatible types: 'Integer' and 'PWideChar'
+PointerArithmeticRule.dpr(219,8) E2010: Incompatible types: 'Integer' and 'PAnsiChar'
+PointerArithmeticRule.dpr(220,12) E2008: Incompatible types
+PointerArithmeticRule.dpr(221,11) E2008: Incompatible types
+PointerArithmeticRule.dpr(222,12) E2008: Incompatible types
+PointerArithmeticRule.dpr(223,11) E2015: Operator not applicable to this operand type
+PointerArithmeticRule.dpr(224,11) E2015: Operator not applicable to this operand type
+PointerArithmeticRule.dpr(225,12) E2008: Incompatible types
+PointerArithmeticRule.dpr(226,12) E2015: Operator not applicable to this operand type
+PointerArithmeticRule.dpr(227,13) E2008: Incompatible types
+PointerArithmeticRule.dpr(228,12) E2008: Incompatible types
+PointerArithmeticRule.dpr(229,11) E2015: Operator not applicable to this operand type
+PointerArithmeticRule.dpr(230,11) E2015: Operator not applicable to this operand type
+PointerArithmeticRule.dpr(231,11) E2015: Operator not applicable to this operand type
+PointerArithmeticRule.dpr(232,11) E2015: Operator not applicable to this operand type
+PointerArithmeticRule.dpr(233,10) E2015: Operator not applicable to this operand type
+PointerArithmeticRule.dpr(234,11) E2015: Operator not applicable to this operand type
+PointerArithmeticRule.dpr(235,11) E2015: Operator not applicable to this operand type
+PointerArithmeticRule.dpr(236,11) E2015: Operator not applicable to this operand type
+PointerArithmeticRule.dpr(237,11) E2015: Operator not applicable to this operand type
+PointerArithmeticRule.dpr(238,10) E2015: Operator not applicable to this operand type
+PointerArithmeticRule.dpr(239,11) E2015: Operator not applicable to this operand type
+PointerArithmeticRule.dpr(240,10) E2015: Operator not applicable to this operand type
+PointerArithmeticRule.dpr(241,12) E2015: Operator not applicable to this operand type
+PointerArithmeticRule.dpr(249,10) E2015: Operator not applicable to this operand type
+PointerArithmeticRule.dpr(271,12) E2015: Operator not applicable to this operand type
+PointerArithmeticRule.dpr(272,12) E2015: Operator not applicable to this operand type
+PointerArithmeticRule.dpr(273,12) E2015: Operator not applicable to this operand type

@@ -1,0 +1,16 @@
+ConstMissingEqualsInline.dpr(9,6) E2029: '=' expected but 'VAR' found
+ConstMissingEqualsInline.dpr(10,5) E2029: Identifier expected but ';' found
+ConstMissingEqualsInline.dpr(11,6) E2029: ',' or ':' expected but '=' found
+ConstMissingEqualsInline.dpr(14,6) E2029: '=' expected but 'CONST' found
+ConstMissingEqualsInline.dpr(15,5) E2029: Identifier expected but ';' found
+ConstMissingEqualsInline.dpr(16,9) E2026: Constant expression expected
+ConstMissingEqualsInline.dpr(19,6) E2029: '=' expected but 'VAR' found
+ConstMissingEqualsInline.dpr(20,7) E2029: ':' expected but ';' found
+ConstMissingEqualsInline.dpr(21,3) E2029: ';' expected but identifier 'A3' found
+ConstMissingEqualsInline.dpr(24,6) E2029: '=' expected but 'VAR' found
+ConstMissingEqualsInline.dpr(26,5) E2029: ',' or ':' expected but '=' found
+ConstMissingEqualsInline.dpr(27,5) E2029: Identifier expected but number found
+ConstMissingEqualsInline.dpr(36,8) E2010: Incompatible types: 'Integer' and 'Char'
+ConstMissingEqualsInline.dpr(38,8) E2010: Incompatible types: 'Integer' and 'Char'
+ConstMissingEqualsInline.dpr(40,8) E2010: Incompatible types: 'Integer' and 'Char'
+ConstMissingEqualsInline.dpr(42,8) E2010: Incompatible types: 'Integer' and 'Char'

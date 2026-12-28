@@ -1,0 +1,8 @@
+VariantReferenceErrors.dpr(55,8) E2010: Incompatible types: 'Variant' and 'procedure, untyped pointer or untyped parameter'
+VariantReferenceErrors.dpr(56,8) E2010: Incompatible types: 'Variant' and 'TMP'
+VariantReferenceErrors.dpr(57,8) E2010: Incompatible types: 'Variant' and 'Pointer'
+VariantReferenceErrors.dpr(58,8) E2010: Incompatible types: 'TRI' and 'Variant'
+VariantReferenceErrors.dpr(59,8) E2010: Incompatible types: 'Variant' and 'procedure, untyped pointer or untyped parameter'
+VariantReferenceErrors.dpr(60,8) E2010: Incompatible types: 'Variant' and 'procedure, untyped pointer or untyped parameter'
+VariantReferenceErrors.dpr(61,8) E2010: Incompatible types: 'Variant' and 'procedure, untyped pointer or untyped parameter'
+VariantReferenceErrors.dpr(62,9) E2010: Incompatible types: 'Variant' and 'TMP'

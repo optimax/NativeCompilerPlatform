@@ -1,0 +1,53 @@
+UndeclaredSystemArgumentsMore.dpr(40,8) E2003: Undeclared identifier: 'Foo'
+UndeclaredSystemArgumentsMore.dpr(41,40) W1057: Implicit string cast from 'ShortString' to 'string'
+UndeclaredSystemArgumentsMore.dpr(42,24) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(42,24) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(43,7) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(46,24) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(47,11) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(48,10) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(50,11) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(52,14) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(54,31) H2243: Expression needs no Initialize/Finalize
+UndeclaredSystemArgumentsMore.dpr(55,29) H2243: Expression needs no Initialize/Finalize
+UndeclaredSystemArgumentsMore.dpr(59,10) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(60,27) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(69,14) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(70,31) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(71,10) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(72,9) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(73,11) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(74,10) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(75,9) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(76,13) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(77,9) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(78,10) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(79,27) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(80,8) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(82,13) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(86,14) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(89,12) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(90,14) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(94,27) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(95,13) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(96,30) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(98,3) E2250: There is no overloaded version of 'UniqueString' that can be called with these arguments
+UndeclaredSystemArgumentsMore.dpr(99,15) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(99,8) E2010: Incompatible types: 'string' and 'Length'
+UndeclaredSystemArgumentsMore.dpr(100,18) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(101,13) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(102,15) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(103,15) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(104,10) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(104,3) E2014: Statement expected, but expression of type 'Length' found
+UndeclaredSystemArgumentsMore.dpr(105,8) E2250: There is no overloaded version of 'UpCase' that can be called with these arguments
+UndeclaredSystemArgumentsMore.dpr(105,8) E2010: Incompatible types: 'Integer' and 'AnsiChar'
+UndeclaredSystemArgumentsMore.dpr(106,8) E2250: There is no overloaded version of 'UpCase' that can be called with these arguments
+UndeclaredSystemArgumentsMore.dpr(106,8) W1057: Implicit string cast from 'AnsiChar' to 'string'
+UndeclaredSystemArgumentsMore.dpr(107,11) E2250: There is no overloaded version of 'UpCase' that can be called with these arguments
+UndeclaredSystemArgumentsMore.dpr(108,3) E2250: There is no overloaded version of 'UpCase' that can be called with these arguments
+UndeclaredSystemArgumentsMore.dpr(109,8) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+UndeclaredSystemArgumentsMore.dpr(109,45) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+UndeclaredSystemArgumentsMore.dpr(109,8) E2010: Incompatible types: 'string' and 'Integer'
+UndeclaredSystemArgumentsMore.dpr(113,13) E2008: Incompatible types
+UndeclaredSystemArgumentsMore.dpr(114,16) E2008: Incompatible types

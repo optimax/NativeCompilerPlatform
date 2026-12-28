@@ -1,0 +1,7 @@
+ShortStringCastValues.dpr(15,8) E2026: Constant expression expected
+ShortStringCastValues.dpr(16,8) E2026: Constant expression expected
+ShortStringCastValues.dpr(18,21) E2026: Constant expression expected
+ShortStringCastValues.dpr(27,8) W1057: Implicit string cast from 'ShortString' to 'string'
+ShortStringCastValues.dpr(29,8) W1057: Implicit string cast from 'AnsiString' to 'string'
+ShortStringCastValues.dpr(30,10) W1057: Implicit string cast from 'AnsiString' to 'string'
+ShortStringCastValues.dpr(32,38) W1057: Implicit string cast from 'ShortString' to 'string'

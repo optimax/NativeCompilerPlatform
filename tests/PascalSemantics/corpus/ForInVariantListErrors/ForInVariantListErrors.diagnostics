@@ -1,0 +1,4 @@
+ForInVariantListErrors.dpr(17,13) E2010: Incompatible types: 'Char' and 'Variant'
+ForInVariantListErrors.dpr(18,13) E2010: Incompatible types: 'AnsiChar' and 'Variant'
+ForInVariantListErrors.dpr(19,18) E2010: Incompatible types: 'Char' and 'Variant'
+ForInVariantListErrors.dpr(20,13) E2001: Ordinal type required

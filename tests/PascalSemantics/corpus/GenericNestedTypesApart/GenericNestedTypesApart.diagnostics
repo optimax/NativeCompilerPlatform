@@ -1,0 +1,5 @@
+GenericNestedTypesApart.dpr(32,10) E2010: Incompatible types: 'TDuo<Integer>.TKind' and 'TDuo<T>.TKind'
+GenericNestedTypesApart.dpr(33,10) E2010: Incompatible types: 'TDuo<Integer>.TKind' and 'TDuo<Byte>.TKind'
+GenericNestedTypesApart.dpr(35,8) E2010: Incompatible types: 'TDuo<Byte>.TKind' and 'TDuo<Integer>.TKind'
+GenericNestedTypesApart.dpr(36,10) E2010: Incompatible types: 'TDuo<System.Integer>.TKinds' and 'TDuo<System.Byte>.TKinds'
+GenericNestedTypesApart.dpr(38,10) E2010: Incompatible types: 'TDuo<System.Integer>.TKinds' and 'Set'

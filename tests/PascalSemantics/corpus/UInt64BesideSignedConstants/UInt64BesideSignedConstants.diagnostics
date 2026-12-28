@@ -1,0 +1,26 @@
+UInt64BesideSignedConstants.dpr(15,7) W1073: Combining signed type and unsigned 64-bit type - treated as an unsigned type
+UInt64BesideSignedConstants.dpr(16,9) W1073: Combining signed type and unsigned 64-bit type - treated as an unsigned type
+UInt64BesideSignedConstants.dpr(17,9) W1073: Combining signed type and unsigned 64-bit type - treated as an unsigned type
+UInt64BesideSignedConstants.dpr(18,9) W1073: Combining signed type and unsigned 64-bit type - treated as an unsigned type
+UInt64BesideSignedConstants.dpr(19,9) W1073: Combining signed type and unsigned 64-bit type - treated as an unsigned type
+UInt64BesideSignedConstants.dpr(20,9) W1073: Combining signed type and unsigned 64-bit type - treated as an unsigned type
+UInt64BesideSignedConstants.dpr(23,5) W1073: Combining signed type and unsigned 64-bit type - treated as an unsigned type
+UInt64BesideSignedConstants.dpr(24,10) W1073: Combining signed type and unsigned 64-bit type - treated as an unsigned type
+UInt64BesideSignedConstants.dpr(26,9) W1073: Combining signed type and unsigned 64-bit type - treated as an unsigned type
+UInt64BesideSignedConstants.dpr(26,19) E2099: Overflow in conversion or arithmetic operation
+UInt64BesideSignedConstants.dpr(27,9) W1073: Combining signed type and unsigned 64-bit type - treated as an unsigned type
+UInt64BesideSignedConstants.dpr(27,37) E2099: Overflow in conversion or arithmetic operation
+UInt64BesideSignedConstants.dpr(28,9) W1073: Combining signed type and unsigned 64-bit type - treated as an unsigned type
+UInt64BesideSignedConstants.dpr(28,29) E2099: Overflow in conversion or arithmetic operation
+UInt64BesideSignedConstants.dpr(29,9) W1073: Combining signed type and unsigned 64-bit type - treated as an unsigned type
+UInt64BesideSignedConstants.dpr(29,19) E2098: Division by zero
+UInt64BesideSignedConstants.dpr(30,12) E2099: Overflow in conversion or arithmetic operation
+UInt64BesideSignedConstants.dpr(31,20) E2099: Overflow in conversion or arithmetic operation
+UInt64BesideSignedConstants.dpr(41,10) W1073: Combining signed type and unsigned 64-bit type - treated as an unsigned type
+UInt64BesideSignedConstants.dpr(42,16) W1073: Combining signed type and unsigned 64-bit type - treated as an unsigned type
+UInt64BesideSignedConstants.dpr(43,17) W1073: Combining signed type and unsigned 64-bit type - treated as an unsigned type
+UInt64BesideSignedConstants.dpr(46,14) W1073: Combining signed type and unsigned 64-bit type - treated as an unsigned type
+UInt64BesideSignedConstants.dpr(50,24) W1073: Combining signed type and unsigned 64-bit type - treated as an unsigned type
+UInt64BesideSignedConstants.dpr(59,11) W1073: Combining signed type and unsigned 64-bit type - treated as an unsigned type
+UInt64BesideSignedConstants.dpr(60,12) W1073: Combining signed type and unsigned 64-bit type - treated as an unsigned type
+UInt64BesideSignedConstants.dpr(64,11) W1073: Combining signed type and unsigned 64-bit type - treated as an unsigned type

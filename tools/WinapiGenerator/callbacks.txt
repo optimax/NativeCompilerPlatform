@@ -1,0 +1,27 @@
+# The callbacks written as procedural types, as Delphi's Windows units declare them, rather than as a Pointer, so that the
+# VCL assigns its routines to their records' fields (lpfnHook := DialogHook, pfnCallback := StreamLoad) and Native Pascal
+# lays those fields out as code pointers: the metadata's name, then optionally Delphi's name for the type (- for none) and
+# the type of its result where Delphi's differs from the metadata's (- for the metadata's). The parameters' modes and types
+# Delphi gives otherwise are in overrides.txt, under the callback's name (EDITSTREAMCALLBACK.pcb).
+
+# Winapi.CommDlg: the common dialogs' hooks, which Delphi declares as its records' fields' types.
+LPCCHOOKPROC
+LPCFHOOKPROC
+LPFRHOOKPROC
+LPOFNHOOKPROC
+LPPAGEPAINTHOOK
+LPPAGESETUPHOOK
+LPPRINTHOOKPROC
+LPSETUPHOOKPROC
+
+# Winapi.RichEdit: TEditStream's callback.
+EDITSTREAMCALLBACK TEditStreamCallBack Longint
+
+# Winapi.Windows: SetAbortProc's callback, which Delphi's unit names TFNAbortProc (it has no ABORTPROC), so that the
+# VCL's printer gives it its routine (SetAbortProc(DC, AbortProc)); SetWindowsHookEx's, TFNHookProc (it has no HOOKPROC),
+# which the VCL's typed constant takes a routine as (HintHookDelegate: TFNHookProc = HintGetMsgHook).
+ABORTPROC TFNAbortProc
+HOOKPROC TFNHookProc
+
+# Winapi.ShlObj: TBrowseInfo's callback, TFNBFFCallBack, which the VCL's field of its type takes @BrowseCallbackProc as.
+BFFCALLBACK TFNBFFCallBack

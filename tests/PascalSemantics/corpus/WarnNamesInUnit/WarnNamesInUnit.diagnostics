@@ -1,0 +1,6 @@
+WarnNamesInUnitUnit.pas(8,1) E1030: Invalid compiler directive: 'BOGUS1'
+WarnNamesInUnitUnit.pas(16,3) E2003: Undeclared identifier: 'X1'
+WarnNamesInUnitUnit.pas(17,3) E1030: Invalid compiler directive: 'BOGUS2'
+WarnNamesInUnitUnit.pas(18,3) E2003: Undeclared identifier: 'X2'
+WarnNamesInUnitUnit.pas(19,3) E1030: Invalid compiler directive: 'WARN'
+WarnNamesInUnit.dpr(7,3) F2063: Could not compile used unit 'WarnNamesInUnitUnit.pas'

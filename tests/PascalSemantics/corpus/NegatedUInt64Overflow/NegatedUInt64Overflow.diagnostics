@@ -1,0 +1,23 @@
+NegatedUInt64Overflow.dpr(18,9) E2099: Overflow in conversion or arithmetic operation
+NegatedUInt64Overflow.dpr(19,9) E2099: Overflow in conversion or arithmetic operation
+NegatedUInt64Overflow.dpr(20,9) E2099: Overflow in conversion or arithmetic operation
+NegatedUInt64Overflow.dpr(21,9) E2099: Overflow in conversion or arithmetic operation
+NegatedUInt64Overflow.dpr(22,9) E2099: Overflow in conversion or arithmetic operation
+NegatedUInt64Overflow.dpr(23,9) E2099: Overflow in conversion or arithmetic operation
+NegatedUInt64Overflow.dpr(24,9) E2099: Overflow in conversion or arithmetic operation
+NegatedUInt64Overflow.dpr(25,9) E2099: Overflow in conversion or arithmetic operation
+NegatedUInt64Overflow.dpr(26,32) E2099: Overflow in conversion or arithmetic operation
+NegatedUInt64Overflow.dpr(27,12) E2099: Overflow in conversion or arithmetic operation
+NegatedUInt64Overflow.dpr(28,18) E2099: Overflow in conversion or arithmetic operation
+NegatedUInt64Overflow.dpr(29,14) E2099: Overflow in conversion or arithmetic operation
+NegatedUInt64Overflow.dpr(30,9) W1073: Combining signed type and unsigned 64-bit type - treated as an unsigned type
+NegatedUInt64Overflow.dpr(30,30) E2099: Overflow in conversion or arithmetic operation
+NegatedUInt64Overflow.dpr(31,9) W1073: Combining signed type and unsigned 64-bit type - treated as an unsigned type
+NegatedUInt64Overflow.dpr(31,30) E2099: Overflow in conversion or arithmetic operation
+NegatedUInt64Overflow.dpr(32,11) E2099: Overflow in conversion or arithmetic operation
+NegatedUInt64Overflow.dpr(33,9) E2099: Overflow in conversion or arithmetic operation
+NegatedUInt64Overflow.dpr(34,11) E2099: Overflow in conversion or arithmetic operation
+NegatedUInt64Overflow.dpr(35,11) E2099: Overflow in conversion or arithmetic operation
+NegatedUInt64Overflow.dpr(36,11) E2099: Overflow in conversion or arithmetic operation
+NegatedUInt64Overflow.dpr(40,34) W1024: Combining signed and unsigned types - widened both operands
+NegatedUInt64Overflow.dpr(46,13) E2099: Overflow in conversion or arithmetic operation

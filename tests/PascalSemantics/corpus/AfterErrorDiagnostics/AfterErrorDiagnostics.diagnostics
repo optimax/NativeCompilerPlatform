@@ -1,0 +1,76 @@
+AfterErrorDiagnostics.dpr(21,8) E2003: Undeclared identifier: 'TMissingA'
+AfterErrorDiagnostics.dpr(22,8) E2007: Constant or type identifier expected
+AfterErrorDiagnostics.dpr(27,8) E2003: Undeclared identifier: 'GlobalMissing'
+AfterErrorDiagnostics.dpr(31,7) E2003: Undeclared identifier: 'TMissingB'
+AfterErrorDiagnostics.dpr(32,7) E2007: Constant or type identifier expected
+AfterErrorDiagnostics.dpr(42,23) E2003: Undeclared identifier: 'TMissingC'
+AfterErrorDiagnostics.dpr(43,23) E2005: 'TMissingC' is not a type identifier
+AfterErrorDiagnostics.dpr(44,23) E2005: 'TMissingB' is not a type identifier
+AfterErrorDiagnostics.dpr(52,8) E2003: Undeclared identifier: 'Missing'
+AfterErrorDiagnostics.dpr(62,7) E2003: Undeclared identifier: 'LoopMissing'
+AfterErrorDiagnostics.dpr(70,8) E2003: Undeclared identifier: 'Missing'
+AfterErrorDiagnostics.dpr(75,7) E2003: Undeclared identifier: 'Lost'
+AfterErrorDiagnostics.dpr(83,7) E2003: Undeclared identifier: 'TMissingD'
+AfterErrorDiagnostics.dpr(84,7) E2007: Constant or type identifier expected
+AfterErrorDiagnostics.dpr(97,8) E2003: Undeclared identifier: 'Lost1'
+AfterErrorDiagnostics.dpr(97,17) E2015: Operator not applicable to this operand type
+AfterErrorDiagnostics.dpr(98,8) E2003: Undeclared identifier: 'Lost2'
+AfterErrorDiagnostics.dpr(98,17) E2015: Operator not applicable to this operand type
+AfterErrorDiagnostics.dpr(99,8) E2003: Undeclared identifier: 'Lost3'
+AfterErrorDiagnostics.dpr(99,14) E2015: Operator not applicable to this operand type
+AfterErrorDiagnostics.dpr(100,8) E2003: Undeclared identifier: 'Lost4'
+AfterErrorDiagnostics.dpr(100,14) E2015: Operator not applicable to this operand type
+AfterErrorDiagnostics.dpr(101,13) E2003: Undeclared identifier: 'UndeclaredClass'
+AfterErrorDiagnostics.dpr(101,10) E2015: Operator not applicable to this operand type
+AfterErrorDiagnostics.dpr(102,8) E2003: Undeclared identifier: 'Lost6'
+AfterErrorDiagnostics.dpr(102,14) E2015: Operator not applicable to this operand type
+AfterErrorDiagnostics.dpr(103,8) E2003: Undeclared identifier: 'Lost7'
+AfterErrorDiagnostics.dpr(103,14) E2015: Operator not applicable to this operand type
+AfterErrorDiagnostics.dpr(104,8) E2003: Undeclared identifier: 'Lost8'
+AfterErrorDiagnostics.dpr(104,14) E2015: Operator not applicable to this operand type
+AfterErrorDiagnostics.dpr(105,8) E2003: Undeclared identifier: 'Lost9'
+AfterErrorDiagnostics.dpr(106,8) E2003: Undeclared identifier: 'Lost10'
+AfterErrorDiagnostics.dpr(106,8) E2010: Incompatible types: 'string' and 'Integer'
+AfterErrorDiagnostics.dpr(107,8) E2003: Undeclared identifier: 'Lost11'
+AfterErrorDiagnostics.dpr(107,8) E2010: Incompatible types: 'string' and 'Integer'
+AfterErrorDiagnostics.dpr(108,8) E2003: Undeclared identifier: 'LostLeft12'
+AfterErrorDiagnostics.dpr(108,21) E2003: Undeclared identifier: 'LostRight13'
+AfterErrorDiagnostics.dpr(108,8) E2010: Incompatible types: 'string' and 'Integer'
+AfterErrorDiagnostics.dpr(109,8) E2003: Undeclared identifier: 'Lost14'
+AfterErrorDiagnostics.dpr(109,8) E2010: Incompatible types: 'string' and 'Integer'
+AfterErrorDiagnostics.dpr(110,9) E2003: Undeclared identifier: 'UndeclaredValue15'
+AfterErrorDiagnostics.dpr(110,8) E2010: Incompatible types: 'string' and 'Integer'
+AfterErrorDiagnostics.dpr(111,8) E2003: Undeclared identifier: 'Lost16'
+AfterErrorDiagnostics.dpr(111,8) E2010: Incompatible types: 'string' and 'Boolean'
+AfterErrorDiagnostics.dpr(112,16) E2003: Undeclared identifier: 'UndeclaredObject17'
+AfterErrorDiagnostics.dpr(112,8) E2010: Incompatible types: 'string' and 'TObject'
+AfterErrorDiagnostics.dpr(113,8) E2003: Undeclared identifier: 'Lost18'
+AfterErrorDiagnostics.dpr(114,12) E2003: Undeclared identifier: 'Lost19'
+AfterErrorDiagnostics.dpr(122,8) E2010: Incompatible types: 'Integer' and 'Char'
+AfterErrorDiagnostics.dpr(122,22) E2003: Undeclared identifier: 'Missing1'
+AfterErrorDiagnostics.dpr(123,8) E2003: Undeclared identifier: 'Missing2'
+AfterErrorDiagnostics.dpr(123,27) E2010: Incompatible types: 'Integer' and 'Char'
+AfterErrorDiagnostics.dpr(124,9) E2003: Undeclared identifier: 'Missing3'
+AfterErrorDiagnostics.dpr(124,28) E2010: Incompatible types: 'Integer' and 'Char'
+AfterErrorDiagnostics.dpr(124,42) E2010: Incompatible types: 'Integer' and 'Char'
+AfterErrorDiagnostics.dpr(125,9) E2010: Incompatible types: 'Integer' and 'Char'
+AfterErrorDiagnostics.dpr(125,3) E2035: Not enough actual parameters
+AfterErrorDiagnostics.dpr(126,9) W1012: Constant expression violates subrange bounds
+AfterErrorDiagnostics.dpr(126,25) E2003: Undeclared identifier: 'Missing4'
+AfterErrorDiagnostics.dpr(127,6) E2003: Undeclared identifier: 'Missing5'
+AfterErrorDiagnostics.dpr(127,28) E2034: Too many actual parameters
+AfterErrorDiagnostics.dpr(128,7) E2010: Incompatible types: 'Integer' and 'Char'
+AfterErrorDiagnostics.dpr(128,23) E2003: Undeclared identifier: 'Missing6'
+AfterErrorDiagnostics.dpr(129,5) E2010: Incompatible types: 'Integer' and 'Char'
+AfterErrorDiagnostics.dpr(129,21) E2003: Undeclared identifier: 'Missing7'
+AfterErrorDiagnostics.dpr(130,9) E2197: Constant object cannot be passed as var parameter
+AfterErrorDiagnostics.dpr(130,23) E2003: Undeclared identifier: 'Missing8'
+AfterErrorDiagnostics.dpr(131,8) E2010: Incompatible types: 'Integer' and 'Char'
+AfterErrorDiagnostics.dpr(132,8) E2003: Undeclared identifier: 'Missing9'
+AfterErrorDiagnostics.dpr(133,12) E2010: Incompatible types: 'Integer' and 'Char'
+AfterErrorDiagnostics.dpr(134,8) E2010: Incompatible types: 'Integer' and 'Char'
+AfterErrorDiagnostics.dpr(141,8) E2003: Undeclared identifier: 'Missing'
+AfterErrorDiagnostics.dpr(142,8) E2010: Incompatible types: 'Integer' and 'Char'
+AfterErrorDiagnostics.dpr(143,8) E2010: Incompatible types: 'Integer' and 'Char'
+AfterErrorDiagnostics.dpr(144,8) E2010: Incompatible types: 'Integer' and 'Char'
+AfterErrorDiagnostics.dpr(144,23) E2010: Incompatible types: 'Integer' and 'Char'

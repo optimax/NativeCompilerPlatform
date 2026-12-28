@@ -1,0 +1,19 @@
+ZeroTimeLoops.dpr(23,3) H2135: FOR or WHILE loop executes zero times - deleted
+ZeroTimeLoops.dpr(25,3) H2135: FOR or WHILE loop executes zero times - deleted
+ZeroTimeLoops.dpr(27,3) H2135: FOR or WHILE loop executes zero times - deleted
+ZeroTimeLoops.dpr(36,12) W1012: Constant expression violates subrange bounds
+ZeroTimeLoops.dpr(36,3) H2135: FOR or WHILE loop executes zero times - deleted
+ZeroTimeLoops.dpr(31,9) H2135: FOR or WHILE loop executes zero times - deleted
+ZeroTimeLoops.dpr(33,9) H2135: FOR or WHILE loop executes zero times - deleted
+ZeroTimeLoops.dpr(49,3) H2135: FOR or WHILE loop executes zero times - deleted
+ZeroTimeLoops.dpr(51,3) H2135: FOR or WHILE loop executes zero times - deleted
+ZeroTimeLoops.dpr(54,9) H2135: FOR or WHILE loop executes zero times - deleted
+ZeroTimeLoops.dpr(66,3) H2135: FOR or WHILE loop executes zero times - deleted
+ZeroTimeLoops.dpr(82,8) E2010: Incompatible types: 'Integer' and 'Char'
+ZeroTimeLoops.dpr(83,3) H2135: FOR or WHILE loop executes zero times - deleted
+ZeroTimeLoops.dpr(85,9) E2003: Undeclared identifier: 'Missing'
+ZeroTimeLoops.dpr(85,17) W1019: For loop control variable must be simple local variable
+ZeroTimeLoops.dpr(85,3) H2135: FOR or WHILE loop executes zero times - deleted
+ZeroTimeLoops.dpr(89,12) E2010: Incompatible types: 'Integer' and 'Char'
+ZeroTimeLoops.dpr(92,5) E2010: Incompatible types: 'Integer' and 'Char'
+ZeroTimeLoops.dpr(99,3) H2135: FOR or WHILE loop executes zero times - deleted

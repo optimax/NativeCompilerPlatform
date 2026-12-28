@@ -1,0 +1,27 @@
+ObjectMessageConstants.dpr(31,38) E2010: Incompatible types: 'Char' and 'Integer'
+ObjectMessageConstants.dpr(35,38) E2003: Undeclared identifier: 'Nope'
+ObjectMessageConstants.dpr(39,38) E2026: Constant expression expected
+ObjectMessageConstants.dpr(47,38) E2010: Incompatible types: 'Int64' and 'Integer'
+ObjectMessageConstants.dpr(51,38) E2010: Incompatible types: 'Boolean' and 'Integer'
+ObjectMessageConstants.dpr(63,38) E2010: Incompatible types: 'Int64' and 'Integer'
+ObjectMessageConstants.dpr(68,3) E2029: Expression expected but 'END' found
+ObjectMessageConstants.dpr(71,37) E2066: Missing operator or semicolon
+ObjectMessageConstants.dpr(72,3) E2029: Expression expected but 'END' found
+ObjectMessageConstants.dpr(76,3) E2029: ';' expected but 'END' found
+ObjectMessageConstants.dpr(80,5) E2169: Field definition not allowed after methods or properties
+ObjectMessageConstants.dpr(94,15) E2037: Declaration of 'M' differs from previous declaration
+ObjectMessageConstants.dpr(98,36) E2169: Field definition not allowed after methods or properties
+ObjectMessageConstants.dpr(98,47) E2029: 'END' expected but number found
+ObjectMessageConstants.dpr(102,36) E2169: Field definition not allowed after methods or properties
+ObjectMessageConstants.dpr(102,48) E2029: ',' or ':' expected but ';' found
+ObjectMessageConstants.dpr(103,3) E2029: Type expected but 'END' found
+ObjectMessageConstants.dpr(106,36) E2169: Field definition not allowed after methods or properties
+ObjectMessageConstants.dpr(118,15) E2376: STATIC can only be used on non-virtual class methods
+ObjectMessageConstants.dpr(118,15) E2376: STATIC can only be used on non-virtual class methods
+ObjectMessageConstants.dpr(130,15) E2425: Inline methods must not be virtual nor dynamic
+ObjectMessageConstants.dpr(139,35) E2010: Incompatible types: 'Char' and 'Integer'
+ObjectMessageConstants.dpr(143,35) E2010: Incompatible types: 'Int64' and 'Integer'
+ObjectMessageConstants.dpr(147,35) E2010: Incompatible types: 'Char' and 'Integer'
+ObjectMessageConstants.dpr(151,35) E2010: Incompatible types: 'Int64' and 'Integer'
+ObjectMessageConstants.dpr(155,35) E2010: Incompatible types: 'Boolean' and 'Integer'
+ObjectMessageConstants.dpr(118,15) E2065: Unsatisfied forward or external declaration: 'TStatic.M'

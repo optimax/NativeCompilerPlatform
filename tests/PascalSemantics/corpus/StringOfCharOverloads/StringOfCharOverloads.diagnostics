@@ -1,0 +1,15 @@
+StringOfCharOverloads.dpr(13,26) E2250: There is no overloaded version of 'StringOfChar' that can be called with these arguments
+StringOfCharOverloads.dpr(14,26) E2250: There is no overloaded version of 'StringOfChar' that can be called with these arguments
+StringOfCharOverloads.dpr(15,26) E2250: There is no overloaded version of 'StringOfChar' that can be called with these arguments
+StringOfCharOverloads.dpr(16,45) E2034: Too many actual parameters
+StringOfCharOverloads.dpr(17,26) W1057: Implicit string cast from 'AnsiString' to 'string'
+StringOfCharOverloads.dpr(18,26) E2010: Incompatible types: 'Integer' and 'AnsiString'
+StringOfCharOverloads.dpr(19,29) W1058: Implicit string cast with potential data loss from 'string' to 'AnsiString'
+StringOfCharOverloads.dpr(20,26) E2250: There is no overloaded version of 'StringOfChar' that can be called with these arguments
+StringOfCharOverloads.dpr(22,27) E2250: There is no overloaded version of 'StringOfChar' that can be called with these arguments
+StringOfCharOverloads.dpr(22,27) E2010: Incompatible types: 'Integer' and 'string'
+StringOfCharOverloads.dpr(23,50) E2250: There is no overloaded version of 'StringOfChar' that can be called with these arguments
+StringOfCharOverloads.dpr(24,27) E2250: There is no overloaded version of 'StringOfChar' that can be called with these arguments
+StringOfCharOverloads.dpr(25,27) E2250: There is no overloaded version of 'StringOfChar' that can be called with these arguments
+StringOfCharOverloads.dpr(26,31) E2250: There is no overloaded version of 'StringOfChar' that can be called with these arguments
+StringOfCharOverloads.dpr(27,27) W1057: Implicit string cast from 'AnsiString' to 'string'

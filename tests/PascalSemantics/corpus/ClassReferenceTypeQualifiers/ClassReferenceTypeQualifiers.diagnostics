@@ -1,0 +1,15 @@
+ClassReferenceTypeQualifiers.dpr(48,3) E2076: This form of method call only allowed for class methods or constructor
+ClassReferenceTypeQualifiers.dpr(49,3) E2076: This form of method call only allowed for class methods or constructor
+ClassReferenceTypeQualifiers.dpr(60,3) E2076: This form of method call only allowed for class methods or constructor
+ClassReferenceTypeQualifiers.dpr(61,3) E2076: This form of method call only allowed for class methods or constructor
+ClassReferenceTypeQualifiers.dpr(62,3) E2076: This form of method call only allowed for class methods or constructor
+ClassReferenceTypeQualifiers.dpr(63,8) E2076: This form of method call only allowed for class methods or constructor
+ClassReferenceTypeQualifiers.dpr(64,8) E2076: This form of method call only allowed for class methods or constructor
+ClassReferenceTypeQualifiers.dpr(65,4) E2076: This form of method call only allowed for class methods or constructor
+ClassReferenceTypeQualifiers.dpr(66,11) E2076: This form of method call only allowed for class methods or constructor
+ClassReferenceTypeQualifiers.dpr(67,3) E2076: This form of method call only allowed for class methods or constructor
+ClassReferenceTypeQualifiers.dpr(68,3) E2076: This form of method call only allowed for class methods or constructor
+ClassReferenceTypeQualifiers.dpr(69,16) E2010: Incompatible types: 'Integer' and 'Char'
+ClassReferenceTypeQualifiers.dpr(70,13) E2035: Not enough actual parameters
+ClassReferenceTypeQualifiers.dpr(71,8) E2010: Incompatible types: 'TMeth0' and 'Procedure'
+ClassReferenceTypeQualifiers.dpr(72,13) E2003: Undeclared identifier: 'Bogus'

@@ -1,0 +1,16 @@
+StatementExpectedErrors.dpr(13,14) E2029: Statement expected but ')' found
+StatementExpectedErrors.dpr(14,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementExpectedErrors.dpr(15,14) E2029: Statement expected but ':=' found
+StatementExpectedErrors.dpr(16,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementExpectedErrors.dpr(17,14) E2029: Statement expected but 'THEN' found
+StatementExpectedErrors.dpr(18,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementExpectedErrors.dpr(19,14) E2029: Statement expected but '..' found
+StatementExpectedErrors.dpr(20,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementExpectedErrors.dpr(21,14) E2029: Statement expected but '=' found
+StatementExpectedErrors.dpr(22,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementExpectedErrors.dpr(23,17) E2029: ':=' expected but ':' found
+StatementExpectedErrors.dpr(24,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementExpectedErrors.dpr(31,3) E2029: Statement expected but ']' found
+StatementExpectedErrors.dpr(32,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementExpectedErrors.dpr(34,15) E2029: Statement expected but ',' found
+StatementExpectedErrors.dpr(35,10) E2010: Incompatible types: 'Integer' and 'Char'

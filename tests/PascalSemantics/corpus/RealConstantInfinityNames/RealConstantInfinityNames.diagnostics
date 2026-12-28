@@ -1,0 +1,7 @@
+RealConstantInfinityNames.dpr(26,8) E2010: Incompatible types: 'string' and 'Double'
+RealConstantInfinityNames.dpr(27,8) E2010: Incompatible types: 'string' and 'Comp'
+RealConstantInfinityNames.dpr(28,8) E2010: Incompatible types: 'string' and 'Double'
+RealConstantInfinityNames.dpr(29,8) E2010: Incompatible types: 'string' and 'Double'
+RealConstantInfinityNames.dpr(30,8) E2010: Incompatible types: 'Integer' and 'Double'
+RealConstantInfinityNames.dpr(33,8) E2010: Incompatible types: 'string' and 'Double'
+RealConstantInfinityNames.dpr(34,8) E2010: Incompatible types: 'string' and 'Double'

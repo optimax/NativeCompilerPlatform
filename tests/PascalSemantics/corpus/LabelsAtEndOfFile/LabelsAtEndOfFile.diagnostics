@@ -1,0 +1,3 @@
+LabelsAtEndOfFile.dpr(10,7) E2074: Label declared and referenced, but not set: 'L1'
+LabelsAtEndOfFile.dpr(22,1) E2029: Statement expected but end of file found
+LabelsAtEndOfFile.dpr(7,11) E2065: Unsatisfied forward or external declaration: 'Fwd'

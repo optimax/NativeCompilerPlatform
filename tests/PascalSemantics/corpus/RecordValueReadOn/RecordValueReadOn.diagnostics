@@ -1,0 +1,23 @@
+RecordValueReadOn.dpr(22,12) E2029: '(' expected but identifier 'N' found
+RecordValueReadOn.dpr(23,3) E2003: Undeclared identifier: 'J1'
+RecordValueReadOn.dpr(22,12) E2004: Identifier redeclared: 'N'
+RecordValueReadOn.dpr(26,12) E2029: '(' expected but ';' found
+RecordValueReadOn.dpr(27,3) E2029: ';' expected but identifier 'J2' found
+RecordValueReadOn.dpr(30,9) E2029: '=' expected but ';' found
+RecordValueReadOn.dpr(31,3) E2029: ';' expected but identifier 'J3' found
+RecordValueReadOn.dpr(34,12) E2029: '(' expected but string constant found
+RecordValueReadOn.dpr(38,12) E2029: '(' expected but '-' found
+RecordValueReadOn.dpr(46,12) E2029: '(' expected but identifier 'Fresh1' found
+RecordValueReadOn.dpr(50,12) E2029: '(' expected but ';' found
+RecordValueReadOn.dpr(51,3) E2029: ';' expected but identifier 'W2' found
+RecordValueReadOn.dpr(54,12) E2029: '(' expected but identifier 'Fresh3' found
+RecordValueReadOn.dpr(55,17) E2196: Cannot initialize multiple variables
+RecordValueReadOn.dpr(59,12) E2029: '(' expected but '[' found
+RecordValueReadOn.dpr(63,12) E2029: '(' expected but identifier 'Fresh5' found
+RecordValueReadOn.dpr(64,3) E2029: ',' or ':' expected but identifier 'W5' found
+RecordValueReadOn.dpr(67,21) E2029: '(' expected but identifier 'Fresh6' found
+RecordValueReadOn.dpr(75,26) E2029: Expression expected but ';' found
+RecordValueReadOn.dpr(80,11) W1002: Symbol 'H1' is specific to a platform
+RecordValueReadOn.dpr(81,11) W1000: Symbol 'H2' is deprecated
+RecordValueReadOn.dpr(82,11) W1000: Symbol 'H3' is deprecated: 'old'
+RecordValueReadOn.dpr(83,18) W1001: Symbol 'H4' is specific to a library

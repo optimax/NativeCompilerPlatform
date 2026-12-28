@@ -1,0 +1,25 @@
+PropertyIndexStringLength.dpr(20,25) E2029: ';', ')' or '=' expected but '[' found
+PropertyIndexStringLength.dpr(20,39) E2029: ',' or ':' expected but identifier 'read' found
+PropertyIndexStringLength.dpr(21,3) E2029: Type expected but 'END' found
+PropertyIndexStringLength.dpr(26,25) E2029: ';', ')' or '=' expected but '[' found
+PropertyIndexStringLength.dpr(26,39) E2029: ',' or ':' expected but identifier 'read' found
+PropertyIndexStringLength.dpr(27,5) E2029: Type expected but 'PROPERTY' found
+PropertyIndexStringLength.dpr(27,17) E2004: Identifier redeclared: 'Integer'
+PropertyIndexStringLength.dpr(27,30) E2029: ',' or ':' expected but identifier 'GetQ' found
+PropertyIndexStringLength.dpr(28,3) E2029: Type expected but 'END' found
+PropertyIndexStringLength.dpr(32,25) E2029: ';', ')' or '=' expected but '[' found
+PropertyIndexStringLength.dpr(37,25) E2029: ';', ')' or '=' expected but '[' found
+PropertyIndexStringLength.dpr(37,49) E2132: Default property must be an array property
+PropertyIndexStringLength.dpr(40,13) E2037: Declaration of 'GetP' differs from previous declaration
+PropertyIndexStringLength.dpr(42,3) E2003: Undeclared identifier: 'Result'
+PropertyIndexStringLength.dpr(42,20) E2003: Undeclared identifier: 'S'
+PropertyIndexStringLength.dpr(45,13) E2037: Declaration of 'GetP' differs from previous declaration
+PropertyIndexStringLength.dpr(47,3) E2003: Undeclared identifier: 'Result'
+PropertyIndexStringLength.dpr(50,13) E2037: Declaration of 'GetQ' differs from previous declaration
+PropertyIndexStringLength.dpr(52,3) E2003: Undeclared identifier: 'Result'
+PropertyIndexStringLength.dpr(62,13) W1057: Implicit string cast from 'ShortString' to 'string'
+PropertyIndexStringLength.dpr(72,11) E2130: Cannot read a write-only property
+PropertyIndexStringLength.dpr(76,11) E2149: Class does not have a default property
+PropertyIndexStringLength.dpr(19,14) E2065: Unsatisfied forward or external declaration: 'TA.GetP'
+PropertyIndexStringLength.dpr(24,14) E2065: Unsatisfied forward or external declaration: 'TB.GetP'
+PropertyIndexStringLength.dpr(25,14) E2065: Unsatisfied forward or external declaration: 'TB.GetQ'

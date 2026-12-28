@@ -1,0 +1,66 @@
+EqualsAsAssignmentCounts.dpr(17,9) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(20,7) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(23,5) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(26,10) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(29,6) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(32,5) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(35,8) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(38,5) E2015: Operator not applicable to this operand type
+EqualsAsAssignmentCounts.dpr(41,3) E2014: Statement expected, but expression of type 'Boolean' found
+EqualsAsAssignmentCounts.dpr(44,5) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(44,20) E2010: Incompatible types: 'Integer' and 'string'
+EqualsAsAssignmentCounts.dpr(47,7) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(47,9) E2010: Incompatible types: 'Char' and 'string'
+EqualsAsAssignmentCounts.dpr(50,9) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(53,7) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(56,5) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(59,10) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(62,6) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(65,5) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(68,8) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(71,5) E2015: Operator not applicable to this operand type
+EqualsAsAssignmentCounts.dpr(74,3) E2014: Statement expected, but expression of type 'Boolean' found
+EqualsAsAssignmentCounts.dpr(77,5) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(77,20) E2010: Incompatible types: 'Integer' and 'string'
+EqualsAsAssignmentCounts.dpr(80,7) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(80,9) E2010: Incompatible types: 'Char' and 'string'
+EqualsAsAssignmentCounts.dpr(83,9) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(86,7) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(89,5) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(92,10) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(95,6) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(98,5) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(101,8) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(104,5) E2015: Operator not applicable to this operand type
+EqualsAsAssignmentCounts.dpr(107,3) E2014: Statement expected, but expression of type 'Boolean' found
+EqualsAsAssignmentCounts.dpr(110,5) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(110,20) E2010: Incompatible types: 'Integer' and 'string'
+EqualsAsAssignmentCounts.dpr(113,7) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(113,9) E2010: Incompatible types: 'Char' and 'string'
+EqualsAsAssignmentCounts.dpr(116,9) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(119,7) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(122,5) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(125,10) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(128,6) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(131,5) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(134,8) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(137,5) E2015: Operator not applicable to this operand type
+EqualsAsAssignmentCounts.dpr(140,3) E2014: Statement expected, but expression of type 'Boolean' found
+EqualsAsAssignmentCounts.dpr(143,5) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(143,20) E2010: Incompatible types: 'Integer' and 'string'
+EqualsAsAssignmentCounts.dpr(146,7) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(146,9) E2010: Incompatible types: 'Char' and 'string'
+EqualsAsAssignmentCounts.dpr(149,9) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(152,7) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(155,5) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(158,10) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(161,6) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(164,5) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(167,8) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(170,5) E2015: Operator not applicable to this operand type
+EqualsAsAssignmentCounts.dpr(173,3) E2014: Statement expected, but expression of type 'Boolean' found
+EqualsAsAssignmentCounts.dpr(176,5) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(176,20) E2010: Incompatible types: 'Integer' and 'string'
+EqualsAsAssignmentCounts.dpr(179,7) E2029: ':=' expected but '=' found
+EqualsAsAssignmentCounts.dpr(179,9) E2010: Incompatible types: 'Char' and 'string'
+EqualsAsAssignmentCounts.dpr(182,9) E2226: Compilation terminated; too many errors

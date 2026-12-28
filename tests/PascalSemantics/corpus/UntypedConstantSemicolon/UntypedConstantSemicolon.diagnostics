@@ -1,0 +1,10 @@
+UntypedConstantSemicolon.dpr(14,17) E2029: '=' expected but ';' found
+UntypedConstantSemicolon.dpr(18,10) E2029: '=' expected but ';' found
+UntypedConstantSemicolon.dpr(20,3) E2003: Undeclared identifier: 'X1'
+UntypedConstantSemicolon.dpr(22,4) E2029: '=' expected but ';' found
+UntypedConstantSemicolon.dpr(23,3) E2003: Undeclared identifier: 'X2'
+UntypedConstantSemicolon.dpr(22,3) E2004: Identifier redeclared: 'K'
+UntypedConstantSemicolon.dpr(25,16) E2029: ')' expected but ',' found
+UntypedConstantSemicolon.dpr(27,18) E2029: ')' expected but ',' found
+UntypedConstantSemicolon.dpr(29,11) E2029: '=' expected but ';' found
+UntypedConstantSemicolon.dpr(31,1) E2029: Expression expected but 'BEGIN' found

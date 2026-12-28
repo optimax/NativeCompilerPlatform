@@ -1,0 +1,2 @@
+CutInWithObjects.dpr(25,10) E2010: Incompatible types: 'Integer' and 'Char'
+CutInWithObjects.dpr(26,11) E2003: Undeclared identifier: 'Lost'

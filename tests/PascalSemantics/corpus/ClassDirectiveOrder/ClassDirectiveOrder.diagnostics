@@ -1,0 +1,41 @@
+ClassDirectiveOrder.dpr(24,28) E2169: Field definition not allowed after methods or properties
+ClassDirectiveOrder.dpr(26,28) E2169: Field definition not allowed after methods or properties
+ClassDirectiveOrder.dpr(26,39) E2029: ',' or ':' expected but ';' found
+ClassDirectiveOrder.dpr(28,29) E2169: Field definition not allowed after methods or properties
+ClassDirectiveOrder.dpr(30,28) E2169: Field definition not allowed after methods or properties
+ClassDirectiveOrder.dpr(32,31) E2169: Field definition not allowed after methods or properties
+ClassDirectiveOrder.dpr(34,27) E2169: Field definition not allowed after methods or properties
+ClassDirectiveOrder.dpr(36,33) E2169: Field definition not allowed after methods or properties
+ClassDirectiveOrder.dpr(38,26) E2169: Field definition not allowed after methods or properties
+ClassDirectiveOrder.dpr(40,29) E2169: Field definition not allowed after methods or properties
+ClassDirectiveOrder.dpr(40,40) E2029: ',' or ':' expected but ';' found
+ClassDirectiveOrder.dpr(42,39) E2169: Field definition not allowed after methods or properties
+ClassDirectiveOrder.dpr(44,36) E2169: Field definition not allowed after methods or properties
+ClassDirectiveOrder.dpr(46,20) E2169: Field definition not allowed after methods or properties
+ClassDirectiveOrder.dpr(48,20) E2169: Field definition not allowed after methods or properties
+ClassDirectiveOrder.dpr(50,29) E2169: Field definition not allowed after methods or properties
+ClassDirectiveOrder.dpr(52,29) E2169: Field definition not allowed after methods or properties
+ClassDirectiveOrder.dpr(54,38) E2169: Field definition not allowed after methods or properties
+ClassDirectiveOrder.dpr(57,7) E2169: Field definition not allowed after methods or properties
+ClassDirectiveOrder.dpr(60,7) E2169: Field definition not allowed after methods or properties
+ClassDirectiveOrder.dpr(60,18) E2029: ',' or ':' expected but ';' found
+ClassDirectiveOrder.dpr(74,29) E2169: Field definition not allowed after methods or properties
+ClassDirectiveOrder.dpr(74,40) E2029: ',' or ':' expected but ';' found
+ClassDirectiveOrder.dpr(76,27) E2169: Field definition not allowed after methods or properties
+ClassDirectiveOrder.dpr(78,19) E2379: Virtual methods not allowed in record types
+ClassDirectiveOrder.dpr(80,19) E2379: Virtual methods not allowed in record types
+ClassDirectiveOrder.dpr(80,35) E2029: ',' or ':' expected but ';' found
+ClassDirectiveOrder.dpr(82,26) E2379: Virtual methods not allowed in record types
+ClassDirectiveOrder.dpr(84,28) E2169: Field definition not allowed after methods or properties
+ClassDirectiveOrder.dpr(86,19) E2169: Field definition not allowed after methods or properties
+ClassDirectiveOrder.dpr(92,28) E2599: Field definition not allowed in helper type
+ClassDirectiveOrder.dpr(93,5) E2599: Field definition not allowed in helper type
+ClassDirectiveOrder.dpr(93,16) E2029: 'END' expected but ';' found
+ClassDirectiveOrder.dpr(94,28) E2599: Field definition not allowed in helper type
+ClassDirectiveOrder.dpr(94,39) E2029: 'END' expected but ';' found
+ClassDirectiveOrder.dpr(95,5) E2599: Field definition not allowed in helper type
+ClassDirectiveOrder.dpr(95,16) E2029: 'END' expected but ';' found
+ClassDirectiveOrder.dpr(96,27) E2599: Field definition not allowed in helper type
+ClassDirectiveOrder.dpr(97,5) E2599: Field definition not allowed in helper type
+ClassDirectiveOrder.dpr(97,16) E2029: 'END' expected but ';' found
+ClassDirectiveOrder.dpr(44,15) E2065: Unsatisfied forward or external declaration: 'TOrder.M11'

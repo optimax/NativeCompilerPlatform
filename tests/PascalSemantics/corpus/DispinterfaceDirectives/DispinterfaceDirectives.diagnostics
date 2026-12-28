@@ -1,0 +1,35 @@
+DispinterfaceDirectives.dpr(17,38) E2230: Methods of dispinterface types cannot specify directives
+DispinterfaceDirectives.dpr(18,19) E2230: Methods of dispinterface types cannot specify directives
+DispinterfaceDirectives.dpr(19,19) E2230: Methods of dispinterface types cannot specify directives
+DispinterfaceDirectives.dpr(20,19) E2230: Methods of dispinterface types cannot specify directives
+DispinterfaceDirectives.dpr(21,27) E2230: Methods of dispinterface types cannot specify directives
+DispinterfaceDirectives.dpr(22,19) E2230: Methods of dispinterface types cannot specify directives
+DispinterfaceDirectives.dpr(23,20) E2230: Methods of dispinterface types cannot specify directives
+DispinterfaceDirectives.dpr(23,39) E2230: Methods of dispinterface types cannot specify directives
+DispinterfaceDirectives.dpr(24,20) E2230: Methods of dispinterface types cannot specify directives
+DispinterfaceDirectives.dpr(24,40) E2230: Methods of dispinterface types cannot specify directives
+DispinterfaceDirectives.dpr(29,19) E2230: Methods of dispinterface types cannot specify directives
+DispinterfaceDirectives.dpr(29,39) E2230: Methods of dispinterface types cannot specify directives
+DispinterfaceDirectives.dpr(30,19) E2230: Methods of dispinterface types cannot specify directives
+DispinterfaceDirectives.dpr(31,19) E2230: Methods of dispinterface types cannot specify directives
+DispinterfaceDirectives.dpr(31,36) E2029: ';' expected but number found
+DispinterfaceDirectives.dpr(32,19) E2230: Methods of dispinterface types cannot specify directives
+DispinterfaceDirectives.dpr(32,32) E2029: ';' expected but identifier 'Bar' found
+DispinterfaceDirectives.dpr(33,19) E2230: Methods of dispinterface types cannot specify directives
+DispinterfaceDirectives.dpr(33,32) E2029: ';' expected but ':' found
+DispinterfaceDirectives.dpr(33,43) E2230: Methods of dispinterface types cannot specify directives
+DispinterfaceDirectives.dpr(34,19) E2230: Methods of dispinterface types cannot specify directives
+DispinterfaceDirectives.dpr(34,37) E2029: ';' expected but identifier 'stdcall' found
+DispinterfaceDirectives.dpr(35,19) E2230: Methods of dispinterface types cannot specify directives
+DispinterfaceDirectives.dpr(35,37) E2029: ';' expected but string constant found
+DispinterfaceDirectives.dpr(36,37) E2029: ';' expected but identifier 'stdcall' found
+DispinterfaceDirectives.dpr(37,21) E2003: Undeclared identifier: 'Missing1'
+DispinterfaceDirectives.dpr(37,41) E2230: Methods of dispinterface types cannot specify directives
+DispinterfaceDirectives.dpr(40,32) E2228: A dispinterface type cannot have an ancestor interface
+DispinterfaceDirectives.dpr(40,103) E2003: Undeclared identifier: 'Missing2'
+DispinterfaceDirectives.dpr(41,33) E2228: A dispinterface type cannot have an ancestor interface
+DispinterfaceDirectives.dpr(42,21) E2003: Undeclared identifier: 'Missing3'
+DispinterfaceDirectives.dpr(46,5) E2228: A dispinterface type cannot have an ancestor interface
+DispinterfaceDirectives.dpr(51,30) E2228: A dispinterface type cannot have an ancestor interface
+DispinterfaceDirectives.dpr(52,3) E2229: A dispinterface type requires an interface identification
+DispinterfaceDirectives.dpr(53,34) E2228: A dispinterface type cannot have an ancestor interface

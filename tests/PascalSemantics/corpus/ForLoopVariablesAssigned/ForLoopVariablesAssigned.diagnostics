@@ -1,0 +1,12 @@
+ForLoopVariablesAssigned.dpr(32,5) E2081: Assignment to FOR-Loop variable 'X'
+ForLoopVariablesAssigned.dpr(34,5) E2081: Assignment to FOR-Loop variable 'Y'
+ForLoopVariablesAssigned.dpr(37,9) E2081: Assignment to FOR-Loop variable 'X'
+ForLoopVariablesAssigned.dpr(38,13) W1015: FOR-Loop variable 'X' cannot be passed as var parameter
+ForLoopVariablesAssigned.dpr(41,5) E2081: Assignment to FOR-Loop variable 'C'
+ForLoopVariablesAssigned.dpr(44,5) E2081: Assignment to FOR-Loop variable 'Z'
+ForLoopVariablesAssigned.dpr(46,5) E2081: Assignment to FOR-Loop variable 'I'
+ForLoopVariablesAssigned.dpr(71,9) E2081: Assignment to FOR-Loop variable 'X'
+ForLoopVariablesAssigned.dpr(72,13) W1015: FOR-Loop variable 'X' cannot be passed as var parameter
+ForLoopVariablesAssigned.dpr(76,5) E2081: Assignment to FOR-Loop variable 'Q'
+ForLoopVariablesAssigned.dpr(79,7) E2081: Assignment to FOR-Loop variable 'W'
+ForLoopVariablesAssigned.dpr(81,26) E2064: Left side cannot be assigned to

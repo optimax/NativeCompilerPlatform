@@ -1,0 +1,37 @@
+BareProcedureNextStatementRead.dpr(18,10) E2029: '(' expected but ';' found
+BareProcedureNextStatementRead.dpr(19,8) E2010: Incompatible types: 'Integer' and 'Char'
+BareProcedureNextStatementRead.dpr(24,10) E2029: '(' expected but ';' found
+BareProcedureNextStatementRead.dpr(25,8) E2010: Incompatible types: 'Integer' and 'Char'
+BareProcedureNextStatementRead.dpr(30,10) E2029: '(' expected but ';' found
+BareProcedureNextStatementRead.dpr(31,8) E2010: Incompatible types: 'Integer' and 'Char'
+BareProcedureNextStatementRead.dpr(36,10) E2029: '(' expected but ';' found
+BareProcedureNextStatementRead.dpr(37,8) E2010: Incompatible types: 'Integer' and 'Char'
+BareProcedureNextStatementRead.dpr(42,13) E2029: '(' expected but ';' found
+BareProcedureNextStatementRead.dpr(42,13) H2243: Expression needs no Initialize/Finalize
+BareProcedureNextStatementRead.dpr(43,3) E2064: Left side cannot be assigned to
+BareProcedureNextStatementRead.dpr(48,11) E2029: '(' expected but ';' found
+BareProcedureNextStatementRead.dpr(48,11) H2243: Expression needs no Initialize/Finalize
+BareProcedureNextStatementRead.dpr(49,3) E2064: Left side cannot be assigned to
+BareProcedureNextStatementRead.dpr(54,13) E2029: '(' expected but ';' found
+BareProcedureNextStatementRead.dpr(54,13) H2243: Expression needs no Initialize/Finalize
+BareProcedureNextStatementRead.dpr(55,3) E2003: Undeclared identifier: 'Missing'
+BareProcedureNextStatementRead.dpr(60,13) E2029: '(' expected but ';' found
+BareProcedureNextStatementRead.dpr(60,13) H2243: Expression needs no Initialize/Finalize
+BareProcedureNextStatementRead.dpr(61,3) E2014: Statement expected, but expression of type 'Integer' found
+BareProcedureNextStatementRead.dpr(66,10) E2029: '(' expected but ';' found
+BareProcedureNextStatementRead.dpr(67,3) E2014: Statement expected, but expression of type 'Integer' found
+BareProcedureNextStatementRead.dpr(72,13) E2029: '(' expected but ';' found
+BareProcedureNextStatementRead.dpr(72,13) H2243: Expression needs no Initialize/Finalize
+BareProcedureNextStatementRead.dpr(74,10) E2010: Incompatible types: 'Integer' and 'Char'
+BareProcedureNextStatementRead.dpr(80,10) E2029: '(' expected but ';' found
+BareProcedureNextStatementRead.dpr(82,10) E2010: Incompatible types: 'Integer' and 'Char'
+BareProcedureNextStatementRead.dpr(88,13) E2029: '(' expected but ';' found
+BareProcedureNextStatementRead.dpr(88,13) H2243: Expression needs no Initialize/Finalize
+BareProcedureNextStatementRead.dpr(89,8) E2008: Incompatible types
+BareProcedureNextStatementRead.dpr(90,10) E2010: Incompatible types: 'Integer' and 'Char'
+BareProcedureNextStatementRead.dpr(95,6) E2029: '(' expected but ';' found
+BareProcedureNextStatementRead.dpr(96,3) E2029: Identifier expected but 'BEGIN' found
+BareProcedureNextStatementRead.dpr(97,10) E2010: Incompatible types: 'Integer' and 'Char'
+BareProcedureNextStatementRead.dpr(102,10) E2029: '(' expected but ';' found
+BareProcedureNextStatementRead.dpr(103,8) E2010: Incompatible types: 'Integer' and 'Char'
+BareProcedureNextStatementRead.dpr(104,10) E2029: '(' expected but ';' found

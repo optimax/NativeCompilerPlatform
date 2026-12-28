@@ -1,0 +1,18 @@
+InlineVariablesTogether.dpr(12,21) E2196: Cannot initialize multiple variables
+InlineVariablesTogether.dpr(13,21) E2196: Cannot initialize multiple variables
+InlineVariablesTogether.dpr(14,20) E2196: Cannot initialize multiple variables
+InlineVariablesTogether.dpr(15,17) E2010: Incompatible types: 'Integer' and 'Char'
+InlineVariablesTogether.dpr(20,16) E2195: Cannot initialize local variables
+InlineVariablesTogether.dpr(21,16) E2195: Cannot initialize local variables
+InlineVariablesTogether.dpr(22,19) E2195: Cannot initialize local variables
+InlineVariablesTogether.dpr(23,15) E2195: Cannot initialize local variables
+InlineVariablesTogether.dpr(30,12) E2196: Cannot initialize multiple variables
+InlineVariablesTogether.dpr(31,21) E2196: Cannot initialize multiple variables
+InlineVariablesTogether.dpr(32,21) E2196: Cannot initialize multiple variables
+InlineVariablesTogether.dpr(33,12) E2196: Cannot initialize multiple variables
+InlineVariablesTogether.dpr(34,15) E2196: Cannot initialize multiple variables
+InlineVariablesTogether.dpr(35,22) E2196: Cannot initialize multiple variables
+InlineVariablesTogether.dpr(38,8) E2010: Incompatible types: 'Integer' and 'Char'
+InlineVariablesTogether.dpr(39,8) E2010: Incompatible types: 'Integer' and 'Char'
+InlineVariablesTogether.dpr(44,14) E2196: Cannot initialize multiple variables
+InlineVariablesTogether.dpr(45,22) E2196: Cannot initialize multiple variables

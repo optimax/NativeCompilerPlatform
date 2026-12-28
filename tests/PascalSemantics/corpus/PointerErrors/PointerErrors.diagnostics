@@ -1,0 +1,3 @@
+PointerErrors.dpr(32,8) E2010: Incompatible types: 'TObject' and 'PInteger'
+PointerErrors.dpr(33,8) E2010: Incompatible types: 'IInterface' and 'Pointer'
+PointerErrors.dpr(34,8) E2010: Incompatible types: 'TEvent' and 'Pointer'

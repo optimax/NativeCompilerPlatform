@@ -1,0 +1,2 @@
+RestSkippedUnit.pas(8,4) E2029: '.' expected but ';' found
+UnitRestSkippedAtEnd.dpr(8,3) F2063: Could not compile used unit 'RestSkippedUnit.pas'

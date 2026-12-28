@@ -1,0 +1,11 @@
+Redeclared.dpr(7,11) E2004: Identifier redeclared: 'Shapes'
+Redeclared.dpr(13,3) E2004: Identifier redeclared: 'Limit'
+Redeclared.dpr(15,3) E2004: Identifier redeclared: 'Total'
+Redeclared.dpr(20,5) E2004: Identifier redeclared: 'Key'
+Redeclared.dpr(25,15) E2252: Method 'Add' with identical parameters already exists
+Redeclared.dpr(27,15) E2254: Overloaded procedure 'Reset' must be marked with the 'overload' directive
+Redeclared.dpr(28,3) E2252: Method 'Reset' with identical parameters already exists
+Redeclared.dpr(40,3) E2004: Identifier redeclared: 'A'
+Redeclared.dpr(44,11) E2004: Identifier redeclared: 'Twice'
+Redeclared.dpr(25,15) E2065: Unsatisfied forward or external declaration: 'TCounter.Add'
+Redeclared.dpr(27,15) E2065: Unsatisfied forward or external declaration: 'TCounter.Reset'

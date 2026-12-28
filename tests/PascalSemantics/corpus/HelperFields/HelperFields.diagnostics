@@ -1,0 +1,9 @@
+HelperFields.dpr(21,5) E2599: Field definition not allowed in helper type
+HelperFields.dpr(22,5) E2599: Field definition not allowed in helper type
+HelperFields.dpr(24,5) E2599: Field definition not allowed in helper type
+HelperFields.dpr(26,5) E2599: Field definition not allowed in helper type
+HelperFields.dpr(35,5) E2599: Field definition not allowed in helper type
+HelperFields.dpr(37,5) E2599: Field definition not allowed in helper type
+HelperFields.dpr(39,5) E2599: Field definition not allowed in helper type
+HelperFields.dpr(44,3) E2029: 'END' expected but 'VAR' found
+HelperFields.dpr(46,6) E2029: '.' expected but ';' found

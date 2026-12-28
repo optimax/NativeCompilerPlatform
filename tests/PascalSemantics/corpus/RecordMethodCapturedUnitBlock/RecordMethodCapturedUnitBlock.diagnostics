@@ -1,0 +1,2 @@
+CapturedUnitBlock.pas(34,1) E2555: Cannot capture symbol 'X'
+RecordMethodCapturedUnitBlock.dpr(9,3) F2063: Could not compile used unit 'CapturedUnitBlock.pas'

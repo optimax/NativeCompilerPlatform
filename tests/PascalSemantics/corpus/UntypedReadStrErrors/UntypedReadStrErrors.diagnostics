@@ -1,0 +1,37 @@
+UntypedReadStrErrors.dpr(34,10) E2055: Illegal type in Read/Readln statement
+UntypedReadStrErrors.dpr(39,8) E2055: Illegal type in Read/Readln statement
+UntypedReadStrErrors.dpr(44,13) E2055: Illegal type in Read/Readln statement
+UntypedReadStrErrors.dpr(45,11) E2055: Illegal type in Read/Readln statement
+UntypedReadStrErrors.dpr(50,10) E2064: Left side cannot be assigned to
+UntypedReadStrErrors.dpr(57,13) E2055: Illegal type in Read/Readln statement
+UntypedReadStrErrors.dpr(62,10) E2055: Illegal type in Read/Readln statement
+UntypedReadStrErrors.dpr(63,10) E2055: Illegal type in Read/Readln statement
+UntypedReadStrErrors.dpr(64,5) E2055: Illegal type in Read/Readln statement
+UntypedReadStrErrors.dpr(65,10) E2055: Illegal type in Read/Readln statement
+UntypedReadStrErrors.dpr(65,21) E2055: Illegal type in Read/Readln statement
+UntypedReadStrErrors.dpr(71,12) E2055: Illegal type in Read/Readln statement
+UntypedReadStrErrors.dpr(79,12) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+UntypedReadStrErrors.dpr(80,13) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+UntypedReadStrErrors.dpr(81,15) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+UntypedReadStrErrors.dpr(82,5) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+UntypedReadStrErrors.dpr(83,13) E2010: Incompatible types: 'TRec' and 'procedure, untyped pointer or untyped parameter'
+UntypedReadStrErrors.dpr(84,12) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+UntypedReadStrErrors.dpr(89,7) E2008: Incompatible types
+UntypedReadStrErrors.dpr(89,10) W1057: Implicit string cast from 'ShortString' to 'string'
+UntypedReadStrErrors.dpr(94,7) E2008: Incompatible types
+UntypedReadStrErrors.dpr(94,12) W1057: Implicit string cast from 'ShortString' to 'string'
+UntypedReadStrErrors.dpr(99,7) E2008: Incompatible types
+UntypedReadStrErrors.dpr(105,5) E2008: Incompatible types
+UntypedReadStrErrors.dpr(105,9) W1057: Implicit string cast from 'ShortString' to 'string'
+UntypedReadStrErrors.dpr(107,5) E2008: Incompatible types
+UntypedReadStrErrors.dpr(107,9) W1057: Implicit string cast from 'ShortString' to 'string'
+UntypedReadStrErrors.dpr(112,7) E2008: Incompatible types
+UntypedReadStrErrors.dpr(118,7) E2008: Incompatible types
+UntypedReadStrErrors.dpr(123,10) E2008: Incompatible types
+UntypedReadStrErrors.dpr(124,10) E2008: Incompatible types
+UntypedReadStrErrors.dpr(125,5) E2008: Incompatible types
+UntypedReadStrErrors.dpr(132,10) E2008: Incompatible types
+UntypedReadStrErrors.dpr(133,13) E2008: Incompatible types
+UntypedReadStrErrors.dpr(134,10) E2008: Incompatible types
+UntypedReadStrErrors.dpr(139,23) E2008: Incompatible types
+UntypedReadStrErrors.dpr(151,7) E2008: Incompatible types

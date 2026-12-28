@@ -1,0 +1,18 @@
+OperatorRecordTypes.dpr(16,47) E2518: Operator 'Add' must take least one 'TR' type in parameters
+OperatorRecordTypes.dpr(21,16) E2518: Operator 'Negative' must take least one 'TR' type in parameters
+OperatorRecordTypes.dpr(22,49) E2518: Operator 'Equal' must take least one 'TR' type in parameters
+OperatorRecordTypes.dpr(24,48) E2521: Operator 'Explicit' must take one 'TR' type in parameter or result type
+OperatorRecordTypes.dpr(25,48) E2518: Operator 'IntDivide' must take least one 'TR' type in parameters
+OperatorRecordTypes.dpr(29,7) E2518: Operator 'Inc' must take least one 'TR' type in parameters
+OperatorRecordTypes.dpr(30,51) E2518: Operator 'LogicalNot' must take least one 'TR' type in parameters
+OperatorRecordTypes.dpr(35,39) E2521: Operator 'Implicit' must take one 'TC' type in parameter or result type
+OperatorRecordTypes.dpr(39,35) E2518: Operator 'Add' must take least one 'TG<T>' type in parameters
+OperatorRecordTypes.dpr(44,49) E2518: Operator 'Add' must take least one 'TOuter.TIn' type in parameters
+OperatorRecordTypes.dpr(146,5) E2435: Class member declarations not allowed in anonymous record or local record type
+OperatorRecordTypes.dpr(146,47) E2518: Operator 'Add' must take least one 'TL' type in parameters
+OperatorRecordTypes.dpr(146,20) E2065: Unsatisfied forward or external declaration: 'TL.Add'
+OperatorRecordTypes.dpr(154,5) E2435: Class member declarations not allowed in anonymous record or local record type
+OperatorRecordTypes.dpr(154,47) E2518: Operator 'Add' must take least one ':1' type in parameters
+OperatorRecordTypes.dpr(155,49) E2518: Operator 'Negative' must take least one ':1' type in parameters
+OperatorRecordTypes.dpr(154,20) E2065: Unsatisfied forward or external declaration: ':1.Add'
+OperatorRecordTypes.dpr(155,20) E2065: Unsatisfied forward or external declaration: ':1.Negative'

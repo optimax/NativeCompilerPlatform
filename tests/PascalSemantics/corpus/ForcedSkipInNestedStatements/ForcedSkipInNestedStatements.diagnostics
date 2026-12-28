@@ -1,0 +1,17 @@
+ForcedSkipInNestedStatements.dpr(19,18) E2029: ')' expected but ',' found
+ForcedSkipInNestedStatements.dpr(27,20) E2029: ')' expected but ',' found
+ForcedSkipInNestedStatements.dpr(30,10) E2010: Incompatible types: 'Integer' and 'Char'
+ForcedSkipInNestedStatements.dpr(38,22) E2029: ')' expected but ',' found
+ForcedSkipInNestedStatements.dpr(41,12) E2010: Incompatible types: 'Integer' and 'Char'
+ForcedSkipInNestedStatements.dpr(43,10) E2010: Incompatible types: 'Integer' and 'Char'
+ForcedSkipInNestedStatements.dpr(50,23) E2029: ')' expected but ',' found
+ForcedSkipInNestedStatements.dpr(52,10) E2010: Incompatible types: 'Integer' and 'Char'
+ForcedSkipInNestedStatements.dpr(59,20) E2029: ')' expected but ',' found
+ForcedSkipInNestedStatements.dpr(63,10) E2010: Incompatible types: 'Integer' and 'Char'
+ForcedSkipInNestedStatements.dpr(70,20) E2029: ')' expected but ',' found
+ForcedSkipInNestedStatements.dpr(72,7) E2066: Missing operator or semicolon
+ForcedSkipInNestedStatements.dpr(72,22) E2010: Incompatible types: 'Integer' and 'Char'
+ForcedSkipInNestedStatements.dpr(73,12) E2010: Incompatible types: 'Integer' and 'Char'
+ForcedSkipInNestedStatements.dpr(75,10) E2010: Incompatible types: 'Integer' and 'Char'
+ForcedSkipInNestedStatements.dpr(80,8) E2010: Incompatible types: 'Integer' and 'Char'
+ForcedSkipInNestedStatements.dpr(85,8) E2010: Incompatible types: 'Integer' and 'Char'

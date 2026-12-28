@@ -1,0 +1,72 @@
+// Configures the WebLingo Forum database for Native Compiler Platform: title, description,
+// brand colors, main category, and discussion boards. Safe to re-run idempotently.
+//
+//   weblingo run ncp.wlg address=https://forum.nativecompiler.org mailFrom="Native Compiler Platform Forum <forum@nativecompiler.org>"
+
+param database = "forum";
+param address = null;
+param mailFrom = null;
+
+import { writeLn } from "std:console";
+import { Database } from "std:db";
+import administration from "../base/site/lib/administration.wlg";
+import schema from "../base/site/lib/schema.wlg";
+
+const boards = [
+    ["Announcements",
+     "Official release announcements, roadmap updates, and preview build notes."],
+    ["Native C# (ncs)",
+     "Questions, code, benchmarks, and feedback for the Native C# compiler and NativeCore runtime."],
+    ["Native Pascal (npas)",
+     "Questions, Delphi 13 compatibility notes, partial classes, and RTL discussion for npas."],
+    ["Cross-Language & Platform",
+     "C#/Pascal .nlib and DLL interop, ncp mixed builds, Linux/macOS/Win32 targets, and debug info."],
+    ["Bug Reports",
+     "Compiler, runtime, or installer issues: include compiler version, --platform, and a minimal reproducer."],
+    ["Ideas & Roadmap",
+     "Feature proposals, language extensions, and ideas for future releases."]
+];
+
+using (var db = await Database.open(database)) {
+    var version = await schema.versionOf(db);
+    if (version != schema.version) {
+        throw new Error(
+            $"Forum database '{database}' is at version {version}, not {schema.version}: run ../base/setup/setup.wlg first.");
+    }
+
+    var values = {
+        "name": "Native Compiler Platform Forum",
+        "description": "Discussion, support, and feedback for Native C# (ncs), Native Pascal (npas), and NCP",
+        "colors": {
+            "accent": "#1f5e7a", "accentText": "#ffffff", "background": "#ffffff", "surface": "#ffffff",
+            "text": "#1b2430", "muted": "#55606e", "border": "#dae2ea"
+        }
+    };
+    if (address != null) {
+        values["address"] = address;
+    }
+    if (mailFrom != null) {
+        values["mailFrom"] = mailFrom;
+    }
+    await administration.saveSettings(db, values);
+
+    var categories = await db.query(
+        "SELECT id, name, sort_order FROM categories ORDER BY sort_order, id");
+    if (categories.length == 0) {
+        throw new Error($"Forum database '{database}' has no category: run ../base/setup/setup.wlg first.");
+    }
+    var category = categories[0];
+    if (category["name"] == "General") {
+        await administration.changeCategory(db, category["id"], "Native Compiler Platform", category["sort_order"]);
+        writeLn("Renamed category General to Native Compiler Platform.");
+    }
+
+    var names = (await db.query("SELECT name FROM boards")).map(row => row["name"]);
+    foreach (var board in boards) {
+        if (!names.contains(board[0])) {
+            await administration.makeBoard(db, category["id"], board[0], board[1]);
+            writeLn($"Created board {board[0]}.");
+        }
+    }
+    writeLn($"Configured database '{database}' for Native Compiler Platform Forum.");
+}

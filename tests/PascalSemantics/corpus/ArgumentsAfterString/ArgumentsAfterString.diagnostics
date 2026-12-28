@@ -1,0 +1,2 @@
+ArgumentsAfterString.dpr(10,11) E2052: Unterminated string
+ArgumentsAfterString.dpr(11,3) E2029: ',' or ')' expected but identifier 'WriteLn' found

@@ -1,0 +1,10 @@
+ConditionalNotConstant.dpr(12,8) E2026: Constant expression expected
+ConditionalNotConstant.dpr(13,8) E2026: Constant expression expected
+ConditionalNotConstant.dpr(14,8) E2026: Constant expression expected
+ConditionalNotConstant.dpr(15,17) E2026: Constant expression expected
+ConditionalNotConstant.dpr(22,15) E2026: Constant expression expected
+ConditionalNotConstant.dpr(24,26) E2010: Incompatible types: 'Integer' and 'Double'
+ConditionalNotConstant.dpr(25,26) E2010: Incompatible types: 'Integer' and 'Double'
+ConditionalNotConstant.dpr(27,26) E2010: Incompatible types: 'string' and 'Integer'
+ConditionalNotConstant.dpr(28,26) E2010: Incompatible types: 'string' and 'Integer'
+ConditionalNotConstant.dpr(35,32) E2026: Constant expression expected

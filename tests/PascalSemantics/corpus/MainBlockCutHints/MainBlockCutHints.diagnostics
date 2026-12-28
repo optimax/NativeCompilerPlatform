@@ -1,0 +1,6 @@
+MainBlockCutHints.dpr(34,3) H2077: Value assigned to 'I' never used
+MainBlockCutHints.dpr(31,11) W1037: FOR-Loop variable 'L' may be undefined after loop
+MainBlockCutHints.dpr(27,3) H2077: Value assigned to 'I' never used
+MainBlockCutHints.dpr(33,13) W1036: Variable 'U' might not have been initialized
+MainBlockCutHints.dpr(36,3) H2164: Variable 'K' is declared but never used in 'MainBlockCutHints'
+MainBlockCutHints.dpr(36,3) E2029: 'END' expected but ')' found

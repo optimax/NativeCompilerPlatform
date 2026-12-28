@@ -1,0 +1,26 @@
+# The names of Delphi's Winapi.Imm that the VCL names, Delphi's names (TO-DO-PAS "Compile VCL: The Other Windows
+# Units the VCL Uses"); what each needs is declared with it.
+
+CFS_POINT
+HIMC
+IME_CMODE_ALPHANUMERIC
+IME_CMODE_FULLSHAPE
+IME_CMODE_KATAKANA
+IME_CMODE_LANGUAGE
+IME_CMODE_NATIVE
+ImmAssociateContextEx
+ImmGetCompositionString
+ImmGetContext
+ImmGetConversionStatus
+ImmIsIME
+ImmNotifyIME
+ImmReleaseContext
+ImmSetCompositionFont
+ImmSetCompositionWindow
+ImmSetConversionStatus
+ImmSetOpenStatus
+NI_COMPOSITIONSTR
+PCompositionForm
+TCompositionForm
+IACE_DEFAULT
+IACE_IGNORENOCONTEXT

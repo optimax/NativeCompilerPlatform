@@ -1,0 +1,53 @@
+ExtraArgumentInParentheses.dpr(30,20) E2029: ')' expected but ',' found
+ExtraArgumentInParentheses.dpr(31,5) E2066: Missing operator or semicolon
+ExtraArgumentInParentheses.dpr(34,5) E2029: 'END' expected but ')' found
+ExtraArgumentInParentheses.dpr(41,20) E2029: ')' expected but ',' found
+ExtraArgumentInParentheses.dpr(42,5) E2066: Missing operator or semicolon
+ExtraArgumentInParentheses.dpr(45,5) E2029: 'END' expected but ')' found
+ExtraArgumentInParentheses.dpr(52,20) E2029: ')' expected but ',' found
+ExtraArgumentInParentheses.dpr(53,5) E2029: ')' expected but identifier 'I' found
+ExtraArgumentInParentheses.dpr(54,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentInParentheses.dpr(63,20) E2029: ')' expected but ',' found
+ExtraArgumentInParentheses.dpr(67,5) E2029: 'END' expected but ')' found
+ExtraArgumentInParentheses.dpr(74,19) E2029: ')' expected but ',' found
+ExtraArgumentInParentheses.dpr(75,5) E2066: Missing operator or semicolon
+ExtraArgumentInParentheses.dpr(78,5) E2029: 'END' expected but ')' found
+ExtraArgumentInParentheses.dpr(85,17) E2029: ')' expected but ',' found
+ExtraArgumentInParentheses.dpr(86,5) E2029: ')' expected but identifier 'I' found
+ExtraArgumentInParentheses.dpr(87,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentInParentheses.dpr(95,18) E2029: ')' expected but ',' found
+ExtraArgumentInParentheses.dpr(96,5) E2029: ')' expected but identifier 'I' found
+ExtraArgumentInParentheses.dpr(97,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentInParentheses.dpr(105,13) E2029: ')' expected but ',' found
+ExtraArgumentInParentheses.dpr(106,5) E2029: ')' expected but identifier 'I' found
+ExtraArgumentInParentheses.dpr(107,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentInParentheses.dpr(115,23) E2029: ')' expected but ',' found
+ExtraArgumentInParentheses.dpr(116,5) E2029: ',' or ')' expected but identifier 'I' found
+ExtraArgumentInParentheses.dpr(117,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentInParentheses.dpr(127,21) E2029: ')' expected but ',' found
+ExtraArgumentInParentheses.dpr(128,5) E2029: ')' expected but identifier 'I' found
+ExtraArgumentInParentheses.dpr(132,5) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentInParentheses.dpr(133,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentInParentheses.dpr(138,17) E2029: ')' expected but ',' found
+ExtraArgumentInParentheses.dpr(139,5) E2029: ')' expected but identifier 'I' found
+ExtraArgumentInParentheses.dpr(140,5) E2026: Constant expression expected
+ExtraArgumentInParentheses.dpr(142,16) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentInParentheses.dpr(144,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentInParentheses.dpr(149,33) E2029: ')' expected but ',' found
+ExtraArgumentInParentheses.dpr(150,5) E2029: ')' expected but identifier 'I' found
+ExtraArgumentInParentheses.dpr(151,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentInParentheses.dpr(160,21) E2029: ')' expected but ',' found
+ExtraArgumentInParentheses.dpr(161,5) E2066: Missing operator or semicolon
+ExtraArgumentInParentheses.dpr(162,5) E2008: Incompatible types
+ExtraArgumentInParentheses.dpr(163,5) E2012: Type of expression must be BOOLEAN
+ExtraArgumentInParentheses.dpr(171,18) E2029: ')' expected but ',' found
+ExtraArgumentInParentheses.dpr(172,5) E2066: Missing operator or semicolon
+ExtraArgumentInParentheses.dpr(173,5) E2008: Incompatible types
+ExtraArgumentInParentheses.dpr(174,5) E2012: Type of expression must be BOOLEAN
+ExtraArgumentInParentheses.dpr(182,15) E2029: ')' expected but ',' found
+ExtraArgumentInParentheses.dpr(183,5) E2029: ')' expected but identifier 'I' found
+ExtraArgumentInParentheses.dpr(193,88) E2003: Undeclared identifier: 'IfParenName'
+ExtraArgumentInParentheses.dpr(194,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentInParentheses.dpr(195,4) E2671: Record, object, class type, or type helper required
+ExtraArgumentInParentheses.dpr(197,1) E2029: 'END' expected but end of file found
+ExtraArgumentInParentheses.dpr(197,1) E2029: ';' expected but end of file found

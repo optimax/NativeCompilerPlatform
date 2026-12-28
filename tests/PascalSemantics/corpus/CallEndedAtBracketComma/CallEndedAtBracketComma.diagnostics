@@ -1,0 +1,40 @@
+CallEndedAtBracketComma.dpr(21,5) E2029: ',' or ')' expected but ']' found
+CallEndedAtBracketComma.dpr(23,5) E2029: 'END' expected but ')' found
+CallEndedAtBracketComma.dpr(31,5) E2029: ',' or ')' expected but ']' found
+CallEndedAtBracketComma.dpr(33,5) E2029: 'END' expected but ']' found
+CallEndedAtBracketComma.dpr(41,5) E2029: ')' expected but ']' found
+CallEndedAtBracketComma.dpr(45,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtBracketComma.dpr(51,5) E2029: ')' expected but ']' found
+CallEndedAtBracketComma.dpr(56,5) E2066: Missing operator or semicolon
+CallEndedAtBracketComma.dpr(59,5) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtBracketComma.dpr(60,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtBracketComma.dpr(66,5) E2029: ',' or ')' expected but ']' found
+CallEndedAtBracketComma.dpr(69,5) E2029: ',' or ')' expected but ':=' found
+CallEndedAtBracketComma.dpr(70,5) E2066: Missing operator or semicolon
+CallEndedAtBracketComma.dpr(71,5) E2014: Statement expected, but expression of type 'Char' found
+CallEndedAtBracketComma.dpr(72,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtBracketComma.dpr(78,5) E2029: ',' or ')' expected but 'THEN' found
+CallEndedAtBracketComma.dpr(81,5) E2029: ',' or ')' expected but ':=' found
+CallEndedAtBracketComma.dpr(82,5) E2066: Missing operator or semicolon
+CallEndedAtBracketComma.dpr(83,5) E2014: Statement expected, but expression of type 'Char' found
+CallEndedAtBracketComma.dpr(84,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtBracketComma.dpr(90,5) E2029: ',' or ')' expected but ']' found
+CallEndedAtBracketComma.dpr(95,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtBracketComma.dpr(101,5) E2029: ',' or ')' expected but ']' found
+CallEndedAtBracketComma.dpr(104,5) E2029: ',' or ')' expected but ']' found
+CallEndedAtBracketComma.dpr(110,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtBracketComma.dpr(116,5) E2029: ',' or ')' expected but ']' found
+CallEndedAtBracketComma.dpr(119,5) E2029: ',' or ')' expected but ';' found
+CallEndedAtBracketComma.dpr(120,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtBracketComma.dpr(126,5) E2029: ')' expected but ']' found
+CallEndedAtBracketComma.dpr(128,5) E2066: Missing operator or semicolon
+CallEndedAtBracketComma.dpr(131,5) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtBracketComma.dpr(132,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtBracketComma.dpr(138,5) E2029: ')' expected but 'THEN' found
+CallEndedAtBracketComma.dpr(141,5) E2066: Missing operator or semicolon
+CallEndedAtBracketComma.dpr(144,5) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtBracketComma.dpr(145,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtBracketComma.dpr(150,13) E2029: ',' or ')' expected but ']' found
+CallEndedAtBracketComma.dpr(156,13) E2029: ',' or ')' expected but ']' found
+CallEndedAtBracketComma.dpr(157,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtBracketComma.dpr(163,8) E2010: Incompatible types: 'Integer' and 'Char'

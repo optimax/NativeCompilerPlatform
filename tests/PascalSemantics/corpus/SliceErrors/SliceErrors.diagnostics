@@ -1,0 +1,31 @@
+SliceErrors.dpr(42,3) E2193: Slice standard function only allowed as open array argument
+SliceErrors.dpr(43,11) E2003: Undeclared identifier: 'Missing1'
+SliceErrors.dpr(48,3) E2193: Slice standard function only allowed as open array argument
+SliceErrors.dpr(49,3) E2193: Slice standard function only allowed as open array argument
+SliceErrors.dpr(50,3) E2193: Slice standard function only allowed as open array argument
+SliceErrors.dpr(51,3) E2193: Slice standard function only allowed as open array argument
+SliceErrors.dpr(52,3) E2193: Slice standard function only allowed as open array argument
+SliceErrors.dpr(53,11) E2003: Undeclared identifier: 'Missing2'
+SliceErrors.dpr(58,8) E2193: Slice standard function only allowed as open array argument
+SliceErrors.dpr(59,8) E2193: Slice standard function only allowed as open array argument
+SliceErrors.dpr(60,8) E2193: Slice standard function only allowed as open array argument
+SliceErrors.dpr(62,15) E2193: Slice standard function only allowed as open array argument
+SliceErrors.dpr(63,8) E2193: Slice standard function only allowed as open array argument
+SliceErrors.dpr(64,11) E2193: Slice standard function only allowed as open array argument
+SliceErrors.dpr(65,11) E2193: Slice standard function only allowed as open array argument
+SliceErrors.dpr(66,6) E2193: Slice standard function only allowed as open array argument
+SliceErrors.dpr(67,14) E2193: Slice standard function only allowed as open array argument
+SliceErrors.dpr(68,15) E2193: Slice standard function only allowed as open array argument
+SliceErrors.dpr(69,10) E2193: Slice standard function only allowed as open array argument
+SliceErrors.dpr(70,11) E2003: Undeclared identifier: 'Missing3'
+SliceErrors.dpr(75,8) E2193: Slice standard function only allowed as open array argument
+SliceErrors.dpr(76,3) E2193: Slice standard function only allowed as open array argument
+SliceErrors.dpr(77,13) E2029: '(' expected but ')' found
+SliceErrors.dpr(78,11) E2003: Undeclared identifier: 'Missing4'
+SliceErrors.dpr(83,3) E2193: Slice standard function only allowed as open array argument
+SliceErrors.dpr(89,14) E2029: Expression expected but ')' found
+SliceErrors.dpr(90,8) E2035: Not enough actual parameters
+SliceErrors.dpr(91,14) E2003: Undeclared identifier: 'Nope2'
+SliceErrors.dpr(92,11) E2003: Undeclared identifier: 'Missing6'
+SliceErrors.dpr(97,18) E2029: ')' expected but ',' found
+SliceErrors.dpr(103,18) E2029: ')' expected but ',' found

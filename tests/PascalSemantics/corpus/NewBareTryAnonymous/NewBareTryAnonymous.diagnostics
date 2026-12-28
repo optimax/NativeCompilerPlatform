@@ -1,0 +1,6 @@
+NewBareTryAnonymous.dpr(21,10) E2029: '(' expected but ';' found
+NewBareTryAnonymous.dpr(22,7) E2029: Identifier expected but 'TRY' found
+NewBareTryAnonymous.dpr(22,7) E2029: 'END' expected but 'TRY' found
+NewBareTryAnonymous.dpr(22,7) E2029: ';' expected but 'TRY' found
+NewBareTryAnonymous.dpr(25,10) E2029: '.' expected but ';' found
+NewBareTryAnonymous.dpr(27,8) W1011: Text after final 'END.' - ignored by compiler

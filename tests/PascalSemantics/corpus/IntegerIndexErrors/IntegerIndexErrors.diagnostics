@@ -1,0 +1,65 @@
+IntegerIndexErrors.dpr(68,10) E2010: Incompatible types: 'Int64' and 'Char'
+IntegerIndexErrors.dpr(69,10) E2010: Incompatible types: 'Int64' and 'Char'
+IntegerIndexErrors.dpr(70,10) E2010: Incompatible types: 'Int64' and 'AnsiChar'
+IntegerIndexErrors.dpr(71,10) E2010: Incompatible types: 'Int64' and 'Double'
+IntegerIndexErrors.dpr(72,10) E2010: Incompatible types: 'Int64' and 'Boolean'
+IntegerIndexErrors.dpr(73,10) E2010: Incompatible types: 'Int64' and 'Boolean'
+IntegerIndexErrors.dpr(74,10) E2010: Incompatible types: 'Int64' and 'TColor'
+IntegerIndexErrors.dpr(75,10) E2010: Incompatible types: 'Int64' and 'TColor'
+IntegerIndexErrors.dpr(76,10) E2010: Incompatible types: 'Int64' and 'Pointer'
+IntegerIndexErrors.dpr(77,10) E2010: Incompatible types: 'Int64' and 'string'
+IntegerIndexErrors.dpr(78,10) E2010: Incompatible types: 'Int64' and 'TObj'
+IntegerIndexErrors.dpr(79,10) E2010: Incompatible types: 'Int64' and 'Variant'
+IntegerIndexErrors.dpr(80,10) E2010: Incompatible types: 'Int64' and 'OleVariant'
+IntegerIndexErrors.dpr(81,10) E2010: Incompatible types: 'Int64' and 'procedure, untyped pointer or untyped parameter'
+IntegerIndexErrors.dpr(82,10) E2035: Not enough actual parameters
+IntegerIndexErrors.dpr(83,10) E2010: Incompatible types: 'Int64' and 'procedure, untyped pointer or untyped parameter'
+IntegerIndexErrors.dpr(84,10) E1012: Constant expression violates subrange bounds
+IntegerIndexErrors.dpr(85,10) E1012: Constant expression violates subrange bounds
+IntegerIndexErrors.dpr(86,10) E1012: Constant expression violates subrange bounds
+IntegerIndexErrors.dpr(87,14) E2010: Incompatible types: 'Int64' and 'Char'
+IntegerIndexErrors.dpr(88,11) E2010: Incompatible types: 'Int64' and 'Char'
+IntegerIndexErrors.dpr(89,11) E2010: Incompatible types: 'Int64' and 'Char'
+IntegerIndexErrors.dpr(90,5) E2010: Incompatible types: 'Int64' and 'Char'
+IntegerIndexErrors.dpr(103,10) E2010: Incompatible types: 'Integer' and 'Char'
+IntegerIndexErrors.dpr(104,10) E2010: Incompatible types: 'Integer' and 'Char'
+IntegerIndexErrors.dpr(105,10) E2010: Incompatible types: 'Integer' and 'Double'
+IntegerIndexErrors.dpr(106,10) E2010: Incompatible types: 'Integer' and 'Boolean'
+IntegerIndexErrors.dpr(107,10) E2010: Incompatible types: 'Integer' and 'TColor'
+IntegerIndexErrors.dpr(108,10) E2010: Incompatible types: 'Integer' and 'string'
+IntegerIndexErrors.dpr(109,10) E2010: Incompatible types: 'Integer' and 'Variant'
+IntegerIndexErrors.dpr(110,10) E2010: Incompatible types: 'Integer' and 'OleVariant'
+IntegerIndexErrors.dpr(111,10) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+IntegerIndexErrors.dpr(112,10) E2157: Element 0 inaccessible - use 'Length' or 'SetLength'
+IntegerIndexErrors.dpr(113,10) E1012: Constant expression violates subrange bounds
+IntegerIndexErrors.dpr(114,10) E1012: Constant expression violates subrange bounds
+IntegerIndexErrors.dpr(115,10) E1012: Constant expression violates subrange bounds
+IntegerIndexErrors.dpr(116,5) E2010: Incompatible types: 'Integer' and 'Char'
+IntegerIndexErrors.dpr(117,11) E2010: Incompatible types: 'Integer' and 'Char'
+IntegerIndexErrors.dpr(118,11) E2010: Incompatible types: 'Integer' and 'Boolean'
+IntegerIndexErrors.dpr(119,11) E2157: Element 0 inaccessible - use 'Length' or 'SetLength'
+IntegerIndexErrors.dpr(120,11) E1012: Constant expression violates subrange bounds
+IntegerIndexErrors.dpr(121,10) E2010: Incompatible types: 'Integer' and 'Char'
+IntegerIndexErrors.dpr(122,10) E2157: Element 0 inaccessible - use 'Length' or 'SetLength'
+IntegerIndexErrors.dpr(123,12) E2010: Incompatible types: 'Integer' and 'Char'
+IntegerIndexErrors.dpr(124,12) E2010: Incompatible types: 'Integer' and 'Char'
+IntegerIndexErrors.dpr(125,11) E2010: Incompatible types: 'Integer' and 'Char'
+IntegerIndexErrors.dpr(126,14) E2010: Incompatible types: 'Integer' and 'Char'
+IntegerIndexErrors.dpr(127,14) E2010: Incompatible types: 'Integer' and 'Char'
+IntegerIndexErrors.dpr(137,12) E2010: Incompatible types: 'Byte' and 'Char'
+IntegerIndexErrors.dpr(138,12) E2010: Incompatible types: 'Byte' and 'Boolean'
+IntegerIndexErrors.dpr(139,12) W1012: Constant expression violates subrange bounds
+IntegerIndexErrors.dpr(140,12) W1012: Constant expression violates subrange bounds
+IntegerIndexErrors.dpr(141,12) W1012: Constant expression violates subrange bounds
+IntegerIndexErrors.dpr(142,13) E2010: Incompatible types: 'Integer' and 'Char'
+IntegerIndexErrors.dpr(143,13) W1012: Constant expression violates subrange bounds
+IntegerIndexErrors.dpr(144,13) W1012: Constant expression violates subrange bounds
+IntegerIndexErrors.dpr(145,14) E2010: Incompatible types: 'Integer' and 'Char'
+IntegerIndexErrors.dpr(151,11) E2010: Incompatible types: 'Int64' and 'Char'
+IntegerIndexErrors.dpr(152,11) E2010: Incompatible types: 'Int64' and 'Boolean'
+IntegerIndexErrors.dpr(153,11) E2010: Incompatible types: 'Int64' and 'Variant'
+IntegerIndexErrors.dpr(154,11) E2010: Incompatible types: 'Int64' and 'Double'
+IntegerIndexErrors.dpr(155,11) E2010: Incompatible types: 'Int64' and 'Char'
+IntegerIndexErrors.dpr(156,11) W1012: Constant expression violates subrange bounds
+IntegerIndexErrors.dpr(159,10) E2010: Incompatible types: 'Integer' and 'Char'
+IntegerIndexErrors.dpr(160,10) E2010: Incompatible types: 'Integer' and 'Variant'

@@ -1,0 +1,10 @@
+RoutineAmongStatements.dpr(15,11) E2070: Unknown directive: 'B'
+RoutineAmongStatements.dpr(19,8) E2010: Incompatible types: 'Integer' and 'Char'
+RoutineAmongStatements.dpr(20,8) E2003: Undeclared identifier: 'Missing1'
+RoutineAmongStatements.dpr(22,8) E2003: Undeclared identifier: 'Missing2'
+RoutineAmongStatements.dpr(23,11) E2070: Unknown directive: 'C'
+RoutineAmongStatements.dpr(25,8) E2010: Incompatible types: 'Integer' and 'Char'
+RoutineAmongStatements.dpr(28,8) E2010: Incompatible types: 'Integer' and 'Char'
+RoutineAmongStatements.dpr(29,4) E2671: Record, object, class type, or type helper required
+RoutineAmongStatements.dpr(31,1) E2029: 'END' expected but end of file found
+RoutineAmongStatements.dpr(31,1) E2029: ';' expected but end of file found

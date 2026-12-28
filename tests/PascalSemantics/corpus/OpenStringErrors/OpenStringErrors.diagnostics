@@ -1,0 +1,16 @@
+OpenStringErrors.dpr(54,8) E2197: Constant object cannot be passed as var parameter
+OpenStringErrors.dpr(77,8) E2010: Incompatible types: 'OpenString' and 'TRec'
+OpenStringErrors.dpr(78,8) E2010: Incompatible types: 'OpenString' and 'string'
+OpenStringErrors.dpr(79,8) E2010: Incompatible types: 'OpenString' and 'AnsiString'
+OpenStringErrors.dpr(80,8) E2010: Incompatible types: 'OpenString' and 'Integer'
+OpenStringErrors.dpr(81,8) E2010: Incompatible types: 'OpenString' and 'array[0..10] of AnsiChar'
+OpenStringErrors.dpr(82,12) E2010: Incompatible types: 'OpenString' and 'string'
+OpenStringErrors.dpr(83,8) E2192: Constants cannot be used as open array arguments
+OpenStringErrors.dpr(84,8) E2192: Constants cannot be used as open array arguments
+OpenStringErrors.dpr(85,8) E2197: Constant object cannot be passed as var parameter
+OpenStringErrors.dpr(86,8) E2036: Variable required
+OpenStringErrors.dpr(87,8) E2036: Variable required
+OpenStringErrors.dpr(88,8) E2197: Constant object cannot be passed as var parameter
+OpenStringErrors.dpr(89,11) E2033: Types of actual and formal var parameters must be identical: ShortString and TS10
+OpenStringErrors.dpr(90,10) E2033: Types of actual and formal var parameters must be identical: TS10 and ShortString
+OpenStringErrors.dpr(91,14) E2033: Types of actual and formal var parameters must be identical: ShortString and TS10

@@ -1,0 +1,5 @@
+VariantToCharacter.dpr(18,8) E2010: Incompatible types: 'Char' and 'Variant'
+VariantToCharacter.dpr(19,8) E2010: Incompatible types: 'AnsiChar' and 'Variant'
+VariantToCharacter.dpr(20,8) E2010: Incompatible types: 'Char' and 'Variant'
+VariantToCharacter.dpr(21,12) E2010: Incompatible types: 'Char' and 'Variant'
+VariantToCharacter.dpr(22,16) E2010: Incompatible types: 'AnsiChar' and 'Variant'

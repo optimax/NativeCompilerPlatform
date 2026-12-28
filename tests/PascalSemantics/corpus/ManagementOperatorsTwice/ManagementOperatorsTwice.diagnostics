@@ -1,0 +1,10 @@
+ManagementOperatorsTwice.dpr(24,7) E2647: Multiple Finalize operator found in TFin
+ManagementOperatorsTwice.dpr(17,7) E2254: Overloaded procedure '&op_Finalize' must be marked with the 'overload' directive
+ManagementOperatorsTwice.dpr(30,30) E2646: Multiple Initialize operator found in TSame
+ManagementOperatorsTwice.dpr(31,3) E2252: Method 'Initialize' with identical parameters already exists
+ManagementOperatorsTwice.dpr(36,49) E2644: The parameter of Initialize operator must be a out parameter of the container type
+ManagementOperatorsTwice.dpr(42,46) E2646: Multiple Initialize operator found in TOut
+ManagementOperatorsTwice.dpr(43,3) E2252: Method 'Initialize' with identical parameters already exists
+ManagementOperatorsTwice.dpr(89,8) E2010: Incompatible types: 'Integer' and 'Char'
+ManagementOperatorsTwice.dpr(30,20) E2065: Unsatisfied forward or external declaration: 'TSame.Initialize'
+ManagementOperatorsTwice.dpr(42,20) E2065: Unsatisfied forward or external declaration: 'TOut.Initialize'

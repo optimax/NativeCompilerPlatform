@@ -1,0 +1,3 @@
+MethodArguments.dpr(85,15) E2035: Not enough actual parameters
+MethodArguments.dpr(86,18) E2035: Not enough actual parameters
+MethodArguments.dpr(87,8) E2251: Ambiguous overloaded call to 'Both'

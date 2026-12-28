@@ -1,0 +1,39 @@
+TypeNameAsValue.dpr(29,12) E2029: '(' expected but ';' found
+TypeNameAsValue.dpr(30,2) E2010: Incompatible types: 'Boolean' and 'TRec'
+TypeNameAsValue.dpr(31,8) E2010: Incompatible types: 'Integer' and 'Char'
+TypeNameAsValue.dpr(36,13) E2029: '(' expected but ';' found
+TypeNameAsValue.dpr(37,2) E2010: Incompatible types: 'Integer' and 'TEnum'
+TypeNameAsValue.dpr(38,8) E2010: Incompatible types: 'Integer' and 'Char'
+TypeNameAsValue.dpr(43,12) E2029: '(' expected but ';' found
+TypeNameAsValue.dpr(44,3) E2066: Missing operator or semicolon
+TypeNameAsValue.dpr(45,8) E2010: Incompatible types: 'Integer' and 'Char'
+TypeNameAsValue.dpr(50,15) E2029: '(' expected but ';' found
+TypeNameAsValue.dpr(51,3) E2066: Missing operator or semicolon
+TypeNameAsValue.dpr(52,8) E2010: Incompatible types: 'Integer' and 'Char'
+TypeNameAsValue.dpr(57,12) E2029: '(' expected but ';' found
+TypeNameAsValue.dpr(57,20) E2010: Incompatible types: 'Integer' and 'Char'
+TypeNameAsValue.dpr(58,8) E2010: Incompatible types: 'Integer' and 'Char'
+TypeNameAsValue.dpr(63,13) E2029: '(' expected but ';' found
+TypeNameAsValue.dpr(64,3) E2066: Missing operator or semicolon
+TypeNameAsValue.dpr(65,8) E2010: Incompatible types: 'Integer' and 'Char'
+TypeNameAsValue.dpr(70,13) E2029: '(' expected but '=' found
+TypeNameAsValue.dpr(71,8) E2010: Incompatible types: 'Integer' and 'Char'
+TypeNameAsValue.dpr(72,8) E2010: Incompatible types: 'Integer' and 'Char'
+TypeNameAsValue.dpr(77,14) E2029: '(' expected but '=' found
+TypeNameAsValue.dpr(85,16) E2029: '(' expected but ';' found
+TypeNameAsValue.dpr(86,2) E2015: Operator not applicable to this operand type
+TypeNameAsValue.dpr(87,8) E2010: Incompatible types: 'Integer' and 'Char'
+TypeNameAsValue.dpr(92,14) E2029: '(' expected but '+' found
+TypeNameAsValue.dpr(93,8) E2010: Incompatible types: 'Integer' and 'Char'
+TypeNameAsValue.dpr(94,8) E2010: Incompatible types: 'Integer' and 'Char'
+TypeNameAsValue.dpr(99,32) E2029: '(' expected but ';' found
+TypeNameAsValue.dpr(100,3) E2066: Missing operator or semicolon
+TypeNameAsValue.dpr(101,8) E2010: Incompatible types: 'Integer' and 'Char'
+TypeNameAsValue.dpr(106,8) E2010: Incompatible types: 'Integer' and 'Char'
+TypeNameAsValue.dpr(108,1) E2029: '(' expected but 'END' found
+TypeNameAsValue.dpr(112,15) E2029: '(' expected but ';' found
+TypeNameAsValue.dpr(112,23) E2010: Incompatible types: 'Integer' and 'Char'
+TypeNameAsValue.dpr(113,8) E2010: Incompatible types: 'Integer' and 'Char'
+TypeNameAsValue.dpr(117,12) E2029: '(' expected but ';' found
+TypeNameAsValue.dpr(118,2) E2010: Incompatible types: 'Boolean' and 'TRec'
+TypeNameAsValue.dpr(119,8) E2010: Incompatible types: 'Integer' and 'Char'

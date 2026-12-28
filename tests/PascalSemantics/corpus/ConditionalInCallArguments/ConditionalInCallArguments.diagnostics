@@ -1,0 +1,24 @@
+ConditionalInCallArguments.dpr(17,23) E2029: ')' expected but ',' found
+ConditionalInCallArguments.dpr(18,5) E2029: ')' expected but ']' found
+ConditionalInCallArguments.dpr(19,5) E2066: Missing operator or semicolon
+ConditionalInCallArguments.dpr(27,8) E2010: Incompatible types: 'Integer' and 'Char'
+ConditionalInCallArguments.dpr(32,23) E2029: ')' expected but ',' found
+ConditionalInCallArguments.dpr(33,5) E2029: ')' expected but ']' found
+ConditionalInCallArguments.dpr(34,5) E2066: Missing operator or semicolon
+ConditionalInCallArguments.dpr(40,5) E2029: ',' or ')' expected but ';' found
+ConditionalInCallArguments.dpr(41,8) E2010: Incompatible types: 'Integer' and 'Char'
+ConditionalInCallArguments.dpr(46,26) E2029: ')' expected but ',' found
+ConditionalInCallArguments.dpr(47,5) E2029: ')' expected but ']' found
+ConditionalInCallArguments.dpr(48,5) E2066: Missing operator or semicolon
+ConditionalInCallArguments.dpr(56,8) E2010: Incompatible types: 'Integer' and 'Char'
+ConditionalInCallArguments.dpr(61,22) E2029: ')' expected but ',' found
+ConditionalInCallArguments.dpr(62,5) E2029: ')' expected but ']' found
+ConditionalInCallArguments.dpr(63,5) E2066: Missing operator or semicolon
+ConditionalInCallArguments.dpr(69,5) E2029: ')' expected but ';' found
+ConditionalInCallArguments.dpr(70,8) E2010: Incompatible types: 'Integer' and 'Char'
+ConditionalInCallArguments.dpr(75,24) E2029: ')' expected but ',' found
+ConditionalInCallArguments.dpr(76,5) E2029: ')' expected but ']' found
+ConditionalInCallArguments.dpr(77,5) E2066: Missing operator or semicolon
+ConditionalInCallArguments.dpr(83,5) E2029: ')' expected but ';' found
+ConditionalInCallArguments.dpr(84,8) E2010: Incompatible types: 'Integer' and 'Char'
+ConditionalInCallArguments.dpr(89,8) E2010: Incompatible types: 'Integer' and 'Char'

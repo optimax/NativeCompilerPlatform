@@ -1,0 +1,3 @@
+DispinterfaceInlineEnd.dpr(13,28) E2029: 'END' expected but 'INLINE' found
+DispinterfaceInlineEnd.dpr(14,18) E2070: Unknown directive: 'dispid'
+DispinterfaceInlineEnd.dpr(21,8) E2003: Undeclared identifier: 'Gone'

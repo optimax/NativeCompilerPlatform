@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/dotnet/roslyn.git",
+  "revision": "35d9211b841e7613c1d2f8f5af6d628ace696c4c",
+  "branch": "release/insiders",
+  "status": "PINNED: the current stable release (user decision, 2026-10-30; Plan section 16, item 1)",
+  "selection_policy": "Choose a tested stable dotnet/roslyn commit compatible with the selected .NET SDK; record its commit SHA, repository clean state, SDK and NuGet package version",
+  "packageVersion": "5.9.0",
+  "packageSource": "NuGet Microsoft.CodeAnalysis.CSharp 5.9.0, whose nuspec names this commit",
+  "languageVersion": "C# 14 (LanguageVersion.CurrentVersion)",
+  "sdk": "10.0.109 with patch roll-forward (global.json at this commit)"
+}

@@ -1,0 +1,20 @@
+CaseLabelLines.dpr(20,5) E2030: Duplicate case label
+CaseLabelLines.dpr(23,5) E2030: Duplicate case label
+CaseLabelLines.dpr(25,5) E2010: Incompatible types: 'Integer' and 'Char'
+CaseLabelLines.dpr(27,5) E2010: Incompatible types: 'Integer' and 'Char'
+CaseLabelLines.dpr(29,5) E2010: Incompatible types: 'Integer' and 'Char'
+CaseLabelLines.dpr(36,5) E2030: Duplicate case label
+CaseLabelLines.dpr(39,5) E2030: Duplicate case label
+CaseLabelLines.dpr(42,5) E2030: Duplicate case label
+CaseLabelLines.dpr(44,5) E2030: Duplicate case label
+CaseLabelLines.dpr(47,5) E2030: Duplicate case label
+CaseLabelLines.dpr(51,5) W1012: Constant expression violates subrange bounds
+CaseLabelLines.dpr(53,5) W1012: Constant expression violates subrange bounds
+CaseLabelLines.dpr(55,5) W1012: Constant expression violates subrange bounds
+CaseLabelLines.dpr(57,5) W1012: Constant expression violates subrange bounds
+CaseLabelLines.dpr(57,5) E2011: Low bound exceeds high bound
+CaseLabelLines.dpr(62,5) E2030: Duplicate case label
+CaseLabelLines.dpr(64,5) W1018: Case label outside of range of case expression
+CaseLabelLines.dpr(66,5) E2010: Incompatible types: 'TE' and 'Integer'
+CaseLabelLines.dpr(71,5) E2030: Duplicate case label
+CaseLabelLines.dpr(73,5) E2010: Incompatible types: 'Char' and 'Integer'

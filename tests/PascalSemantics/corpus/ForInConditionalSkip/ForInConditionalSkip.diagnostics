@@ -1,0 +1,7 @@
+ForInConditionalSkip.dpr(22,11) E2032: For loop control variable must have ordinal type
+ForInConditionalSkip.dpr(23,21) E2029: 'ELSE' expected but ':=' found
+ForInConditionalSkip.dpr(29,7) E2004: Identifier redeclared: 'L'
+ForInConditionalSkip.dpr(29,3) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+ForInConditionalSkip.dpr(35,8) E2010: Incompatible types: 'Integer' and 'Char'
+ForInConditionalSkip.dpr(39,24) E2029: 'ELSE' expected but ':=' found
+ForInConditionalSkip.dpr(44,1) E2029: Expression expected but end of file found

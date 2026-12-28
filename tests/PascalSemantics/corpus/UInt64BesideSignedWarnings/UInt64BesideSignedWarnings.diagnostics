@@ -1,0 +1,9 @@
+UInt64BesideSignedWarnings.dpr(23,11) W1073: Combining signed type and unsigned 64-bit type - treated as an unsigned type
+UInt64BesideSignedWarnings.dpr(24,11) W1073: Combining signed type and unsigned 64-bit type - treated as an unsigned type
+UInt64BesideSignedWarnings.dpr(25,11) W1073: Combining signed type and unsigned 64-bit type - treated as an unsigned type
+UInt64BesideSignedWarnings.dpr(26,11) W1073: Combining signed type and unsigned 64-bit type - treated as an unsigned type
+UInt64BesideSignedWarnings.dpr(27,11) W1073: Combining signed type and unsigned 64-bit type - treated as an unsigned type
+UInt64BesideSignedWarnings.dpr(28,11) W1073: Combining signed type and unsigned 64-bit type - treated as an unsigned type
+UInt64BesideSignedWarnings.dpr(29,11) W1073: Combining signed type and unsigned 64-bit type - treated as an unsigned type
+UInt64BesideSignedWarnings.dpr(30,11) W1073: Combining signed type and unsigned 64-bit type - treated as an unsigned type
+UInt64BesideSignedWarnings.dpr(31,12) W1073: Combining signed type and unsigned 64-bit type - treated as an unsigned type

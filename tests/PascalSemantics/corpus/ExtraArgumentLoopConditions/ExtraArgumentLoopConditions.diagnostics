@@ -1,0 +1,24 @@
+ExtraArgumentLoopConditions.dpr(16,46) E2029: ')' expected but ',' found
+ExtraArgumentLoopConditions.dpr(16,57) E2066: Missing operator or semicolon
+ExtraArgumentLoopConditions.dpr(16,68) E2012: Type of expression must be BOOLEAN
+ExtraArgumentLoopConditions.dpr(17,42) E2029: ')' expected but ',' found
+ExtraArgumentLoopConditions.dpr(17,53) E2012: Type of expression must be BOOLEAN
+ExtraArgumentLoopConditions.dpr(18,46) E2029: ')' expected but ',' found
+ExtraArgumentLoopConditions.dpr(19,46) E2029: ')' expected but ',' found
+ExtraArgumentLoopConditions.dpr(19,57) E2029: 'DO' expected but identifier 'B' found
+ExtraArgumentLoopConditions.dpr(20,42) E2029: ')' expected but ',' found
+ExtraArgumentLoopConditions.dpr(20,53) E2066: Missing operator or semicolon
+ExtraArgumentLoopConditions.dpr(20,66) E2029: 'DO' expected but ')' found
+ExtraArgumentLoopConditions.dpr(21,62) E2029: ')' expected but ',' found
+ExtraArgumentLoopConditions.dpr(21,73) E2066: Missing operator or semicolon
+ExtraArgumentLoopConditions.dpr(21,84) E2012: Type of expression must be BOOLEAN
+ExtraArgumentLoopConditions.dpr(22,55) E2029: ')' expected but ',' found
+ExtraArgumentLoopConditions.dpr(22,66) E2066: Missing operator or semicolon
+ExtraArgumentLoopConditions.dpr(22,77) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentLoopConditions.dpr(26,17) E2029: ')' expected but ',' found
+ExtraArgumentLoopConditions.dpr(28,10) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentLoopConditions.dpr(30,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentLoopConditions.dpr(35,17) E2029: ')' expected but ',' found
+ExtraArgumentLoopConditions.dpr(36,8) E2018: Record, object or class type required
+ExtraArgumentLoopConditions.dpr(37,10) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentLoopConditions.dpr(43,8) E2010: Incompatible types: 'Integer' and 'Char'

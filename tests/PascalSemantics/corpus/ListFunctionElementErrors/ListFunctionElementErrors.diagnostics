@@ -1,0 +1,24 @@
+ListFunctionElementErrors.dpr(53,3) E2250: There is no overloaded version of 'TakeB' that can be called with these arguments
+ListFunctionElementErrors.dpr(54,8) E2010: Incompatible types: 'Integer' and 'Char'
+ListFunctionElementErrors.dpr(55,10) E2035: Not enough actual parameters
+ListFunctionElementErrors.dpr(56,8) E2010: Incompatible types: 'Integer' and 'Char'
+ListFunctionElementErrors.dpr(57,10) E2001: Ordinal type required
+ListFunctionElementErrors.dpr(58,8) E2010: Incompatible types: 'Integer' and 'Char'
+ListFunctionElementErrors.dpr(59,3) E2250: There is no overloaded version of 'TakeB' that can be called with these arguments
+ListFunctionElementErrors.dpr(60,8) E2010: Incompatible types: 'Integer' and 'Char'
+ListFunctionElementErrors.dpr(61,3) E2250: There is no overloaded version of 'TakeB' that can be called with these arguments
+ListFunctionElementErrors.dpr(62,8) E2010: Incompatible types: 'Integer' and 'Char'
+ListFunctionElementErrors.dpr(63,3) E2250: There is no overloaded version of 'T7' that can be called with these arguments
+ListFunctionElementErrors.dpr(64,7) E2001: Ordinal type required
+ListFunctionElementErrors.dpr(65,3) E2250: There is no overloaded version of 'B3' that can be called with these arguments
+ListFunctionElementErrors.dpr(66,3) E2250: There is no overloaded version of 'B4' that can be called with these arguments
+ListFunctionElementErrors.dpr(67,3) E2250: There is no overloaded version of 'B5' that can be called with these arguments
+ListFunctionElementErrors.dpr(68,3) E2250: There is no overloaded version of 'B6' that can be called with these arguments
+ListFunctionElementErrors.dpr(69,3) E2251: Ambiguous overloaded call to 'B7'
+ListFunctionElementErrors.dpr(70,3) E2250: There is no overloaded version of 'B8' that can be called with these arguments
+ListFunctionElementErrors.dpr(71,3) E2250: There is no overloaded version of 'B3' that can be called with these arguments
+ListFunctionElementErrors.dpr(72,3) E2250: There is no overloaded version of 'B4' that can be called with these arguments
+ListFunctionElementErrors.dpr(73,3) E2250: There is no overloaded version of 'B8' that can be called with these arguments
+ListFunctionElementErrors.dpr(74,9) E2010: Incompatible types: 'TFunc' and 'Integer'
+ListFunctionElementErrors.dpr(75,10) E2010: Incompatible types: 'TFunc' and 'Integer'
+ListFunctionElementErrors.dpr(76,8) E2010: Incompatible types: 'Integer' and 'Char'

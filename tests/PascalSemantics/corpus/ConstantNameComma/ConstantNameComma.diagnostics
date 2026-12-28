@@ -1,0 +1,21 @@
+ConstantNameComma.dpr(14,5) E2029: '=' expected but ',' found
+ConstantNameComma.dpr(14,28) E2003: Undeclared identifier: 'Y1'
+ConstantNameComma.dpr(16,5) E2029: '=' expected but ',' found
+ConstantNameComma.dpr(18,5) E2029: '=' expected but ',' found
+ConstantNameComma.dpr(18,28) E2003: Undeclared identifier: 'Y3'
+ConstantNameComma.dpr(20,5) E2029: '=' expected but ',' found
+ConstantNameComma.dpr(20,28) E2003: Undeclared identifier: 'Y4'
+ConstantNameComma.dpr(22,5) E2029: '=' expected but ',' found
+ConstantNameComma.dpr(22,28) E2003: Undeclared identifier: 'Y5'
+ConstantNameComma.dpr(28,7) E2029: '=' expected but ',' found
+ConstantNameComma.dpr(28,30) E2003: Undeclared identifier: 'Y6'
+ConstantNameComma.dpr(33,7) E2029: '=' expected but ',' found
+ConstantNameComma.dpr(33,30) E2003: Undeclared identifier: 'Y7'
+ConstantNameComma.dpr(33,41) E2029: '=' expected but ';' found
+ConstantNameComma.dpr(34,3) E2029: Expression expected but 'END' found
+ConstantNameComma.dpr(37,5) E2029: '=' expected but ',' found
+ConstantNameComma.dpr(37,28) E2003: Undeclared identifier: 'Y8'
+ConstantNameComma.dpr(37,39) E2029: '=' expected but ';' found
+ConstantNameComma.dpr(39,1) E2029: Expression expected but 'BEGIN' found
+ConstantNameComma.dpr(37,32) E2004: Identifier redeclared: 'Integer'
+ConstantNameComma.dpr(39,1) E2029: ';' expected but 'BEGIN' found

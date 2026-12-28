@@ -1,0 +1,8 @@
+ImplementationsAfterTypeSectionUnit.pas(9,3) E2291: Missing implementation of interface method IX.M
+ImplementationsAfterTypeSectionUnit.pas(16,16) E2010: Incompatible types: 'Integer' and 'Char'
+ImplementationsAfterTypeSectionUnit.pas(21,3) E2291: Missing implementation of interface method IX.M
+ImplementationsAfterTypeSectionUnit.pas(30,8) E2010: Incompatible types: 'Integer' and 'Char'
+ImplementationsAfterTypeSectionUnit.pas(37,15) E2003: Undeclared identifier: 'IY'
+ImplementationsAfterTypeSectionUnit.pas(34,3) E2291: Missing implementation of interface method IX.M
+ImplementationsAfterTypeSectionUnit.pas(45,8) E2010: Incompatible types: 'Integer' and 'Char'
+ImplementationsAfterTypeSectionInUnit.dpr(9,3) F2063: Could not compile used unit 'ImplementationsAfterTypeSectionUnit.pas'

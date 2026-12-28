@@ -1,0 +1,14 @@
+InlineShortStringVariables.dpr(16,18) E2016: Array type required
+InlineShortStringVariables.dpr(17,18) E2016: Array type required
+InlineShortStringVariables.dpr(18,18) E2016: Array type required
+InlineShortStringVariables.dpr(22,18) E2016: Array type required
+InlineShortStringVariables.dpr(23,21) E2016: Array type required
+InlineShortStringVariables.dpr(24,20) E2016: Array type required
+InlineShortStringVariables.dpr(27,18) E2016: Array type required
+InlineShortStringVariables.dpr(28,17) E2003: Undeclared identifier: 'Missing2'
+InlineShortStringVariables.dpr(29,18) E2016: Array type required
+InlineShortStringVariables.dpr(29,27) E2008: Incompatible types
+InlineShortStringVariables.dpr(30,8) E2010: Incompatible types: 'string' and 'Integer'
+InlineShortStringVariables.dpr(31,8) E2010: Incompatible types: 'string' and 'Integer'
+InlineShortStringVariables.dpr(36,18) E2016: Array type required
+InlineShortStringVariables.dpr(37,8) E2010: Incompatible types: 'string' and 'Integer'

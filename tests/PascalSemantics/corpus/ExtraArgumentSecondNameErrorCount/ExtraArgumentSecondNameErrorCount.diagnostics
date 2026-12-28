@@ -1,0 +1,14 @@
+ExtraArgumentSecondNameErrorCount.dpr(15,21) E2029: ')' expected but ',' found
+ExtraArgumentSecondNameErrorCount.dpr(18,21) E2029: ')' expected but ',' found
+ExtraArgumentSecondNameErrorCount.dpr(21,21) E2029: ')' expected but ',' found
+ExtraArgumentSecondNameErrorCount.dpr(24,21) E2029: ')' expected but ',' found
+ExtraArgumentSecondNameErrorCount.dpr(27,21) E2029: ')' expected but ',' found
+ExtraArgumentSecondNameErrorCount.dpr(30,21) E2029: ')' expected but ',' found
+ExtraArgumentSecondNameErrorCount.dpr(33,21) E2029: ')' expected but ',' found
+ExtraArgumentSecondNameErrorCount.dpr(36,21) E2029: ')' expected but ',' found
+ExtraArgumentSecondNameErrorCount.dpr(39,21) E2029: ')' expected but ',' found
+ExtraArgumentSecondNameErrorCount.dpr(42,21) E2029: ')' expected but ',' found
+ExtraArgumentSecondNameErrorCount.dpr(45,21) E2029: ')' expected but ',' found
+ExtraArgumentSecondNameErrorCount.dpr(48,21) E2029: ')' expected but ',' found
+ExtraArgumentSecondNameErrorCount.dpr(51,21) E2029: ')' expected but ',' found
+ExtraArgumentSecondNameErrorCount.dpr(51,25) E2226: Compilation terminated; too many errors

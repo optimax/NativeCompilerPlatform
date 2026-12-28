@@ -1,0 +1,77 @@
+PropertyVarWriter.dpr(55,32) E2282: Property setters cannot take var parameters
+PropertyVarWriter.dpr(56,32) E2282: Property setters cannot take var parameters
+PropertyVarWriter.dpr(57,31) E2282: Property setters cannot take var parameters
+PropertyVarWriter.dpr(58,44) E2282: Property setters cannot take var parameters
+PropertyVarWriter.dpr(59,42) E2282: Property setters cannot take var parameters
+PropertyVarWriter.dpr(60,38) E2282: Property setters cannot take var parameters
+PropertyVarWriter.dpr(61,29) E2282: Property setters cannot take var parameters
+PropertyVarWriter.dpr(62,29) E2282: Property setters cannot take var parameters
+PropertyVarWriter.dpr(63,31) E2282: Property setters cannot take var parameters
+PropertyVarWriter.dpr(64,32) E2282: Property setters cannot take var parameters
+PropertyVarWriter.dpr(65,29) E2282: Property setters cannot take var parameters
+PropertyVarWriter.dpr(66,31) E2282: Property setters cannot take var parameters
+PropertyVarWriter.dpr(67,32) E2282: Property setters cannot take var parameters
+PropertyVarWriter.dpr(68,32) E2282: Property setters cannot take var parameters
+PropertyVarWriter.dpr(69,35) E2282: Property setters cannot take var parameters
+PropertyVarWriter.dpr(70,27) E2282: Property setters cannot take var parameters
+PropertyVarWriter.dpr(71,33) E2282: Property setters cannot take var parameters
+PropertyVarWriter.dpr(72,31) E2282: Property setters cannot take var parameters
+PropertyVarWriter.dpr(73,36) E2282: Property setters cannot take var parameters
+PropertyVarWriter.dpr(74,35) E2282: Property setters cannot take var parameters
+PropertyVarWriter.dpr(75,35) E2282: Property setters cannot take var parameters
+PropertyVarWriter.dpr(76,41) E2282: Property setters cannot take var parameters
+PropertyVarWriter.dpr(83,32) E2282: Property setters cannot take var parameters
+PropertyVarWriter.dpr(115,9) E2036: Variable required
+PropertyVarWriter.dpr(117,14) E2036: Variable required
+PropertyVarWriter.dpr(163,11) E2036: Variable required
+PropertyVarWriter.dpr(165,11) E2036: Variable required
+PropertyVarWriter.dpr(166,11) E2036: Variable required
+PropertyVarWriter.dpr(170,14) E2036: Variable required
+PropertyVarWriter.dpr(172,11) E2036: Variable required
+PropertyVarWriter.dpr(173,11) E2036: Variable required
+PropertyVarWriter.dpr(174,12) E2036: Variable required
+PropertyVarWriter.dpr(176,11) E2036: Variable required
+PropertyVarWriter.dpr(178,19) E2036: Variable required
+PropertyVarWriter.dpr(179,11) E2010: Incompatible types: 'Integer' and 'Char'
+PropertyVarWriter.dpr(180,11) E2003: Undeclared identifier: 'Missing'
+PropertyVarWriter.dpr(181,16) E2036: Variable required
+PropertyVarWriter.dpr(182,11) E2036: Variable required
+PropertyVarWriter.dpr(185,11) E2010: Incompatible types: 'Integer' and 'Procedure of object'
+PropertyVarWriter.dpr(186,11) E2036: Variable required
+PropertyVarWriter.dpr(187,11) E2010: Incompatible types: 'Integer' and 'Procedure'
+PropertyVarWriter.dpr(188,11) E2036: Variable required
+PropertyVarWriter.dpr(189,11) E2010: Incompatible types: 'Integer' and 'Procedure of object'
+PropertyVarWriter.dpr(190,11) E2010: Incompatible types: 'Integer' and 'Procedure'
+PropertyVarWriter.dpr(193,11) E2036: Variable required
+PropertyVarWriter.dpr(195,11) E2036: Variable required
+PropertyVarWriter.dpr(196,11) E2036: Variable required
+PropertyVarWriter.dpr(198,11) E2036: Variable required
+PropertyVarWriter.dpr(200,11) E2036: Variable required
+PropertyVarWriter.dpr(205,11) E2036: Variable required
+PropertyVarWriter.dpr(207,11) E2036: Variable required
+PropertyVarWriter.dpr(208,11) E2036: Variable required
+PropertyVarWriter.dpr(209,11) E2036: Variable required
+PropertyVarWriter.dpr(211,11) E2036: Variable required
+PropertyVarWriter.dpr(212,11) E2036: Variable required
+PropertyVarWriter.dpr(214,11) E2036: Variable required
+PropertyVarWriter.dpr(215,11) E2036: Variable required
+PropertyVarWriter.dpr(216,11) E2036: Variable required
+PropertyVarWriter.dpr(217,11) E2036: Variable required
+PropertyVarWriter.dpr(218,11) E2036: Variable required
+PropertyVarWriter.dpr(224,13) E2036: Variable required
+PropertyVarWriter.dpr(225,11) E2036: Variable required
+PropertyVarWriter.dpr(226,11) E2036: Variable required
+PropertyVarWriter.dpr(229,11) E2036: Variable required
+PropertyVarWriter.dpr(234,11) E2036: Variable required
+PropertyVarWriter.dpr(235,11) E2036: Variable required
+PropertyVarWriter.dpr(236,14) E2036: Variable required
+PropertyVarWriter.dpr(237,13) E2036: Variable required
+PropertyVarWriter.dpr(239,11) E2036: Variable required
+PropertyVarWriter.dpr(240,14) E2036: Variable required
+PropertyVarWriter.dpr(241,11) E2036: Variable required
+PropertyVarWriter.dpr(244,14) E2036: Variable required
+PropertyVarWriter.dpr(246,11) E2036: Variable required
+PropertyVarWriter.dpr(246,23) E2036: Variable required
+PropertyVarWriter.dpr(247,11) E2036: Variable required
+PropertyVarWriter.dpr(248,11) E2036: Variable required
+PropertyVarWriter.dpr(248,23) E2003: Undeclared identifier: 'Missing2'

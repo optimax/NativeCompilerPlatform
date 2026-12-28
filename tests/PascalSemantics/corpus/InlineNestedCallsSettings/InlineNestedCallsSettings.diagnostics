@@ -1,0 +1,1 @@
+InlineNestedCallsSettings.dpr(53,13) E2501: Inline function cannot call nested routine 'Inner'

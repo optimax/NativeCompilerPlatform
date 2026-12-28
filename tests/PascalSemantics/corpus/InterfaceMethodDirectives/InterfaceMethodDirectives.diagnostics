@@ -1,0 +1,48 @@
+InterfaceMethodDirectives.dpr(25,19) E2070: Unknown directive: 'virtual'
+InterfaceMethodDirectives.dpr(26,33) E2070: Unknown directive: 'virtual'
+InterfaceMethodDirectives.dpr(27,19) E2070: Unknown directive: 'reintroduce'
+InterfaceMethodDirectives.dpr(27,37) E2070: Unknown directive: 'abstract'
+InterfaceMethodDirectives.dpr(28,28) E2070: Unknown directive: 'message'
+InterfaceMethodDirectives.dpr(29,19) E2070: Unknown directive: 'dynamic'
+InterfaceMethodDirectives.dpr(29,33) E2070: Unknown directive: 'override'
+InterfaceMethodDirectives.dpr(29,48) E2070: Unknown directive: 'final'
+InterfaceMethodDirectives.dpr(30,19) E2070: Unknown directive: 'static'
+InterfaceMethodDirectives.dpr(30,32) E2070: Unknown directive: 'export'
+InterfaceMethodDirectives.dpr(30,45) E2070: Unknown directive: 'unsafe'
+InterfaceMethodDirectives.dpr(31,38) E2070: Unknown directive: 'varargs'
+InterfaceMethodDirectives.dpr(32,19) E2070: Unknown directive: 'far'
+InterfaceMethodDirectives.dpr(32,40) E2070: Unknown directive: 'local'
+InterfaceMethodDirectives.dpr(33,19) E2070: Unknown directive: 'assembler'
+InterfaceMethodDirectives.dpr(33,35) E2070: Unknown directive: 'forward'
+InterfaceMethodDirectives.dpr(33,49) E2070: Unknown directive: 'external'
+InterfaceMethodDirectives.dpr(34,20) E2070: Unknown directive: 'delayed'
+InterfaceMethodDirectives.dpr(38,29) E2070: Unknown directive: 'Missing'
+InterfaceMethodDirectives.dpr(39,19) E2070: Unknown directive: 'virtual'
+InterfaceMethodDirectives.dpr(40,19) E2070: Unknown directive: 'virtual'
+InterfaceMethodDirectives.dpr(40,33) E2070: Unknown directive: 'Missing'
+InterfaceMethodDirectives.dpr(42,5) E2070: Unknown directive: 'Field'
+InterfaceMethodDirectives.dpr(43,27) E2070: Unknown directive: 'Z1'
+InterfaceMethodDirectives.dpr(44,21) E2003: Undeclared identifier: 'Missing1'
+InterfaceMethodDirectives.dpr(44,32) E2070: Unknown directive: 'virtual'
+InterfaceMethodDirectives.dpr(48,19) E2070: Unknown directive: 'Foo'
+InterfaceMethodDirectives.dpr(49,19) E2070: Unknown directive: 'Foo'
+InterfaceMethodDirectives.dpr(49,34) E2070: Unknown directive: 'Bar'
+InterfaceMethodDirectives.dpr(50,19) E2070: Unknown directive: 'Foo'
+InterfaceMethodDirectives.dpr(50,32) E2029: ';' expected but ':' found
+InterfaceMethodDirectives.dpr(50,43) E2070: Unknown directive: 'Integer'
+InterfaceMethodDirectives.dpr(51,19) E2070: Unknown directive: 'virtual'
+InterfaceMethodDirectives.dpr(51,36) E2029: ';' expected but number found
+InterfaceMethodDirectives.dpr(52,19) E2070: Unknown directive: 'message'
+InterfaceMethodDirectives.dpr(52,36) E2029: ';' expected but number found
+InterfaceMethodDirectives.dpr(53,19) E2070: Unknown directive: 'Foo'
+InterfaceMethodDirectives.dpr(53,32) E2029: ';' expected but '(' found
+InterfaceMethodDirectives.dpr(53,48) E2070: Unknown directive: 'Bar'
+InterfaceMethodDirectives.dpr(54,19) E2070: Unknown directive: 'external'
+InterfaceMethodDirectives.dpr(54,45) E2070: Unknown directive: 'name'
+InterfaceMethodDirectives.dpr(55,19) E2070: Unknown directive: 'Foo'
+InterfaceMethodDirectives.dpr(55,32) E2029: ';' expected but identifier 'overload' found
+InterfaceMethodDirectives.dpr(56,36) E2029: ';' expected but identifier 'Bar' found
+InterfaceMethodDirectives.dpr(57,37) E2070: Unknown directive: 'virtual'
+InterfaceMethodDirectives.dpr(58,3) E2029: ';' expected but 'END' found
+InterfaceMethodDirectives.dpr(61,19) E2070: Unknown directive: 'Foo'
+InterfaceMethodDirectives.dpr(61,33) E2029: ';' expected but 'END' found

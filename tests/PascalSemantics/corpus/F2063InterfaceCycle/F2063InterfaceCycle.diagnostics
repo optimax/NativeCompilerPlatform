@@ -1,0 +1,2 @@
+F2063InterfaceCycleA.pas(17,11) E2003: Undeclared identifier: 'MissingA'
+F2063InterfaceCycle.dpr(11,3) F2063: Could not compile used unit 'F2063InterfaceCycleA.pas'

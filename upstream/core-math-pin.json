@@ -1,0 +1,8 @@
+{
+  "repository": "https://gitlab.inria.fr/core-math/core-math.git",
+  "revision": "f36105912bb1608ac66473724071ad31d1b5548f",
+  "branch": "master",
+  "status": "PINNED: the source of the correctly rounded transcendental functions of Math, MathF, and Pascal System.Math (runtime\\CoreMath), correctly rounded (user decisions (c) and (a), TO-DO \"Native C#: Math's Transcendental Functions\", 2026-11-06 and 2026-11-09)",
+  "selection_policy": "The master commit fetched when the functions were ported; the builds do not need it. Move it only to port CORE-MATH's fixes, checking each ported function again against the C (its worst cases, as runtime\\CoreMath\\README.md says)",
+  "license": "MIT (LICENSE; each source file's own notice is kept in its port)"
+}

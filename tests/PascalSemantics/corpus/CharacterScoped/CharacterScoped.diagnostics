@@ -1,0 +1,5 @@
+CharacterScoped.dpr(22,15) E2003: Undeclared identifier: 'ucOtherSymbol'
+CharacterScoped.dpr(23,18) E2003: Undeclared identifier: 'ucControl'
+CharacterScoped.dpr(24,12) E2003: Undeclared identifier: 'ucMathSymbol'
+CharacterScoped.dpr(25,32) E2003: Undeclared identifier: 'ucUnassigned'
+CharacterScoped.dpr(27,5) E2003: Undeclared identifier: 'ucSpaceSeparator'

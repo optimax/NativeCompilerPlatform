@@ -1,0 +1,26 @@
+AbstractFinalInline.dpr(21,38) E2371: ABSTRACT and FINAL cannot be used together
+AbstractFinalInline.dpr(22,39) E2371: ABSTRACT and FINAL cannot be used together
+AbstractFinalInline.dpr(23,39) E2371: ABSTRACT and FINAL cannot be used together
+AbstractFinalInline.dpr(24,20) E2167: Abstract methods must be virtual or dynamic
+AbstractFinalInline.dpr(25,15) E2425: Inline methods must not be virtual nor dynamic
+AbstractFinalInline.dpr(26,15) E2425: Inline methods must not be virtual nor dynamic
+AbstractFinalInline.dpr(27,15) E2425: Inline methods must not be virtual nor dynamic
+AbstractFinalInline.dpr(28,15) E2425: Inline methods must not be virtual nor dynamic
+AbstractFinalInline.dpr(29,15) E2425: Inline methods must not be virtual nor dynamic
+AbstractFinalInline.dpr(32,21) E2425: Inline methods must not be virtual nor dynamic
+AbstractFinalInline.dpr(33,15) E2425: Inline methods must not be virtual nor dynamic
+AbstractFinalInline.dpr(35,7) E2169: Field definition not allowed after methods or properties
+AbstractFinalInline.dpr(40,28) E2351: Final methods must be virtual or dynamic
+AbstractFinalInline.dpr(41,20) E2167: Abstract methods must be virtual or dynamic
+AbstractFinalInline.dpr(45,38) E2371: ABSTRACT and FINAL cannot be used together
+AbstractFinalInline.dpr(46,15) E2425: Inline methods must not be virtual nor dynamic
+AbstractFinalInline.dpr(50,15) E2425: Inline methods must not be virtual nor dynamic
+AbstractFinalInline.dpr(51,39) E2371: ABSTRACT and FINAL cannot be used together
+AbstractFinalInline.dpr(59,19) E2598: Virtual methods not allowed in record helper types
+AbstractFinalInline.dpr(59,36) E2029: 'END' expected but ';' found
+AbstractFinalInline.dpr(60,19) E2598: Virtual methods not allowed in record helper types
+AbstractFinalInline.dpr(61,26) E2598: Virtual methods not allowed in record helper types
+AbstractFinalInline.dpr(41,15) E2065: Unsatisfied forward or external declaration: 'TR.AFR'
+AbstractFinalInline.dpr(51,15) E2065: Unsatisfied forward or external declaration: 'THelper.HAF'
+AbstractFinalInline.dpr(52,15) E2065: Unsatisfied forward or external declaration: 'THelper.HA'
+AbstractFinalInline.dpr(59,15) E2065: Unsatisfied forward or external declaration: 'TRecHelper.RA'

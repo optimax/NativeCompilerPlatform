@@ -1,0 +1,34 @@
+GenericValueWrite.dpr(46,9) E2054: Illegal type in Write/Writeln statement
+GenericValueWrite.dpr(47,11) E2054: Illegal type in Write/Writeln statement
+GenericValueWrite.dpr(48,16) E2054: Illegal type in Write/Writeln statement
+GenericValueWrite.dpr(49,9) E2054: Illegal type in Write/Writeln statement
+GenericValueWrite.dpr(50,9) E2054: Illegal type in Write/Writeln statement
+GenericValueWrite.dpr(51,15) E2054: Illegal type in Write/Writeln statement
+GenericValueWrite.dpr(52,19) E2054: Illegal type in Write/Writeln statement
+GenericValueWrite.dpr(53,9) E2054: Illegal type in Write/Writeln statement
+GenericValueWrite.dpr(54,9) E2054: Illegal type in Write/Writeln statement
+GenericValueWrite.dpr(55,12) E2054: Illegal type in Write/Writeln statement
+GenericValueWrite.dpr(56,9) E2054: Illegal type in Write/Writeln statement
+GenericValueWrite.dpr(57,9) E2054: Illegal type in Write/Writeln statement
+GenericValueWrite.dpr(58,9) E2054: Illegal type in Write/Writeln statement
+GenericValueWrite.dpr(69,7) E2008: Incompatible types
+GenericValueWrite.dpr(69,10) W1057: Implicit string cast from 'ShortString' to 'string'
+GenericValueWrite.dpr(70,7) E2008: Incompatible types
+GenericValueWrite.dpr(71,7) E2008: Incompatible types
+GenericValueWrite.dpr(72,7) E2008: Incompatible types
+GenericValueWrite.dpr(72,10) W1057: Implicit string cast from 'ShortString' to 'WideString'
+GenericValueWrite.dpr(73,7) E2008: Incompatible types
+GenericValueWrite.dpr(73,12) W1057: Implicit string cast from 'ShortString' to 'string'
+GenericValueWrite.dpr(80,7) E2008: Incompatible types
+GenericValueWrite.dpr(87,9) E2054: Illegal type in Write/Writeln statement
+GenericValueWrite.dpr(88,11) E2054: Illegal type in Write/Writeln statement
+GenericValueWrite.dpr(89,7) E2008: Incompatible types
+GenericValueWrite.dpr(89,10) W1057: Implicit string cast from 'ShortString' to 'string'
+GenericValueWrite.dpr(97,9) E2054: Illegal type in Write/Writeln statement
+GenericValueWrite.dpr(98,11) E2054: Illegal type in Write/Writeln statement
+GenericValueWrite.dpr(99,7) E2008: Incompatible types
+GenericValueWrite.dpr(99,10) W1057: Implicit string cast from 'ShortString' to 'string'
+GenericValueWrite.dpr(104,9) E2054: Illegal type in Write/Writeln statement
+GenericValueWrite.dpr(109,9) E2054: Illegal type in Write/Writeln statement
+GenericValueWrite.dpr(114,9) E2054: Illegal type in Write/Writeln statement
+GenericValueWrite.dpr(119,11) E2054: Illegal type in Write/Writeln statement

@@ -1,0 +1,11 @@
+RecordClassAfterVirtual.dpr(14,18) E2379: Virtual methods not allowed in record types
+RecordClassAfterVirtual.dpr(16,21) E2398: Class methods in record types must be static
+RecordClassAfterVirtual.dpr(20,18) E2379: Virtual methods not allowed in record types
+RecordClassAfterVirtual.dpr(24,18) E2379: Virtual methods not allowed in record types
+RecordClassAfterVirtual.dpr(28,18) E2379: Virtual methods not allowed in record types
+RecordClassAfterVirtual.dpr(29,29) E2394: Parameterless constructors not allowed on record types
+RecordClassAfterVirtual.dpr(33,20) E2037: Declaration of 'C' differs from previous declaration
+RecordClassAfterVirtual.dpr(40,22) E2003: Undeclared identifier: 'Create'
+RecordClassAfterVirtual.dpr(45,8) E2003: Undeclared identifier: 'Gone'
+RecordClassAfterVirtual.dpr(15,21) E2065: Unsatisfied forward or external declaration: 'TR.C'
+RecordClassAfterVirtual.dpr(29,23) E2065: Unsatisfied forward or external declaration: 'TV.Create'

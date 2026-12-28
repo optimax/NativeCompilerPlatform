@@ -1,0 +1,10 @@
+FieldNamesBeforeMembers.dpr(13,5) E2029: ',' or ':' expected but 'PROCEDURE' found
+FieldNamesBeforeMembers.dpr(18,5) E2029: ',' or ':' expected but 'PROCEDURE' found
+FieldNamesBeforeMembers.dpr(18,25) E2029: ',' or ':' expected but ';' found
+FieldNamesBeforeMembers.dpr(24,5) E2029: ',' or ':' expected but 'FUNCTION' found
+FieldNamesBeforeMembers.dpr(24,24) E2029: ',' or ':' expected but ';' found
+FieldNamesBeforeMembers.dpr(25,3) E2029: Type expected but 'END' found
+FieldNamesBeforeMembers.dpr(29,5) E2029: ',' or ':' expected but 'PROPERTY' found
+FieldNamesBeforeMembers.dpr(29,24) E2029: ',' or ':' expected but ';' found
+FieldNamesBeforeMembers.dpr(30,3) E2029: Type expected but 'END' found
+FieldNamesBeforeMembers.dpr(32,14) E2003: Undeclared identifier: 'M'

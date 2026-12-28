@@ -1,0 +1,7 @@
+GuidErrors.dpr(7,18) E2204: Improper GUID syntax
+GuidErrors.dpr(8,21) E2204: Improper GUID syntax
+GuidErrors.dpr(9,19) E2204: Improper GUID syntax
+GuidErrors.dpr(20,8) E2010: Incompatible types: 'TGUID' and 'string'
+GuidErrors.dpr(21,8) E2204: Improper GUID syntax
+GuidErrors.dpr(22,8) E2204: Improper GUID syntax
+GuidErrors.dpr(23,8) E2010: Incompatible types: 'TGUID' and 'string'

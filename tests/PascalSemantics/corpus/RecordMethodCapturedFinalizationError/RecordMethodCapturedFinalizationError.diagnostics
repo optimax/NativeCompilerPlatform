@@ -1,0 +1,2 @@
+CapturedFinalizationError.pas(35,8) E2010: Incompatible types: 'Integer' and 'Char'
+RecordMethodCapturedFinalizationError.dpr(10,3) F2063: Could not compile used unit 'CapturedFinalizationError.pas'

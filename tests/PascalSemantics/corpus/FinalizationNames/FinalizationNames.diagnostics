@@ -1,0 +1,11 @@
+FinalizationNames.dpr(10,30) E2007: Constant or type identifier expected
+FinalizationNames.dpr(14,29) E2007: Constant or type identifier expected
+FinalizationNames.dpr(19,41) E2005: 'FinalizationNamesUnit' is not a type identifier
+FinalizationNames.dpr(25,46) E2029: '.' expected but ';' found
+FinalizationNames.dpr(30,30) E2029: '.' expected but '+' found
+FinalizationNames.dpr(35,52) E2029: '.' expected but ';' found
+FinalizationNames.dpr(40,32) E2029: '.' expected but ')' found
+FinalizationNames.dpr(44,21) E2003: Undeclared identifier: 'finalization'
+FinalizationNames.dpr(45,25) E2003: Undeclared identifier: 'initialization'
+FinalizationNames.dpr(46,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+FinalizationNames.dpr(47,38) E2034: Too many actual parameters

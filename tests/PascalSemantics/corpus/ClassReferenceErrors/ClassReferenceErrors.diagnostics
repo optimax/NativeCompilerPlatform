@@ -1,0 +1,43 @@
+ClassReferenceErrors.dpr(32,21) E2021: Class type required
+ClassReferenceErrors.dpr(18,26) E2003: Undeclared identifier: 'TNever'
+ClassReferenceErrors.dpr(19,24) E2021: Class type required
+ClassReferenceErrors.dpr(20,24) E2021: Class type required
+ClassReferenceErrors.dpr(21,25) E2021: Class type required
+ClassReferenceErrors.dpr(83,13) E2010: Incompatible types: 'TChildClass' and 'TBaseClass'
+ClassReferenceErrors.dpr(88,13) E2010: Incompatible types: 'TChildClass' and 'class of TBase'
+ClassReferenceErrors.dpr(92,20) E2010: Incompatible types: 'TChildClass' and 'class of TBase'
+ClassReferenceErrors.dpr(93,44) E2010: Incompatible types: 'TChildClass' and 'class of TBase'
+ClassReferenceErrors.dpr(109,8) E2010: Incompatible types: 'TChildClass' and 'TBaseClass'
+ClassReferenceErrors.dpr(110,8) E2010: Incompatible types: 'TOtherClass' and 'TChildClass'
+ClassReferenceErrors.dpr(111,8) E2010: Incompatible types: 'TChildClass' and 'class of TBase'
+ClassReferenceErrors.dpr(112,8) E2010: Incompatible types: 'TChildClass' and 'class of TOther'
+ClassReferenceErrors.dpr(113,13) E2010: Incompatible types: 'TChildClass' and 'TBaseClass'
+ClassReferenceErrors.dpr(114,13) E2010: Incompatible types: 'TChildClass' and 'class of TBase'
+ClassReferenceErrors.dpr(115,14) E2010: Incompatible types: 'TObject' and 'class of TBase'
+ClassReferenceErrors.dpr(116,8) E2010: Incompatible types: 'TObject' and 'class of TBase'
+ClassReferenceErrors.dpr(117,11) E2033: Types of actual and formal var parameters must be identical: TBaseClass and TChildClass
+ClassReferenceErrors.dpr(118,11) E2033: Types of actual and formal var parameters must be identical: TBaseClass and TChildClass
+ClassReferenceErrors.dpr(119,16) E2033: Types of actual and formal var parameters must be identical: TClass and TChildClass
+ClassReferenceErrors.dpr(121,3) E2250: There is no overloaded version of 'Only' that can be called with these arguments
+ClassReferenceErrors.dpr(123,8) E2010: Incompatible types: 'TChildClass' and 'TClass'
+ClassReferenceErrors.dpr(124,16) E2010: Incompatible types: 'TChildClass' and 'TBaseClass'
+ClassReferenceErrors.dpr(125,16) E2010: Incompatible types: 'TChildClass' and 'class of TBase'
+ClassReferenceErrors.dpr(127,17) E2010: Incompatible types: 'TBaseClass' and 'class of TOther'
+ClassReferenceErrors.dpr(129,8) E2010: Incompatible types: 'TOtherClass' and 'TChildClass'
+ClassReferenceErrors.dpr(130,8) E2010: Incompatible types: 'TChildClass' and 'class of TOther'
+ClassReferenceErrors.dpr(131,13) E2010: Incompatible types: 'class of TOther' and 'TChildClass'
+ClassReferenceErrors.dpr(132,8) E2010: Incompatible types: 'TOtherClass' and 'TBaseClass'
+ClassReferenceErrors.dpr(133,13) E2010: Incompatible types: 'class of TOther' and 'class of TBase'
+ClassReferenceErrors.dpr(134,8) E2010: Incompatible types: 'TChildClass' and 'PInteger'
+ClassReferenceErrors.dpr(135,8) E2015: Operator not applicable to this operand type
+ClassReferenceErrors.dpr(136,12) E2015: Operator not applicable to this operand type
+ClassReferenceErrors.dpr(137,12) E2015: Operator not applicable to this operand type
+ClassReferenceErrors.dpr(138,8) E2008: Incompatible types
+ClassReferenceErrors.dpr(139,8) E2008: Incompatible types
+ClassReferenceErrors.dpr(140,8) E2008: Incompatible types
+ClassReferenceErrors.dpr(141,13) E2008: Incompatible types
+ClassReferenceErrors.dpr(142,8) E2008: Incompatible types
+ClassReferenceErrors.dpr(143,8) E2008: Incompatible types
+ClassReferenceErrors.dpr(144,8) E2008: Incompatible types
+ClassReferenceErrors.dpr(145,13) E2008: Incompatible types
+ClassReferenceErrors.dpr(146,8) E2008: Incompatible types

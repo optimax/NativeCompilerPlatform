@@ -1,0 +1,25 @@
+# Delphi's overloads of Windows routines (Delphi's interface, so that programs written for Delphi compile unchanged): the
+# metadata's function name, then for each parameter the overload passes otherwise the metadata's parameter name, the mode
+# (var, const, out, or - for a value parameter) and the type, as overrides.txt has them. Each line is another declaration
+# of the function under each name it is declared by, all of them overload: of the same entry, or, where a parameter is a
+# string, a routine that calls the first with the string as a PChar.
+
+InvalidateRect lpRect const TRect
+ValidateRect lpRect const TRect
+RedrawWindow lprcUpdate const TRect
+ScrollWindowEx prcScroll const TRect prcClip const TRect
+GetUpdateRect lpRect var TRect
+GetWindowPlacement lpwndpl - PWindowPlacement
+SetWindowPlacement lpwndpl - PWindowPlacement
+SystemParametersInfoW pvParam var Integer
+SystemParametersInfoW pvParam var TRect
+GetWindowThreadProcessId lpdwProcessId var Cardinal
+ImageList_GetDragImage pptHotspot out TPoint
+EnumFontsW lParam - PWideChar
+CreatePalette plpal var TLogPalette
+DrawTextW lpchText const string
+GetTextExtentPoint32W lpString const string
+SetWindowTextW lpString const string
+LoadKeyboardLayoutW pwszKLID const string
+DrawThemeTextEx pszText const string pRect var TRect
+DwmSetIconicLivePreviewBitmap pptClient var TPoint

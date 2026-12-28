@@ -1,0 +1,36 @@
+DispinterfacesComparedUnit.pas(13,24) W1002: Symbol 'IUnit' is specific to a platform
+DispinterfacesComparedUnit.pas(13,24) W1002: Symbol 'IUnit' is specific to a platform
+DispinterfacesComparedUnit.pas(13,40) W1002: Symbol 'IUnit2' is specific to a platform
+DispinterfacesComparedUnit.pas(13,40) W1002: Symbol 'IUnit2' is specific to a platform
+DispinterfacesComparedUnit.pas(17,24) W1002: Symbol 'IUnit' is specific to a platform
+DispinterfacesComparedUnit.pas(17,24) W1002: Symbol 'IUnit' is specific to a platform
+DispinterfacesComparedUnit.pas(17,40) W1002: Symbol 'IUnit2' is specific to a platform
+DispinterfacesComparedUnit.pas(17,40) W1002: Symbol 'IUnit2' is specific to a platform
+DispinterfacesComparedUnit.pas(20,6) W1002: Symbol 'IUnit' is specific to a platform
+DispinterfacesComparedUnit.pas(20,6) W1002: Symbol 'IUnit' is specific to a platform
+DispinterfacesCompared.dpr(22,9) W1002: Symbol 'ID1' is specific to a platform
+DispinterfacesCompared.dpr(22,9) W1002: Symbol 'ID1' is specific to a platform
+DispinterfacesCompared.dpr(23,14) W1002: Symbol 'ID1' is specific to a platform
+DispinterfacesCompared.dpr(23,14) W1002: Symbol 'ID1' is specific to a platform
+DispinterfacesCompared.dpr(28,8) W1002: Symbol 'ID1' is specific to a platform
+DispinterfacesCompared.dpr(28,8) W1002: Symbol 'ID1' is specific to a platform
+DispinterfacesCompared.dpr(29,26) W1002: Symbol 'ID2' is specific to a platform
+DispinterfacesCompared.dpr(29,26) W1002: Symbol 'ID2' is specific to a platform
+DispinterfacesCompared.dpr(32,25) W1002: Symbol 'ID2' is specific to a platform
+DispinterfacesCompared.dpr(32,25) W1002: Symbol 'ID2' is specific to a platform
+DispinterfacesCompared.dpr(36,8) E2010: Incompatible types: 'ID1' and 'ID2'
+DispinterfacesCompared.dpr(37,8) E2010: Incompatible types: 'ID2' and 'ID1'
+DispinterfacesCompared.dpr(38,8) E2010: Incompatible types: 'ID1' and 'Variant'
+DispinterfacesCompared.dpr(42,23) W1002: Symbol 'ID1' is specific to a platform
+DispinterfacesCompared.dpr(47,9) E2010: Incompatible types: 'ID1' and 'II'
+DispinterfacesCompared.dpr(48,8) E2010: Incompatible types: 'II' and 'ID1'
+DispinterfacesCompared.dpr(49,9) E2010: Incompatible types: 'ID1' and 'ID4'
+DispinterfacesCompared.dpr(58,12) W1002: Symbol 'ID1' is specific to a platform
+DispinterfacesCompared.dpr(59,7) W1002: Symbol 'ID2' is specific to a platform
+DispinterfacesCompared.dpr(61,7) W1002: Symbol 'IUnit' is specific to a platform
+DispinterfacesCompared.dpr(66,11) E2010: Incompatible types: 'ID1' and 'ID2'
+DispinterfacesCompared.dpr(69,11) E2010: Incompatible types: 'ID1' and 'DispinterfacesComparedUnit.IUnit'
+DispinterfacesCompared.dpr(70,11) E2010: Incompatible types: 'DispinterfacesComparedUnit.IUnit' and 'ID2'
+DispinterfacesCompared.dpr(73,9) E2010: Incompatible types: 'ID1' and 'Variant'
+DispinterfacesCompared.dpr(74,9) E2010: Incompatible types: 'ID1' and 'OleVariant'
+DispinterfacesCompared.dpr(75,9) E2010: Incompatible types: 'DispinterfacesComparedUnit.IUnit' and 'Variant'

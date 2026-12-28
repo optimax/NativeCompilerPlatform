@@ -1,0 +1,12 @@
+ForInStringLengthBounds.dpr(20,11) E2032: For loop control variable must have ordinal type
+ForInStringLengthBounds.dpr(21,12) E2010: Incompatible types: 'string' and 'Boolean'
+ForInStringLengthBounds.dpr(22,8) E2010: Incompatible types: 'Integer' and 'Char'
+ForInStringLengthBounds.dpr(27,11) E2032: For loop control variable must have ordinal type
+ForInStringLengthBounds.dpr(28,12) E2010: Incompatible types: 'string' and 'Boolean'
+ForInStringLengthBounds.dpr(29,12) E2010: Incompatible types: 'Integer' and 'Char'
+ForInStringLengthBounds.dpr(30,8) E2010: Incompatible types: 'Integer' and 'Char'
+ForInStringLengthBounds.dpr(35,11) E2032: For loop control variable must have ordinal type
+ForInStringLengthBounds.dpr(36,21) E2029: 'ELSE' expected but ':=' found
+ForInStringLengthBounds.dpr(38,9) E2010: Incompatible types: 'Integer' and 'Boolean'
+ForInStringLengthBounds.dpr(39,10) E2010: Incompatible types: 'Integer' and 'Char'
+ForInStringLengthBounds.dpr(40,8) E2010: Incompatible types: 'Integer' and 'Char'

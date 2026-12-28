@@ -1,0 +1,68 @@
+UntypedVarArgumentErrorCount.dpr(17,5) E2197: Constant object cannot be passed as var parameter
+UntypedVarArgumentErrorCount.dpr(18,8) E2010: Incompatible types: 'Integer' and 'Char'
+UntypedVarArgumentErrorCount.dpr(21,5) E2197: Constant object cannot be passed as var parameter
+UntypedVarArgumentErrorCount.dpr(22,8) E2010: Incompatible types: 'Integer' and 'Char'
+UntypedVarArgumentErrorCount.dpr(25,5) E2197: Constant object cannot be passed as var parameter
+UntypedVarArgumentErrorCount.dpr(26,8) E2010: Incompatible types: 'Integer' and 'Char'
+UntypedVarArgumentErrorCount.dpr(29,5) E2197: Constant object cannot be passed as var parameter
+UntypedVarArgumentErrorCount.dpr(30,8) E2010: Incompatible types: 'Integer' and 'Char'
+UntypedVarArgumentErrorCount.dpr(33,5) E2197: Constant object cannot be passed as var parameter
+UntypedVarArgumentErrorCount.dpr(34,8) E2010: Incompatible types: 'Integer' and 'Char'
+UntypedVarArgumentErrorCount.dpr(37,5) E2197: Constant object cannot be passed as var parameter
+UntypedVarArgumentErrorCount.dpr(38,8) E2010: Incompatible types: 'Integer' and 'Char'
+UntypedVarArgumentErrorCount.dpr(41,5) E2197: Constant object cannot be passed as var parameter
+UntypedVarArgumentErrorCount.dpr(42,8) E2010: Incompatible types: 'Integer' and 'Char'
+UntypedVarArgumentErrorCount.dpr(45,5) E2197: Constant object cannot be passed as var parameter
+UntypedVarArgumentErrorCount.dpr(46,8) E2010: Incompatible types: 'Integer' and 'Char'
+UntypedVarArgumentErrorCount.dpr(49,5) E2197: Constant object cannot be passed as var parameter
+UntypedVarArgumentErrorCount.dpr(50,8) E2010: Incompatible types: 'Integer' and 'Char'
+UntypedVarArgumentErrorCount.dpr(53,5) E2197: Constant object cannot be passed as var parameter
+UntypedVarArgumentErrorCount.dpr(54,8) E2010: Incompatible types: 'Integer' and 'Char'
+UntypedVarArgumentErrorCount.dpr(57,5) E2197: Constant object cannot be passed as var parameter
+UntypedVarArgumentErrorCount.dpr(58,8) E2010: Incompatible types: 'Integer' and 'Char'
+UntypedVarArgumentErrorCount.dpr(61,5) E2197: Constant object cannot be passed as var parameter
+UntypedVarArgumentErrorCount.dpr(62,8) E2010: Incompatible types: 'Integer' and 'Char'
+UntypedVarArgumentErrorCount.dpr(65,5) E2197: Constant object cannot be passed as var parameter
+UntypedVarArgumentErrorCount.dpr(66,8) E2010: Incompatible types: 'Integer' and 'Char'
+UntypedVarArgumentErrorCount.dpr(69,5) E2197: Constant object cannot be passed as var parameter
+UntypedVarArgumentErrorCount.dpr(70,8) E2010: Incompatible types: 'Integer' and 'Char'
+UntypedVarArgumentErrorCount.dpr(73,5) E2197: Constant object cannot be passed as var parameter
+UntypedVarArgumentErrorCount.dpr(74,8) E2010: Incompatible types: 'Integer' and 'Char'
+UntypedVarArgumentErrorCount.dpr(77,5) E2197: Constant object cannot be passed as var parameter
+UntypedVarArgumentErrorCount.dpr(78,8) E2010: Incompatible types: 'Integer' and 'Char'
+UntypedVarArgumentErrorCount.dpr(81,5) E2197: Constant object cannot be passed as var parameter
+UntypedVarArgumentErrorCount.dpr(82,8) E2010: Incompatible types: 'Integer' and 'Char'
+UntypedVarArgumentErrorCount.dpr(85,5) E2197: Constant object cannot be passed as var parameter
+UntypedVarArgumentErrorCount.dpr(86,8) E2010: Incompatible types: 'Integer' and 'Char'
+UntypedVarArgumentErrorCount.dpr(89,5) E2197: Constant object cannot be passed as var parameter
+UntypedVarArgumentErrorCount.dpr(90,8) E2010: Incompatible types: 'Integer' and 'Char'
+UntypedVarArgumentErrorCount.dpr(93,5) E2197: Constant object cannot be passed as var parameter
+UntypedVarArgumentErrorCount.dpr(94,8) E2010: Incompatible types: 'Integer' and 'Char'
+UntypedVarArgumentErrorCount.dpr(97,5) E2197: Constant object cannot be passed as var parameter
+UntypedVarArgumentErrorCount.dpr(98,8) E2010: Incompatible types: 'Integer' and 'Char'
+UntypedVarArgumentErrorCount.dpr(101,5) E2197: Constant object cannot be passed as var parameter
+UntypedVarArgumentErrorCount.dpr(102,8) E2010: Incompatible types: 'Integer' and 'Char'
+UntypedVarArgumentErrorCount.dpr(105,5) E2197: Constant object cannot be passed as var parameter
+UntypedVarArgumentErrorCount.dpr(106,8) E2010: Incompatible types: 'Integer' and 'Char'
+UntypedVarArgumentErrorCount.dpr(109,5) E2197: Constant object cannot be passed as var parameter
+UntypedVarArgumentErrorCount.dpr(110,8) E2010: Incompatible types: 'Integer' and 'Char'
+UntypedVarArgumentErrorCount.dpr(113,5) E2197: Constant object cannot be passed as var parameter
+UntypedVarArgumentErrorCount.dpr(114,8) E2010: Incompatible types: 'Integer' and 'Char'
+UntypedVarArgumentErrorCount.dpr(117,5) E2197: Constant object cannot be passed as var parameter
+UntypedVarArgumentErrorCount.dpr(118,8) E2010: Incompatible types: 'Integer' and 'Char'
+UntypedVarArgumentErrorCount.dpr(121,5) E2197: Constant object cannot be passed as var parameter
+UntypedVarArgumentErrorCount.dpr(122,8) E2010: Incompatible types: 'Integer' and 'Char'
+UntypedVarArgumentErrorCount.dpr(125,5) E2197: Constant object cannot be passed as var parameter
+UntypedVarArgumentErrorCount.dpr(126,8) E2010: Incompatible types: 'Integer' and 'Char'
+UntypedVarArgumentErrorCount.dpr(129,5) E2197: Constant object cannot be passed as var parameter
+UntypedVarArgumentErrorCount.dpr(130,8) E2010: Incompatible types: 'Integer' and 'Char'
+UntypedVarArgumentErrorCount.dpr(133,5) E2197: Constant object cannot be passed as var parameter
+UntypedVarArgumentErrorCount.dpr(134,8) E2010: Incompatible types: 'Integer' and 'Char'
+UntypedVarArgumentErrorCount.dpr(137,5) E2197: Constant object cannot be passed as var parameter
+UntypedVarArgumentErrorCount.dpr(138,8) E2010: Incompatible types: 'Integer' and 'Char'
+UntypedVarArgumentErrorCount.dpr(141,5) E2197: Constant object cannot be passed as var parameter
+UntypedVarArgumentErrorCount.dpr(142,8) E2010: Incompatible types: 'Integer' and 'Char'
+UntypedVarArgumentErrorCount.dpr(145,5) E2197: Constant object cannot be passed as var parameter
+UntypedVarArgumentErrorCount.dpr(146,8) E2010: Incompatible types: 'Integer' and 'Char'
+UntypedVarArgumentErrorCount.dpr(149,5) E2197: Constant object cannot be passed as var parameter
+UntypedVarArgumentErrorCount.dpr(149,5) E2226: Compilation terminated; too many errors

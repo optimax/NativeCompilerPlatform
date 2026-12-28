@@ -1,0 +1,5 @@
+VariantNarrowerRealAmbiguity.dpr(35,3) E2251: Ambiguous overloaded call to 'Crossed'
+VariantNarrowerRealAmbiguity.dpr(36,3) E2251: Ambiguous overloaded call to 'Crossed'
+VariantNarrowerRealAmbiguity.dpr(37,3) E2251: Ambiguous overloaded call to 'Crossed'
+VariantNarrowerRealAmbiguity.dpr(40,3) E2251: Ambiguous overloaded call to 'Lossy'
+VariantNarrowerRealAmbiguity.dpr(41,3) E2250: There is no overloaded version of 'Single1' that can be called with these arguments

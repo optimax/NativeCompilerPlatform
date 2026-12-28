@@ -1,0 +1,30 @@
+CallArgumentsEndedFar.dpr(28,11) E2029: ')' expected but 'END' found
+CallArgumentsEndedFar.dpr(32,8) E2035: Not enough actual parameters
+CallArgumentsEndedFar.dpr(36,25) E2029: ')' expected but 'ELSE' found
+CallArgumentsEndedFar.dpr(36,35) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedFar.dpr(37,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedFar.dpr(42,8) E2035: Not enough actual parameters
+CallArgumentsEndedFar.dpr(43,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedFar.dpr(44,8) E2035: Not enough actual parameters
+CallArgumentsEndedFar.dpr(44,49) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedFar.dpr(45,38) E2029: ')' expected but ';' found
+CallArgumentsEndedFar.dpr(46,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedFar.dpr(47,38) E2029: ')' expected but ';' found
+CallArgumentsEndedFar.dpr(47,46) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedFar.dpr(48,9) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedFar.dpr(49,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedFar.dpr(51,3) E2029: ')' expected but identifier 'J' found
+CallArgumentsEndedFar.dpr(52,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedFar.dpr(53,7) E2010: Incompatible types: 'Integer' and 'string'
+CallArgumentsEndedFar.dpr(54,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedFar.dpr(55,5) E2035: Not enough actual parameters
+CallArgumentsEndedFar.dpr(56,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedFar.dpr(57,15) E2034: Too many actual parameters
+CallArgumentsEndedFar.dpr(58,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedFar.dpr(59,8) E2197: Constant object cannot be passed as var parameter
+CallArgumentsEndedFar.dpr(60,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedFar.dpr(61,12) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedFar.dpr(62,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedFar.dpr(63,11) E2029: ')' expected but identifier 'J' found
+CallArgumentsEndedFar.dpr(64,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedFar.dpr(68,8) E2010: Incompatible types: 'Integer' and 'Char'

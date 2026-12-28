@@ -1,0 +1,15 @@
+ParenthesizedUndeclaredAssigned.dpr(13,4) E2003: Undeclared identifier: 'Lost1'
+ParenthesizedUndeclaredAssigned.dpr(14,8) E2010: Incompatible types: 'Integer' and 'Char'
+ParenthesizedUndeclaredAssigned.dpr(19,4) E2003: Undeclared identifier: 'Lost2'
+ParenthesizedUndeclaredAssigned.dpr(19,3) E2064: Left side cannot be assigned to
+ParenthesizedUndeclaredAssigned.dpr(20,8) E2010: Incompatible types: 'Integer' and 'Char'
+ParenthesizedUndeclaredAssigned.dpr(25,5) E2003: Undeclared identifier: 'Lost3'
+ParenthesizedUndeclaredAssigned.dpr(25,3) E2064: Left side cannot be assigned to
+ParenthesizedUndeclaredAssigned.dpr(30,19) E2003: Undeclared identifier: 'Lost4'
+ParenthesizedUndeclaredAssigned.dpr(31,9) E2010: Incompatible types: 'Integer' and 'Char'
+ParenthesizedUndeclaredAssigned.dpr(36,13) E2003: Undeclared identifier: 'Lost5'
+ParenthesizedUndeclaredAssigned.dpr(37,9) E2010: Incompatible types: 'Integer' and 'Double'
+ParenthesizedUndeclaredAssigned.dpr(42,13) E2003: Undeclared identifier: 'Lost6'
+ParenthesizedUndeclaredAssigned.dpr(43,9) E2010: Incompatible types: 'Integer' and 'Char'
+ParenthesizedUndeclaredAssigned.dpr(48,13) E2003: Undeclared identifier: 'Lost7'
+ParenthesizedUndeclaredAssigned.dpr(49,9) E2010: Incompatible types: 'Boolean' and 'Char'

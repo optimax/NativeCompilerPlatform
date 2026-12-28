@@ -1,0 +1,13 @@
+ImplicitOperandOperatorErrors.dpr(115,10) E2251: Ambiguous overloaded call to 'operator Add'
+ImplicitOperandOperatorErrors.dpr(116,10) E2251: Ambiguous overloaded call to 'operator Add'
+ImplicitOperandOperatorErrors.dpr(117,10) E2251: Ambiguous overloaded call to 'operator Add'
+ImplicitOperandOperatorErrors.dpr(118,12) E2015: Operator not applicable to this operand type
+ImplicitOperandOperatorErrors.dpr(119,10) E2015: Operator not applicable to this operand type
+ImplicitOperandOperatorErrors.dpr(120,10) E2015: Operator not applicable to this operand type
+ImplicitOperandOperatorErrors.dpr(121,10) E2015: Operator not applicable to this operand type
+ImplicitOperandOperatorErrors.dpr(122,10) E2015: Operator not applicable to this operand type
+ImplicitOperandOperatorErrors.dpr(123,10) E2015: Operator not applicable to this operand type
+ImplicitOperandOperatorErrors.dpr(124,10) E2015: Operator not applicable to this operand type
+ImplicitOperandOperatorErrors.dpr(125,10) E2015: Operator not applicable to this operand type
+ImplicitOperandOperatorErrors.dpr(126,8) E2010: Incompatible types: 'TPair' and 'Variant'
+ImplicitOperandOperatorErrors.dpr(127,12) E2010: Incompatible types: 'TPair' and 'Variant'

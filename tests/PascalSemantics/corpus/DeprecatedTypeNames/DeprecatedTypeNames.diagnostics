@@ -1,0 +1,74 @@
+DeprecatedTypeNames.dpr(22,8) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(22,8) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(23,20) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(23,20) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(26,12) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(26,12) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(27,19) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(27,19) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(28,11) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(29,18) W1000: Symbol 'TOldC' is deprecated
+DeprecatedTypeNames.dpr(30,17) W1000: Symbol 'TOldC' is deprecated
+DeprecatedTypeNames.dpr(30,17) W1000: Symbol 'TOldC' is deprecated
+DeprecatedTypeNames.dpr(33,8) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(33,8) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(35,21) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(35,21) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(36,8) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(36,8) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(37,12) W1000: Symbol 'TOldC' is deprecated
+DeprecatedTypeNames.dpr(37,12) W1000: Symbol 'TOldC' is deprecated
+DeprecatedTypeNames.dpr(42,27) W1000: Symbol 'TOldU' is deprecated
+DeprecatedTypeNames.dpr(43,29) W1000: Symbol 'TOldU' is deprecated
+DeprecatedTypeNames.dpr(28,11) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(29,18) W1000: Symbol 'TOldC' is deprecated
+DeprecatedTypeNames.dpr(52,6) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(52,6) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(53,9) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(53,9) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(54,22) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(54,22) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(55,8) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(55,8) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(56,17) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(56,17) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(58,7) W1000: Symbol 'TG`1' is deprecated
+DeprecatedTypeNames.dpr(59,11) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(59,11) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(60,25) W1000: Symbol 'TOldU' is deprecated
+DeprecatedTypeNames.dpr(61,26) W1000: Symbol 'TOldUC' is deprecated
+DeprecatedTypeNames.dpr(63,7) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(63,7) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(64,7) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(64,7) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(66,22) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(66,22) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(74,28) W1000: Symbol 'TOldC' is deprecated
+DeprecatedTypeNames.dpr(74,28) W1000: Symbol 'TOldC' is deprecated
+DeprecatedTypeNames.dpr(88,17) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(88,17) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(92,14) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(92,14) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(98,7) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(98,7) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(107,8) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(108,19) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(109,8) W1000: Symbol 'TOldC' is deprecated
+DeprecatedTypeNames.dpr(110,11) W1000: Symbol 'TOldC' is deprecated
+DeprecatedTypeNames.dpr(114,10) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(115,13) W1000: Symbol 'TOld' is deprecated
+DeprecatedTypeNames.dpr(122,8) W1000: Symbol 'TOldC' is deprecated
+DeprecatedTypeNames.dpr(122,8) W1000: Symbol 'TOldC' is deprecated
+DeprecatedTypeNames.dpr(124,11) W1000: Symbol 'TOldC' is deprecated
+DeprecatedTypeNames.dpr(124,11) W1000: Symbol 'TOldC' is deprecated
+DeprecatedTypeNames.dpr(54,3) H2164: Variable 'A1' is declared but never used in 'DeprecatedTypeNames'
+DeprecatedTypeNames.dpr(55,3) H2164: Variable 'P1' is declared but never used in 'DeprecatedTypeNames'
+DeprecatedTypeNames.dpr(56,3) H2164: Variable 'R1' is declared but never used in 'DeprecatedTypeNames'
+DeprecatedTypeNames.dpr(57,3) H2164: Variable 'Q' is declared but never used in 'DeprecatedTypeNames'
+DeprecatedTypeNames.dpr(58,3) H2164: Variable 'GI' is declared but never used in 'DeprecatedTypeNames'
+DeprecatedTypeNames.dpr(59,3) H2164: Variable 'GL' is declared but never used in 'DeprecatedTypeNames'
+DeprecatedTypeNames.dpr(60,3) H2164: Variable 'U' is declared but never used in 'DeprecatedTypeNames'
+DeprecatedTypeNames.dpr(61,3) H2164: Variable 'UC' is declared but never used in 'DeprecatedTypeNames'
+DeprecatedTypeNames.dpr(62,3) H2164: Variable 'N' is declared but never used in 'DeprecatedTypeNames'
+DeprecatedTypeNames.dpr(63,3) H2164: Variable 'V2' is declared but never used in 'DeprecatedTypeNames'
+DeprecatedTypeNames.dpr(64,3) H2164: Variable 'V3' is declared but never used in 'DeprecatedTypeNames'

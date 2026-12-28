@@ -1,0 +1,51 @@
+ManagedRecordDeclarationCount.dpr(29,10) E2190: Thread local variables cannot be ABSOLUTE
+ManagedRecordDeclarationCount.dpr(30,10) E2190: Thread local variables cannot be ABSOLUTE
+ManagedRecordDeclarationCount.dpr(31,10) E2190: Thread local variables cannot be ABSOLUTE
+ManagedRecordDeclarationCount.dpr(32,10) E2190: Thread local variables cannot be ABSOLUTE
+ManagedRecordDeclarationCount.dpr(33,10) E2190: Thread local variables cannot be ABSOLUTE
+ManagedRecordDeclarationCount.dpr(34,10) E2190: Thread local variables cannot be ABSOLUTE
+ManagedRecordDeclarationCount.dpr(35,10) E2190: Thread local variables cannot be ABSOLUTE
+ManagedRecordDeclarationCount.dpr(36,10) E2190: Thread local variables cannot be ABSOLUTE
+ManagedRecordDeclarationCount.dpr(37,10) E2190: Thread local variables cannot be ABSOLUTE
+ManagedRecordDeclarationCount.dpr(38,11) E2190: Thread local variables cannot be ABSOLUTE
+ManagedRecordDeclarationCount.dpr(39,11) E2190: Thread local variables cannot be ABSOLUTE
+ManagedRecordDeclarationCount.dpr(40,11) E2190: Thread local variables cannot be ABSOLUTE
+ManagedRecordDeclarationCount.dpr(41,11) E2190: Thread local variables cannot be ABSOLUTE
+ManagedRecordDeclarationCount.dpr(42,11) E2190: Thread local variables cannot be ABSOLUTE
+ManagedRecordDeclarationCount.dpr(43,11) E2190: Thread local variables cannot be ABSOLUTE
+ManagedRecordDeclarationCount.dpr(44,11) E2190: Thread local variables cannot be ABSOLUTE
+ManagedRecordDeclarationCount.dpr(45,11) E2190: Thread local variables cannot be ABSOLUTE
+ManagedRecordDeclarationCount.dpr(46,11) E2190: Thread local variables cannot be ABSOLUTE
+ManagedRecordDeclarationCount.dpr(47,11) E2190: Thread local variables cannot be ABSOLUTE
+ManagedRecordDeclarationCount.dpr(48,11) E2190: Thread local variables cannot be ABSOLUTE
+ManagedRecordDeclarationCount.dpr(49,10) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarationCount.dpr(50,10) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarationCount.dpr(51,10) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarationCount.dpr(52,10) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarationCount.dpr(53,10) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarationCount.dpr(54,10) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarationCount.dpr(55,10) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarationCount.dpr(56,10) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarationCount.dpr(57,10) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarationCount.dpr(58,11) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarationCount.dpr(61,14) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarationCount.dpr(62,14) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarationCount.dpr(63,14) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarationCount.dpr(64,14) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarationCount.dpr(65,14) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarationCount.dpr(66,14) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarationCount.dpr(67,14) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarationCount.dpr(68,14) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarationCount.dpr(69,14) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarationCount.dpr(70,16) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarationCount.dpr(71,16) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarationCount.dpr(72,16) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarationCount.dpr(73,16) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarationCount.dpr(74,16) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarationCount.dpr(75,16) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarationCount.dpr(76,16) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarationCount.dpr(77,16) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarationCount.dpr(78,16) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarationCount.dpr(79,16) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarationCount.dpr(80,16) E2632: Declaring a managed record with initial expression is not allowed
+ManagedRecordDeclarationCount.dpr(83,9) E2226: Compilation terminated; too many errors

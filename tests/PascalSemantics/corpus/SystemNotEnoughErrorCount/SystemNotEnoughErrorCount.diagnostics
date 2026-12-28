@@ -1,0 +1,34 @@
+SystemNotEnoughErrorCount.dpr(18,7) E2008: Incompatible types
+SystemNotEnoughErrorCount.dpr(19,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemNotEnoughErrorCount.dpr(22,3) E2035: Not enough actual parameters
+SystemNotEnoughErrorCount.dpr(23,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemNotEnoughErrorCount.dpr(26,10) E2008: Incompatible types
+SystemNotEnoughErrorCount.dpr(27,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemNotEnoughErrorCount.dpr(30,13) E2008: Incompatible types
+SystemNotEnoughErrorCount.dpr(31,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemNotEnoughErrorCount.dpr(34,16) E2008: Incompatible types
+SystemNotEnoughErrorCount.dpr(35,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemNotEnoughErrorCount.dpr(38,3) E2035: Not enough actual parameters
+SystemNotEnoughErrorCount.dpr(39,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemNotEnoughErrorCount.dpr(42,15) E2008: Incompatible types
+SystemNotEnoughErrorCount.dpr(43,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemNotEnoughErrorCount.dpr(46,10) E2008: Incompatible types
+SystemNotEnoughErrorCount.dpr(47,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemNotEnoughErrorCount.dpr(50,13) E2008: Incompatible types
+SystemNotEnoughErrorCount.dpr(51,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemNotEnoughErrorCount.dpr(54,8) E2008: Incompatible types
+SystemNotEnoughErrorCount.dpr(55,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemNotEnoughErrorCount.dpr(58,12) E2197: Constant object cannot be passed as var parameter
+SystemNotEnoughErrorCount.dpr(59,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemNotEnoughErrorCount.dpr(62,8) E2036: Variable required
+SystemNotEnoughErrorCount.dpr(63,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemNotEnoughErrorCount.dpr(66,13) E2008: Incompatible types
+SystemNotEnoughErrorCount.dpr(67,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemNotEnoughErrorCount.dpr(70,7) E2008: Incompatible types
+SystemNotEnoughErrorCount.dpr(71,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemNotEnoughErrorCount.dpr(74,10) E2008: Incompatible types
+SystemNotEnoughErrorCount.dpr(75,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemNotEnoughErrorCount.dpr(78,13) E2008: Incompatible types
+SystemNotEnoughErrorCount.dpr(79,8) E2010: Incompatible types: 'Integer' and 'Char'
+SystemNotEnoughErrorCount.dpr(82,3) E2035: Not enough actual parameters
+SystemNotEnoughErrorCount.dpr(82,3) E2226: Compilation terminated; too many errors

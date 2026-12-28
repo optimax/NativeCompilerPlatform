@@ -1,0 +1,7 @@
+RoutineValueDot.dpr(13,3) E2029: '=' expected but 'PROCEDURE' found
+RoutineValueDot.dpr(17,5) E2003: Undeclared identifier: 'Lost1'
+RoutineValueDot.dpr(21,5) E2003: Undeclared identifier: 'Lost2'
+RoutineValueDot.dpr(24,1) E2066: Missing operator or semicolon
+RoutineValueDot.dpr(25,3) E2003: Undeclared identifier: 'Lost3'
+RoutineValueDot.dpr(26,4) E2671: Record, object, class type, or type helper required
+RoutineValueDot.dpr(28,1) E2029: ';' expected but end of file found

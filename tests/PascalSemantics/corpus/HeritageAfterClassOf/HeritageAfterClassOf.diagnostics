@@ -1,0 +1,21 @@
+HeritageAfterClassOf.dpr(19,15) E2021: Class type required
+HeritageAfterClassOf.dpr(20,15) E2021: Class type required
+HeritageAfterClassOf.dpr(21,15) E2021: Class type required
+HeritageAfterClassOf.dpr(22,24) E2205: Interface type required
+HeritageAfterClassOf.dpr(23,34) E2205: Interface type required
+HeritageAfterClassOf.dpr(24,38) E2205: Interface type required
+HeritageAfterClassOf.dpr(25,18) E2205: Interface type required
+HeritageAfterClassOf.dpr(26,18) E2205: Interface type required
+HeritageAfterClassOf.dpr(29,23) E2029: ';' expected but '.' found
+HeritageAfterClassOf.dpr(33,22) E2029: ';' expected but '.' found
+HeritageAfterClassOf.dpr(37,24) E2029: ';' expected but '.' found
+HeritageAfterClassOf.dpr(38,14) E2021: Class type required
+HeritageAfterClassOf.dpr(39,14) E2021: Class type required
+HeritageAfterClassOf.dpr(40,3) E2004: Identifier redeclared: 'Foo'
+HeritageAfterClassOf.dpr(43,18) E2029: ';' expected but '.' found
+HeritageAfterClassOf.dpr(46,18) E2029: ';' expected but '.' found
+HeritageAfterClassOf.dpr(49,32) E2003: Undeclared identifier: 'Foo'
+HeritageAfterClassOf.dpr(52,17) E2003: Undeclared identifier: 'TGone'
+HeritageAfterClassOf.dpr(55,22) E2029: ';' expected but '.' found
+HeritageAfterClassOf.dpr(57,17) E2021: Class type required
+HeritageAfterClassOf.dpr(63,8) E2010: Incompatible types: 'Integer' and 'Char'

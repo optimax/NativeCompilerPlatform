@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The platform's helper library (Documents/architecture/frontend-contract-v1-draft.md, section 10): regions and the count
+       of live objects, as C# declarations of HNIR's RegionCall, LiveObjects and SystemValue(Committed), which the platform's own
+       code calls and the C# frontend lowers. It references nothing beyond the class library. A native build binds it, not
+       compiles it: SelfHost and PascalNative leave its source out. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>System</RootNamespace>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,5 @@
+ProcAddressVariables.dpr(49,3) E2064: Left side cannot be assigned to
+ProcAddressVariables.dpr(50,3) E2064: Left side cannot be assigned to
+ProcAddressVariables.dpr(51,3) E2064: Left side cannot be assigned to
+ProcAddressVariables.dpr(52,11) E2197: Constant object cannot be passed as var parameter
+ProcAddressVariables.dpr(53,11) E2197: Constant object cannot be passed as var parameter

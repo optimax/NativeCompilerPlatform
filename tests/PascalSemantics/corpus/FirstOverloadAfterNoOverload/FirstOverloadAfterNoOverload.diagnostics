@@ -1,0 +1,33 @@
+FirstOverloadAfterNoOverload.dpr(35,3) E2250: There is no overloaded version of 'F' that can be called with these arguments
+FirstOverloadAfterNoOverload.dpr(35,5) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+FirstOverloadAfterNoOverload.dpr(35,8) E2010: Incompatible types: 'Integer' and 'Char'
+FirstOverloadAfterNoOverload.dpr(36,3) E2250: There is no overloaded version of 'F' that can be called with these arguments
+FirstOverloadAfterNoOverload.dpr(37,3) E2250: There is no overloaded version of 'F' that can be called with these arguments
+FirstOverloadAfterNoOverload.dpr(37,5) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+FirstOverloadAfterNoOverload.dpr(38,3) E2250: There is no overloaded version of 'F' that can be called with these arguments
+FirstOverloadAfterNoOverload.dpr(39,29) E2034: Too many actual parameters
+FirstOverloadAfterNoOverload.dpr(39,5) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+FirstOverloadAfterNoOverload.dpr(40,3) E2250: There is no overloaded version of 'P' that can be called with these arguments
+FirstOverloadAfterNoOverload.dpr(40,5) W1057: Implicit string cast from 'ShortString' to 'string'
+FirstOverloadAfterNoOverload.dpr(40,27) E2010: Incompatible types: 'Integer' and 'Char'
+FirstOverloadAfterNoOverload.dpr(41,3) E2250: There is no overloaded version of 'B' that can be called with these arguments
+FirstOverloadAfterNoOverload.dpr(41,5) W1012: Constant expression violates subrange bounds
+FirstOverloadAfterNoOverload.dpr(41,28) E2010: Incompatible types: 'Integer' and 'Char'
+FirstOverloadAfterNoOverload.dpr(42,3) E2250: There is no overloaded version of 'T' that can be called with these arguments
+FirstOverloadAfterNoOverload.dpr(42,5) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+FirstOverloadAfterNoOverload.dpr(42,8) E2008: Incompatible types
+FirstOverloadAfterNoOverload.dpr(43,3) E2250: There is no overloaded version of 'V' that can be called with these arguments
+FirstOverloadAfterNoOverload.dpr(43,5) W1058: Implicit string cast with potential data loss from 'string' to 'AnsiString'
+FirstOverloadAfterNoOverload.dpr(43,26) E2010: Incompatible types: 'Integer' and 'Char'
+FirstOverloadAfterNoOverload.dpr(46,8) E2250: There is no overloaded version of 'T' that can be called with these arguments
+FirstOverloadAfterNoOverload.dpr(46,8) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+FirstOverloadAfterNoOverload.dpr(46,5) E2010: Incompatible types: 'Integer' and 'Char'
+FirstOverloadAfterNoOverload.dpr(47,8) E2003: Undeclared identifier: 'Missing'
+FirstOverloadAfterNoOverload.dpr(47,5) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+FirstOverloadAfterNoOverload.dpr(48,5) E2250: There is no overloaded version of 'M' that can be called with these arguments
+FirstOverloadAfterNoOverload.dpr(49,8) E2010: Incompatible types: 'Integer' and 'Char'
+FirstOverloadAfterNoOverload.dpr(50,8) E2250: There is no overloaded version of 'UpCase' that can be called with these arguments
+FirstOverloadAfterNoOverload.dpr(51,8) E2250: There is no overloaded version of 'UpCase' that can be called with these arguments
+FirstOverloadAfterNoOverload.dpr(52,8) E2250: There is no overloaded version of 'UpCase' that can be called with these arguments
+FirstOverloadAfterNoOverload.dpr(53,8) E2250: There is no overloaded version of 'UpCase' that can be called with these arguments
+FirstOverloadAfterNoOverload.dpr(54,8) E2250: There is no overloaded version of 'UpCase' that can be called with these arguments

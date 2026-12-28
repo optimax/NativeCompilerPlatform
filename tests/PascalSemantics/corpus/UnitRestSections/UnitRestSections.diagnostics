@@ -1,0 +1,6 @@
+RestSectionsUnit.pas(12,3) H2077: Value assigned to 'G' never used
+RestSectionsUnit.pas(13,4) E2029: '.' expected but ';' found
+RestSectionsUnit.pas(17,3) E2003: Undeclared identifier: 'X'
+RestSectionsUnit.pas(21,3) E2003: Undeclared identifier: 'Z'
+RestSectionsUnit.pas(23,3) E2003: Undeclared identifier: 'W'
+UnitRestSections.dpr(9,3) F2063: Could not compile used unit 'RestSectionsUnit.pas'

@@ -1,0 +1,16 @@
+IncludeOfNoSetStatements.dpr(18,11) E2008: Incompatible types
+IncludeOfNoSetStatements.dpr(23,8) E2010: Incompatible types: 'Integer' and 'Char'
+IncludeOfNoSetStatements.dpr(26,25) E2008: Incompatible types
+IncludeOfNoSetStatements.dpr(30,8) E2010: Incompatible types: 'Integer' and 'Char'
+IncludeOfNoSetStatements.dpr(33,11) E2008: Incompatible types
+IncludeOfNoSetStatements.dpr(39,8) E2010: Incompatible types: 'Integer' and 'Char'
+IncludeOfNoSetStatements.dpr(42,11) E2008: Incompatible types
+IncludeOfNoSetStatements.dpr(46,8) E2010: Incompatible types: 'Integer' and 'Char'
+IncludeOfNoSetStatements.dpr(49,11) E2008: Incompatible types
+IncludeOfNoSetStatements.dpr(50,3) E2029: ';' expected but 'IF' found
+IncludeOfNoSetStatements.dpr(52,4) E2029: '.' expected but ';' found
+IncludeOfNoSetStatements.dpr(54,8) E2010: Incompatible types: 'Integer' and 'Char'
+IncludeOfNoSetStatements.dpr(57,11) E2008: Incompatible types
+IncludeOfNoSetStatements.dpr(59,3) E2029: ';' expected but 'BEGIN' found
+IncludeOfNoSetStatements.dpr(59,14) E2010: Incompatible types: 'Integer' and 'Char'
+IncludeOfNoSetStatements.dpr(59,22) W1011: Text after final 'END.' - ignored by compiler

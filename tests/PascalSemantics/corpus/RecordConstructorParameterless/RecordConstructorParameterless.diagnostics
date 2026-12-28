@@ -1,0 +1,7 @@
+RecordConstructorParameterless.dpr(16,7) E2394: Parameterless constructors not allowed on record types
+RecordConstructorParameterless.dpr(17,23) E2394: Parameterless constructors not allowed on record types
+RecordConstructorParameterless.dpr(19,22) E2471: Possibly parameterless constructors not allowed on record types
+RecordConstructorParameterless.dpr(21,21) E2394: Parameterless constructors not allowed on record types
+RecordConstructorParameterless.dpr(22,18) E2169: Field definition not allowed after methods or properties
+RecordConstructorParameterless.dpr(26,22) E2394: Parameterless constructors not allowed on record types
+RecordConstructorParameterless.dpr(41,8) E2003: Undeclared identifier: 'Gone2'

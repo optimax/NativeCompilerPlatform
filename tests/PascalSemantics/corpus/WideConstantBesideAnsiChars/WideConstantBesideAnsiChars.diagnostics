@@ -1,0 +1,28 @@
+WideConstantBesideAnsiChars.dpr(26,8) W1062: Narrowing given wide string constant lost information
+WideConstantBesideAnsiChars.dpr(26,8) W1062: Narrowing given wide string constant lost information
+WideConstantBesideAnsiChars.dpr(27,13) W1062: Narrowing given wide string constant lost information
+WideConstantBesideAnsiChars.dpr(27,13) W1062: Narrowing given wide string constant lost information
+WideConstantBesideAnsiChars.dpr(28,13) W1062: Narrowing given wide string constant lost information
+WideConstantBesideAnsiChars.dpr(28,13) W1062: Narrowing given wide string constant lost information
+WideConstantBesideAnsiChars.dpr(29,8) W1062: Narrowing given wide string constant lost information
+WideConstantBesideAnsiChars.dpr(29,8) W1062: Narrowing given wide string constant lost information
+WideConstantBesideAnsiChars.dpr(30,13) W1062: Narrowing given wide string constant lost information
+WideConstantBesideAnsiChars.dpr(30,13) W1062: Narrowing given wide string constant lost information
+WideConstantBesideAnsiChars.dpr(31,8) W1062: Narrowing given wide string constant lost information
+WideConstantBesideAnsiChars.dpr(31,8) W1062: Narrowing given wide string constant lost information
+WideConstantBesideAnsiChars.dpr(31,8) W1057: Implicit string cast from 'AnsiString' to 'string'
+WideConstantBesideAnsiChars.dpr(32,12) W1062: Narrowing given wide string constant lost information
+WideConstantBesideAnsiChars.dpr(32,12) W1062: Narrowing given wide string constant lost information
+WideConstantBesideAnsiChars.dpr(32,8) W1057: Implicit string cast from 'AnsiString' to 'string'
+WideConstantBesideAnsiChars.dpr(33,8) W1062: Narrowing given wide string constant lost information
+WideConstantBesideAnsiChars.dpr(33,8) W1062: Narrowing given wide string constant lost information
+WideConstantBesideAnsiChars.dpr(33,8) W1057: Implicit string cast from 'ShortString' to 'string'
+WideConstantBesideAnsiChars.dpr(34,8) W1062: Narrowing given wide string constant lost information
+WideConstantBesideAnsiChars.dpr(34,8) W1062: Narrowing given wide string constant lost information
+WideConstantBesideAnsiChars.dpr(35,13) W1062: Narrowing given wide string constant lost information
+WideConstantBesideAnsiChars.dpr(35,13) W1062: Narrowing given wide string constant lost information
+WideConstantBesideAnsiChars.dpr(40,8) E2010: Incompatible types: 'Integer' and 'Char'
+WideConstantBesideAnsiChars.dpr(40,18) W1062: Narrowing given wide string constant lost information
+WideConstantBesideAnsiChars.dpr(41,8) E2010: Incompatible types: 'Integer' and 'Char'
+WideConstantBesideAnsiChars.dpr(41,22) W1062: Narrowing given wide string constant lost information
+WideConstantBesideAnsiChars.dpr(43,5) W1062: Narrowing given wide string constant lost information

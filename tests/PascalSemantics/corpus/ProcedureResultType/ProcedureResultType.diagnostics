@@ -1,0 +1,15 @@
+ProcedureResultType.dpr(10,25) E2025: Procedure cannot have a result type
+ProcedureResultType.dpr(11,25) E2025: Procedure cannot have a result type
+ProcedureResultType.dpr(12,18) E2025: Procedure cannot have a result type
+ProcedureResultType.dpr(13,30) E2025: Procedure cannot have a result type
+ProcedureResultType.dpr(15,19) E2025: Procedure cannot have a result type
+ProcedureResultType.dpr(16,31) E2025: Procedure cannot have a result type
+ProcedureResultType.dpr(18,24) E2025: Procedure cannot have a result type
+ProcedureResultType.dpr(19,24) E2025: Procedure cannot have a result type
+ProcedureResultType.dpr(20,17) E2025: Procedure cannot have a result type
+ProcedureResultType.dpr(21,14) E2037: Declaration of 'N' differs from previous declaration
+ProcedureResultType.dpr(23,14) E2025: Procedure cannot have a result type
+ProcedureResultType.dpr(29,14) E2025: Procedure cannot have a result type
+ProcedureResultType.dpr(31,26) E2003: Undeclared identifier: 'Gone'
+ProcedureResultType.dpr(37,17) E2025: Procedure cannot have a result type
+ProcedureResultType.dpr(39,8) E2010: Incompatible types: 'Integer' and 'Char'

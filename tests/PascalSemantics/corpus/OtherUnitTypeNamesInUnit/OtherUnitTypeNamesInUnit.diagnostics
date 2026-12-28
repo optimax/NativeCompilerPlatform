@@ -1,0 +1,4 @@
+OtherUnitTypeNamesUnit.pas(65,8) E2010: Incompatible types: 'Integer' and 'TRec'
+OtherUnitTypeNamesUnit.pas(66,8) E2010: Incompatible types: 'Integer' and ':5'
+OtherUnitTypeNamesUnit.pas(67,8) E2010: Incompatible types: 'Integer' and ':TB.:1'
+OtherUnitTypeNamesInUnit.dpr(10,3) F2063: Could not compile used unit 'OtherUnitTypeNamesUnit.pas'

@@ -1,0 +1,7 @@
+SectionWordStartsBlock.dpr(12,1) E2029: Declaration expected but 'FINALIZATION' found
+SectionWordStartsBlock.dpr(13,8) E2010: Incompatible types: 'Integer' and 'Char'
+SectionWordStartsBlock.dpr(20,1) E2029: 'BEGIN' expected but 'INITIALIZATION' found
+SectionWordStartsBlock.dpr(21,8) E2010: Incompatible types: 'Integer' and 'Char'
+SectionWordStartsBlock.dpr(25,1) E2029: Declaration expected but 'FINALIZATION' found
+SectionWordStartsBlock.dpr(26,3) E2064: Left side cannot be assigned to
+SectionWordStartsBlock.dpr(33,8) E2010: Incompatible types: 'Integer' and 'Char'

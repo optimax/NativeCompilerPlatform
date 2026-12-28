@@ -1,0 +1,14 @@
+CutNameFarAlongU.pas(13,31) E2671: Record, object, class type, or type helper required
+CutNameFarAlongU.pas(13,31) E2029: ',' or ')' expected but identifier 'Y' found
+CutNameFarAlongU.pas(13,44) E2029: 'END' expected but ')' found
+CutNameFarAlongU.pas(21,31) E2671: Record, object, class type, or type helper required
+CutNameFarAlongU.pas(21,31) E2029: ',' or ')' expected but identifier 'Y' found
+CutNameFarAlongU.pas(22,8) E2010: Incompatible types: 'Integer' and 'Char'
+CutNameFarAlongU.pas(29,33) E2671: Record, object, class type, or type helper required
+CutNameFarAlongU.pas(29,3) E2035: Not enough actual parameters
+CutNameFarAlongU.pas(29,46) E2029: 'END' expected but ',' found
+CutNameFarAlongU.pas(37,3) E2003: Undeclared identifier: 'Lost'
+CutNameFarAlongU.pas(38,34) E2029: ',' or ')' expected but identifier 'Y' found
+CutNameFarAlongU.pas(38,47) E2066: Missing operator or semicolon
+CutNameFarAlongU.pas(39,8) E2010: Incompatible types: 'Integer' and 'Char'
+CutNameFarAlongInUnit.dpr(10,3) F2063: Could not compile used unit 'CutNameFarAlongU.pas'

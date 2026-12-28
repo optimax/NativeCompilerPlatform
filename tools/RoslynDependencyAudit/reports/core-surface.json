@@ -1,0 +1,1077 @@
+{
+  "pack": "10.0.12",
+  "all": {
+    "Type": "All",
+    "Probed": 5556,
+    "Native": 5555,
+    "Missing": 0,
+    "Refused": 1,
+    "Other": 0,
+    "Limits": 9
+  },
+  "types": [
+    {
+      "Type": "string",
+      "Probed": 176,
+      "Native": 176,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "StringBuilder",
+      "Probed": 102,
+      "Native": 102,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "char",
+      "Probed": 67,
+      "Native": 67,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "Math",
+      "Probed": 123,
+      "Native": 123,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "MathF",
+      "Probed": 47,
+      "Native": 47,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "Convert",
+      "Probed": 331,
+      "Native": 331,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "BitConverter",
+      "Probed": 68,
+      "Native": 68,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "Array",
+      "Probed": 108,
+      "Native": 108,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "Console",
+      "Probed": 107,
+      "Native": 107,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "Environment",
+      "Probed": 41,
+      "Native": 41,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "Random",
+      "Probed": 21,
+      "Native": 21,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "Guid",
+      "Probed": 51,
+      "Native": 51,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "object",
+      "Probed": 7,
+      "Native": 7,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "Enum",
+      "Probed": 45,
+      "Native": 45,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "Exception",
+      "Probed": 17,
+      "Native": 16,
+      "Missing": 0,
+      "Refused": 1,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "bool",
+      "Probed": 16,
+      "Native": 16,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "byte",
+      "Probed": 49,
+      "Native": 49,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "short",
+      "Probed": 55,
+      "Native": 55,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "int",
+      "Probed": 56,
+      "Native": 56,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "long",
+      "Probed": 56,
+      "Native": 56,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "uint",
+      "Probed": 50,
+      "Native": 50,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "ulong",
+      "Probed": 50,
+      "Native": 50,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "double",
+      "Probed": 139,
+      "Native": 139,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "float",
+      "Probed": 139,
+      "Native": 139,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "Half",
+      "Probed": 194,
+      "Native": 194,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "decimal",
+      "Probed": 129,
+      "Native": 129,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 2
+    },
+    {
+      "Type": "DateTime",
+      "Probed": 116,
+      "Native": 116,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "DateTimeOffset",
+      "Probed": 99,
+      "Native": 99,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "TimeSpan",
+      "Probed": 118,
+      "Native": 118,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "DateOnly",
+      "Probed": 63,
+      "Native": 63,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "TimeOnly",
+      "Probed": 71,
+      "Native": 71,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "Nullable\u003CT\u003E",
+      "Probed": 11,
+      "Native": 11,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "TimeZoneInfo",
+      "Probed": 46,
+      "Native": 46,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "TimeZoneInfo.AdjustmentRule",
+      "Probed": 11,
+      "Native": 11,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "TimeZoneInfo.TransitionTime",
+      "Probed": 14,
+      "Native": 14,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "Tuple\u003CT1, T2\u003E",
+      "Probed": 6,
+      "Native": 6,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "(T1, T2)",
+      "Probed": 9,
+      "Native": 9,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 2
+    },
+    {
+      "Type": "Lazy\u003CT\u003E",
+      "Probed": 10,
+      "Native": 10,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "StringComparer",
+      "Probed": 17,
+      "Native": 17,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "Version",
+      "Probed": 35,
+      "Native": 35,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "Uri",
+      "Probed": 75,
+      "Native": 75,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "List\u003CT\u003E",
+      "Probed": 56,
+      "Native": 56,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "Dictionary\u003CTKey, TValue\u003E",
+      "Probed": 30,
+      "Native": 30,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "HashSet\u003CT\u003E",
+      "Probed": 36,
+      "Native": 36,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "Queue\u003CT\u003E",
+      "Probed": 18,
+      "Native": 18,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "Stack\u003CT\u003E",
+      "Probed": 18,
+      "Native": 18,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "SortedDictionary\u003CTKey, TValue\u003E",
+      "Probed": 18,
+      "Native": 18,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "SortedList\u003CTKey, TValue\u003E",
+      "Probed": 28,
+      "Native": 28,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "SortedSet\u003CT\u003E",
+      "Probed": 32,
+      "Native": 32,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "LinkedList\u003CT\u003E",
+      "Probed": 24,
+      "Native": 24,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "PriorityQueue\u003CTElement, TPriority\u003E",
+      "Probed": 23,
+      "Native": 23,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "KeyValuePair\u003CTKey, TValue\u003E",
+      "Probed": 5,
+      "Native": 5,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "Comparer\u003CT\u003E",
+      "Probed": 3,
+      "Native": 3,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "EqualityComparer\u003CT\u003E",
+      "Probed": 4,
+      "Native": 4,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "ReadOnlyCollection\u003CT\u003E",
+      "Probed": 8,
+      "Native": 8,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "Collection\u003CT\u003E",
+      "Probed": 14,
+      "Native": 14,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "Enumerable",
+      "Probed": 228,
+      "Native": 228,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "Span\u003CT\u003E",
+      "Probed": 22,
+      "Native": 22,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "ReadOnlySpan\u003CT\u003E",
+      "Probed": 19,
+      "Native": 19,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 1
+    },
+    {
+      "Type": "MemoryExtensions",
+      "Probed": 260,
+      "Native": 260,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 4
+    },
+    {
+      "Type": "Encoding",
+      "Probed": 67,
+      "Native": 67,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "Regex",
+      "Probed": 75,
+      "Native": 75,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "Match",
+      "Probed": 5,
+      "Native": 5,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "File",
+      "Probed": 105,
+      "Native": 105,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "Path",
+      "Probed": 49,
+      "Native": 49,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "Directory",
+      "Probed": 50,
+      "Native": 50,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "StreamReader",
+      "Probed": 35,
+      "Native": 35,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "StreamWriter",
+      "Probed": 46,
+      "Native": 46,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "StringReader",
+      "Probed": 17,
+      "Native": 17,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "StringWriter",
+      "Probed": 26,
+      "Native": 26,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "Stream",
+      "Probed": 49,
+      "Native": 49,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "MemoryStream",
+      "Probed": 39,
+      "Native": 39,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "FileStream",
+      "Probed": 43,
+      "Native": 43,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "UnmanagedMemoryStream",
+      "Probed": 23,
+      "Native": 23,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "BufferedStream",
+      "Probed": 31,
+      "Native": 31,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "BinaryReader",
+      "Probed": 32,
+      "Native": 32,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "BinaryWriter",
+      "Probed": 33,
+      "Native": 33,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "RandomAccess",
+      "Probed": 11,
+      "Native": 11,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "FileSystemInfo",
+      "Probed": 26,
+      "Native": 26,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "FileInfo",
+      "Probed": 27,
+      "Native": 27,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "DirectoryInfo",
+      "Probed": 34,
+      "Native": 34,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "DriveInfo",
+      "Probed": 13,
+      "Native": 13,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "FileSystemWatcher",
+      "Probed": 30,
+      "Native": 30,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "DeflateStream",
+      "Probed": 33,
+      "Native": 33,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "GZipStream",
+      "Probed": 33,
+      "Native": 33,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "ZLibStream",
+      "Probed": 33,
+      "Native": 33,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "Stopwatch",
+      "Probed": 16,
+      "Native": 16,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "Task",
+      "Probed": 111,
+      "Native": 111,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "Interlocked",
+      "Probed": 52,
+      "Native": 52,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "CultureInfo",
+      "Probed": 52,
+      "Native": 52,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "NumberFormatInfo",
+      "Probed": 62,
+      "Native": 62,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "DateTimeFormatInfo",
+      "Probed": 65,
+      "Native": 65,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "TextInfo",
+      "Probed": 20,
+      "Native": 20,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "CompareInfo",
+      "Probed": 65,
+      "Native": 65,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "Calendar",
+      "Probed": 46,
+      "Native": 46,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "GregorianCalendar",
+      "Probed": 28,
+      "Native": 28,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "JapaneseCalendar",
+      "Probed": 25,
+      "Native": 25,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "TaiwanCalendar",
+      "Probed": 25,
+      "Native": 25,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "KoreanCalendar",
+      "Probed": 26,
+      "Native": 26,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "ThaiBuddhistCalendar",
+      "Probed": 26,
+      "Native": 26,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "JulianCalendar",
+      "Probed": 25,
+      "Native": 25,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "HebrewCalendar",
+      "Probed": 25,
+      "Native": 25,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "HijriCalendar",
+      "Probed": 27,
+      "Native": 27,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "UmAlQuraCalendar",
+      "Probed": 25,
+      "Native": 25,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "PersianCalendar",
+      "Probed": 25,
+      "Native": 25,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "EastAsianLunisolarCalendar",
+      "Probed": 22,
+      "Native": 22,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "ChineseLunisolarCalendar",
+      "Probed": 6,
+      "Native": 6,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "JapaneseLunisolarCalendar",
+      "Probed": 6,
+      "Native": 6,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "KoreanLunisolarCalendar",
+      "Probed": 6,
+      "Native": 6,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "TaiwanLunisolarCalendar",
+      "Probed": 5,
+      "Native": 5,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    },
+    {
+      "Type": "ISOWeek",
+      "Probed": 9,
+      "Native": 9,
+      "Missing": 0,
+      "Refused": 0,
+      "Other": 0,
+      "Limits": 0
+    }
+  ],
+  "elsewhere": [],
+  "stages": [],
+  "members": [
+    {
+      "type": "Exception",
+      "member": "TargetSite get",
+      "verdict": "refused",
+      "message": "NC0001 \u0027System.Exception.TargetSite.get\u0027, which needs reflection, which native programs do not have, is not supported by this version of the Native C# frontend: SimpleMemberAccessExpression"
+    },
+    {
+      "type": "decimal",
+      "member": "operator /(decimal, decimal)",
+      "verdict": "limit",
+      "message": "CS0020 Division by constant zero"
+    },
+    {
+      "type": "decimal",
+      "member": "operator %(decimal, decimal)",
+      "verdict": "limit",
+      "message": "CS0020 Division by constant zero"
+    },
+    {
+      "type": "(T1, T2)",
+      "member": "ValueTuple()",
+      "verdict": "limit",
+      "message": "CS8181 \u0027new\u0027 cannot be used with tuple type. Use a tuple literal expression instead."
+    },
+    {
+      "type": "(T1, T2)",
+      "member": "ValueTuple(T1, T2)",
+      "verdict": "limit",
+      "message": "CS8181 \u0027new\u0027 cannot be used with tuple type. Use a tuple literal expression instead."
+    },
+    {
+      "type": "ReadOnlySpan\u003CT\u003E",
+      "member": "CastUp\u003CTDerived\u003E(ReadOnlySpan\u003CTDerived\u003E)",
+      "verdict": "limit",
+      "message": "CS0311 The type \u0027string\u0027 cannot be used as type parameter \u0027TDerived\u0027 in the generic type or method \u0027ReadOnlySpan\u003Cint\u003E.CastUp\u003CTDerived\u003E(ReadOnlySpan\u003CTDerived\u003E)\u0027. There is no implicit reference conversion from \u0027string\u0027 to \u0027int\u0027."
+    },
+    {
+      "type": "MemoryExtensions",
+      "member": "BinarySearch\u003CT, TComparer\u003E(ReadOnlySpan\u003CT\u003E, T, TComparer)",
+      "verdict": "limit",
+      "message": "CS0315 The type \u0027int\u0027 cannot be used as type parameter \u0027TComparer\u0027 in the generic type or method \u0027MemoryExtensions.BinarySearch\u003CT, TComparer\u003E(ReadOnlySpan\u003CT\u003E, T, TComparer)\u0027. There is no boxing conversion from \u0027int\u0027 to \u0027System.Collections.Generic.IComparer\u003Cint\u003E\u0027."
+    },
+    {
+      "type": "MemoryExtensions",
+      "member": "BinarySearch\u003CT, TComparer\u003E(Span\u003CT\u003E, T, TComparer)",
+      "verdict": "limit",
+      "message": "CS0315 The type \u0027int\u0027 cannot be used as type parameter \u0027TComparer\u0027 in the generic type or method \u0027MemoryExtensions.BinarySearch\u003CT, TComparer\u003E(ReadOnlySpan\u003CT\u003E, T, TComparer)\u0027. There is no boxing conversion from \u0027int\u0027 to \u0027System.Collections.Generic.IComparer\u003Cint\u003E\u0027."
+    },
+    {
+      "type": "MemoryExtensions",
+      "member": "Sort\u003CT, TComparer\u003E(Span\u003CT\u003E, TComparer)",
+      "verdict": "limit",
+      "message": "CS0315 The type \u0027int\u0027 cannot be used as type parameter \u0027TComparer\u0027 in the generic type or method \u0027MemoryExtensions.Sort\u003CT, TComparer\u003E(Span\u003CT\u003E, TComparer)\u0027. There is no boxing conversion from \u0027int\u0027 to \u0027System.Collections.Generic.IComparer\u003Cint\u003E\u0027."
+    },
+    {
+      "type": "MemoryExtensions",
+      "member": "Sort\u003CTKey, TValue, TComparer\u003E(Span\u003CTKey\u003E, Span\u003CTValue\u003E, TComparer)",
+      "verdict": "limit",
+      "message": "CS0315 The type \u0027int\u0027 cannot be used as type parameter \u0027TComparer\u0027 in the generic type or method \u0027MemoryExtensions.Sort\u003CTKey, TValue, TComparer\u003E(Span\u003CTKey\u003E, Span\u003CTValue\u003E, TComparer)\u0027. There is no boxing conversion from \u0027int\u0027 to \u0027System.Collections.Generic.IComparer\u003Cint\u003E\u0027."
+    }
+  ]
+}

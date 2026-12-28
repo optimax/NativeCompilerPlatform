@@ -1,0 +1,69 @@
+ProceduralOperators.dpr(77,13) E2008: Incompatible types
+ProceduralOperators.dpr(79,14) E2008: Incompatible types
+ProceduralOperators.dpr(80,11) E2008: Incompatible types
+ProceduralOperators.dpr(84,10) E2015: Operator not applicable to this operand type
+ProceduralOperators.dpr(85,10) E2015: Operator not applicable to this operand type
+ProceduralOperators.dpr(86,10) E2008: Incompatible types
+ProceduralOperators.dpr(87,12) E2008: Incompatible types
+ProceduralOperators.dpr(88,10) E2008: Incompatible types
+ProceduralOperators.dpr(89,8) E2035: Not enough actual parameters
+ProceduralOperators.dpr(90,8) E2035: Not enough actual parameters
+ProceduralOperators.dpr(93,10) E2015: Operator not applicable to this operand type
+ProceduralOperators.dpr(94,8) E2035: Not enough actual parameters
+ProceduralOperators.dpr(95,10) E2015: Operator not applicable to this operand type
+ProceduralOperators.dpr(96,10) E2008: Incompatible types
+ProceduralOperators.dpr(97,8) E2035: Not enough actual parameters
+ProceduralOperators.dpr(98,8) E2035: Not enough actual parameters
+ProceduralOperators.dpr(100,10) E2015: Operator not applicable to this operand type
+ProceduralOperators.dpr(101,10) E2008: Incompatible types
+ProceduralOperators.dpr(102,8) E2035: Not enough actual parameters
+ProceduralOperators.dpr(104,11) E2015: Operator not applicable to this operand type
+ProceduralOperators.dpr(105,10) E2015: Operator not applicable to this operand type
+ProceduralOperators.dpr(106,11) E2015: Operator not applicable to this operand type
+ProceduralOperators.dpr(107,10) E2008: Incompatible types
+ProceduralOperators.dpr(108,10) E2010: Incompatible types: 'string' and 'procedure, untyped pointer or untyped parameter'
+ProceduralOperators.dpr(109,10) E2015: Operator not applicable to this operand type
+ProceduralOperators.dpr(110,10) E2008: Incompatible types
+ProceduralOperators.dpr(112,12) E2035: Not enough actual parameters
+ProceduralOperators.dpr(113,8) E2035: Not enough actual parameters
+ProceduralOperators.dpr(114,9) E2035: Not enough actual parameters
+ProceduralOperators.dpr(115,8) E2015: Operator not applicable to this operand type
+ProceduralOperators.dpr(116,12) E2035: Not enough actual parameters
+ProceduralOperators.dpr(117,13) E2008: Incompatible types
+ProceduralOperators.dpr(118,8) E2035: Not enough actual parameters
+ProceduralOperators.dpr(119,13) E2008: Incompatible types
+ProceduralOperators.dpr(120,15) E2008: Incompatible types
+ProceduralOperators.dpr(121,12) E2008: Incompatible types
+ProceduralOperators.dpr(122,20) E2008: Incompatible types
+ProceduralOperators.dpr(125,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+ProceduralOperators.dpr(126,8) E2035: Not enough actual parameters
+ProceduralOperators.dpr(141,9) E2036: Variable required
+ProceduralOperators.dpr(142,9) E2035: Not enough actual parameters
+ProceduralOperators.dpr(143,9) E2036: Variable required
+ProceduralOperators.dpr(144,13) E2036: Variable required
+ProceduralOperators.dpr(145,13) E2008: Incompatible types
+ProceduralOperators.dpr(146,12) E2008: Incompatible types
+ProceduralOperators.dpr(147,13) E2008: Incompatible types
+ProceduralOperators.dpr(148,15) E2008: Incompatible types
+ProceduralOperators.dpr(149,14) E2008: Incompatible types
+ProceduralOperators.dpr(150,13) E2008: Incompatible types
+ProceduralOperators.dpr(151,15) E2008: Incompatible types
+ProceduralOperators.dpr(152,10) E2008: Incompatible types
+ProceduralOperators.dpr(153,12) E2008: Incompatible types
+ProceduralOperators.dpr(154,12) E2008: Incompatible types
+ProceduralOperators.dpr(155,8) E2010: Incompatible types: 'Integer' and 'TProc0'
+ProceduralOperators.dpr(156,13) E2008: Incompatible types
+ProceduralOperators.dpr(157,13) E2008: Incompatible types
+ProceduralOperators.dpr(158,13) E2010: Incompatible types: 'string' and 'TProc0'
+ProceduralOperators.dpr(159,13) E2015: Operator not applicable to this operand type
+ProceduralOperators.dpr(160,13) E2008: Incompatible types
+ProceduralOperators.dpr(161,13) E2015: Operator not applicable to this operand type
+ProceduralOperators.dpr(162,19) E2008: Incompatible types
+ProceduralOperators.dpr(166,13) E2008: Incompatible types
+ProceduralOperators.dpr(167,14) E2008: Incompatible types
+ProceduralOperators.dpr(172,16) E2008: Incompatible types
+ProceduralOperators.dpr(173,8) E2035: Not enough actual parameters
+ProceduralOperators.dpr(174,15) E2015: Operator not applicable to this operand type
+ProceduralOperators.dpr(175,15) E2015: Operator not applicable to this operand type
+ProceduralOperators.dpr(177,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+ProceduralOperators.dpr(178,23) E2008: Incompatible types

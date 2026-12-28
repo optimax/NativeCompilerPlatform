@@ -1,0 +1,41 @@
+StatementWordsAsOperands.dpr(22,5) E2029: 'UNTIL' expected but 'TRY' found
+StatementWordsAsOperands.dpr(22,5) E2012: Type of expression must be BOOLEAN
+StatementWordsAsOperands.dpr(23,10) E2010: Incompatible types: 'Integer' and 'Char'
+StatementWordsAsOperands.dpr(24,3) E2029: 'END' expected but 'UNTIL' found
+StatementWordsAsOperands.dpr(31,3) E2066: Missing operator or semicolon
+StatementWordsAsOperands.dpr(31,20) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+StatementWordsAsOperands.dpr(32,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementWordsAsOperands.dpr(38,3) E2066: Missing operator or semicolon
+StatementWordsAsOperands.dpr(38,21) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+StatementWordsAsOperands.dpr(39,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementWordsAsOperands.dpr(45,3) E2066: Missing operator or semicolon
+StatementWordsAsOperands.dpr(45,17) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+StatementWordsAsOperands.dpr(46,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementWordsAsOperands.dpr(52,3) E2066: Missing operator or semicolon
+StatementWordsAsOperands.dpr(53,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementWordsAsOperands.dpr(59,3) E2066: Missing operator or semicolon
+StatementWordsAsOperands.dpr(59,23) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+StatementWordsAsOperands.dpr(60,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementWordsAsOperands.dpr(66,3) E2066: Missing operator or semicolon
+StatementWordsAsOperands.dpr(66,9) W1019: For loop control variable must be simple local variable
+StatementWordsAsOperands.dpr(66,22) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+StatementWordsAsOperands.dpr(67,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementWordsAsOperands.dpr(73,3) E2066: Missing operator or semicolon
+StatementWordsAsOperands.dpr(74,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementWordsAsOperands.dpr(80,3) E2066: Missing operator or semicolon
+StatementWordsAsOperands.dpr(81,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementWordsAsOperands.dpr(88,5) E2066: Missing operator or semicolon
+StatementWordsAsOperands.dpr(88,22) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+StatementWordsAsOperands.dpr(89,10) E2010: Incompatible types: 'Integer' and 'Char'
+StatementWordsAsOperands.dpr(91,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementWordsAsOperands.dpr(97,3) E2066: Missing operator or semicolon
+StatementWordsAsOperands.dpr(97,20) E2010: Incompatible types: 'string' and 'procedure, untyped pointer or untyped parameter'
+StatementWordsAsOperands.dpr(98,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementWordsAsOperands.dpr(104,3) E2066: Missing operator or semicolon
+StatementWordsAsOperands.dpr(104,20) E2010: Incompatible types: 'Boolean' and 'procedure, untyped pointer or untyped parameter'
+StatementWordsAsOperands.dpr(105,8) E2010: Incompatible types: 'Integer' and 'Char'
+StatementWordsAsOperands.dpr(111,3) E2066: Missing operator or semicolon
+StatementWordsAsOperands.dpr(111,15) E2029: 'ELSE' expected but ':=' found
+StatementWordsAsOperands.dpr(117,5) E2064: Left side cannot be assigned to
+StatementWordsAsOperands.dpr(121,59) E2003: Undeclared identifier: 'W15'
+StatementWordsAsOperands.dpr(122,8) E2010: Incompatible types: 'Integer' and 'Char'

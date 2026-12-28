@@ -1,0 +1,4 @@
+StrayInterfaceUnit.pas(8,1) E2029: Declaration expected but ';' found
+StrayInterfaceUnit.pas(10,1) E2029: 'IMPLEMENTATION' expected but end of file found
+StrayInterfaceUnit.pas(11,1) E2029: Declaration expected but end of file found
+StrayTokenInterfaceAtEnd.dpr(9,3) F2063: Could not compile used unit 'StrayInterfaceUnit.pas'

@@ -1,0 +1,41 @@
+StatementWordAfterBracketErrorCount.dpr(14,20) E2029: ')' expected but ',' found
+StatementWordAfterBracketErrorCount.dpr(14,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+StatementWordAfterBracketErrorCount.dpr(17,20) E2029: ')' expected but ',' found
+StatementWordAfterBracketErrorCount.dpr(17,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+StatementWordAfterBracketErrorCount.dpr(20,20) E2029: ')' expected but ',' found
+StatementWordAfterBracketErrorCount.dpr(20,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+StatementWordAfterBracketErrorCount.dpr(23,20) E2029: ')' expected but ',' found
+StatementWordAfterBracketErrorCount.dpr(23,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+StatementWordAfterBracketErrorCount.dpr(26,20) E2029: ')' expected but ',' found
+StatementWordAfterBracketErrorCount.dpr(26,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+StatementWordAfterBracketErrorCount.dpr(29,20) E2029: ')' expected but ',' found
+StatementWordAfterBracketErrorCount.dpr(29,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+StatementWordAfterBracketErrorCount.dpr(32,20) E2029: ')' expected but ',' found
+StatementWordAfterBracketErrorCount.dpr(32,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+StatementWordAfterBracketErrorCount.dpr(35,20) E2029: ')' expected but ',' found
+StatementWordAfterBracketErrorCount.dpr(35,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+StatementWordAfterBracketErrorCount.dpr(38,20) E2029: ')' expected but ',' found
+StatementWordAfterBracketErrorCount.dpr(38,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+StatementWordAfterBracketErrorCount.dpr(41,20) E2029: ')' expected but ',' found
+StatementWordAfterBracketErrorCount.dpr(41,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+StatementWordAfterBracketErrorCount.dpr(44,20) E2029: ')' expected but ',' found
+StatementWordAfterBracketErrorCount.dpr(44,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+StatementWordAfterBracketErrorCount.dpr(47,20) E2029: ')' expected but ',' found
+StatementWordAfterBracketErrorCount.dpr(47,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+StatementWordAfterBracketErrorCount.dpr(50,20) E2029: ')' expected but ',' found
+StatementWordAfterBracketErrorCount.dpr(50,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+StatementWordAfterBracketErrorCount.dpr(53,20) E2029: ')' expected but ',' found
+StatementWordAfterBracketErrorCount.dpr(53,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+StatementWordAfterBracketErrorCount.dpr(56,20) E2029: ')' expected but ',' found
+StatementWordAfterBracketErrorCount.dpr(56,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+StatementWordAfterBracketErrorCount.dpr(59,20) E2029: ')' expected but ',' found
+StatementWordAfterBracketErrorCount.dpr(59,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+StatementWordAfterBracketErrorCount.dpr(62,20) E2029: ')' expected but ',' found
+StatementWordAfterBracketErrorCount.dpr(62,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+StatementWordAfterBracketErrorCount.dpr(65,20) E2029: ')' expected but ',' found
+StatementWordAfterBracketErrorCount.dpr(65,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+StatementWordAfterBracketErrorCount.dpr(68,20) E2029: ')' expected but ',' found
+StatementWordAfterBracketErrorCount.dpr(68,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+StatementWordAfterBracketErrorCount.dpr(71,20) E2029: ')' expected but ',' found
+StatementWordAfterBracketErrorCount.dpr(71,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+StatementWordAfterBracketErrorCount.dpr(74,20) E2226: Compilation terminated; too many errors

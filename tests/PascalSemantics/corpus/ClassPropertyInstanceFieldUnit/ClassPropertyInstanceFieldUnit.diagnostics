@@ -1,0 +1,6 @@
+ClassPropertyInstanceFieldUnitU.pas(10,37) E2355: Class property accessor must be a class field or class static method
+ClassPropertyInstanceFieldUnitU.pas(20,8) E2124: Instance member 'FI' inaccessible here
+ClassPropertyInstanceFieldUnitU.pas(21,3) E2124: Instance member 'FI' inaccessible here
+ClassPropertyInstanceFieldUnitU.pas(22,11) E2124: Instance member 'FI' inaccessible here
+ClassPropertyInstanceFieldUnitU.pas(35,11) E2124: Instance member 'FI' inaccessible here
+ClassPropertyInstanceFieldUnit.dpr(11,3) F2063: Could not compile used unit 'ClassPropertyInstanceFieldUnitU.pas'

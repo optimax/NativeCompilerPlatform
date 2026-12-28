@@ -1,0 +1,5 @@
+StatementWordAfterStatementAnonymous.dpr(23,7) E2029: 'END' expected but 'TRY' found
+StatementWordAfterStatementAnonymous.dpr(23,7) E2029: 'END' expected but 'TRY' found
+StatementWordAfterStatementAnonymous.dpr(23,7) E2029: ';' expected but 'TRY' found
+StatementWordAfterStatementAnonymous.dpr(23,30) E2029: '.' expected but ';' found
+StatementWordAfterStatementAnonymous.dpr(25,8) W1011: Text after final 'END.' - ignored by compiler

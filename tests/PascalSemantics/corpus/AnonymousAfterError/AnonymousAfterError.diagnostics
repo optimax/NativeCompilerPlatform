@@ -1,0 +1,3 @@
+AnonymousAfterError.dpr(25,8) E2010: Incompatible types: 'TIntFunc' and 'Procedure'
+AnonymousAfterError.dpr(34,8) E2010: Incompatible types: 'Integer' and 'Char'
+AnonymousAfterError.dpr(43,53) E2003: Undeclared identifier: 'Gone'

@@ -1,0 +1,4 @@
+LocalTypeStatementNamesUnit.pas(27,3) E2014: Statement expected, but expression of type 'LocalTypeStatementNamesUnit.UProc.TUL' found
+LocalTypeStatementNamesUnit.pas(28,3) E2014: Statement expected, but expression of type 'LocalTypeStatementNamesUnit.UProc.:1' found
+LocalTypeStatementNamesUnit.pas(37,3) E2014: Statement expected, but expression of type 'LocalTypeStatementNamesUnit.UOver(Integer).TUO' found
+LocalTypeStatementNamesInUnit.dpr(10,3) F2063: Could not compile used unit 'LocalTypeStatementNamesUnit.pas'

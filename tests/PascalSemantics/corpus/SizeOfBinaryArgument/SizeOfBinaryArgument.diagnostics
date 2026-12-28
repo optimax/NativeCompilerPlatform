@@ -1,0 +1,6 @@
+SizeOfBinaryArgument.dpr(18,20) E2029: ')' expected but '+' found
+SizeOfBinaryArgument.dpr(19,20) E2029: ')' expected but '*' found
+SizeOfBinaryArgument.dpr(20,20) E2029: ')' expected but 'SHL' found
+SizeOfBinaryArgument.dpr(21,21) E2029: ')' expected but '+' found
+SizeOfBinaryArgument.dpr(22,20) E2029: ')' expected but '=' found
+SizeOfBinaryArgument.dpr(23,20) E2029: ')' expected but 'DIV' found

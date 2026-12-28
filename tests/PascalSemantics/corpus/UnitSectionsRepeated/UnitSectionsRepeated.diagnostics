@@ -1,0 +1,4 @@
+UnitSectionsRepeated.dpr(16,1) E2029: Statement expected but 'INITIALIZATION' found
+UnitSectionsRepeated.dpr(16,1) E2029: 'END' expected but 'INITIALIZATION' found
+UnitSectionsRepeated.dpr(17,8) E2003: Undeclared identifier: 'Missing1'
+UnitSectionsRepeated.dpr(18,8) E2010: Incompatible types: 'Integer' and 'Char'

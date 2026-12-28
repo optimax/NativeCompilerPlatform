@@ -1,0 +1,5 @@
+RestAsmEndUnit.pas(12,3) E1025: Unsupported language feature: 'ASM'
+RestAsmEndUnit.pas(12,3) E2029: ';' expected but 'ASM' found
+RestAsmEndUnit.pas(14,6) E2029: '.' expected but ';' found
+RestAsmEndUnit.pas(15,4) W1011: Text after final 'END.' - ignored by compiler
+UnitRestAsmEnd.dpr(9,3) F2063: Could not compile used unit 'RestAsmEndUnit.pas'

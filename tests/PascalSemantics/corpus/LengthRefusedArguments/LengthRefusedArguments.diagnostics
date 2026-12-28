@@ -1,0 +1,36 @@
+LengthRefusedArguments.dpr(65,12) E2008: Incompatible types
+LengthRefusedArguments.dpr(65,5) E2010: Incompatible types: 'Integer' and 'Length'
+LengthRefusedArguments.dpr(70,12) E2008: Incompatible types
+LengthRefusedArguments.dpr(75,12) E2008: Incompatible types
+LengthRefusedArguments.dpr(75,3) E2250: There is no overloaded version of 'Q' that can be called with these arguments
+LengthRefusedArguments.dpr(80,13) E2008: Incompatible types
+LengthRefusedArguments.dpr(80,6) E2197: Constant object cannot be passed as var parameter
+LengthRefusedArguments.dpr(85,12) E2008: Incompatible types
+LengthRefusedArguments.dpr(85,5) E2036: Variable required
+LengthRefusedArguments.dpr(90,13) E2008: Incompatible types
+LengthRefusedArguments.dpr(90,6) E2197: Constant object cannot be passed as var parameter
+LengthRefusedArguments.dpr(95,13) E2008: Incompatible types
+LengthRefusedArguments.dpr(95,6) E2010: Incompatible types: 'Integer' and 'Length'
+LengthRefusedArguments.dpr(100,13) E2008: Incompatible types
+LengthRefusedArguments.dpr(100,6) E2010: Incompatible types: 'Double' and 'Length'
+LengthRefusedArguments.dpr(105,13) E2008: Incompatible types
+LengthRefusedArguments.dpr(105,6) E2010: Incompatible types: 'string' and 'Length'
+LengthRefusedArguments.dpr(110,17) E2008: Incompatible types
+LengthRefusedArguments.dpr(110,10) E2010: Incompatible types: 'Integer' and 'Length'
+LengthRefusedArguments.dpr(115,24) E2008: Incompatible types
+LengthRefusedArguments.dpr(115,8) E2250: There is no overloaded version of 'IntToStr' that can be called with these arguments
+LengthRefusedArguments.dpr(120,24) E2008: Incompatible types
+LengthRefusedArguments.dpr(125,25) E2008: Incompatible types
+LengthRefusedArguments.dpr(125,8) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+LengthRefusedArguments.dpr(125,12) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+LengthRefusedArguments.dpr(125,18) E2035: Not enough actual parameters
+LengthRefusedArguments.dpr(130,25) E2003: Undeclared identifier: 'Foo'
+LengthRefusedArguments.dpr(130,12) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+LengthRefusedArguments.dpr(130,18) E2035: Not enough actual parameters
+LengthRefusedArguments.dpr(135,19) E2008: Incompatible types
+LengthRefusedArguments.dpr(135,8) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+LengthRefusedArguments.dpr(135,23) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+LengthRefusedArguments.dpr(140,22) E2008: Incompatible types
+LengthRefusedArguments.dpr(140,8) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+LengthRefusedArguments.dpr(140,12) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+LengthRefusedArguments.dpr(140,15) E2035: Not enough actual parameters

@@ -1,0 +1,26 @@
+SystemFileProceduresWithoutParentheses.dpr(21,13) E2029: '(' expected but ';' found
+SystemFileProceduresWithoutParentheses.dpr(21,13) H2243: Expression needs no Initialize/Finalize
+SystemFileProceduresWithoutParentheses.dpr(26,11) E2029: '(' expected but ';' found
+SystemFileProceduresWithoutParentheses.dpr(26,11) H2243: Expression needs no Initialize/Finalize
+SystemFileProceduresWithoutParentheses.dpr(31,9) E2029: '(' expected but ';' found
+SystemFileProceduresWithoutParentheses.dpr(32,1) E2029: Expression expected but 'END' found
+SystemFileProceduresWithoutParentheses.dpr(36,13) E2029: '(' expected but ';' found
+SystemFileProceduresWithoutParentheses.dpr(37,1) E2029: Expression expected but 'END' found
+SystemFileProceduresWithoutParentheses.dpr(41,8) E2029: '(' expected but ';' found
+SystemFileProceduresWithoutParentheses.dpr(46,10) E2029: '(' expected but ';' found
+SystemFileProceduresWithoutParentheses.dpr(51,9) E2029: '(' expected but ';' found
+SystemFileProceduresWithoutParentheses.dpr(56,8) E2029: '(' expected but ';' found
+SystemFileProceduresWithoutParentheses.dpr(61,12) E2029: '(' expected but ';' found
+SystemFileProceduresWithoutParentheses.dpr(66,8) E2029: '(' expected but ';' found
+SystemFileProceduresWithoutParentheses.dpr(71,9) E2029: '(' expected but ';' found
+SystemFileProceduresWithoutParentheses.dpr(72,1) E2029: Expression expected but 'END' found
+SystemFileProceduresWithoutParentheses.dpr(76,7) E2029: '(' expected but ';' found
+SystemFileProceduresWithoutParentheses.dpr(77,1) E2029: Expression expected but 'END' found
+SystemFileProceduresWithoutParentheses.dpr(81,12) E2029: '(' expected but ';' found
+SystemFileProceduresWithoutParentheses.dpr(82,1) E2029: Expression expected but 'END' found
+SystemFileProceduresWithoutParentheses.dpr(86,13) E2029: '(' expected but ';' found
+SystemFileProceduresWithoutParentheses.dpr(87,1) E2029: Expression expected but 'END' found
+SystemFileProceduresWithoutParentheses.dpr(91,12) E2029: '(' expected but ';' found
+SystemFileProceduresWithoutParentheses.dpr(92,1) E2029: Expression expected but 'END' found
+SystemFileProceduresWithoutParentheses.dpr(96,3) E2250: There is no overloaded version of 'UniqueString' that can be called with these arguments
+SystemFileProceduresWithoutParentheses.dpr(101,3) E2035: Not enough actual parameters

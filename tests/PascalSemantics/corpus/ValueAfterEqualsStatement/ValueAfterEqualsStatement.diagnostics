@@ -1,0 +1,16 @@
+ValueAfterEqualsStatement.dpr(18,14) E2029: ':=' expected but '=' found
+ValueAfterEqualsStatement.dpr(18,32) E2014: Statement expected, but expression of type 'Integer' found
+ValueAfterEqualsStatement.dpr(19,8) E2010: Incompatible types: 'Integer' and 'string'
+ValueAfterEqualsStatement.dpr(24,14) E2029: ':=' expected but '=' found
+ValueAfterEqualsStatement.dpr(24,30) E2015: Operator not applicable to this operand type
+ValueAfterEqualsStatement.dpr(25,8) E2010: Incompatible types: 'Integer' and 'string'
+ValueAfterEqualsStatement.dpr(30,14) E2029: ':=' expected but '=' found
+ValueAfterEqualsStatement.dpr(30,30) E2015: Operator not applicable to this operand type
+ValueAfterEqualsStatement.dpr(30,46) E2014: Statement expected, but expression of type 'Integer' found
+ValueAfterEqualsStatement.dpr(31,8) E2010: Incompatible types: 'Integer' and 'string'
+ValueAfterEqualsStatement.dpr(38,37) E2029: ')' expected but ',' found
+ValueAfterEqualsStatement.dpr(46,37) E2029: ')' expected but ',' found
+ValueAfterEqualsStatement.dpr(50,8) E2010: Incompatible types: 'Integer' and 'string'
+ValueAfterEqualsStatement.dpr(57,29) E2029: ')' expected but ',' found
+ValueAfterEqualsStatement.dpr(62,14) E2029: ':=' expected but '=' found
+ValueAfterEqualsStatement.dpr(63,8) E2010: Incompatible types: 'Integer' and 'string'

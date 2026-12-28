@@ -1,0 +1,9 @@
+ClassSpecialImplicit.dpr(37,1) E2004: Identifier redeclared: 'TA.Destroy@'
+ClassSpecialImplicit.dpr(40,8) E2003: Undeclared identifier: 'Gone2'
+ClassSpecialImplicit.dpr(41,3) E2124: Instance member 'F' inaccessible here
+ClassSpecialImplicit.dpr(49,1) E2004: Identifier redeclared: 'TB.Create@'
+ClassSpecialImplicit.dpr(50,8) E2025: Procedure cannot have a result type
+ClassSpecialImplicit.dpr(57,21) E2003: Undeclared identifier: 'Destroy'
+ClassSpecialImplicit.dpr(69,22) E2037: Declaration of 'Create' differs from previous declaration
+ClassSpecialImplicit.dpr(71,3) E2003: Undeclared identifier: 'F'
+ClassSpecialImplicit.dpr(81,8) E2003: Undeclared identifier: 'Gone'

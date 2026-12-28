@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- The MSI of the package (TO-DO "Distribution: An Installer Made From the Package's Folder"; tests\SelfHost\implementation.md,
+     "The installer"): for the whole machine, the layout's folder as it is into Program Files\Optimax\Native Compiler Platform
+     (where the suite's other installers put theirs, under Optimax), its bin, with NativeCore.dll, NativeCompiler.Platform.dll,
+     LLVM-C.dll, and thin ncs.exe and npas.exe, at the end of the system PATH. WiX's InstallDir pages: Welcome, the license
+     (the layout's License.txt), the folder, Ready to Install. Windows' installed apps list it, and removing it removes its
+     files, folders and PATH entry. -->
+
+<?define ProductName = "Native Compiler Platform" ?>
+<?define Manufacturer = "Optimax Technologies Inc." ?>
+<!-- The same in every version: a later version finds the one installed by it and replaces it. -->
+<?define UpgradeCode = "{007330C3-F7E6-478F-AA89-7971578A42AB}" ?>
+
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs"
+     xmlns:ui="http://wixtoolset.org/schemas/v4/wxs/ui">
+
+  <Package Name="$(var.ProductName)"
+           Manufacturer="$(var.Manufacturer)"
+           Version="$(var.ProductVersion)"
+           UpgradeCode="$(var.UpgradeCode)"
+           Scope="perMachine">
+
+    <!-- An earlier version, or a build of the same version, is removed before this one is installed; a later one stops it. -->
+    <MajorUpgrade AllowSameVersionUpgrades="yes"
+                  DowngradeErrorMessage="A later version of [ProductName] is already installed. Remove it first." />
+
+    <MediaTemplate EmbedCab="yes" />
+
+    <StandardDirectory Id="ProgramFiles64Folder">
+      <Directory Id="OptimaxFolder" Name="Optimax">
+        <Directory Id="INSTALLFOLDER" Name="$(var.ProductName)" />
+      </Directory>
+    </StandardDirectory>
+
+    <!-- Every file of the layout, in its folders. -->
+    <Files Directory="INSTALLFOLDER" Include="$(var.LayoutFolder)\**" />
+
+    <!-- The folder's bin at the end of the system PATH, taken out again on removal. -->
+    <Component Id="PathEntry" Directory="INSTALLFOLDER" Guid="{EDFE9A6B-7415-4225-93BF-F40D7C068C1B}">
+      <CreateFolder />
+      <Environment Id="PathEntry"
+                   Name="PATH"
+                   Value="[INSTALLFOLDER]bin"
+                   Part="last"
+                   Action="set"
+                   System="yes"
+                   Permanent="no" />
+    </Component>
+
+    <WixVariable Id="WixUILicenseRtf" Value="$(var.LicenseRtf)" />
+
+    <ui:WixUI Id="WixUI_InstallDir" InstallDirectory="INSTALLFOLDER" />
+
+  </Package>
+
+</Wix>

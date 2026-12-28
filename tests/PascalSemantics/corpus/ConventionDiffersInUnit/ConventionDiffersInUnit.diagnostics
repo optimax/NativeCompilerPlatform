@@ -1,0 +1,17 @@
+ConventionUnit.pas(12,11) E2037: Declaration of 'P1' differs from previous declaration
+ConventionUnit.pas(13,1) E2004: Identifier redeclared: 'P1'
+ConventionUnit.pas(14,11) E2037: Declaration of 'P2' differs from previous declaration
+ConventionUnit.pas(15,1) E2004: Identifier redeclared: 'P2'
+ConventionUnit.pas(17,1) E2004: Identifier redeclared: 'P3'
+ConventionUnit.pas(18,11) E2037: Declaration of 'P4' differs from previous declaration
+ConventionUnit.pas(19,1) E2004: Identifier redeclared: 'P4'
+ConventionUnit.pas(20,11) E2037: Declaration of 'P5' differs from previous declaration
+ConventionUnit.pas(29,11) E2037: Declaration of 'Q1' differs from previous declaration
+ConventionUnit.pas(37,11) E2037: Declaration of 'Q3' differs from previous declaration
+ConventionUnit.pas(41,11) E2037: Declaration of 'Q4' differs from previous declaration
+ConventionUnit.pas(47,11) E2004: Identifier redeclared: 'Q5'
+ConventionUnit.pas(11,11) E2065: Unsatisfied forward or external declaration: 'P1'
+ConventionUnit.pas(17,11) E2065: Unsatisfied forward or external declaration: 'P4'
+ConventionUnit.pas(25,11) E2065: Unsatisfied forward or external declaration: 'Q5'
+ConventionUnit.pas(47,11) E2065: Unsatisfied forward or external declaration: 'Q5'
+ConventionDiffersInUnit.dpr(10,3) F2063: Could not compile used unit 'ConventionUnit.pas'

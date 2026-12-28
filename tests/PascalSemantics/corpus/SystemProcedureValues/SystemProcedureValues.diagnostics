@@ -1,0 +1,77 @@
+SystemProcedureValues.dpr(43,13) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(44,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(45,13) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(63,8) E2010: Incompatible types: 'TRec' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(64,8) E2010: Incompatible types: 'TRec' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(65,8) E2010: Incompatible types: 'TRec' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(66,8) E2010: Incompatible types: 'TRec' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(67,8) E2010: Incompatible types: 'TRec' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(68,8) E2010: Incompatible types: 'TRec' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(69,11) E2010: Incompatible types: 'TRec' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(70,11) E2010: Incompatible types: 'TRec' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(71,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(72,8) E2010: Incompatible types: 'string' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(73,8) E2010: Incompatible types: 'Boolean' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(74,8) E2010: Incompatible types: 'Variant' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(75,8) E2010: Incompatible types: 'Pointer' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(76,8) E2010: Incompatible types: 'TColor' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(77,8) E2010: Incompatible types: 'TInts' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(78,9) E2008: Incompatible types
+SystemProcedureValues.dpr(79,8) E2010: Incompatible types: 'TProc' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(80,11) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(81,11) E2197: Constant object cannot be passed as var parameter
+SystemProcedureValues.dpr(82,3) E2250: There is no overloaded version of 'TakeOver' that can be called with these arguments
+SystemProcedureValues.dpr(83,6) E2012: Type of expression must be BOOLEAN
+SystemProcedureValues.dpr(84,9) E2012: Type of expression must be BOOLEAN
+SystemProcedureValues.dpr(85,8) E2001: Ordinal type required
+SystemProcedureValues.dpr(86,13) E2008: Incompatible types
+SystemProcedureValues.dpr(87,13) E2015: Operator not applicable to this operand type
+SystemProcedureValues.dpr(88,8) E2015: Operator not applicable to this operand type
+SystemProcedureValues.dpr(89,8) E2015: Operator not applicable to this operand type
+SystemProcedureValues.dpr(90,11) E2054: Illegal type in Write/Writeln statement
+SystemProcedureValues.dpr(91,12) E2008: Incompatible types
+SystemProcedureValues.dpr(92,15) E2008: Incompatible types
+SystemProcedureValues.dpr(93,8) E2089: Invalid typecast
+SystemProcedureValues.dpr(94,12) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(95,8) E2010: Incompatible types: 'TRec' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(96,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(97,8) E2018: Record, object or class type required
+SystemProcedureValues.dpr(98,17) E2008: Incompatible types
+SystemProcedureValues.dpr(99,13) E2008: Incompatible types
+SystemProcedureValues.dpr(100,13) E2010: Incompatible types: 'procedure, untyped pointer or untyped parameter' and 'Integer'
+SystemProcedureValues.dpr(101,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(102,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(103,13) E2025: Procedure cannot have a result type
+SystemProcedureValues.dpr(104,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(105,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(106,8) E2010: Incompatible types: 'TRec' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(107,8) E2010: Incompatible types: 'Boolean' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(108,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(109,8) E2010: Incompatible types: 'TRec' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(110,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(111,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(112,8) E2010: Incompatible types: 'Boolean' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(113,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(114,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(115,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(116,8) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(117,8) E2097: BREAK or CONTINUE outside of loop
+SystemProcedureValues.dpr(118,11) E2097: BREAK or CONTINUE outside of loop
+SystemProcedureValues.dpr(119,8) E2097: BREAK or CONTINUE outside of loop
+SystemProcedureValues.dpr(120,3) E2097: BREAK or CONTINUE outside of loop
+SystemProcedureValues.dpr(121,4) E2097: BREAK or CONTINUE outside of loop
+SystemProcedureValues.dpr(122,6) E2097: BREAK or CONTINUE outside of loop
+SystemProcedureValues.dpr(124,10) E2010: Incompatible types: 'Boolean' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(125,9) E2097: BREAK or CONTINUE outside of loop
+SystemProcedureValues.dpr(126,9) E2097: BREAK or CONTINUE outside of loop
+SystemProcedureValues.dpr(127,12) E2097: BREAK or CONTINUE outside of loop
+SystemProcedureValues.dpr(130,10) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(131,10) E2010: Incompatible types: 'TRec' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(132,13) E2010: Incompatible types: 'TRec' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(133,8) E2012: Type of expression must be BOOLEAN
+SystemProcedureValues.dpr(134,15) E2066: Missing operator or semicolon
+SystemProcedureValues.dpr(135,18) E2066: Missing operator or semicolon
+SystemProcedureValues.dpr(137,10) E2066: Missing operator or semicolon
+SystemProcedureValues.dpr(138,10) E2066: Missing operator or semicolon
+SystemProcedureValues.dpr(139,10) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+SystemProcedureValues.dpr(141,3) E2097: BREAK or CONTINUE outside of loop

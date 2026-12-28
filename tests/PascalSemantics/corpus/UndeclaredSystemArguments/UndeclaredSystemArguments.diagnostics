@@ -1,0 +1,30 @@
+UndeclaredSystemArguments.dpr(39,8) E2003: Undeclared identifier: 'Foo'
+UndeclaredSystemArguments.dpr(40,15) E2008: Incompatible types
+UndeclaredSystemArguments.dpr(40,8) E2010: Incompatible types: 'Integer' and 'Length'
+UndeclaredSystemArguments.dpr(41,13) E2008: Incompatible types
+UndeclaredSystemArguments.dpr(44,13) E2008: Incompatible types
+UndeclaredSystemArguments.dpr(45,13) E2008: Incompatible types
+UndeclaredSystemArguments.dpr(46,13) E2008: Incompatible types
+UndeclaredSystemArguments.dpr(47,8) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+UndeclaredSystemArguments.dpr(47,45) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+UndeclaredSystemArguments.dpr(48,8) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+UndeclaredSystemArguments.dpr(48,12) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+UndeclaredSystemArguments.dpr(50,8) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+UndeclaredSystemArguments.dpr(51,8) E2250: There is no overloaded version of 'UpCase' that can be called with these arguments
+UndeclaredSystemArguments.dpr(51,8) E2010: Incompatible types: 'Char' and 'AnsiChar'
+UndeclaredSystemArguments.dpr(70,17) E2008: Incompatible types
+UndeclaredSystemArguments.dpr(72,32) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+UndeclaredSystemArguments.dpr(74,12) E2008: Incompatible types
+UndeclaredSystemArguments.dpr(75,13) E2008: Incompatible types
+UndeclaredSystemArguments.dpr(76,16) E2008: Incompatible types
+UndeclaredSystemArguments.dpr(77,17) E2008: Incompatible types
+UndeclaredSystemArguments.dpr(78,16) E2008: Incompatible types
+UndeclaredSystemArguments.dpr(79,17) E2008: Incompatible types
+UndeclaredSystemArguments.dpr(82,17) E2133: TYPEINFO standard function expects a type identifier
+UndeclaredSystemArguments.dpr(83,15) E2019: Object type required
+UndeclaredSystemArguments.dpr(84,16) E2537: DEFAULT standard function expects a type identifier
+UndeclaredSystemArguments.dpr(95,8) E2250: There is no overloaded version of 'StringOfChar' that can be called with these arguments
+UndeclaredSystemArguments.dpr(101,10) E2008: Incompatible types
+UndeclaredSystemArguments.dpr(104,43) E2008: Incompatible types
+UndeclaredSystemArguments.dpr(105,27) E2008: Incompatible types
+UndeclaredSystemArguments.dpr(107,13) E2008: Incompatible types

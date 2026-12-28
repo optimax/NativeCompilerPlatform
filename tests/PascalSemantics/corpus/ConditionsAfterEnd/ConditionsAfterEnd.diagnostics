@@ -1,0 +1,15 @@
+ConditionsAfterEnd.dpr(40,1) E2012: Type of expression must be BOOLEAN
+ConditionsAfterEnd.dpr(40,9) W1011: Text after final 'END.' - ignored by compiler
+ConditionsAfterEnd.dpr(55,1) E2029: '(' expected but '=' found
+ConditionsAfterEnd.dpr(56,1) E2029: '(' expected but identifier '}' found
+ConditionsAfterEnd.dpr(57,1) E2029: '(' expected but identifier '}' found
+ConditionsAfterEnd.dpr(58,1) E2098: Division by zero
+ConditionsAfterEnd.dpr(59,1) E2008: Incompatible types
+ConditionsAfterEnd.dpr(60,1) E2012: Type of expression must be BOOLEAN
+ConditionsAfterEnd.dpr(61,1) E2012: Type of expression must be BOOLEAN
+ConditionsAfterEnd.dpr(63,1) W1021: Comparison always evaluates to False
+ConditionsAfterEnd.dpr(65,1) E2012: Type of expression must be BOOLEAN
+ConditionsAfterEnd.dpr(66,1) E2008: Incompatible types
+ConditionsAfterEnd.dpr(67,14) E2012: Type of expression must be BOOLEAN
+ConditionsAfterEnd.dpr(68,14) E2012: Type of expression must be BOOLEAN
+ConditionsAfterEnd.dpr(34,11) E2065: Unsatisfied forward or external declaration: 'Waiting'

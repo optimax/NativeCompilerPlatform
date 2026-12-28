@@ -1,0 +1,35 @@
+# The names Delphi's units give unsigned values where the metadata gives negative 32-bit ones, a name a line: such a
+# constant is written as its 32 bits (CLR_NONE $FFFFFFFF, CLR_DEFAULT $FF000000), so that the VCL's Result := CLR_NONE of a
+# DWORD and its case labels of CLR_NONE compile as they do with dcc64; an enumeration named here is a Cardinal, its members
+# then given to its parameters (IShellItem.GetDisplayName's SIGDN). Found by a black-box probe of dcc64 37.0: a program of
+# ours printing each negative constant of the generated units against Delphi's units of their names (TO-DO-PAS "Compile
+# VCL: Windows Constants Delphi Writes Unsigned"); Winapi.Windows' GetScrollBarInfo takes an Integer as Delphi's does, so
+# OBJECT_IDENTIFIER stays one and the VCL's Integer(OBJID_HSCROLL) gives it its value.
+
+# Winapi.CommCtrl's image list colours.
+CLR_NONE
+CLR_DEFAULT
+
+# Winapi.Windows' object identifiers of the accessibility events.
+OBJID_SYSMENU
+OBJID_TITLEBAR
+OBJID_MENU
+OBJID_CLIENT
+OBJID_VSCROLL
+OBJID_HSCROLL
+OBJID_SIZEGRIP
+OBJID_CARET
+OBJID_CURSOR
+OBJID_ALERT
+OBJID_SOUND
+
+# Winapi.ShlObj's display names of a shell item, and their enumeration.
+SIGDN
+SIGDN_PARENTRELATIVEPARSING
+SIGDN_DESKTOPABSOLUTEPARSING
+SIGDN_PARENTRELATIVEEDITING
+SIGDN_DESKTOPABSOLUTEEDITING
+SIGDN_FILESYSPATH
+SIGDN_URL
+SIGDN_PARENTRELATIVEFORADDRESSBAR
+SIGDN_PARENTRELATIVE

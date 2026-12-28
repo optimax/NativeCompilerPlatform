@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- ncs, the Native C# compiler's command line (TO-DO "Self-Hosting: The Compiler Program"): C# sources in, a native
+       Windows x64 executable out, through the Native C# frontend and the platform's driver. On the CLR it is Stage 0;
+       built natively from its own source it is Stage 1 (Plan §9.1). See implementation.md. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>ncs</AssemblyName>
+    <RootNamespace>NativeCSharp.Compiler</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Published trimmed (tools/RoslynDependencyAudit/run-compiler-audit.sh), ILLink keeps HNIR whole: the frontend walks
+         its nodes by reflection (FirstUse.ChildrenOf). It references no Roslyn, so what is kept of Roslyn does not change. -->
+    <TrimmerRootAssembly Include="NativeCompiler.HNIR" />
+  </ItemGroup>
+  <!-- And ILLink copies the helpers as they are: the native core is compiled against their C# 14 extension members, whose
+       metadata for compilers ILLink drops even from a rooted assembly, and against the platform's helpers' members that ncs
+       itself does not call (NativeRegions.Hold and Release). -->
+  <Target Name="CopyHelpersUntrimmed" BeforeTargets="PrepareForILLink">
+    <ItemGroup>
+      <ManagedAssemblyToLink Condition="'%(Filename)' == 'NativeCSharp.Helpers' or '%(Filename)' == 'NativeCompiler.Helpers'">
+        <TrimMode>copy</TrimMode>
+      </ManagedAssemblyToLink>
+    </ItemGroup>
+  </Target>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\core\NativeCompiler.Platform\NativeCompiler.Platform.csproj" />
+    <ProjectReference Include="..\NativeCSharp.Frontend\NativeCSharp.Frontend.csproj" />
+  </ItemGroup>
+</Project>

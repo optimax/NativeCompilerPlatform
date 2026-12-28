@@ -1,0 +1,22 @@
+ImplementationsAfterTypeSection.dpr(31,13) E2010: Incompatible types: 'Char' and 'Integer'
+ImplementationsAfterTypeSection.dpr(34,3) E2086: Type 'TG' is not yet completely defined
+ImplementationsAfterTypeSection.dpr(16,3) E2291: Missing implementation of interface method IX.M
+ImplementationsAfterTypeSection.dpr(16,3) E2291: Missing implementation of interface method IX.N
+ImplementationsAfterTypeSection.dpr(17,3) E2003: Undeclared identifier: 'Gone'
+ImplementationsAfterTypeSection.dpr(21,3) E2291: Missing implementation of interface method IX.N
+ImplementationsAfterTypeSection.dpr(26,5) E2291: Missing implementation of interface method IX.M
+ImplementationsAfterTypeSection.dpr(26,5) E2291: Missing implementation of interface method IX.N
+ImplementationsAfterTypeSection.dpr(37,16) E2010: Incompatible types: 'Integer' and 'Char'
+ImplementationsAfterTypeSection.dpr(45,15) E2003: Undeclared identifier: 'IY'
+ImplementationsAfterTypeSection.dpr(46,18) E2003: Undeclared identifier: 'Q'
+ImplementationsAfterTypeSection.dpr(49,14) E2010: Incompatible types: 'Char' and 'Integer'
+ImplementationsAfterTypeSection.dpr(40,3) E2291: Missing implementation of interface method IInterface.QueryInterface
+ImplementationsAfterTypeSection.dpr(40,3) E2291: Missing implementation of interface method IInterface._AddRef
+ImplementationsAfterTypeSection.dpr(40,3) E2291: Missing implementation of interface method IInterface._Release
+ImplementationsAfterTypeSection.dpr(44,3) E2291: Missing implementation of interface method IX.N
+ImplementationsAfterTypeSection.dpr(52,16) E2010: Incompatible types: 'Integer' and 'Char'
+ImplementationsAfterTypeSection.dpr(56,8) E2059: Local class, interface or object types not allowed
+ImplementationsAfterTypeSection.dpr(56,3) E2291: Missing implementation of interface method IX.M
+ImplementationsAfterTypeSection.dpr(56,3) E2291: Missing implementation of interface method IX.N
+ImplementationsAfterTypeSection.dpr(61,8) E2010: Incompatible types: 'Integer' and 'Char'
+ImplementationsAfterTypeSection.dpr(71,8) E2010: Incompatible types: 'Integer' and 'Char'

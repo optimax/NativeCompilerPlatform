@@ -1,0 +1,36 @@
+OpenCharsMixedErrors.dpr(40,10) E2008: Incompatible types
+OpenCharsMixedErrors.dpr(41,11) E2008: Incompatible types
+OpenCharsMixedErrors.dpr(42,11) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+OpenCharsMixedErrors.dpr(43,10) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+OpenCharsMixedErrors.dpr(44,12) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+OpenCharsMixedErrors.dpr(45,13) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+OpenCharsMixedErrors.dpr(46,11) W1058: Implicit string cast with potential data loss from 'OleVariant' to 'ShortString'
+OpenCharsMixedErrors.dpr(47,13) W1058: Implicit string cast with potential data loss from 'OleVariant' to 'ShortString'
+OpenCharsMixedErrors.dpr(48,10) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+OpenCharsMixedErrors.dpr(48,10) E2008: Incompatible types
+OpenCharsMixedErrors.dpr(49,10) E2008: Incompatible types
+OpenCharsMixedErrors.dpr(50,10) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+OpenCharsMixedErrors.dpr(50,10) E2008: Incompatible types
+OpenCharsMixedErrors.dpr(51,10) E2008: Incompatible types
+OpenCharsMixedErrors.dpr(52,19) E2015: Operator not applicable to this operand type
+OpenCharsMixedErrors.dpr(53,18) E2015: Operator not applicable to this operand type
+OpenCharsMixedErrors.dpr(54,19) E2015: Operator not applicable to this operand type
+OpenCharsMixedErrors.dpr(55,19) E2015: Operator not applicable to this operand type
+OpenCharsMixedErrors.dpr(56,18) E2008: Incompatible types
+OpenCharsMixedErrors.dpr(57,18) E2008: Incompatible types
+OpenCharsMixedErrors.dpr(58,19) E2008: Incompatible types
+OpenCharsMixedErrors.dpr(59,18) E2008: Incompatible types
+OpenCharsMixedErrors.dpr(60,19) E2008: Incompatible types
+OpenCharsMixedErrors.dpr(61,18) E2008: Incompatible types
+OpenCharsMixedErrors.dpr(62,18) E2008: Incompatible types
+OpenCharsMixedErrors.dpr(63,18) E2008: Incompatible types
+OpenCharsMixedErrors.dpr(64,18) E2008: Incompatible types
+OpenCharsMixedErrors.dpr(65,19) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+OpenCharsMixedErrors.dpr(65,19) E2008: Incompatible types
+OpenCharsMixedErrors.dpr(66,18) E2008: Incompatible types
+OpenCharsMixedErrors.dpr(67,20) E2008: Incompatible types
+OpenCharsMixedErrors.dpr(68,18) E2015: Operator not applicable to this operand type
+OpenCharsMixedErrors.dpr(69,18) E2008: Incompatible types
+OpenCharsMixedErrors.dpr(70,19) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+OpenCharsMixedErrors.dpr(71,19) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+OpenCharsMixedErrors.dpr(72,8) W1057: Implicit string cast from 'AnsiString' to 'string'

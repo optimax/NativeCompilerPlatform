@@ -1,0 +1,5 @@
+Visibility.dpr(24,3) E2003: Undeclared identifier: 'FPrivate'
+Visibility.dpr(25,9) E2362: Cannot access protected symbol TBase.FProtected
+Visibility.dpr(34,5) E2361: Cannot access private symbol TBase.FPrivate
+Visibility.dpr(35,5) E2362: Cannot access protected symbol TBase.FProtected
+Visibility.dpr(37,5) E2362: Cannot access protected symbol TBase.Hidden

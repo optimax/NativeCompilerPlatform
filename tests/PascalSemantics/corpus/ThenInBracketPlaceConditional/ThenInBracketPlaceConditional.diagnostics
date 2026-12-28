@@ -1,0 +1,6 @@
+ThenInBracketPlaceConditional.dpr(17,20) E2029: ')' expected but ',' found
+ThenInBracketPlaceConditional.dpr(18,5) E2029: ')' expected but 'THEN' found
+ThenInBracketPlaceConditional.dpr(19,5) E2066: Missing operator or semicolon
+ThenInBracketPlaceConditional.dpr(23,5) E2029: 'ELSE' expected but ':=' found
+ThenInBracketPlaceConditional.dpr(31,5) E2064: Left side cannot be assigned to
+ThenInBracketPlaceConditional.dpr(35,11) E2003: Undeclared identifier: 'After'

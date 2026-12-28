@@ -1,0 +1,2 @@
+HelperScope.dpr(15,16) E2003: Undeclared identifier: 'Doubled'
+HelperScope.dpr(16,10) E2671: Record, object, class type, or type helper required

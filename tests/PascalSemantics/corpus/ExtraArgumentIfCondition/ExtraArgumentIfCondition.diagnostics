@@ -1,0 +1,8 @@
+ExtraArgumentIfCondition.dpr(18,14) E2029: ')' expected but ',' found
+ExtraArgumentIfCondition.dpr(18,25) E2066: Missing operator or semicolon
+ExtraArgumentIfCondition.dpr(18,36) E2012: Type of expression must be BOOLEAN
+ExtraArgumentIfCondition.dpr(24,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentIfCondition.dpr(28,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentIfCondition.dpr(29,4) E2671: Record, object, class type, or type helper required
+ExtraArgumentIfCondition.dpr(31,1) E2029: 'END' expected but end of file found
+ExtraArgumentIfCondition.dpr(31,1) E2029: ';' expected but end of file found

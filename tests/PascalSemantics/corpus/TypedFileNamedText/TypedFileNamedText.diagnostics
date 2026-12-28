@@ -1,0 +1,22 @@
+TypedFileNamedText.dpr(30,14) E2010: Incompatible types: 'Int64' and 'Text'
+TypedFileNamedText.dpr(33,8) E2010: Incompatible types: 'Integer' and 'Text'
+TypedFileNamedText.dpr(36,14) E2010: Incompatible types: 'Int64' and 'file'
+TypedFileNamedText.dpr(39,14) E2010: Incompatible types: 'Int64' and 'Text'
+TypedFileNamedText.dpr(42,14) E2010: Incompatible types: 'Int64' and 'Text'
+TypedFileNamedText.dpr(45,8) E2010: Incompatible types: 'string' and 'Text'
+TypedFileNamedText.dpr(48,15) E2008: Incompatible types
+TypedFileNamedText.dpr(51,18) E2008: Incompatible types
+TypedFileNamedText.dpr(54,14) E2010: Incompatible types: 'Int64' and 'TIntFile'
+TypedFileNamedText.dpr(57,16) E2008: Incompatible types
+TypedFileNamedText.dpr(60,16) E2008: Incompatible types
+TypedFileNamedText.dpr(63,8) E2010: Incompatible types: 'Integer' and 'Text'
+TypedFileNamedText.dpr(66,8) E2010: Incompatible types: 'Integer' and 'file'
+TypedFileNamedText.dpr(69,10) E2008: Incompatible types
+TypedFileNamedText.dpr(72,19) E2008: Incompatible types
+TypedFileNamedText.dpr(75,10) E2008: Incompatible types
+TypedFileNamedText.dpr(78,3) E2014: Statement expected, but expression of type 'Text' found
+TypedFileNamedText.dpr(81,5) E2033: Types of actual and formal var parameters must be identical: Integer and Text
+TypedFileNamedText.dpr(84,5) E2010: Incompatible types: 'Integer' and 'Text'
+TypedFileNamedText.dpr(87,8) E2010: Incompatible types: 'Integer' and 'array of Text'
+TypedFileNamedText.dpr(91,8) E2010: Incompatible types: 'Integer' and 'Pointer'
+TypedFileNamedText.dpr(94,8) E2010: Incompatible types: 'Integer' and 'Text'

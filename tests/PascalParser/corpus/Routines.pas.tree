@@ -1,0 +1,240 @@
+Unit
+  unit
+  QualifiedName(Corpus . Routines)
+  ;
+  InterfaceSection
+    interface
+    TypeSection
+      type
+      TypeDeclaration
+        TCompareFunc
+        =
+        ProceduralType(function ParameterList(( Parameter(A , B : Integer) )) : Integer)
+        ;
+    RoutineDeclaration
+      RoutineHeading
+        function
+        Sum
+        ParameterList(( Parameter(const Values : ArrayType(array of Integer)) ))
+        :
+        Integer
+        ;
+      RoutineDirective(overload ;)
+    RoutineDeclaration
+      RoutineHeading(function Sum ParameterList(( Parameter(A , B : Integer) )) : Integer ;)
+      RoutineDirective(overload ;)
+      RoutineDirective(inline ;)
+    RoutineDeclaration
+      RoutineHeading
+        procedure
+        Log
+        ParameterList
+          (
+          Parameter(const Fmt : StringType(string))
+          ;
+          Parameter(const Args : ArrayType(array of ConstType(const)))
+          )
+        ;
+    RoutineDeclaration
+      RoutineHeading
+        procedure
+        Untyped
+        ParameterList(( Parameter(var Buffer) ; Parameter(const Data) ; Parameter(out Size : Integer) ))
+        ;
+    RoutineDeclaration
+      RoutineHeading(function Compare ParameterList(( Parameter(A , B : Integer) )) : Integer ;)
+      RoutineDirective(deprecated 'Use CompareValue' ;)
+    RoutineDeclaration
+      RoutineHeading
+        procedure
+        Sort
+        ParameterList
+          (
+          Parameter(var Items : ArrayType(array of Integer))
+          ;
+          Parameter(Compare : TCompareFunc = nil)
+          )
+        ;
+    RoutineDeclaration
+      AttributeList([ Attribute(Unsafe) ])
+      RoutineHeading
+        procedure
+        Fill
+        ParameterList
+          (
+          Parameter(const AttributeList([ Attribute(Ref) ]) Value : Integer)
+          ;
+          Parameter(Count : NativeInt)
+          )
+        ;
+    RoutineDeclaration
+      RoutineHeading(function Tick : Cardinal ;)
+      RoutineDirective(stdcall ;)
+      RoutineDirective(external 'kernel32.dll' DirectiveSpecifier(name 'GetTickCount') ;)
+    RoutineDeclaration
+      RoutineHeading(procedure Quit ParameterList(( Parameter(Code : Cardinal) )) ;)
+      RoutineDirective(stdcall ;)
+      RoutineDirective(noreturn ;)
+      RoutineDirective(external 'kernel32.dll' DirectiveSpecifier(name 'ExitProcess') ;)
+  ImplementationSection
+    implementation
+    UsesClause(uses UsesItem(QualifiedName(System . SysUtils)) ;)
+    RoutineDeclaration(RoutineHeading(procedure Helper ;) RoutineDirective(forward ;))
+    RoutineDeclaration
+      RoutineHeading
+        function
+        Sum
+        ParameterList(( Parameter(const Values : ArrayType(array of Integer)) ))
+        :
+        Integer
+        ;
+      RoutineBody
+        VarSection(var VarDeclaration(V : Integer ;))
+        Compound
+          begin
+          Assignment(Result := 0)
+          ;
+          ForIn(for V in Values do Expression(Invocation(Inc ArgumentList(( Result , V )))))
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading(function Sum ParameterList(( Parameter(A , B : Integer) )) : Integer ;)
+      RoutineBody(Compound(begin Assignment(Result := Binary(A + B)) ; Empty end) ;)
+    RoutineDeclaration
+      RoutineHeading
+        procedure
+        Log
+        ParameterList
+          (
+          Parameter(const Fmt : StringType(string))
+          ;
+          Parameter(const Args : ArrayType(array of ConstType(const)))
+          )
+        ;
+      RoutineBody
+        RoutineDeclaration
+          RoutineHeading(function Stamp : StringType(string) ;)
+          RoutineBody
+            Compound
+              begin
+              Assignment(Result := Invocation(FormatDateTime ArgumentList(( 'hh:nn:ss' , Now ))))
+              ;
+              Empty
+              end
+            ;
+        RoutineDeclaration
+          RoutineHeading(procedure Emit ParameterList(( Parameter(const Line : StringType(string)) )) ;)
+          RoutineBody
+            ConstSection(const ConstDeclaration(Prefix = '> ' ;))
+            Compound
+              begin
+              Expression(Invocation(WriteLn ArgumentList(( Prefix , Stamp , ' ' , Line ))))
+              ;
+              Empty
+              end
+            ;
+        Compound
+          begin
+          Expression(Invocation(Emit ArgumentList(( Invocation(Format ArgumentList(( Fmt , Args ))) ))))
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading
+        procedure
+        Untyped
+        ParameterList(( Parameter(var Buffer) ; Parameter(const Data) ; Parameter(out Size : Integer) ))
+        ;
+      RoutineBody(Compound(begin Assignment(Size := 0) ; Empty end) ;)
+    RoutineDeclaration
+      RoutineHeading(function Compare ParameterList(( Parameter(A , B : Integer) )) : Integer ;)
+      RoutineBody
+        Compound
+          begin
+          If(if Binary(A < B) then Expression(Invocation(Exit ArgumentList(( Unary(- 1) )))))
+          ;
+          If(if Binary(A > B) then Expression(Invocation(Exit ArgumentList(( 1 )))))
+          ;
+          Assignment(Result := 0)
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading
+        procedure
+        Sort
+        ParameterList
+          (
+          Parameter(var Items : ArrayType(array of Integer))
+          ;
+          Parameter(Compare : TCompareFunc)
+          )
+        ;
+      RoutineBody
+        VarSection(var VarDeclaration(I , J , T : Integer ;))
+        Compound
+          begin
+          For
+            for
+            I
+            :=
+            Invocation(Low ArgumentList(( Items )))
+            to
+            Binary(Invocation(High ArgumentList(( Items ))) - 1)
+            do
+            For
+              for
+              J
+              :=
+              Binary(I + 1)
+              to
+              Invocation(High ArgumentList(( Items )))
+              do
+              If
+                if
+                Binary
+                  Binary
+                    Invocation(Assigned ArgumentList(( Compare )))
+                    and
+                    Parenthesized
+                      (
+                      Binary
+                        Invocation(Compare ArgumentList(( Index(Items [ I ]) , Index(Items [ J ]) )))
+                        >
+                        0
+                      )
+                  or
+                  Binary
+                    Unary(not Invocation(Assigned ArgumentList(( Compare ))))
+                    and
+                    Parenthesized(( Binary(Index(Items [ I ]) > Index(Items [ J ])) ))
+                then
+                Compound
+                  begin
+                  Assignment(T := Index(Items [ I ]))
+                  ;
+                  Assignment(Index(Items [ I ]) := Index(Items [ J ]))
+                  ;
+                  Assignment(Index(Items [ J ]) := T)
+                  ;
+                  Empty
+                  end
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading
+        procedure
+        Fill
+        ParameterList(( Parameter(const Value : Integer) ; Parameter(Count : NativeInt) ))
+        ;
+      RoutineBody(Compound(begin Expression(Helper) ; Empty end) ;)
+    RoutineDeclaration(RoutineHeading(procedure Helper ;) RoutineBody(Compound(begin Empty end) ;))
+  end
+  .
+  

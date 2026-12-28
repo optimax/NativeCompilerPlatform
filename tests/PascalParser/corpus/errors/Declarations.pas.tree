@@ -1,0 +1,39 @@
+! 9,3 E2029: ';' expected but identifier 'Second' found
+! 12,10 E2029: Type expected but ';' found
+! 16,1 E2029: ';', ')' or '=' expected but 'PROCEDURE' found
+! 25,3 E2070: Unknown directive: 'WriteLn'
+! 36,11 E2070: Unknown directive: 'Last'
+! 40,4 E2029: ';' expected but '.' found
+! 42,1 E2029: Declaration expected but end of file found
+Unit
+  unit
+  QualifiedName(QualifiedName(Corpus . Errors) . Declarations)
+  ;
+  InterfaceSection
+    interface
+    ConstSection(const ConstDeclaration(First = 1 ?;) ConstDeclaration(Second = 2 ;))
+    VarSection(var VarDeclaration(Count : ?Identifier ;) VarDeclaration(Name : StringType(string) ;))
+    RoutineDeclaration(RoutineHeading(procedure Heading ParameterList(( Parameter(A : Integer) ?)) ?;))
+    RoutineDeclaration(RoutineHeading(procedure Next ;))
+  ImplementationSection
+    implementation
+    RoutineDeclaration
+      RoutineHeading(procedure Heading ParameterList(( Parameter(A : Integer) )) ;)
+      RoutineBody(Compound(begin Empty end) ;)
+    RoutineDeclaration(RoutineHeading(procedure Next ;) RoutineBody(Compound(?begin Empty end) ;))
+    RoutineDeclaration(RoutineHeading(procedure AfterNext ;) RoutineBody(Compound(begin Empty end) ;))
+    RoutineDeclaration
+      RoutineHeading(procedure MissingEnd ;)
+      RoutineBody
+        Compound
+          begin
+          Expression(Invocation(WriteLn ArgumentList(( 'no end' ))))
+          ;
+          Expression(AnonymousMethod(procedure Compound(begin Empty end)))
+          ;
+          Empty
+          end
+        ?;
+  ?end
+  ?.
+  

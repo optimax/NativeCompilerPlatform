@@ -1,0 +1,22 @@
+SystemArgumentKinds.dpr(41,7) E2008: Incompatible types
+SystemArgumentKinds.dpr(47,7) W1057: Implicit string cast from 'AnsiString' to 'string'
+SystemArgumentKinds.dpr(53,10) E2008: Incompatible types
+SystemArgumentKinds.dpr(56,10) E2064: Left side cannot be assigned to
+SystemArgumentKinds.dpr(62,13) E2008: Incompatible types
+SystemArgumentKinds.dpr(65,10) W1057: Implicit string cast from 'ShortString' to 'string'
+SystemArgumentKinds.dpr(68,7) E2008: Incompatible types
+SystemArgumentKinds.dpr(68,10) W1057: Implicit string cast from 'ShortString' to 'string'
+SystemArgumentKinds.dpr(71,10) E2008: Incompatible types
+SystemArgumentKinds.dpr(74,10) W1057: Implicit string cast from 'ShortString' to 'string'
+SystemArgumentKinds.dpr(80,10) W1057: Implicit string cast from 'ShortString' to 'string'
+SystemArgumentKinds.dpr(80,10) E2064: Left side cannot be assigned to
+SystemArgumentKinds.dpr(83,13) E2008: Incompatible types
+SystemArgumentKinds.dpr(89,13) E2197: Constant object cannot be passed as var parameter
+SystemArgumentKinds.dpr(92,16) E2008: Incompatible types
+SystemArgumentKinds.dpr(101,19) E2008: Incompatible types
+SystemArgumentKinds.dpr(104,14) E2008: Incompatible types
+SystemArgumentKinds.dpr(110,17) E2008: Incompatible types
+SystemArgumentKinds.dpr(116,17) W1057: Implicit string cast from 'AnsiString' to 'string'
+SystemArgumentKinds.dpr(119,8) E2008: Incompatible types
+SystemArgumentKinds.dpr(128,11) E2008: Incompatible types
+SystemArgumentKinds.dpr(131,13) E2008: Incompatible types

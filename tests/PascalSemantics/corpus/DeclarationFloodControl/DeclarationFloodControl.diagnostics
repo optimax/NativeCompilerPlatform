@@ -1,0 +1,38 @@
+DeclarationFloodControl.dpr(12,13) E2004: Identifier redeclared: 'eX'
+DeclarationFloodControl.dpr(13,24) E2004: Identifier redeclared: 'eY'
+DeclarationFloodControl.dpr(14,18) E2003: Undeclared identifier: 'TM5'
+DeclarationFloodControl.dpr(15,19) E2003: Undeclared identifier: 'TM7'
+DeclarationFloodControl.dpr(16,15) E2003: Undeclared identifier: 'TM11'
+DeclarationFloodControl.dpr(16,34) E2003: Undeclared identifier: 'TM12'
+DeclarationFloodControl.dpr(17,20) E2010: Incompatible types: 'Char' and 'Integer'
+DeclarationFloodControl.dpr(19,15) E2010: Incompatible types: 'Char' and 'Integer'
+DeclarationFloodControl.dpr(22,11) E2003: Undeclared identifier: 'TM1'
+DeclarationFloodControl.dpr(23,11) E2003: Undeclared identifier: 'TM3'
+DeclarationFloodControl.dpr(23,22) E2003: Undeclared identifier: 'TM4'
+DeclarationFloodControl.dpr(24,11) E2003: Undeclared identifier: 'TM13'
+DeclarationFloodControl.dpr(27,12) E2008: Incompatible types
+DeclarationFloodControl.dpr(27,26) E2008: Incompatible types
+DeclarationFloodControl.dpr(28,8) E2003: Undeclared identifier: 'M9'
+DeclarationFloodControl.dpr(29,17) E2010: Incompatible types: 'Integer' and 'Char'
+DeclarationFloodControl.dpr(29,36) E2010: Incompatible types: 'Integer' and 'Char'
+DeclarationFloodControl.dpr(30,14) W1012: Constant expression violates subrange bounds
+DeclarationFloodControl.dpr(30,30) E2010: Incompatible types: 'Byte' and 'Char'
+DeclarationFloodControl.dpr(31,14) E2010: Incompatible types: 'Byte' and 'Char'
+DeclarationFloodControl.dpr(32,12) E2008: Incompatible types
+DeclarationFloodControl.dpr(33,17) E2010: Incompatible types: 'Integer' and 'string'
+DeclarationFloodControl.dpr(34,16) E2010: Incompatible types: 'string' and 'Integer'
+DeclarationFloodControl.dpr(37,18) E2010: Incompatible types: 'Integer' and 'Char'
+DeclarationFloodControl.dpr(39,17) E2003: Undeclared identifier: 'TM15'
+DeclarationFloodControl.dpr(40,17) E2003: Undeclared identifier: 'TM17'
+DeclarationFloodControl.dpr(40,31) E2003: Undeclared identifier: 'TM18'
+DeclarationFloodControl.dpr(41,27) E2010: Incompatible types: 'Integer' and 'Char'
+DeclarationFloodControl.dpr(41,45) E2010: Incompatible types: 'Integer' and 'Char'
+DeclarationFloodControl.dpr(42,27) E2010: Incompatible types: 'Integer' and 'Char'
+DeclarationFloodControl.dpr(43,27) E2010: Incompatible types: 'Integer' and 'string'
+DeclarationFloodControl.dpr(52,8) E2010: Incompatible types: 'Integer' and 'Char'
+DeclarationFloodControl.dpr(53,8) E2010: Incompatible types: 'Integer' and 'Char'
+DeclarationFloodControl.dpr(53,18) E1012: Constant expression violates subrange bounds
+DeclarationFloodControl.dpr(54,9) E2010: Incompatible types: 'Integer' and 'Char'
+DeclarationFloodControl.dpr(54,13) W1012: Constant expression violates subrange bounds
+DeclarationFloodControl.dpr(54,17) E2010: Incompatible types: 'Integer' and 'Char'
+DeclarationFloodControl.dpr(55,9) E2010: Incompatible types: 'Integer' and 'Char'

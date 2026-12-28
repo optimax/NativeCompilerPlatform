@@ -1,0 +1,7 @@
+RoutineOverloadsUnit.pas(10,11) E2267: Previous declaration of 'P1' was not marked with the 'overload' directive
+RoutineOverloadsUnit.pas(12,11) E2254: Overloaded procedure 'P2' must be marked with the 'overload' directive
+RoutineOverloadsUnit.pas(15,1) E2004: Identifier redeclared: 'P3'
+RoutineOverloadsUnit.pas(20,11) E2267: Previous declaration of 'P4' was not marked with the 'overload' directive
+RoutineOverloadsUnit.pas(30,11) E2254: Overloaded procedure 'P1' must be marked with the 'overload' directive
+RoutineOverloadsUnit.pas(12,11) E2065: Unsatisfied forward or external declaration: 'P2'
+UnmarkedRoutineOverloadsInUnit.dpr(10,3) F2063: Could not compile used unit 'RoutineOverloadsUnit.pas'

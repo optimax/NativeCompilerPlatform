@@ -1,0 +1,27 @@
+ObjectTypeErrors.dpr(41,23) E2019: Object type required
+ObjectTypeErrors.dpr(45,3) E2184: PUBLISHED section valid only in class types
+ObjectTypeErrors.dpr(49,28) E2021: Class type required
+ObjectTypeErrors.dpr(52,24) E2021: Class type required
+ObjectTypeErrors.dpr(89,3) E2382: Cannot call constructors using instance variables
+ObjectTypeErrors.dpr(90,3) E2382: Cannot call constructors using instance variables
+ObjectTypeErrors.dpr(95,3) E2075: This form of method call only allowed in methods of derived types
+ObjectTypeErrors.dpr(113,3) E2075: This form of method call only allowed in methods of derived types
+ObjectTypeErrors.dpr(114,3) E2075: This form of method call only allowed in methods of derived types
+ObjectTypeErrors.dpr(115,3) E2075: This form of method call only allowed in methods of derived types
+ObjectTypeErrors.dpr(116,3) E2075: This form of method call only allowed in methods of derived types
+ObjectTypeErrors.dpr(117,3) E2075: This form of method call only allowed in methods of derived types
+ObjectTypeErrors.dpr(118,3) E2075: This form of method call only allowed in methods of derived types
+ObjectTypeErrors.dpr(119,10) E2015: Operator not applicable to this operand type
+ObjectTypeErrors.dpr(120,6) E2015: Operator not applicable to this operand type
+ObjectTypeErrors.dpr(121,10) E2008: Incompatible types
+ObjectTypeErrors.dpr(122,10) E2008: Incompatible types
+ObjectTypeErrors.dpr(123,10) E2008: Incompatible types
+ObjectTypeErrors.dpr(124,17) E2082: TYPEOF can only be applied to object types with a VMT
+ObjectTypeErrors.dpr(125,17) E2082: TYPEOF can only be applied to object types with a VMT
+ObjectTypeErrors.dpr(126,17) E2019: Object type required
+ObjectTypeErrors.dpr(127,10) E2079: Procedure NEW needs constructor
+ObjectTypeErrors.dpr(128,14) E2080: Procedure DISPOSE needs destructor
+ObjectTypeErrors.dpr(129,10) E2079: Procedure NEW needs constructor
+ObjectTypeErrors.dpr(130,14) E2080: Procedure DISPOSE needs destructor
+ObjectTypeErrors.dpr(131,8) E2010: Incompatible types: 'TDer' and 'TObj'
+ObjectTypeErrors.dpr(133,8) E2016: Array type required

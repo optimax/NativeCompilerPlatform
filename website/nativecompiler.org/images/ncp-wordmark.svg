@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 40" role="img" aria-label="Native Compiler Platform">
+  <rect x="2" y="4" width="32" height="32" rx="7" fill="#1F5E7A"/>
+  <path d="M10 29V11h4l8 10V11h4v18h-4l-8-10v10h-4z" fill="#FFFFFF"/>
+  <text x="44" y="26" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="19" font-weight="700" fill="#1B2430">Native Compiler <tspan fill="#1F5E7A">Platform</tspan></text>
+</svg>

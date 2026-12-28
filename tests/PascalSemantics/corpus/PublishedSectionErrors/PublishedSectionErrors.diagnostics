@@ -1,0 +1,48 @@
+PublishedSectionErrors.dpr(37,3) W1055: PUBLISHED caused RTTI ($M+) to be added to type 'TPlain'
+PublishedSectionErrors.dpr(38,5) E2217: Published field 'G' not a class or interface type
+PublishedSectionErrors.dpr(42,3) W1055: PUBLISHED caused RTTI ($M+) to be added to type 'TObj'
+PublishedSectionErrors.dpr(47,5) E2217: Published field 'H' not a class or interface type
+PublishedSectionErrors.dpr(52,5) E2217: Published field 'G' not a class or interface type
+PublishedSectionErrors.dpr(59,5) E2217: Published field 'G' not a class or interface type
+PublishedSectionErrors.dpr(63,5) E2217: Published field 'G' not a class or interface type
+PublishedSectionErrors.dpr(70,5) E2217: Published field 'H' not a class or interface type
+PublishedSectionErrors.dpr(74,3) W1055: PUBLISHED caused RTTI ($M+) to be added to type 'TKinds'
+PublishedSectionErrors.dpr(76,5) E2217: Published field 'S' not a class or interface type
+PublishedSectionErrors.dpr(77,5) E2217: Published field 'R' not a class or interface type
+PublishedSectionErrors.dpr(78,5) E2217: Published field 'C' not a class or interface type
+PublishedSectionErrors.dpr(79,5) E2217: Published field 'P' not a class or interface type
+PublishedSectionErrors.dpr(80,5) E2217: Published field 'D' not a class or interface type
+PublishedSectionErrors.dpr(81,5) E2217: Published field 'G' not a class or interface type
+PublishedSectionErrors.dpr(86,5) E2217: Published field 'J' not a class or interface type
+PublishedSectionErrors.dpr(87,15) E2217: Published field 'X' not a class or interface type
+PublishedSectionErrors.dpr(89,5) E2217: Published field 'Y' not a class or interface type
+PublishedSectionErrors.dpr(93,3) W1055: PUBLISHED caused RTTI ($M+) to be added to type 'TEmpty'
+PublishedSectionErrors.dpr(99,3) W1055: PUBLISHED caused RTTI ($M+) to be added to type 'TTwice'
+PublishedSectionErrors.dpr(104,5) E2217: Published field 'D' not a class or interface type
+PublishedSectionErrors.dpr(111,7) W1055: PUBLISHED caused RTTI ($M+) to be added to type 'TNested.TInner'
+PublishedSectionErrors.dpr(112,9) E2217: Published field 'X' not a class or interface type
+PublishedSectionErrors.dpr(117,3) W1055: PUBLISHED caused RTTI ($M+) to be added to type 'TG`1'
+PublishedSectionErrors.dpr(118,5) E2217: Published field 'F' not a class or interface type
+PublishedSectionErrors.dpr(122,3) W1055: PUBLISHED caused RTTI ($M+) to be added to type 'TGC`1'
+PublishedSectionErrors.dpr(123,5) E2217: Published field 'F' not a class or interface type
+PublishedSectionErrors.dpr(141,3) E1055: PUBLISHED caused RTTI ($M+) to be added to type 'TAsError'
+PublishedSectionErrors.dpr(172,14) E2188: Published property 'P' cannot be of type POINTER
+PublishedSectionErrors.dpr(173,14) E2188: Published property 'C' cannot be of type POINTER
+PublishedSectionErrors.dpr(174,14) E2188: Published property 'I' cannot be of type POINTER
+PublishedSectionErrors.dpr(175,14) E2188: Published property 'A' cannot be of type ARRAY
+PublishedSectionErrors.dpr(177,14) E2188: Published property 'Pr' cannot be of type PROCEDURE
+PublishedSectionErrors.dpr(180,14) E2187: Size of published set 'B' is >4 bytes
+PublishedSectionErrors.dpr(187,14) E2186: Published Real property 'X' must be Single, Real, Double or Extended
+PublishedSectionErrors.dpr(189,14) E2188: Published property 'Items' cannot be of type ARRAY
+PublishedSectionErrors.dpr(190,20) E2545: Cannot publish class property 'Cls' - only instance properties can be published
+PublishedSectionErrors.dpr(191,20) E2188: Published property 'ClsP' cannot be of type POINTER
+PublishedSectionErrors.dpr(196,7) E2188: Published property 'Later' cannot be of type POINTER
+PublishedSectionErrors.dpr(204,14) E2187: Size of published set 'B' is >4 bytes
+PublishedSectionErrors.dpr(205,14) E2188: Published property 'Pr' cannot be of type PROCEDURE
+PublishedSectionErrors.dpr(210,5) E1030: Invalid compiler directive: 'published'
+PublishedSectionErrors.dpr(210,5) W1055: PUBLISHED caused RTTI ($M+) to be added to type 'TNoSemicolon'
+PublishedSectionErrors.dpr(211,5) E2217: Published field 'G' not a class or interface type
+PublishedSectionErrors.dpr(222,3) E2059: Local class, interface or object types not allowed
+PublishedSectionErrors.dpr(222,3) W1055: PUBLISHED caused RTTI ($M+) to be added to type 'TLocal'
+PublishedSectionErrors.dpr(223,5) E2217: Published field 'L' not a class or interface type
+PublishedSectionErrors.dpr(98,5) H2219: Private symbol 'A' declared but never used

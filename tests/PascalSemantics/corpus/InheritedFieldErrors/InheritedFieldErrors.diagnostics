@@ -1,0 +1,14 @@
+InheritedFieldErrors.dpr(39,9) E2096: Method identifier expected
+InheritedFieldErrors.dpr(40,17) E2096: Method identifier expected
+InheritedFieldErrors.dpr(47,8) E2010: Incompatible types: 'TProc0' and 'Procedure'
+InheritedFieldErrors.dpr(53,3) E2124: Instance member 'X' inaccessible here
+InheritedFieldErrors.dpr(58,9) E2096: Method identifier expected
+InheritedFieldErrors.dpr(59,13) E2096: Method identifier expected
+InheritedFieldErrors.dpr(60,21) E2096: Method identifier expected
+InheritedFieldErrors.dpr(70,13) E2096: Method identifier expected
+InheritedFieldErrors.dpr(71,21) E2096: Method identifier expected
+InheritedFieldErrors.dpr(79,9) E2096: Method identifier expected
+InheritedFieldErrors.dpr(80,14) E2096: Method identifier expected
+InheritedFieldErrors.dpr(81,21) E2096: Method identifier expected
+InheritedFieldErrors.dpr(82,8) E2010: Incompatible types: 'TProc0' and 'Procedure'
+InheritedFieldErrors.dpr(83,3) E2075: This form of method call only allowed in methods of derived types

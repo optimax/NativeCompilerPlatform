@@ -1,0 +1,26 @@
+HeritageUndeclaredAgain.dpr(17,23) E2003: Undeclared identifier: 'IMissing'
+HeritageUndeclaredAgain.dpr(19,23) E2005: 'IMissing' is not a type identifier
+HeritageUndeclaredAgain.dpr(21,18) E2003: Undeclared identifier: 'TMissing'
+HeritageUndeclaredAgain.dpr(23,17) E2005: 'TMissing' is not a type identifier
+HeritageUndeclaredAgain.dpr(25,20) E2003: Undeclared identifier: 'IGone'
+HeritageUndeclaredAgain.dpr(27,20) E2005: 'IGone' is not a type identifier
+HeritageUndeclaredAgain.dpr(29,24) E2005: 'IGone' is not a type identifier
+HeritageUndeclaredAgain.dpr(31,16) E2003: Undeclared identifier: 'TLost'
+HeritageUndeclaredAgain.dpr(33,18) E2005: 'TLost' is not a type identifier
+HeritageUndeclaredAgain.dpr(33,35) E2005: 'IGone' is not a type identifier
+HeritageUndeclaredAgain.dpr(35,33) E2003: Undeclared identifier: 'TNever'
+HeritageUndeclaredAgain.dpr(36,3) E2021: Class type required
+HeritageUndeclaredAgain.dpr(37,37) E2003: Undeclared identifier: 'TNeverRec'
+HeritageUndeclaredAgain.dpr(41,6) E2003: Undeclared identifier: 'TVague'
+HeritageUndeclaredAgain.dpr(42,6) E2007: Constant or type identifier expected
+HeritageUndeclaredAgain.dpr(45,18) E2005: 'TVague' is not a type identifier
+HeritageUndeclaredAgain.dpr(47,24) E2005: 'TVague' is not a type identifier
+HeritageUndeclaredAgain.dpr(49,40) E2007: Constant or type identifier expected
+HeritageUndeclaredAgain.dpr(51,28) E2005: 'TVague' is not a type identifier
+HeritageUndeclaredAgain.dpr(52,3) E2021: Class type required
+HeritageUndeclaredAgain.dpr(53,34) E2005: 'TVague' is not a type identifier
+HeritageUndeclaredAgain.dpr(54,5) E2021: Class type required
+HeritageUndeclaredAgain.dpr(56,32) E2005: 'TVague' is not a type identifier
+HeritageUndeclaredAgain.dpr(60,33) E2005: 'TVague' is not a type identifier
+HeritageUndeclaredAgain.dpr(62,17) E2005: 'TVague' is not a type identifier
+HeritageUndeclaredAgain.dpr(66,19) E2007: Constant or type identifier expected

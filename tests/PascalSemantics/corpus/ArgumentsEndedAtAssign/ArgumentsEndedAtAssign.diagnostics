@@ -1,0 +1,47 @@
+ArgumentsEndedAtAssign.dpr(23,13) E2029: ',' or ')' expected but ':=' found
+ArgumentsEndedAtAssign.dpr(23,21) E2010: Incompatible types: 'Integer' and 'Char'
+ArgumentsEndedAtAssign.dpr(24,8) E2010: Incompatible types: 'Integer' and 'Char'
+ArgumentsEndedAtAssign.dpr(27,8) E2010: Incompatible types: 'Integer' and 'Char'
+ArgumentsEndedAtAssign.dpr(30,20) E2029: ',' or ')' expected but 'UNTIL' found
+ArgumentsEndedAtAssign.dpr(30,34) E2010: Incompatible types: 'Integer' and 'Char'
+ArgumentsEndedAtAssign.dpr(31,8) E2010: Incompatible types: 'Integer' and 'Char'
+ArgumentsEndedAtAssign.dpr(32,1) E2029: 'UNTIL' expected but 'END' found
+ArgumentsEndedAtAssign.dpr(34,8) E2010: Incompatible types: 'Integer' and 'Char'
+ArgumentsEndedAtAssign.dpr(37,13) E2029: ',' or ')' expected but ':=' found
+ArgumentsEndedAtAssign.dpr(37,25) E2066: Missing operator or semicolon
+ArgumentsEndedAtAssign.dpr(38,8) E2010: Incompatible types: 'Integer' and 'Char'
+ArgumentsEndedAtAssign.dpr(41,8) E2010: Incompatible types: 'Integer' and 'Char'
+ArgumentsEndedAtAssign.dpr(44,11) E2029: ')' expected but ':=' found
+ArgumentsEndedAtAssign.dpr(44,19) E2010: Incompatible types: 'Integer' and 'Char'
+ArgumentsEndedAtAssign.dpr(45,8) E2010: Incompatible types: 'Integer' and 'Char'
+ArgumentsEndedAtAssign.dpr(48,8) E2010: Incompatible types: 'Integer' and 'Char'
+ArgumentsEndedAtAssign.dpr(51,14) E2029: ')' expected but ':=' found
+ArgumentsEndedAtAssign.dpr(51,26) E2015: Operator not applicable to this operand type
+ArgumentsEndedAtAssign.dpr(52,8) E2010: Incompatible types: 'Integer' and 'Char'
+ArgumentsEndedAtAssign.dpr(55,8) E2010: Incompatible types: 'Integer' and 'Char'
+ArgumentsEndedAtAssign.dpr(58,13) E2029: ',' or ')' expected but ':=' found
+ArgumentsEndedAtAssign.dpr(58,25) E2066: Missing operator or semicolon
+ArgumentsEndedAtAssign.dpr(59,8) E2010: Incompatible types: 'Integer' and 'Char'
+ArgumentsEndedAtAssign.dpr(62,8) E2010: Incompatible types: 'Integer' and 'Char'
+ArgumentsEndedAtAssign.dpr(65,17) E2029: ')' expected but ':=' found
+ArgumentsEndedAtAssign.dpr(65,29) E2015: Operator not applicable to this operand type
+ArgumentsEndedAtAssign.dpr(66,8) E2010: Incompatible types: 'Integer' and 'Char'
+ArgumentsEndedAtAssign.dpr(69,8) E2010: Incompatible types: 'Integer' and 'Char'
+ArgumentsEndedAtAssign.dpr(72,20) E2029: ',' or ')' expected but 'UNTIL' found
+ArgumentsEndedAtAssign.dpr(72,43) E2010: Incompatible types: 'Integer' and 'Char'
+ArgumentsEndedAtAssign.dpr(73,8) E2010: Incompatible types: 'Integer' and 'Char'
+ArgumentsEndedAtAssign.dpr(74,1) E2029: 'UNTIL' expected but 'END' found
+ArgumentsEndedAtAssign.dpr(76,8) E2010: Incompatible types: 'Integer' and 'Char'
+ArgumentsEndedAtAssign.dpr(79,13) E2029: ',' or ')' expected but 'THEN' found
+ArgumentsEndedAtAssign.dpr(79,28) E2066: Missing operator or semicolon
+ArgumentsEndedAtAssign.dpr(80,8) E2010: Incompatible types: 'Integer' and 'Char'
+ArgumentsEndedAtAssign.dpr(83,8) E2010: Incompatible types: 'Integer' and 'Char'
+ArgumentsEndedAtAssign.dpr(86,20) E2029: ',' or ')' expected but 'UNTIL' found
+ArgumentsEndedAtAssign.dpr(86,53) E2010: Incompatible types: 'Integer' and 'Char'
+ArgumentsEndedAtAssign.dpr(87,8) E2010: Incompatible types: 'Integer' and 'Char'
+ArgumentsEndedAtAssign.dpr(88,1) E2029: 'UNTIL' expected but 'END' found
+ArgumentsEndedAtAssign.dpr(90,8) E2010: Incompatible types: 'Integer' and 'Char'
+ArgumentsEndedAtAssign.dpr(93,20) E2029: ',' or ')' expected but 'UNTIL' found
+ArgumentsEndedAtAssign.dpr(93,43) E2010: Incompatible types: 'Integer' and 'Char'
+ArgumentsEndedAtAssign.dpr(94,8) E2010: Incompatible types: 'Integer' and 'Char'
+ArgumentsEndedAtAssign.dpr(97,8) E2010: Incompatible types: 'Integer' and 'Char'

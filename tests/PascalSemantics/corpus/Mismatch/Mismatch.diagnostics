@@ -1,0 +1,2 @@
+Renamed.pas(1,6) E1038: Unit identifier 'Other' does not match file name
+Mismatch.dpr(6,3) F2063: Could not compile used unit 'Renamed.pas'

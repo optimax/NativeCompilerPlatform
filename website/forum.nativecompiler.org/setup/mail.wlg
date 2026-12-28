@@ -1,0 +1,25 @@
+// Stores the forum's Brevo SMTP key in ..\secrets\smtp.txt (read at send time by wasp).
+//
+//   weblingo run mail.wlg
+
+import { write, writeLn, readPassword } from "std:console";
+import fs from "std:fs";
+
+const secrets = "../secrets";
+const secretsFile = secrets + "/smtp.txt";
+
+write("The SMTP key of the forum's Brevo account: ");
+var secret = (await readPassword()).replace(" ", "").trim();
+if (secret == "") {
+    writeLn($"Nothing entered: {secretsFile} left unchanged.");
+} else {
+    var again = secret.indexOf("xsmtpsib-", 1);
+    if (again > 0 && secret == secret.slice(0, again).repeat(2)) {
+        secret = secret.slice(0, again);
+        writeLn("Key was pasted twice; kept once.");
+    }
+    await fs.makeFolder(secrets);
+    await fs.writeText(secretsFile, secret);
+    writeLn($"Saved key to {secretsFile}" + (secret.startsWith("xsmtpsib-") ? "."
+        : " (warning: Brevo SMTP keys normally start with xsmtpsib-)."));
+}

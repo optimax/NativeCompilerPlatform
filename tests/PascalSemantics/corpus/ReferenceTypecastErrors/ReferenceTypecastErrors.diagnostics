@@ -1,0 +1,8 @@
+ReferenceTypecastErrors.dpr(46,8) E2010: Incompatible types: 'TRI' and 'TWithIntf'
+ReferenceTypecastErrors.dpr(51,8) E2089: Invalid typecast
+ReferenceTypecastErrors.dpr(52,8) E2089: Invalid typecast
+ReferenceTypecastErrors.dpr(53,8) E2089: Invalid typecast
+ReferenceTypecastErrors.dpr(55,8) E2089: Invalid typecast
+ReferenceTypecastErrors.dpr(56,8) E2089: Invalid typecast
+ReferenceTypecastErrors.dpr(60,8) E2089: Invalid typecast
+ReferenceTypecastErrors.dpr(64,8) E2089: Invalid typecast

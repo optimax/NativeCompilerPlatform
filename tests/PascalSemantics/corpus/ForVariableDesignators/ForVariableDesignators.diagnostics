@@ -1,0 +1,54 @@
+ForVariableDesignators.dpr(31,14) E1019: For loop control variable must be simple local variable
+ForVariableDesignators.dpr(40,12) E1019: For loop control variable must be simple local variable
+ForVariableDesignators.dpr(41,13) E1019: For loop control variable must be simple local variable
+ForVariableDesignators.dpr(43,32) W1019: For loop control variable must be simple local variable
+ForVariableDesignators.dpr(45,32) W1019: For loop control variable must be simple local variable
+ForVariableDesignators.dpr(49,36) E1019: For loop control variable must be simple local variable
+ForVariableDesignators.dpr(50,11) E1019: For loop control variable must be simple local variable
+ForVariableDesignators.dpr(51,11) E1019: For loop control variable must be simple local variable
+ForVariableDesignators.dpr(52,12) E1019: For loop control variable must be simple local variable
+ForVariableDesignators.dpr(53,10) E1019: For loop control variable must be simple local variable
+ForVariableDesignators.dpr(54,12) E1019: For loop control variable must be simple local variable
+ForVariableDesignators.dpr(55,11) E1019: For loop control variable must be simple local variable
+ForVariableDesignators.dpr(56,12) E1019: For loop control variable must be simple local variable
+ForVariableDesignators.dpr(57,36) E1019: For loop control variable must be simple local variable
+ForVariableDesignators.dpr(58,10) E1019: For loop control variable must be simple local variable
+ForVariableDesignators.dpr(59,11) E1019: For loop control variable must be simple local variable
+ForVariableDesignators.dpr(60,15) E1019: For loop control variable must be simple local variable
+ForVariableDesignators.dpr(61,12) E1019: For loop control variable must be simple local variable
+ForVariableDesignators.dpr(62,10) E1019: For loop control variable must be simple local variable
+ForVariableDesignators.dpr(63,13) E1019: For loop control variable must be simple local variable
+ForVariableDesignators.dpr(67,5) E1019: For loop control variable must be simple local variable
+ForVariableDesignators.dpr(69,11) E1019: For loop control variable must be simple local variable
+ForVariableDesignators.dpr(70,5) E2003: Undeclared identifier: 'Undeclared1'
+ForVariableDesignators.dpr(71,11) E1019: For loop control variable must be simple local variable
+ForVariableDesignators.dpr(72,5) E2010: Incompatible types: 'Integer' and 'Char'
+ForVariableDesignators.dpr(73,11) E1019: For loop control variable must be simple local variable
+ForVariableDesignators.dpr(74,5) E2003: Undeclared identifier: 'Undeclared2'
+ForVariableDesignators.dpr(75,11) E1019: For loop control variable must be simple local variable
+ForVariableDesignators.dpr(76,5) E2430: for-in statement cannot operate on collection type 'Integer'
+ForVariableDesignators.dpr(77,11) E1019: For loop control variable must be simple local variable
+ForVariableDesignators.dpr(78,13) E1019: For loop control variable must be simple local variable
+ForVariableDesignators.dpr(79,11) E1019: For loop control variable must be simple local variable
+ForVariableDesignators.dpr(82,5) E2003: Undeclared identifier: 'Undeclared3'
+ForVariableDesignators.dpr(84,11) E1019: For loop control variable must be simple local variable
+ForVariableDesignators.dpr(86,11) E1019: For loop control variable must be simple local variable
+ForVariableDesignators.dpr(88,11) E1019: For loop control variable must be simple local variable
+ForVariableDesignators.dpr(90,11) E1019: For loop control variable must be simple local variable
+ForVariableDesignators.dpr(91,5) E2010: Incompatible types: 'Integer' and 'string'
+ForVariableDesignators.dpr(92,11) E1019: For loop control variable must be simple local variable
+ForVariableDesignators.dpr(93,5) E2010: Incompatible types: 'string' and 'Integer'
+ForVariableDesignators.dpr(94,7) E2003: Undeclared identifier: 'Gone1'
+ForVariableDesignators.dpr(96,5) E2003: Undeclared identifier: 'Gone2'
+ForVariableDesignators.dpr(97,5) E2029: 'TO' expected but ':=' found
+ForVariableDesignators.dpr(98,5) E2003: Undeclared identifier: 'Undeclared4'
+ForVariableDesignators.dpr(100,5) E2003: Undeclared identifier: 'Gone3'
+ForVariableDesignators.dpr(101,5) E2029: 'TO' expected but ':=' found
+ForVariableDesignators.dpr(104,5) E2003: Undeclared identifier: 'Undeclared6'
+ForVariableDesignators.dpr(106,9) E2671: Record, object, class type, or type helper required
+ForVariableDesignators.dpr(108,7) E2671: Record, object, class type, or type helper required
+ForVariableDesignators.dpr(109,5) E2029: 'TO' expected but ':=' found
+ForVariableDesignators.dpr(110,9) E2003: Undeclared identifier: 'Undeclared7'
+ForVariableDesignators.dpr(110,22) E1019: For loop control variable must be simple local variable
+ForVariableDesignators.dpr(112,7) E2003: Undeclared identifier: 'Undeclared8'
+ForVariableDesignators.dpr(113,5) E1019: For loop control variable must be simple local variable

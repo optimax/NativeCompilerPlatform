@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Checks of the Stage 0 helper library: its behavior on .NET, and how C# binds and rejects its calls.
+       A console program that returns 1 if any check fails. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.CodeAnalysis.CSharp" Version="5.9.0" />
+    <ProjectReference Include="..\..\src\frontends\csharp\NativeCSharp.Helpers\NativeCSharp.Helpers.csproj" />
+  </ItemGroup>
+</Project>

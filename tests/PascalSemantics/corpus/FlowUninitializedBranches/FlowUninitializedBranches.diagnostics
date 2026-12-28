@@ -1,0 +1,21 @@
+FlowUninitializedBranches.dpr(28,11) W1036: Variable 'I' might not have been initialized
+FlowUninitializedBranches.dpr(28,14) W1036: Variable 'I64' might not have been initialized
+FlowUninitializedBranches.dpr(28,19) W1036: Variable 'C' might not have been initialized
+FlowUninitializedBranches.dpr(28,22) W1036: Variable 'Bo' might not have been initialized
+FlowUninitializedBranches.dpr(28,30) W1036: Variable 'E' might not have been initialized
+FlowUninitializedBranches.dpr(28,34) W1036: Variable 'D' might not have been initialized
+FlowUninitializedBranches.dpr(28,37) W1036: Variable 'Cu' might not have been initialized
+FlowUninitializedBranches.dpr(29,11) W1036: Variable 'Pt' might not have been initialized
+FlowUninitializedBranches.dpr(29,22) W1036: Variable 'O' might not have been initialized
+FlowUninitializedBranches.dpr(29,32) W1036: Variable 'Cls' might not have been initialized
+FlowUninitializedBranches.dpr(30,41) W1036: Variable 'Pr' might not have been initialized
+FlowUninitializedBranches.dpr(30,55) W1036: Variable 'Me' might not have been initialized
+FlowUninitializedBranches.dpr(48,11) W1036: Variable 'D' might not have been initialized
+FlowUninitializedBranches.dpr(46,11) W1036: Variable 'C' might not have been initialized
+FlowUninitializedBranches.dpr(39,11) W1036: Variable 'A' might not have been initialized
+FlowUninitializedBranches.dpr(56,11) W1037: FOR-Loop variable 'I' may be undefined after loop
+FlowUninitializedBranches.dpr(65,11) W1036: Variable 'K' might not have been initialized
+FlowUninitializedBranches.dpr(81,3) H2077: Value assigned to 'D' never used
+FlowUninitializedBranches.dpr(79,11) W1036: Variable 'C' might not have been initialized
+FlowUninitializedBranches.dpr(91,11) W1036: Variable 'G2' might not have been initialized
+FlowUninitializedBranches.dpr(89,11) W1036: Variable 'G1' might not have been initialized

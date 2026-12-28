@@ -1,0 +1,5 @@
+AnonymousCaptureKinds.dpr(29,17) E2555: Cannot capture symbol 'Self'
+AnonymousCaptureKinds.dpr(30,17) E2555: Cannot capture symbol 'V'
+AnonymousCaptureKinds.dpr(31,17) E2555: Cannot capture symbol 'R'
+AnonymousCaptureKinds.dpr(32,7) E2555: Cannot capture symbol 'Result'
+AnonymousCaptureKinds.dpr(33,17) E2555: Cannot capture symbol 'Inner'

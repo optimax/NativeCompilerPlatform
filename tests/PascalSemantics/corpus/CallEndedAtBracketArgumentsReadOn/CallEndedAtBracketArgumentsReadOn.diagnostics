@@ -1,0 +1,51 @@
+CallEndedAtBracketArgumentsReadOn.dpr(16,15) E2035: Not enough actual parameters
+CallEndedAtBracketArgumentsReadOn.dpr(17,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtBracketArgumentsReadOn.dpr(22,15) E2035: Not enough actual parameters
+CallEndedAtBracketArgumentsReadOn.dpr(23,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtBracketArgumentsReadOn.dpr(28,12) E2035: Not enough actual parameters
+CallEndedAtBracketArgumentsReadOn.dpr(29,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtBracketArgumentsReadOn.dpr(34,12) E2035: Not enough actual parameters
+CallEndedAtBracketArgumentsReadOn.dpr(35,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtBracketArgumentsReadOn.dpr(40,15) E2035: Not enough actual parameters
+CallEndedAtBracketArgumentsReadOn.dpr(41,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtBracketArgumentsReadOn.dpr(46,15) E2035: Not enough actual parameters
+CallEndedAtBracketArgumentsReadOn.dpr(47,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtBracketArgumentsReadOn.dpr(52,15) E2035: Not enough actual parameters
+CallEndedAtBracketArgumentsReadOn.dpr(53,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtBracketArgumentsReadOn.dpr(58,15) E2035: Not enough actual parameters
+CallEndedAtBracketArgumentsReadOn.dpr(59,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtBracketArgumentsReadOn.dpr(64,15) E2035: Not enough actual parameters
+CallEndedAtBracketArgumentsReadOn.dpr(64,28) E2003: Undeclared identifier: 'Foo'
+CallEndedAtBracketArgumentsReadOn.dpr(65,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtBracketArgumentsReadOn.dpr(70,15) E2035: Not enough actual parameters
+CallEndedAtBracketArgumentsReadOn.dpr(70,39) E2066: Missing operator or semicolon
+CallEndedAtBracketArgumentsReadOn.dpr(71,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtBracketArgumentsReadOn.dpr(76,15) E2035: Not enough actual parameters
+CallEndedAtBracketArgumentsReadOn.dpr(76,26) E2003: Undeclared identifier: 'Foo'
+CallEndedAtBracketArgumentsReadOn.dpr(77,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtBracketArgumentsReadOn.dpr(82,15) E2035: Not enough actual parameters
+CallEndedAtBracketArgumentsReadOn.dpr(82,39) E2029: ')' expected but ']' found
+CallEndedAtBracketArgumentsReadOn.dpr(83,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtBracketArgumentsReadOn.dpr(88,15) E2035: Not enough actual parameters
+CallEndedAtBracketArgumentsReadOn.dpr(88,28) E2008: Incompatible types
+CallEndedAtBracketArgumentsReadOn.dpr(89,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtBracketArgumentsReadOn.dpr(94,15) E2035: Not enough actual parameters
+CallEndedAtBracketArgumentsReadOn.dpr(94,28) E2003: Undeclared identifier: 'Foo'
+CallEndedAtBracketArgumentsReadOn.dpr(95,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtBracketArgumentsReadOn.dpr(100,15) E2035: Not enough actual parameters
+CallEndedAtBracketArgumentsReadOn.dpr(100,39) E2029: ')' expected but ';' found
+CallEndedAtBracketArgumentsReadOn.dpr(101,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtBracketArgumentsReadOn.dpr(106,15) E2035: Not enough actual parameters
+CallEndedAtBracketArgumentsReadOn.dpr(107,3) E2029: ')' expected but identifier 'J' found
+CallEndedAtBracketArgumentsReadOn.dpr(108,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtBracketArgumentsReadOn.dpr(113,15) E2035: Not enough actual parameters
+CallEndedAtBracketArgumentsReadOn.dpr(113,29) E2029: ')' expected but ',' found
+CallEndedAtBracketArgumentsReadOn.dpr(119,15) E2035: Not enough actual parameters
+CallEndedAtBracketArgumentsReadOn.dpr(125,14) E2035: Not enough actual parameters
+CallEndedAtBracketArgumentsReadOn.dpr(126,4) E2029: ')' expected but ',' found
+CallEndedAtBracketArgumentsReadOn.dpr(132,15) E2035: Not enough actual parameters
+CallEndedAtBracketArgumentsReadOn.dpr(132,28) E2003: Undeclared identifier: 'Foo'
+CallEndedAtBracketArgumentsReadOn.dpr(132,41) E2029: ')' expected but ',' found
+CallEndedAtBracketArgumentsReadOn.dpr(138,11) E2035: Not enough actual parameters
+CallEndedAtBracketArgumentsReadOn.dpr(139,7) E2029: ')' expected but ',' found
+CallEndedAtBracketArgumentsReadOn.dpr(144,8) E2010: Incompatible types: 'Integer' and 'Char'

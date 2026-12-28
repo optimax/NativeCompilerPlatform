@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- TO-DO "Precompiled Core": writes the HNIR project's HnirBinary.Generated.cs, the reading and writing of each record of
+       the model as bytes, from the model by reflection. See README.md. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\core\NativeCompiler.HNIR\NativeCompiler.HNIR.csproj" />
+  </ItemGroup>
+</Project>

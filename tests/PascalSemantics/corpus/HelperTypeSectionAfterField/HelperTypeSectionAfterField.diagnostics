@@ -1,0 +1,5 @@
+HelperTypeSectionAfterField.dpr(16,5) E2599: Field definition not allowed in helper type
+HelperTypeSectionAfterField.dpr(17,5) E2029: ';' expected but 'TYPE' found
+HelperTypeSectionAfterField.dpr(19,6) E2029: '.' expected but ';' found
+HelperTypeSectionAfterField.dpr(22,14) E2003: Undeclared identifier: 'B'
+HelperTypeSectionAfterField.dpr(27,8) E2010: Incompatible types: 'Integer' and 'Char'

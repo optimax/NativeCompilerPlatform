@@ -1,0 +1,12 @@
+InterfaceImplementationErrors.dpr(28,3) E2291: Missing implementation of interface method IFoo.Stop
+InterfaceImplementationErrors.dpr(28,3) E2291: Missing implementation of interface method IBase.Run
+InterfaceImplementationErrors.dpr(32,3) E2291: Missing implementation of interface method IBase.Run
+InterfaceImplementationErrors.dpr(38,3) E2291: Missing implementation of interface method ICom.Value
+InterfaceImplementationErrors.dpr(42,3) E2291: Missing implementation of interface method ICom.Value
+InterfaceImplementationErrors.dpr(46,3) E2003: Undeclared identifier: 'DoRun'
+InterfaceImplementationErrors.dpr(57,3) E2291: Missing implementation of interface method IBase.Run
+InterfaceImplementationErrors.dpr(62,3) E2291: Missing implementation of interface method IBase.Run
+InterfaceImplementationErrors.dpr(66,3) E2291: Missing implementation of interface method IBase.Run
+InterfaceImplementationErrors.dpr(77,3) E2291: Missing implementation of interface method IFoo.Value
+InterfaceImplementationErrors.dpr(77,3) E2291: Missing implementation of interface method IFoo.Stop
+InterfaceImplementationErrors.dpr(77,3) E2291: Missing implementation of interface method IBase.Run

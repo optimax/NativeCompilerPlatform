@@ -1,0 +1,61 @@
+StrExtraArgumentErrorCount.dpr(15,13) E2029: ')' expected but ',' found
+StrExtraArgumentErrorCount.dpr(15,10) W1057: Implicit string cast from 'ShortString' to 'string'
+StrExtraArgumentErrorCount.dpr(15,10) E2064: Left side cannot be assigned to
+StrExtraArgumentErrorCount.dpr(18,13) E2029: ')' expected but ',' found
+StrExtraArgumentErrorCount.dpr(18,10) W1057: Implicit string cast from 'ShortString' to 'string'
+StrExtraArgumentErrorCount.dpr(18,10) E2064: Left side cannot be assigned to
+StrExtraArgumentErrorCount.dpr(21,13) E2029: ')' expected but ',' found
+StrExtraArgumentErrorCount.dpr(21,10) W1057: Implicit string cast from 'ShortString' to 'string'
+StrExtraArgumentErrorCount.dpr(21,10) E2064: Left side cannot be assigned to
+StrExtraArgumentErrorCount.dpr(24,13) E2029: ')' expected but ',' found
+StrExtraArgumentErrorCount.dpr(24,10) W1057: Implicit string cast from 'ShortString' to 'string'
+StrExtraArgumentErrorCount.dpr(24,10) E2064: Left side cannot be assigned to
+StrExtraArgumentErrorCount.dpr(27,13) E2029: ')' expected but ',' found
+StrExtraArgumentErrorCount.dpr(27,10) W1057: Implicit string cast from 'ShortString' to 'string'
+StrExtraArgumentErrorCount.dpr(27,10) E2064: Left side cannot be assigned to
+StrExtraArgumentErrorCount.dpr(30,13) E2029: ')' expected but ',' found
+StrExtraArgumentErrorCount.dpr(30,10) W1057: Implicit string cast from 'ShortString' to 'string'
+StrExtraArgumentErrorCount.dpr(30,10) E2064: Left side cannot be assigned to
+StrExtraArgumentErrorCount.dpr(33,13) E2029: ')' expected but ',' found
+StrExtraArgumentErrorCount.dpr(33,10) W1057: Implicit string cast from 'ShortString' to 'string'
+StrExtraArgumentErrorCount.dpr(33,10) E2064: Left side cannot be assigned to
+StrExtraArgumentErrorCount.dpr(36,13) E2029: ')' expected but ',' found
+StrExtraArgumentErrorCount.dpr(36,10) W1057: Implicit string cast from 'ShortString' to 'string'
+StrExtraArgumentErrorCount.dpr(36,10) E2064: Left side cannot be assigned to
+StrExtraArgumentErrorCount.dpr(39,13) E2029: ')' expected but ',' found
+StrExtraArgumentErrorCount.dpr(39,10) W1057: Implicit string cast from 'ShortString' to 'string'
+StrExtraArgumentErrorCount.dpr(39,10) E2064: Left side cannot be assigned to
+StrExtraArgumentErrorCount.dpr(42,13) E2029: ')' expected but ',' found
+StrExtraArgumentErrorCount.dpr(42,10) W1057: Implicit string cast from 'ShortString' to 'string'
+StrExtraArgumentErrorCount.dpr(42,10) E2064: Left side cannot be assigned to
+StrExtraArgumentErrorCount.dpr(45,13) E2029: ')' expected but ',' found
+StrExtraArgumentErrorCount.dpr(45,10) W1057: Implicit string cast from 'ShortString' to 'string'
+StrExtraArgumentErrorCount.dpr(45,10) E2064: Left side cannot be assigned to
+StrExtraArgumentErrorCount.dpr(48,13) E2029: ')' expected but ',' found
+StrExtraArgumentErrorCount.dpr(48,10) W1057: Implicit string cast from 'ShortString' to 'string'
+StrExtraArgumentErrorCount.dpr(48,10) E2064: Left side cannot be assigned to
+StrExtraArgumentErrorCount.dpr(51,13) E2029: ')' expected but ',' found
+StrExtraArgumentErrorCount.dpr(51,10) W1057: Implicit string cast from 'ShortString' to 'string'
+StrExtraArgumentErrorCount.dpr(51,10) E2064: Left side cannot be assigned to
+StrExtraArgumentErrorCount.dpr(54,13) E2029: ')' expected but ',' found
+StrExtraArgumentErrorCount.dpr(54,10) W1057: Implicit string cast from 'ShortString' to 'string'
+StrExtraArgumentErrorCount.dpr(54,10) E2064: Left side cannot be assigned to
+StrExtraArgumentErrorCount.dpr(57,13) E2029: ')' expected but ',' found
+StrExtraArgumentErrorCount.dpr(57,10) W1057: Implicit string cast from 'ShortString' to 'string'
+StrExtraArgumentErrorCount.dpr(57,10) E2064: Left side cannot be assigned to
+StrExtraArgumentErrorCount.dpr(60,13) E2029: ')' expected but ',' found
+StrExtraArgumentErrorCount.dpr(60,10) W1057: Implicit string cast from 'ShortString' to 'string'
+StrExtraArgumentErrorCount.dpr(60,10) E2064: Left side cannot be assigned to
+StrExtraArgumentErrorCount.dpr(63,13) E2029: ')' expected but ',' found
+StrExtraArgumentErrorCount.dpr(63,10) W1057: Implicit string cast from 'ShortString' to 'string'
+StrExtraArgumentErrorCount.dpr(63,10) E2064: Left side cannot be assigned to
+StrExtraArgumentErrorCount.dpr(66,13) E2029: ')' expected but ',' found
+StrExtraArgumentErrorCount.dpr(66,10) W1057: Implicit string cast from 'ShortString' to 'string'
+StrExtraArgumentErrorCount.dpr(66,10) E2064: Left side cannot be assigned to
+StrExtraArgumentErrorCount.dpr(69,13) E2029: ')' expected but ',' found
+StrExtraArgumentErrorCount.dpr(69,10) W1057: Implicit string cast from 'ShortString' to 'string'
+StrExtraArgumentErrorCount.dpr(69,10) E2064: Left side cannot be assigned to
+StrExtraArgumentErrorCount.dpr(72,13) E2029: ')' expected but ',' found
+StrExtraArgumentErrorCount.dpr(72,10) W1057: Implicit string cast from 'ShortString' to 'string'
+StrExtraArgumentErrorCount.dpr(72,10) E2064: Left side cannot be assigned to
+StrExtraArgumentErrorCount.dpr(75,13) E2226: Compilation terminated; too many errors

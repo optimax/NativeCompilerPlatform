@@ -1,0 +1,40 @@
+BareProcedureNextStatement.dpr(17,13) E2029: '(' expected but ';' found
+BareProcedureNextStatement.dpr(17,13) H2243: Expression needs no Initialize/Finalize
+BareProcedureNextStatement.dpr(18,11) E2029: '(' expected but ';' found
+BareProcedureNextStatement.dpr(18,11) H2243: Expression needs no Initialize/Finalize
+BareProcedureNextStatement.dpr(23,11) E2029: '(' expected but ';' found
+BareProcedureNextStatement.dpr(23,11) H2243: Expression needs no Initialize/Finalize
+BareProcedureNextStatement.dpr(24,13) E2029: '(' expected but ';' found
+BareProcedureNextStatement.dpr(24,13) H2243: Expression needs no Initialize/Finalize
+BareProcedureNextStatement.dpr(25,11) E2029: '(' expected but ';' found
+BareProcedureNextStatement.dpr(25,11) H2243: Expression needs no Initialize/Finalize
+BareProcedureNextStatement.dpr(30,13) E2029: '(' expected but ';' found
+BareProcedureNextStatement.dpr(30,13) H2243: Expression needs no Initialize/Finalize
+BareProcedureNextStatement.dpr(32,11) E2029: '(' expected but ';' found
+BareProcedureNextStatement.dpr(32,11) H2243: Expression needs no Initialize/Finalize
+BareProcedureNextStatement.dpr(38,13) E2029: '(' expected but ';' found
+BareProcedureNextStatement.dpr(38,13) H2243: Expression needs no Initialize/Finalize
+BareProcedureNextStatement.dpr(38,23) E2029: '(' expected but ';' found
+BareProcedureNextStatement.dpr(38,23) H2243: Expression needs no Initialize/Finalize
+BareProcedureNextStatement.dpr(43,13) E2029: '(' expected but ';' found
+BareProcedureNextStatement.dpr(43,13) H2243: Expression needs no Initialize/Finalize
+BareProcedureNextStatement.dpr(44,8) E2010: Incompatible types: 'Integer' and 'Char'
+BareProcedureNextStatement.dpr(49,11) E2029: '(' expected but ';' found
+BareProcedureNextStatement.dpr(49,11) H2243: Expression needs no Initialize/Finalize
+BareProcedureNextStatement.dpr(50,8) E2029: Expression expected but ';' found
+BareProcedureNextStatement.dpr(55,13) E2029: '(' expected but ';' found
+BareProcedureNextStatement.dpr(55,13) H2243: Expression needs no Initialize/Finalize
+BareProcedureNextStatement.dpr(56,9) E2029: '(' expected but ';' found
+BareProcedureNextStatement.dpr(57,1) E2029: Expression expected but 'END' found
+BareProcedureNextStatement.dpr(61,11) E2029: '(' expected but ';' found
+BareProcedureNextStatement.dpr(61,11) H2243: Expression needs no Initialize/Finalize
+BareProcedureNextStatement.dpr(62,8) E2010: Incompatible types: 'string' and 'Integer'
+BareProcedureNextStatement.dpr(67,13) E2029: '(' expected but ';' found
+BareProcedureNextStatement.dpr(67,13) H2243: Expression needs no Initialize/Finalize
+BareProcedureNextStatement.dpr(68,10) E2008: Incompatible types
+BareProcedureNextStatement.dpr(72,13) E2029: '(' expected but ';' found
+BareProcedureNextStatement.dpr(72,13) H2243: Expression needs no Initialize/Finalize
+BareProcedureNextStatement.dpr(73,8) E2010: Incompatible types: 'Integer' and 'Char'
+BareProcedureNextStatement.dpr(74,11) E2029: '(' expected but ';' found
+BareProcedureNextStatement.dpr(74,11) H2243: Expression needs no Initialize/Finalize
+BareProcedureNextStatement.dpr(74,18) E2010: Incompatible types: 'Integer' and 'Char'

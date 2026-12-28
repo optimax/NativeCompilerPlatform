@@ -1,0 +1,11 @@
+AnonymousRecordMethods.dpr(10,5) E2433: Method declarations not allowed in anonymous record or local record type
+AnonymousRecordMethods.dpr(12,5) E2169: Field definition not allowed after methods or properties
+AnonymousRecordMethods.dpr(13,5) E2433: Method declarations not allowed in anonymous record or local record type
+AnonymousRecordMethods.dpr(14,15) E2003: Undeclared identifier: 'TR'
+AnonymousRecordMethods.dpr(17,5) E2433: Method declarations not allowed in anonymous record or local record type
+AnonymousRecordMethods.dpr(18,15) E2003: Undeclared identifier: 'TR'
+AnonymousRecordMethods.dpr(22,8) E2010: Incompatible types: 'Integer' and 'Char'
+AnonymousRecordMethods.dpr(10,15) E2065: Unsatisfied forward or external declaration: ':1.A'
+AnonymousRecordMethods.dpr(11,15) E2065: Unsatisfied forward or external declaration: ':1.B'
+AnonymousRecordMethods.dpr(13,15) E2065: Unsatisfied forward or external declaration: ':1.C'
+AnonymousRecordMethods.dpr(17,15) E2065: Unsatisfied forward or external declaration: ':2.A'

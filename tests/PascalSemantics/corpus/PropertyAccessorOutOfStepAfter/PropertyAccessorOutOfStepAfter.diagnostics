@@ -1,0 +1,31 @@
+PropertyAccessorOutOfStepAfter.dpr(32,40) E2356: Property accessor must be an instance field or method
+PropertyAccessorOutOfStepAfter.dpr(33,3) E2029: Type expected but 'END' found
+PropertyAccessorOutOfStepAfter.dpr(35,31) E2356: Property accessor must be an instance field or method
+PropertyAccessorOutOfStepAfter.dpr(35,43) E2029: ',' or ':' expected but identifier 'True' found
+PropertyAccessorOutOfStepAfter.dpr(36,3) E2029: Type expected but 'END' found
+PropertyAccessorOutOfStepAfter.dpr(39,12) E2356: Property accessor must be an instance field or method
+PropertyAccessorOutOfStepAfter.dpr(40,5) E2029: Type expected but 'PROPERTY' found
+PropertyAccessorOutOfStepAfter.dpr(40,16) E2029: ';' expected but ':' found
+PropertyAccessorOutOfStepAfter.dpr(40,31) E2029: ',' or ':' expected but identifier 'FI' found
+PropertyAccessorOutOfStepAfter.dpr(41,3) E2029: Type expected but 'END' found
+PropertyAccessorOutOfStepAfter.dpr(43,31) E2356: Property accessor must be an instance field or method
+PropertyAccessorOutOfStepAfter.dpr(44,3) E2029: Type expected but 'END' found
+PropertyAccessorOutOfStepAfter.dpr(46,34) E2467: Record or object type required
+PropertyAccessorOutOfStepAfter.dpr(47,34) E2003: Undeclared identifier: 'Missing'
+PropertyAccessorOutOfStepAfter.dpr(49,37) E2355: Class property accessor must be a class field or class static method
+PropertyAccessorOutOfStepAfter.dpr(52,31) E2356: Property accessor must be an instance field or method
+PropertyAccessorOutOfStepAfter.dpr(52,43) E2459: Class property accessor must not have field selector
+PropertyAccessorOutOfStepAfter.dpr(53,5) E2029: Type expected but 'PROPERTY' found
+PropertyAccessorOutOfStepAfter.dpr(53,16) E2029: ';' expected but ':' found
+PropertyAccessorOutOfStepAfter.dpr(53,31) E2029: ',' or ':' expected but identifier 'FI' found
+PropertyAccessorOutOfStepAfter.dpr(54,3) E2029: Type expected but 'END' found
+PropertyAccessorOutOfStepAfter.dpr(56,31) E2356: Property accessor must be an instance field or method
+PropertyAccessorOutOfStepAfter.dpr(56,45) E2029: ',' or ':' expected but ';' found
+PropertyAccessorOutOfStepAfter.dpr(57,3) E2029: Type expected but 'END' found
+PropertyAccessorOutOfStepAfter.dpr(59,31) E2356: Property accessor must be an instance field or method
+PropertyAccessorOutOfStepAfter.dpr(59,44) E2169: Field definition not allowed after methods or properties
+PropertyAccessorOutOfStepAfter.dpr(60,3) E2029: Type expected but 'END' found
+PropertyAccessorOutOfStepAfter.dpr(62,31) E2356: Property accessor must be an instance field or method
+PropertyAccessorOutOfStepAfter.dpr(62,46) E2029: ',' or ':' expected but identifier 'write' found
+PropertyAccessorOutOfStepAfter.dpr(63,3) E2029: Type expected but 'END' found
+PropertyAccessorOutOfStepAfter.dpr(65,31) E2356: Property accessor must be an instance field or method

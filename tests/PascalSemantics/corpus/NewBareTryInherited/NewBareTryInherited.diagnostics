@@ -1,0 +1,6 @@
+NewBareTryInherited.dpr(25,8) E2029: '(' expected but ';' found
+NewBareTryInherited.dpr(26,5) E2029: Identifier expected but 'INHERITED' found
+NewBareTryInherited.dpr(26,5) E2029: ';' expected but 'INHERITED' found
+NewBareTryInherited.dpr(29,6) E2029: '.' expected but ';' found
+NewBareTryInherited.dpr(31,4) W1011: Text after final 'END.' - ignored by compiler
+NewBareTryInherited.dpr(15,51) E2065: Unsatisfied forward or external declaration: 'TB.N'

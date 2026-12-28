@@ -1,0 +1,10 @@
+RealConstantOverloadErrors.dpr(52,3) E2250: There is no overloaded version of 'S' that can be called with these arguments
+RealConstantOverloadErrors.dpr(63,3) E2251: Ambiguous overloaded call to 'F'
+RealConstantOverloadErrors.dpr(64,3) E2251: Ambiguous overloaded call to 'F'
+RealConstantOverloadErrors.dpr(65,3) E2251: Ambiguous overloaded call to 'H'
+RealConstantOverloadErrors.dpr(66,3) E2251: Ambiguous overloaded call to 'J'
+RealConstantOverloadErrors.dpr(67,3) E2251: Ambiguous overloaded call to 'K'
+RealConstantOverloadErrors.dpr(68,5) E2251: Ambiguous overloaded call to 'A'
+RealConstantOverloadErrors.dpr(69,3) E2251: Ambiguous overloaded call to 'X'
+RealConstantOverloadErrors.dpr(70,6) E2251: Ambiguous overloaded call to 'Append'
+RealConstantOverloadErrors.dpr(71,6) E2251: Ambiguous overloaded call to 'Insert'

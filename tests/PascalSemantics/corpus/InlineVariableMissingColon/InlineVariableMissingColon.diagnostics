@@ -1,0 +1,11 @@
+InlineVariableMissingColon.dpr(10,9) E2029: ':' expected but ';' found
+InlineVariableMissingColon.dpr(11,3) E2066: Missing operator or semicolon
+InlineVariableMissingColon.dpr(17,19) E2029: ',' or ':' expected but '=' found
+InlineVariableMissingColon.dpr(17,35) E2029: Identifier expected but number found
+InlineVariableMissingColon.dpr(17,35) E2014: Statement expected, but expression of type 'Integer' found
+InlineVariableMissingColon.dpr(18,9) E2010: Incompatible types: 'Integer' and 'Char'
+InlineVariableMissingColon.dpr(23,19) E2029: ',' or ':' expected but '=' found
+InlineVariableMissingColon.dpr(23,35) E2029: Identifier expected but string constant found
+InlineVariableMissingColon.dpr(23,35) E2014: Statement expected, but expression of type 'Char' found
+InlineVariableMissingColon.dpr(24,9) E2010: Incompatible types: 'Integer' and 'Char'
+InlineVariableMissingColon.dpr(25,9) E2010: Incompatible types: 'Integer' and 'Char'

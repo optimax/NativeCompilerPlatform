@@ -1,0 +1,37 @@
+VariantConstants.dpr(25,17) E2071: This type cannot be initialized
+VariantConstants.dpr(27,20) E2071: This type cannot be initialized
+VariantConstants.dpr(29,17) E2071: This type cannot be initialized
+VariantConstants.dpr(31,17) E2071: This type cannot be initialized
+VariantConstants.dpr(33,24) E2071: This type cannot be initialized
+VariantConstants.dpr(37,8) E2010: Incompatible types: 'Integer' and 'Char'
+VariantConstants.dpr(38,8) E2071: This type cannot be initialized
+VariantConstants.dpr(45,16) E2071: This type cannot be initialized
+VariantConstants.dpr(49,5) E2071: This type cannot be initialized
+VariantConstants.dpr(53,16) E2071: This type cannot be initialized
+VariantConstants.dpr(57,25) E2071: This type cannot be initialized
+VariantConstants.dpr(61,25) E2026: Constant expression expected
+VariantConstants.dpr(63,17) E2026: Constant expression expected
+VariantConstants.dpr(65,28) E2026: Constant expression expected
+VariantConstants.dpr(67,33) E2026: Constant expression expected
+VariantConstants.dpr(69,41) E2026: Constant expression expected
+VariantConstants.dpr(71,25) E2026: Constant expression expected
+VariantConstants.dpr(75,5) E2003: Undeclared identifier: 'Nope'
+VariantConstants.dpr(77,6) E2026: Constant expression expected
+VariantConstants.dpr(80,7) E2008: Incompatible types
+VariantConstants.dpr(82,6) E2026: Constant expression expected
+VariantConstants.dpr(87,6) E2026: Constant expression expected
+VariantConstants.dpr(92,6) E2003: Undeclared identifier: 'Nope2'
+VariantConstants.dpr(93,6) E2026: Constant expression expected
+VariantConstants.dpr(103,34) E2026: Constant expression expected
+VariantConstants.dpr(105,42) E2026: Constant expression expected
+VariantConstants.dpr(111,26) E2010: Incompatible types: 'Variant' and 'Set'
+VariantConstants.dpr(113,34) E2010: Incompatible types: 'TArray<Variant>' and 'Integer'
+VariantConstants.dpr(115,25) E2010: Incompatible types: 'TArray<Variant>' and 'Set'
+VariantConstants.dpr(117,29) E2015: Operator not applicable to this operand type
+VariantConstants.dpr(119,25) E2010: Incompatible types: 'TArray<Variant>' and 'Integer'
+VariantConstants.dpr(121,34) E2010: Incompatible types: 'TArray<Variant>' and 'Set'
+VariantConstants.dpr(124,17) E2071: This type cannot be initialized
+VariantConstants.dpr(126,25) E2026: Constant expression expected
+VariantConstants.dpr(130,16) E2071: This type cannot be initialized
+VariantConstants.dpr(133,7) E2026: Constant expression expected
+VariantConstants.dpr(137,17) E2071: This type cannot be initialized

@@ -1,0 +1,3 @@
+GenericOverloadErrors.dpr(89,14) E2250: There is no overloaded version of 'Kind' that can be called with these arguments
+GenericOverloadErrors.dpr(96,37) E2511: Type parameter 'T' must be a class type
+GenericOverloadErrors.dpr(97,21) E2250: There is no overloaded version of 'CompareExchange' that can be called with these arguments

@@ -1,0 +1,7 @@
+BindingAroundSyntaxErrors.dpr(9,12) E2003: Undeclared identifier: 'Missing1'
+BindingAroundSyntaxErrors.dpr(16,8) E2010: Incompatible types: 'Integer' and 'Char'
+BindingAroundSyntaxErrors.dpr(17,8) E2003: Undeclared identifier: 'Missing2'
+BindingAroundSyntaxErrors.dpr(21,11) E2003: Undeclared identifier: 'Missing3'
+BindingAroundSyntaxErrors.dpr(24,6) E2003: Undeclared identifier: 'TMissing4'
+BindingAroundSyntaxErrors.dpr(28,13) E2003: Undeclared identifier: 'Missing5'
+BindingAroundSyntaxErrors.dpr(32,8) E2003: Undeclared identifier: 'Missing6'

@@ -1,0 +1,18 @@
+ParameterTypeErrors.dpr(9,23) E2029: Identifier expected but 'SET' found
+ParameterTypeErrors.dpr(13,26) E2029: Identifier expected but ';' found
+ParameterTypeErrors.dpr(17,17) E2029: Identifier expected but '-' found
+ParameterTypeErrors.dpr(20,8) E2010: Incompatible types: 'Integer' and 'Char'
+ParameterTypeErrors.dpr(23,17) E2029: Identifier expected but 'PACKED' found
+ParameterTypeErrors.dpr(27,17) E2029: Identifier expected but 'PROCEDURE' found
+ParameterTypeErrors.dpr(31,17) E2029: Identifier expected but number found
+ParameterTypeErrors.dpr(35,17) E2029: Identifier expected but ';' found
+ParameterTypeErrors.dpr(37,8) E2010: Incompatible types: 'Integer' and 'Char'
+ParameterTypeErrors.dpr(40,17) E2029: Identifier expected but string constant found
+ParameterTypeErrors.dpr(43,8) E2010: Incompatible types: 'Integer' and 'Char'
+ParameterTypeErrors.dpr(46,22) E2029: 'OF' expected but '[' found
+ParameterTypeErrors.dpr(50,14) E2029: Identifier expected but 'SET' found
+ParameterTypeErrors.dpr(54,23) E2029: ';', ')' or '=' expected but '[' found
+ParameterTypeErrors.dpr(58,14) E2029: Identifier expected but number found
+ParameterTypeErrors.dpr(63,18) E2029: Identifier expected but '(' found
+ParameterTypeErrors.dpr(67,18) E2029: Identifier expected but number found
+ParameterTypeErrors.dpr(75,8) E2010: Incompatible types: 'Integer' and 'Char'

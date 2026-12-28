@@ -1,0 +1,21 @@
+InstanceMembersOfOtherTypes.dpr(41,3) E2124: Instance member 'X' inaccessible here
+InstanceMembersOfOtherTypes.dpr(42,8) E2233: Property 'P' inaccessible here
+InstanceMembersOfOtherTypes.dpr(43,8) E2124: Instance member 'M0' inaccessible here
+InstanceMembersOfOtherTypes.dpr(50,3) E2124: Instance member 'BX' inaccessible here
+InstanceMembersOfOtherTypes.dpr(51,8) E2233: Property 'BP' inaccessible here
+InstanceMembersOfOtherTypes.dpr(52,8) E2124: Instance member 'BM' inaccessible here
+InstanceMembersOfOtherTypes.dpr(54,10) E2124: Instance member 'X' inaccessible here
+InstanceMembersOfOtherTypes.dpr(55,10) E2233: Property 'BP' inaccessible here
+InstanceMembersOfOtherTypes.dpr(56,8) E2124: Instance member 'BM' inaccessible here
+InstanceMembersOfOtherTypes.dpr(57,27) E2124: Instance member 'X' inaccessible here
+InstanceMembersOfOtherTypes.dpr(58,18) E2096: Method identifier expected
+InstanceMembersOfOtherTypes.dpr(64,3) E2124: Instance member 'X' inaccessible here
+InstanceMembersOfOtherTypes.dpr(65,8) E2233: Property 'BP' inaccessible here
+InstanceMembersOfOtherTypes.dpr(71,8) E2124: Instance member 'GX' inaccessible here
+InstanceMembersOfOtherTypes.dpr(78,10) E2124: Instance member 'X' inaccessible here
+InstanceMembersOfOtherTypes.dpr(79,10) E2233: Property 'BP' inaccessible here
+InstanceMembersOfOtherTypes.dpr(80,13) E2096: Method identifier expected
+InstanceMembersOfOtherTypes.dpr(81,13) E2233: Property 'P' inaccessible here
+InstanceMembersOfOtherTypes.dpr(82,13) E2096: Method identifier expected
+InstanceMembersOfOtherTypes.dpr(83,13) E2233: Property 'BP' inaccessible here
+InstanceMembersOfOtherTypes.dpr(84,22) E2096: Method identifier expected

@@ -1,0 +1,18 @@
+ForInStringLengthStatements.dpr(21,11) E2032: For loop control variable must have ordinal type
+ForInStringLengthStatements.dpr(23,17) E2029: 'DO' expected but ';' found
+ForInStringLengthStatements.dpr(29,11) E2032: For loop control variable must have ordinal type
+ForInStringLengthStatements.dpr(32,8) E2029: 'DO' expected but ';' found
+ForInStringLengthStatements.dpr(40,11) E2032: For loop control variable must have ordinal type
+ForInStringLengthStatements.dpr(42,13) E2029: 'DO' expected but ';' found
+ForInStringLengthStatements.dpr(48,11) E2032: For loop control variable must have ordinal type
+ForInStringLengthStatements.dpr(51,16) E2029: 'DO' expected but ';' found
+ForInStringLengthStatements.dpr(57,11) E2032: For loop control variable must have ordinal type
+ForInStringLengthStatements.dpr(62,8) E2029: 'DO' expected but ';' found
+ForInStringLengthStatements.dpr(68,11) E2032: For loop control variable must have ordinal type
+ForInStringLengthStatements.dpr(69,32) E2029: 'DO' expected but ';' found
+ForInStringLengthStatements.dpr(78,11) E2032: For loop control variable must have ordinal type
+ForInStringLengthStatements.dpr(80,13) E2029: 'DO' expected but ';' found
+ForInStringLengthStatements.dpr(86,11) E2032: For loop control variable must have ordinal type
+ForInStringLengthStatements.dpr(88,12) E2010: Incompatible types: 'Integer' and 'Char'
+ForInStringLengthStatements.dpr(94,11) E2032: For loop control variable must have ordinal type
+ForInStringLengthStatements.dpr(94,57) E2029: 'DO' expected but ';' found

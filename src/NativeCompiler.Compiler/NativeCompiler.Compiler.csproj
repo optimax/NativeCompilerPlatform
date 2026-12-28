@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- ncp, the Native Compiler Platform's combined command line (TO-DO "Platform: One Command for Mixed Sources",
+       user decision (c)): registers both Native C# (.cs) and Native Pascal (.pas, .dpr, .dpk) frontends over
+       NativeCompiler.Platform so one command builds mixed-source programs, single-language builds, or .nlib-only
+       links. Lives outside src\core so src\core stays strictly frontend-free, native ncs stays without Aster,
+       and native npas stays without Roslyn. See implementation.md. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>ncp</AssemblyName>
+    <RootNamespace>NativeCompiler.Compiler</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\core\NativeCompiler.Platform\NativeCompiler.Platform.csproj" />
+    <ProjectReference Include="..\frontends\csharp\NativeCSharp.Compiler\NativeCSharp.Compiler.csproj" />
+    <ProjectReference Include="..\frontends\pascal\NativePascal.Compiler\NativePascal.Compiler.csproj" />
+  </ItemGroup>
+  <!-- Copy the Pascal run-time library .nlib files built by NativePascal.Compiler beside ncp.exe (under rtl/),
+       so ncp resolves Pascal RTL dependencies out of the box without rebuilding all 66 RTL units a second time. -->
+  <Target Name="CopyRuntimeLibraryNlibs" AfterTargets="Build" Condition="'$(OS)' == 'Windows_NT'">
+    <ItemGroup>
+      <BuiltRtlNlib Include="..\frontends\pascal\NativePascal.Compiler\bin\$(Configuration)\$(TargetFramework)\rtl\*.nlib" />
+    </ItemGroup>
+    <Copy SourceFiles="@(BuiltRtlNlib)" DestinationFolder="$(OutDir)rtl" SkipUnchangedFiles="true" Condition="'@(BuiltRtlNlib)' != ''" />
+  </Target>
+</Project>

@@ -1,0 +1,21 @@
+ForcedSkipInRepeatCondition.dpr(18,18) E2029: ')' expected but ',' found
+ForcedSkipInRepeatCondition.dpr(19,5) E2012: Type of expression must be BOOLEAN
+ForcedSkipInRepeatCondition.dpr(20,3) E2029: 'END' expected but 'UNTIL' found
+ForcedSkipInRepeatCondition.dpr(27,18) E2029: ')' expected but ',' found
+ForcedSkipInRepeatCondition.dpr(29,3) E2029: 'END' expected but 'UNTIL' found
+ForcedSkipInRepeatCondition.dpr(36,18) E2029: ')' expected but ',' found
+ForcedSkipInRepeatCondition.dpr(37,5) E2012: Type of expression must be BOOLEAN
+ForcedSkipInRepeatCondition.dpr(38,10) E2010: Incompatible types: 'Integer' and 'Char'
+ForcedSkipInRepeatCondition.dpr(39,3) E2029: 'END' expected but 'UNTIL' found
+ForcedSkipInRepeatCondition.dpr(46,18) E2029: ')' expected but ',' found
+ForcedSkipInRepeatCondition.dpr(47,5) E2012: Type of expression must be BOOLEAN
+ForcedSkipInRepeatCondition.dpr(48,3) E2029: 'END' expected but 'UNTIL' found
+ForcedSkipInRepeatCondition.dpr(55,18) E2029: ')' expected but ',' found
+ForcedSkipInRepeatCondition.dpr(58,3) E2029: 'END' expected but 'UNTIL' found
+ForcedSkipInRepeatCondition.dpr(65,18) E2029: ')' expected but ',' found
+ForcedSkipInRepeatCondition.dpr(68,10) E2010: Incompatible types: 'Integer' and 'Char'
+ForcedSkipInRepeatCondition.dpr(69,3) E2029: 'END' expected but 'UNTIL' found
+ForcedSkipInRepeatCondition.dpr(76,18) E2029: ')' expected but ',' found
+ForcedSkipInRepeatCondition.dpr(78,3) E2066: Missing operator or semicolon
+ForcedSkipInRepeatCondition.dpr(79,8) E2010: Incompatible types: 'Integer' and 'Char'
+ForcedSkipInRepeatCondition.dpr(84,8) E2010: Incompatible types: 'Integer' and 'Char'

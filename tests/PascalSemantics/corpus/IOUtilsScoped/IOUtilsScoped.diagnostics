@@ -1,0 +1,7 @@
+IOUtilsScoped.dpr(28,13) E2003: Undeclared identifier: 'soAllDirectories'
+IOUtilsScoped.dpr(29,18) E2003: Undeclared identifier: 'faSystem'
+IOUtilsScoped.dpr(30,11) E2003: Undeclared identifier: 'fmCreateNew'
+IOUtilsScoped.dpr(31,13) E2003: Undeclared identifier: 'faReadWrite'
+IOUtilsScoped.dpr(32,12) E2003: Undeclared identifier: 'fsRead'
+IOUtilsScoped.dpr(33,13) E2003: Undeclared identifier: 'pptExtended'
+IOUtilsScoped.dpr(34,13) E2003: Undeclared identifier: 'mcCaseInsensitive'

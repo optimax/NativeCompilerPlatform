@@ -1,0 +1,42 @@
+CallLineErrors.dpr(31,5) E2035: Not enough actual parameters
+CallLineErrors.dpr(33,5) E2010: Incompatible types: 'Integer' and 'Char'
+CallLineErrors.dpr(49,5) E2010: Incompatible types: 'Integer' and 'Char'
+CallLineErrors.dpr(54,8) E2025: Procedure cannot have a result type
+CallLineErrors.dpr(69,5) E2010: Incompatible types: 'string' and 'Integer'
+CallLineErrors.dpr(70,7) E2010: Incompatible types: 'Integer' and 'Char'
+CallLineErrors.dpr(73,5) E2010: Incompatible types: 'Integer' and 'Char'
+CallLineErrors.dpr(75,5) E2010: Incompatible types: 'Integer' and 'Char'
+CallLineErrors.dpr(77,8) E2010: Incompatible types: 'Integer' and 'string'
+CallLineErrors.dpr(82,5) E2010: Incompatible types: 'string' and 'Integer'
+CallLineErrors.dpr(84,5) E2035: Not enough actual parameters
+CallLineErrors.dpr(86,6) E2035: Not enough actual parameters
+CallLineErrors.dpr(89,5) E2034: Too many actual parameters
+CallLineErrors.dpr(90,15) E2034: Too many actual parameters
+CallLineErrors.dpr(93,5) E2250: There is no overloaded version of 'Ov' that can be called with these arguments
+CallLineErrors.dpr(95,8) E2250: There is no overloaded version of 'Ov' that can be called with these arguments
+CallLineErrors.dpr(97,5) E2034: Too many actual parameters
+CallLineErrors.dpr(98,5) E2250: There is no overloaded version of 'Ov' that can be called with these arguments
+CallLineErrors.dpr(100,5) E2251: Ambiguous overloaded call to 'Amb'
+CallLineErrors.dpr(102,5) W1012: Constant expression violates subrange bounds
+CallLineErrors.dpr(104,5) E2197: Constant object cannot be passed as var parameter
+CallLineErrors.dpr(106,5) E2010: Incompatible types: 'string' and 'Integer'
+CallLineErrors.dpr(108,5) E2035: Not enough actual parameters
+CallLineErrors.dpr(110,5) E2010: Incompatible types: 'Integer' and 'Char'
+CallLineErrors.dpr(112,5) E2035: Not enough actual parameters
+CallLineErrors.dpr(114,5) E2010: Incompatible types: 'string' and 'Integer'
+CallLineErrors.dpr(116,5) E2035: Not enough actual parameters
+CallLineErrors.dpr(118,5) E2035: Not enough actual parameters
+CallLineErrors.dpr(120,5) E2010: Incompatible types: 'Integer' and 'procedure, untyped pointer or untyped parameter'
+CallLineErrors.dpr(122,11) E2010: Incompatible types: 'string' and 'procedure, untyped pointer or untyped parameter'
+CallLineErrors.dpr(124,5) E2010: Incompatible types: 'Integer' and 'Char'
+CallLineErrors.dpr(126,5) E2054: Illegal type in Write/Writeln statement
+CallLineErrors.dpr(128,5) E2054: Illegal type in Write/Writeln statement
+CallLineErrors.dpr(130,5) E2008: Incompatible types
+CallLineErrors.dpr(132,8) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+CallLineErrors.dpr(134,5) E2064: Left side cannot be assigned to
+CallLineErrors.dpr(136,5) E2010: Incompatible types: 'AnsiChar' and 'Integer'
+CallLineErrors.dpr(138,6) E2036: Variable required
+CallLineErrors.dpr(140,5) E2008: Incompatible types
+CallLineErrors.dpr(142,10) E2089: Invalid typecast
+CallLineErrors.dpr(144,5) E2089: Invalid typecast
+CallLineErrors.dpr(147,7) E2035: Not enough actual parameters

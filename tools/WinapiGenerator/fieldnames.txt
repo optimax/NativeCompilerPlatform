@@ -1,0 +1,11 @@
+# The names Delphi gives fields whose letters differ from the metadata's (Delphi's interface, so that programs written for
+# Delphi compile unchanged; a name differing only in case needs none): the metadata's struct and field, Struct.field, then
+# Delphi's field name. A field of an anonymous struct or union is given by its outermost struct; an interface's method
+# as Interface.method, by the name Delphi's unit gives it (a type library's Set_X for the metadata's put_X).
+
+HDHITTESTINFO.pt Point
+HDHITTESTINFO.iItem Item
+NMHEADERW.iItem Item
+NMHEADERW.iButton Button
+NOTIFYICONDATAW.hWnd Wnd
+ITextInputPanel.put_AttachedEditWindow Set_AttachedEditWindow

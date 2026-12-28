@@ -1,0 +1,81 @@
+ExtraArgumentValueRead.dpr(20,45) E2029: ')' expected but ',' found
+ExtraArgumentValueRead.dpr(20,56) E2066: Missing operator or semicolon
+ExtraArgumentValueRead.dpr(20,67) E2029: 'END' expected but ')' found
+ExtraArgumentValueRead.dpr(21,41) E2029: ')' expected but ',' found
+ExtraArgumentValueRead.dpr(21,54) E2029: 'END' expected but ')' found
+ExtraArgumentValueRead.dpr(22,41) E2029: ')' expected but ',' found
+ExtraArgumentValueRead.dpr(22,52) E2066: Missing operator or semicolon
+ExtraArgumentValueRead.dpr(22,65) E2010: Incompatible types: 'Integer' and 'Double'
+ExtraArgumentValueRead.dpr(23,41) E2029: ')' expected but ',' found
+ExtraArgumentValueRead.dpr(23,52) E2066: Missing operator or semicolon
+ExtraArgumentValueRead.dpr(23,65) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentValueRead.dpr(24,46) E2029: ')' expected but ',' found
+ExtraArgumentValueRead.dpr(24,57) E2066: Missing operator or semicolon
+ExtraArgumentValueRead.dpr(24,70) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentValueRead.dpr(25,40) E2029: ')' expected but ',' found
+ExtraArgumentValueRead.dpr(25,51) E2066: Missing operator or semicolon
+ExtraArgumentValueRead.dpr(25,64) E2010: Incompatible types: 'Integer' and 'Pointer'
+ExtraArgumentValueRead.dpr(26,50) E2029: ')' expected but ',' found
+ExtraArgumentValueRead.dpr(26,61) E2066: Missing operator or semicolon
+ExtraArgumentValueRead.dpr(26,74) E2029: 'END' expected but ')' found
+ExtraArgumentValueRead.dpr(27,40) E2029: ')' expected but ',' found
+ExtraArgumentValueRead.dpr(27,51) E2066: Missing operator or semicolon
+ExtraArgumentValueRead.dpr(27,66) E2029: 'END' expected but ')' found
+ExtraArgumentValueRead.dpr(28,48) E2029: ')' expected but ',' found
+ExtraArgumentValueRead.dpr(28,59) E2066: Missing operator or semicolon
+ExtraArgumentValueRead.dpr(28,70) E2029: 'END' expected but ',' found
+ExtraArgumentValueRead.dpr(29,47) E2029: ')' expected but ',' found
+ExtraArgumentValueRead.dpr(29,58) E2066: Missing operator or semicolon
+ExtraArgumentValueRead.dpr(29,69) E2010: Incompatible types: 'string' and 'Integer'
+ExtraArgumentValueRead.dpr(30,46) E2029: ')' expected but ',' found
+ExtraArgumentValueRead.dpr(30,57) E2066: Missing operator or semicolon
+ExtraArgumentValueRead.dpr(30,76) E2029: 'END' expected but ')' found
+ExtraArgumentValueRead.dpr(31,43) E2029: ')' expected but ',' found
+ExtraArgumentValueRead.dpr(31,54) E2066: Missing operator or semicolon
+ExtraArgumentValueRead.dpr(31,65) E2010: Incompatible types: 'Boolean' and 'Integer'
+ExtraArgumentValueRead.dpr(32,41) E2029: ')' expected but ',' found
+ExtraArgumentValueRead.dpr(32,52) E2066: Missing operator or semicolon
+ExtraArgumentValueRead.dpr(32,63) E2029: 'END' expected but ')' found
+ExtraArgumentValueRead.dpr(33,41) E2029: ')' expected but ',' found
+ExtraArgumentValueRead.dpr(33,52) E2066: Missing operator or semicolon
+ExtraArgumentValueRead.dpr(33,63) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentValueRead.dpr(34,40) E2029: ')' expected but ',' found
+ExtraArgumentValueRead.dpr(34,51) E2066: Missing operator or semicolon
+ExtraArgumentValueRead.dpr(34,62) E2014: Statement expected, but expression of type 'string' found
+ExtraArgumentValueRead.dpr(35,40) E2029: ')' expected but ',' found
+ExtraArgumentValueRead.dpr(35,51) E2066: Missing operator or semicolon
+ExtraArgumentValueRead.dpr(35,62) E2029: 'END' expected but ')' found
+ExtraArgumentValueRead.dpr(36,41) E2029: ')' expected but ',' found
+ExtraArgumentValueRead.dpr(36,52) E2066: Missing operator or semicolon
+ExtraArgumentValueRead.dpr(36,68) E2029: 'END' expected but ')' found
+ExtraArgumentValueRead.dpr(37,44) E2029: ')' expected but ',' found
+ExtraArgumentValueRead.dpr(37,55) E2066: Missing operator or semicolon
+ExtraArgumentValueRead.dpr(37,73) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentValueRead.dpr(38,38) E2029: ')' expected but ',' found
+ExtraArgumentValueRead.dpr(38,37) W1057: Implicit string cast from 'ShortString' to 'string'
+ExtraArgumentValueRead.dpr(38,49) E2066: Missing operator or semicolon
+ExtraArgumentValueRead.dpr(38,67) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentValueRead.dpr(39,48) E2029: ')' expected but ',' found
+ExtraArgumentValueRead.dpr(39,59) E2066: Missing operator or semicolon
+ExtraArgumentValueRead.dpr(39,71) E2029: 'END' expected but ')' found
+ExtraArgumentValueRead.dpr(40,44) E2029: ')' expected but ',' found
+ExtraArgumentValueRead.dpr(40,55) E2066: Missing operator or semicolon
+ExtraArgumentValueRead.dpr(40,69) E2029: 'END' expected but ')' found
+ExtraArgumentValueRead.dpr(41,51) E2029: ')' expected but ',' found
+ExtraArgumentValueRead.dpr(41,62) E2066: Missing operator or semicolon
+ExtraArgumentValueRead.dpr(41,74) E2029: 'END' expected but ',' found
+ExtraArgumentValueRead.dpr(42,49) E2029: ')' expected but ',' found
+ExtraArgumentValueRead.dpr(42,60) E2066: Missing operator or semicolon
+ExtraArgumentValueRead.dpr(42,72) E2029: 'END' expected but ')' found
+ExtraArgumentValueRead.dpr(43,44) E2029: ')' expected but ',' found
+ExtraArgumentValueRead.dpr(43,55) E2029: ',' or ')' expected but identifier 'I' found
+ExtraArgumentValueRead.dpr(43,66) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentValueRead.dpr(44,48) E2029: ')' expected but ',' found
+ExtraArgumentValueRead.dpr(44,61) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentValueRead.dpr(45,44) E2029: ')' expected but ',' found
+ExtraArgumentValueRead.dpr(45,55) E2029: ',' or ')' expected but identifier 'F' found
+ExtraArgumentValueRead.dpr(45,66) E2029: 'END' expected but ')' found
+ExtraArgumentValueRead.dpr(49,16) E2029: ')' expected but ',' found
+ExtraArgumentValueRead.dpr(50,5) E2066: Missing operator or semicolon
+ExtraArgumentValueRead.dpr(51,5) E2029: 'END' expected but ')' found
+ExtraArgumentValueRead.dpr(59,8) E2010: Incompatible types: 'Integer' and 'Char'

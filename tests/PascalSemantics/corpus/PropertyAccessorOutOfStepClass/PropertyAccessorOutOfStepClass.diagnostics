@@ -1,0 +1,22 @@
+PropertyAccessorOutOfStepClass.dpr(32,31) E2008: Incompatible types
+PropertyAccessorOutOfStepClass.dpr(34,5) E2029: ',' or ':' expected but identifier 'G' found
+PropertyAccessorOutOfStepClass.dpr(37,31) E2008: Incompatible types
+PropertyAccessorOutOfStepClass.dpr(38,5) E2029: Type expected but 'CONST' found
+PropertyAccessorOutOfStepClass.dpr(41,39) E2459: Class property accessor must not have field selector
+PropertyAccessorOutOfStepClass.dpr(42,3) E2029: Type expected but 'END' found
+PropertyAccessorOutOfStepClass.dpr(44,49) E2459: Class property accessor must not have field selector
+PropertyAccessorOutOfStepClass.dpr(45,5) E2029: Type expected but 'PROPERTY' found
+PropertyAccessorOutOfStepClass.dpr(45,16) E2029: ';' expected but ':' found
+PropertyAccessorOutOfStepClass.dpr(45,31) E2029: ',' or ':' expected but identifier 'FI' found
+PropertyAccessorOutOfStepClass.dpr(46,3) E2029: Type expected but 'END' found
+PropertyAccessorOutOfStepClass.dpr(48,37) E2008: Incompatible types
+PropertyAccessorOutOfStepClass.dpr(49,3) E2029: Type expected but 'END' found
+PropertyAccessorOutOfStepClass.dpr(51,40) E2029: ';' expected but '.' found
+PropertyAccessorOutOfStepClass.dpr(52,5) E2029: Type expected but 'PROPERTY' found
+PropertyAccessorOutOfStepClass.dpr(52,16) E2029: ';' expected but ':' found
+PropertyAccessorOutOfStepClass.dpr(52,31) E2029: ',' or ':' expected but identifier 'FI' found
+PropertyAccessorOutOfStepClass.dpr(53,3) E2029: Type expected but 'END' found
+PropertyAccessorOutOfStepClass.dpr(55,60) E2029: ';' expected but '.' found
+PropertyAccessorOutOfStepClass.dpr(56,3) E2029: Type expected but 'END' found
+PropertyAccessorOutOfStepClass.dpr(58,54) E2029: ';' expected but '.' found
+PropertyAccessorOutOfStepClass.dpr(59,3) E2029: Type expected but 'END' found

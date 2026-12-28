@@ -1,0 +1,3 @@
+StrayImplementationUnit.pas(12,1) E2029: Declaration expected but ']' found
+StrayImplementationUnit.pas(15,1) E2029: '.' expected but end of file found
+StrayTokenImplementationAtEnd.dpr(9,3) F2063: Could not compile used unit 'StrayImplementationUnit.pas'

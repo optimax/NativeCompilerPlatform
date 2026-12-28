@@ -1,0 +1,57 @@
+LengthRefusedOperands.dpr(64,15) E2008: Incompatible types
+LengthRefusedOperands.dpr(64,18) E2008: Incompatible types
+LengthRefusedOperands.dpr(69,15) E2008: Incompatible types
+LengthRefusedOperands.dpr(69,27) E2008: Incompatible types
+LengthRefusedOperands.dpr(74,15) E2008: Incompatible types
+LengthRefusedOperands.dpr(79,15) E2008: Incompatible types
+LengthRefusedOperands.dpr(79,18) E2015: Operator not applicable to this operand type
+LengthRefusedOperands.dpr(84,15) E2008: Incompatible types
+LengthRefusedOperands.dpr(84,18) E2015: Operator not applicable to this operand type
+LengthRefusedOperands.dpr(89,15) E2008: Incompatible types
+LengthRefusedOperands.dpr(89,18) E2015: Operator not applicable to this operand type
+LengthRefusedOperands.dpr(94,15) E2008: Incompatible types
+LengthRefusedOperands.dpr(94,18) E2015: Operator not applicable to this operand type
+LengthRefusedOperands.dpr(99,15) E2008: Incompatible types
+LengthRefusedOperands.dpr(99,18) E2008: Incompatible types
+LengthRefusedOperands.dpr(104,15) E2008: Incompatible types
+LengthRefusedOperands.dpr(104,18) E2008: Incompatible types
+LengthRefusedOperands.dpr(109,15) E2008: Incompatible types
+LengthRefusedOperands.dpr(109,18) E2015: Operator not applicable to this operand type
+LengthRefusedOperands.dpr(114,15) E2008: Incompatible types
+LengthRefusedOperands.dpr(114,18) E2015: Operator not applicable to this operand type
+LengthRefusedOperands.dpr(119,15) E2008: Incompatible types
+LengthRefusedOperands.dpr(119,18) E2015: Operator not applicable to this operand type
+LengthRefusedOperands.dpr(124,21) E2008: Incompatible types
+LengthRefusedOperands.dpr(124,10) E2015: Operator not applicable to this operand type
+LengthRefusedOperands.dpr(129,19) E2008: Incompatible types
+LengthRefusedOperands.dpr(129,10) E2015: Operator not applicable to this operand type
+LengthRefusedOperands.dpr(134,19) E2008: Incompatible types
+LengthRefusedOperands.dpr(134,10) E2008: Incompatible types
+LengthRefusedOperands.dpr(139,19) E2008: Incompatible types
+LengthRefusedOperands.dpr(139,10) E2010: Incompatible types: 'string' and 'Length'
+LengthRefusedOperands.dpr(139,10) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+LengthRefusedOperands.dpr(144,15) E2008: Incompatible types
+LengthRefusedOperands.dpr(144,18) E2010: Incompatible types: 'string' and 'Length'
+LengthRefusedOperands.dpr(149,19) E2008: Incompatible types
+LengthRefusedOperands.dpr(149,10) E2010: Incompatible types: 'string' and 'Length'
+LengthRefusedOperands.dpr(149,10) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+LengthRefusedOperands.dpr(154,21) E2008: Incompatible types
+LengthRefusedOperands.dpr(154,12) E2008: Incompatible types
+LengthRefusedOperands.dpr(159,19) E2008: Incompatible types
+LengthRefusedOperands.dpr(159,10) E2015: Operator not applicable to this operand type
+LengthRefusedOperands.dpr(164,20) E2008: Incompatible types
+LengthRefusedOperands.dpr(164,10) E2015: Operator not applicable to this operand type
+LengthRefusedOperands.dpr(169,15) E2008: Incompatible types
+LengthRefusedOperands.dpr(169,27) E2008: Incompatible types
+LengthRefusedOperands.dpr(169,18) E2015: Operator not applicable to this operand type
+LengthRefusedOperands.dpr(174,13) E2008: Incompatible types
+LengthRefusedOperands.dpr(174,16) E2008: Incompatible types
+LengthRefusedOperands.dpr(179,16) E2008: Incompatible types
+LengthRefusedOperands.dpr(179,19) E2008: Incompatible types
+LengthRefusedOperands.dpr(184,12) E2008: Incompatible types
+LengthRefusedOperands.dpr(184,5) E2010: Incompatible types: 'Integer' and 'Length'
+LengthRefusedOperands.dpr(189,12) E2008: Incompatible types
+LengthRefusedOperands.dpr(196,19) E2008: Incompatible types
+LengthRefusedOperands.dpr(196,12) E2010: Incompatible types: 'Integer' and 'Length'
+LengthRefusedOperands.dpr(203,24) E2008: Incompatible types
+LengthRefusedOperands.dpr(203,17) E2010: Incompatible types: 'Integer' and 'Length'

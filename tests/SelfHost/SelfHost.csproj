@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- TO-DO "Self-Hosting: Stage 1": the compiler, ncs, built natively by Stage 0 from its own source and the Roslyn it
+       reaches extracted as source (the compiler's gap report's module), its imports checked, and a program built by it
+       compared with Stage 0's build. A console program that returns 1 when the build or a check fails. See implementation.md. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- The clean-machine check's programs (clean-machine\programs) are built by the native ncs of the layout, not by this project. -->
+    <Compile Remove="clean-machine\**" />
+    <Compile Include="..\..\tools\RoslynDependencyAudit\Shared\ProjectInput.cs" />
+    <Compile Include="..\..\tools\FrontendGapReport\ExtractedParser.cs" />
+    <Compile Include="..\..\tools\FrontendGapReport\RuntimeLibrary.cs" />
+    <Compile Include="..\..\tools\FrontendGapReport\CompilerSources.cs" />
+    <ProjectReference Include="..\..\src\core\NativeCompiler.Platform\NativeCompiler.Platform.csproj" />
+    <ProjectReference Include="..\..\src\frontends\csharp\NativeCSharp.Frontend\NativeCSharp.Frontend.csproj" />
+  </ItemGroup>
+</Project>

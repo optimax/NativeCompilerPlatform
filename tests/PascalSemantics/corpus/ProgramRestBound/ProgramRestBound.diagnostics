@@ -1,0 +1,5 @@
+ProgramRestBound.dpr(26,4) E2029: '.' expected but ';' found
+ProgramRestBound.dpr(29,3) E2004: Identifier redeclared: 'J'
+ProgramRestBound.dpr(54,11) E2003: Undeclared identifier: 'Z'
+ProgramRestBound.dpr(55,4) W1011: Text after final 'END.' - ignored by compiler
+ProgramRestBound.dpr(17,11) E2065: Unsatisfied forward or external declaration: 'S'

@@ -1,0 +1,5 @@
+DirectiveWithoutSemicolon.dpr(11,17) E2070: Unknown directive: 'virtual'
+DirectiveWithoutSemicolon.dpr(31,19) E1030: Invalid compiler directive: 'INLINE'
+DirectiveWithoutSemicolon.dpr(35,29) E2070: Unknown directive: 'forward'
+DirectiveWithoutSemicolon.dpr(48,4) E2029: ';' expected but '.' found
+DirectiveWithoutSemicolon.dpr(50,1) E2029: Declaration expected but end of file found

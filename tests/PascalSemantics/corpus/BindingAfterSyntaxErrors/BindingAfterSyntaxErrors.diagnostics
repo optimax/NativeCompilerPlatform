@@ -1,0 +1,29 @@
+BindingAfterSyntaxErrors.dpr(24,13) E2029: Expression expected but ';' found
+BindingAfterSyntaxErrors.dpr(25,8) E2003: Undeclared identifier: 'Missing1'
+BindingAfterSyntaxErrors.dpr(26,8) E2010: Incompatible types: 'Integer' and 'Char'
+BindingAfterSyntaxErrors.dpr(27,10) E2066: Missing operator or semicolon
+BindingAfterSyntaxErrors.dpr(28,8) E2003: Undeclared identifier: 'Missing2'
+BindingAfterSyntaxErrors.dpr(30,15) E2029: Expression expected but ';' found
+BindingAfterSyntaxErrors.dpr(31,10) E2003: Undeclared identifier: 'Missing3'
+BindingAfterSyntaxErrors.dpr(34,18) E2029: Expression expected but ';' found
+BindingAfterSyntaxErrors.dpr(35,13) E2003: Undeclared identifier: 'Missing4'
+BindingAfterSyntaxErrors.dpr(38,15) E2029: Expression expected but ';' found
+BindingAfterSyntaxErrors.dpr(39,10) E2003: Undeclared identifier: 'Missing5'
+BindingAfterSyntaxErrors.dpr(41,10) E2003: Undeclared identifier: 'Missing6'
+BindingAfterSyntaxErrors.dpr(43,22) E2029: Expression expected but ';' found
+BindingAfterSyntaxErrors.dpr(44,8) E2010: Incompatible types: 'Boolean' and 'Integer'
+BindingAfterSyntaxErrors.dpr(51,15) E2029: Expression expected but ';' found
+BindingAfterSyntaxErrors.dpr(52,10) E2003: Undeclared identifier: 'Missing7'
+BindingAfterSyntaxErrors.dpr(56,8) E2003: Undeclared identifier: 'Missing8'
+BindingAfterSyntaxErrors.dpr(61,6) E2029: Type expected but ';' found
+BindingAfterSyntaxErrors.dpr(62,6) E2003: Undeclared identifier: 'TMissing9'
+BindingAfterSyntaxErrors.dpr(65,8) E2003: Undeclared identifier: 'Missing10'
+BindingAfterSyntaxErrors.dpr(66,13) E2029: Expression expected but ';' found
+BindingAfterSyntaxErrors.dpr(67,9) W1019: For loop control variable must be simple local variable
+BindingAfterSyntaxErrors.dpr(68,8) W1012: Constant expression violates subrange bounds
+BindingAfterSyntaxErrors.dpr(75,27) E2029: ';', ')' or '=' expected but '[' found
+BindingAfterSyntaxErrors.dpr(77,12) E2003: Undeclared identifier: 'Missing11'
+BindingAfterSyntaxErrors.dpr(79,8) E2003: Undeclared identifier: 'Missing12'
+BindingAfterSyntaxErrors.dpr(83,13) E2029: Expression expected but ';' found
+BindingAfterSyntaxErrors.dpr(84,8) E2003: Undeclared identifier: 'Missing13'
+BindingAfterSyntaxErrors.dpr(20,11) E2065: Unsatisfied forward or external declaration: 'Fwd'

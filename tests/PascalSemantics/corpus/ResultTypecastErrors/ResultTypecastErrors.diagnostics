@@ -1,0 +1,55 @@
+ResultTypecastErrors.dpr(93,9) E2089: Invalid typecast
+ResultTypecastErrors.dpr(94,9) E2089: Invalid typecast
+ResultTypecastErrors.dpr(107,9) E2089: Invalid typecast
+ResultTypecastErrors.dpr(116,9) E2089: Invalid typecast
+ResultTypecastErrors.dpr(117,10) E2089: Invalid typecast
+ResultTypecastErrors.dpr(118,9) E2089: Invalid typecast
+ResultTypecastErrors.dpr(119,10) E2089: Invalid typecast
+ResultTypecastErrors.dpr(120,9) E2089: Invalid typecast
+ResultTypecastErrors.dpr(121,9) E2089: Invalid typecast
+ResultTypecastErrors.dpr(122,9) E2089: Invalid typecast
+ResultTypecastErrors.dpr(123,9) E2089: Invalid typecast
+ResultTypecastErrors.dpr(124,9) E2089: Invalid typecast
+ResultTypecastErrors.dpr(125,9) E2089: Invalid typecast
+ResultTypecastErrors.dpr(126,9) E2089: Invalid typecast
+ResultTypecastErrors.dpr(127,9) E2089: Invalid typecast
+ResultTypecastErrors.dpr(128,9) E2089: Invalid typecast
+ResultTypecastErrors.dpr(129,9) E2089: Invalid typecast
+ResultTypecastErrors.dpr(130,9) E2089: Invalid typecast
+ResultTypecastErrors.dpr(131,9) E2089: Invalid typecast
+ResultTypecastErrors.dpr(132,9) E2089: Invalid typecast
+ResultTypecastErrors.dpr(133,10) E2089: Invalid typecast
+ResultTypecastErrors.dpr(134,9) E2089: Invalid typecast
+ResultTypecastErrors.dpr(135,9) E2089: Invalid typecast
+ResultTypecastErrors.dpr(136,9) E2089: Invalid typecast
+ResultTypecastErrors.dpr(137,9) E2089: Invalid typecast
+ResultTypecastErrors.dpr(138,9) E2089: Invalid typecast
+ResultTypecastErrors.dpr(139,3) E2089: Invalid typecast
+ResultTypecastErrors.dpr(140,8) E2089: Invalid typecast
+ResultTypecastErrors.dpr(141,8) E2089: Invalid typecast
+ResultTypecastErrors.dpr(142,11) E2089: Invalid typecast
+ResultTypecastErrors.dpr(144,13) E2010: Incompatible types: 'Integer' and 'Procedure'
+ResultTypecastErrors.dpr(145,13) E2010: Incompatible types: 'Integer' and 'Procedure'
+ResultTypecastErrors.dpr(146,13) E2010: Incompatible types: 'TSet4' and 'Procedure'
+ResultTypecastErrors.dpr(147,17) E2010: Incompatible types: 'string' and 'Procedure'
+ResultTypecastErrors.dpr(148,17) E2010: Incompatible types: 'TSrc' and 'Procedure'
+ResultTypecastErrors.dpr(149,14) E2010: Incompatible types: 'Integer' and 'Procedure'
+ResultTypecastErrors.dpr(150,19) E2010: Incompatible types: 'Integer' and 'Procedure'
+ResultTypecastErrors.dpr(151,9) E2089: Invalid typecast
+ResultTypecastErrors.dpr(152,9) E2089: Invalid typecast
+ResultTypecastErrors.dpr(153,9) E2089: Invalid typecast
+ResultTypecastErrors.dpr(155,8) E2089: Invalid typecast
+ResultTypecastErrors.dpr(156,10) E2089: Invalid typecast
+ResultTypecastErrors.dpr(157,8) E2089: Invalid typecast
+ResultTypecastErrors.dpr(158,10) E2089: Invalid typecast
+ResultTypecastErrors.dpr(159,10) E2089: Invalid typecast
+ResultTypecastErrors.dpr(160,10) E2089: Invalid typecast
+ResultTypecastErrors.dpr(161,3) E2089: Invalid typecast
+ResultTypecastErrors.dpr(162,9) E2089: Invalid typecast
+ResultTypecastErrors.dpr(163,9) E2089: Invalid typecast
+ResultTypecastErrors.dpr(165,3) E2064: Left side cannot be assigned to
+ResultTypecastErrors.dpr(166,3) E2064: Left side cannot be assigned to
+ResultTypecastErrors.dpr(167,3) E2064: Left side cannot be assigned to
+ResultTypecastErrors.dpr(168,3) E2064: Left side cannot be assigned to
+ResultTypecastErrors.dpr(169,7) E2064: Left side cannot be assigned to
+ResultTypecastErrors.dpr(170,11) E2197: Constant object cannot be passed as var parameter

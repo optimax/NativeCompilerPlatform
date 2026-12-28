@@ -1,0 +1,50 @@
+ParenthesizedNamesNeedingArguments.dpr(30,13) E2035: Not enough actual parameters
+ParenthesizedNamesNeedingArguments.dpr(51,13) E2250: There is no overloaded version of 'G' that can be called with these arguments
+ParenthesizedNamesNeedingArguments.dpr(61,8) E2025: Procedure cannot have a result type
+ParenthesizedNamesNeedingArguments.dpr(66,8) E2025: Procedure cannot have a result type
+ParenthesizedNamesNeedingArguments.dpr(81,8) E2250: There is no overloaded version of 'H' that can be called with these arguments
+ParenthesizedNamesNeedingArguments.dpr(82,8) E2250: There is no overloaded version of 'H1' that can be called with these arguments
+ParenthesizedNamesNeedingArguments.dpr(83,8) E2035: Not enough actual parameters
+ParenthesizedNamesNeedingArguments.dpr(84,9) E2250: There is no overloaded version of 'H' that can be called with these arguments
+ParenthesizedNamesNeedingArguments.dpr(85,9) E2035: Not enough actual parameters
+ParenthesizedNamesNeedingArguments.dpr(86,8) E2250: There is no overloaded version of 'H' that can be called with these arguments
+ParenthesizedNamesNeedingArguments.dpr(87,8) E2035: Not enough actual parameters
+ParenthesizedNamesNeedingArguments.dpr(88,11) E2250: There is no overloaded version of 'H' that can be called with these arguments
+ParenthesizedNamesNeedingArguments.dpr(89,11) E2035: Not enough actual parameters
+ParenthesizedNamesNeedingArguments.dpr(90,9) E2250: There is no overloaded version of 'H' that can be called with these arguments
+ParenthesizedNamesNeedingArguments.dpr(91,9) E2035: Not enough actual parameters
+ParenthesizedNamesNeedingArguments.dpr(92,9) E2250: There is no overloaded version of 'H' that can be called with these arguments
+ParenthesizedNamesNeedingArguments.dpr(93,9) E2035: Not enough actual parameters
+ParenthesizedNamesNeedingArguments.dpr(94,6) E2250: There is no overloaded version of 'H' that can be called with these arguments
+ParenthesizedNamesNeedingArguments.dpr(95,6) E2035: Not enough actual parameters
+ParenthesizedNamesNeedingArguments.dpr(96,8) E2250: There is no overloaded version of 'M' that can be called with these arguments
+ParenthesizedNamesNeedingArguments.dpr(97,8) E2035: Not enough actual parameters
+ParenthesizedNamesNeedingArguments.dpr(98,8) E2250: There is no overloaded version of 'P' that can be called with these arguments
+ParenthesizedNamesNeedingArguments.dpr(99,8) E2035: Not enough actual parameters
+ParenthesizedNamesNeedingArguments.dpr(100,16) E2250: There is no overloaded version of 'H' that can be called with these arguments
+ParenthesizedNamesNeedingArguments.dpr(101,16) E2035: Not enough actual parameters
+ParenthesizedNamesNeedingArguments.dpr(102,8) E2250: There is no overloaded version of 'H' that can be called with these arguments
+ParenthesizedNamesNeedingArguments.dpr(103,8) E2035: Not enough actual parameters
+ParenthesizedNamesNeedingArguments.dpr(104,8) E2250: There is no overloaded version of 'H' that can be called with these arguments
+ParenthesizedNamesNeedingArguments.dpr(105,8) E2035: Not enough actual parameters
+ParenthesizedNamesNeedingArguments.dpr(106,9) E2250: There is no overloaded version of 'H' that can be called with these arguments
+ParenthesizedNamesNeedingArguments.dpr(107,9) E2035: Not enough actual parameters
+ParenthesizedNamesNeedingArguments.dpr(108,11) E2250: There is no overloaded version of 'H' that can be called with these arguments
+ParenthesizedNamesNeedingArguments.dpr(109,11) E2035: Not enough actual parameters
+ParenthesizedNamesNeedingArguments.dpr(110,10) E2250: There is no overloaded version of 'H' that can be called with these arguments
+ParenthesizedNamesNeedingArguments.dpr(111,10) E2035: Not enough actual parameters
+ParenthesizedNamesNeedingArguments.dpr(112,8) E2250: There is no overloaded version of 'H' that can be called with these arguments
+ParenthesizedNamesNeedingArguments.dpr(113,9) E2035: Not enough actual parameters
+ParenthesizedNamesNeedingArguments.dpr(114,10) E2250: There is no overloaded version of 'H' that can be called with these arguments
+ParenthesizedNamesNeedingArguments.dpr(115,9) E2035: Not enough actual parameters
+ParenthesizedNamesNeedingArguments.dpr(116,9) E2250: There is no overloaded version of 'H' that can be called with these arguments
+ParenthesizedNamesNeedingArguments.dpr(117,9) E2250: There is no overloaded version of 'H' that can be called with these arguments
+ParenthesizedNamesNeedingArguments.dpr(118,8) E2250: There is no overloaded version of 'H' that can be called with these arguments
+ParenthesizedNamesNeedingArguments.dpr(119,8) E2035: Not enough actual parameters
+ParenthesizedNamesNeedingArguments.dpr(120,10) E2250: There is no overloaded version of 'H' that can be called with these arguments
+ParenthesizedNamesNeedingArguments.dpr(121,10) E2035: Not enough actual parameters
+ParenthesizedNamesNeedingArguments.dpr(122,12) E2250: There is no overloaded version of 'H' that can be called with these arguments
+ParenthesizedNamesNeedingArguments.dpr(123,15) E2035: Not enough actual parameters
+ParenthesizedNamesNeedingArguments.dpr(124,13) E2250: There is no overloaded version of 'H' that can be called with these arguments
+ParenthesizedNamesNeedingArguments.dpr(125,10) E2250: There is no overloaded version of 'H' that can be called with these arguments
+ParenthesizedNamesNeedingArguments.dpr(126,19) E2035: Not enough actual parameters

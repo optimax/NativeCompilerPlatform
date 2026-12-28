@@ -1,0 +1,23 @@
+TypeExpectedTokenSkipped.dpr(10,8) E2029: Type expected but '=' found
+TypeExpectedTokenSkipped.dpr(10,24) E1030: Invalid compiler directive: 'Bar'
+TypeExpectedTokenSkipped.dpr(11,8) E2029: Type expected but '..' found
+TypeExpectedTokenSkipped.dpr(11,25) E1030: Invalid compiler directive: 'Bar'
+TypeExpectedTokenSkipped.dpr(12,8) E2029: Type expected but ':' found
+TypeExpectedTokenSkipped.dpr(12,24) E1030: Invalid compiler directive: 'Bar'
+TypeExpectedTokenSkipped.dpr(13,8) E2029: Type expected but '[' found
+TypeExpectedTokenSkipped.dpr(13,24) E1030: Invalid compiler directive: 'Bar'
+TypeExpectedTokenSkipped.dpr(14,8) E2029: Type expected but ':=' found
+TypeExpectedTokenSkipped.dpr(14,25) E1030: Invalid compiler directive: 'Bar'
+TypeExpectedTokenSkipped.dpr(15,8) E2029: Type expected but real constant found
+TypeExpectedTokenSkipped.dpr(15,26) E1030: Invalid compiler directive: 'Bar'
+TypeExpectedTokenSkipped.dpr(16,8) E2029: Type expected but '=' found
+TypeExpectedTokenSkipped.dpr(18,8) E2029: Type expected but ':=' found
+TypeExpectedTokenSkipped.dpr(20,8) E2029: Type expected but '=' found
+TypeExpectedTokenSkipped.dpr(21,8) E2029: Type expected but '=' found
+TypeExpectedTokenSkipped.dpr(24,5) E2029: '=' expected but ')' found
+TypeExpectedTokenSkipped.dpr(26,6) E2029: '=' expected but ':' found
+TypeExpectedTokenSkipped.dpr(28,15) E2029: '=' expected but '..' found
+TypeExpectedTokenSkipped.dpr(38,8) E2010: Incompatible types: 'Integer' and 'Char'
+TypeExpectedTokenSkipped.dpr(39,8) E2010: Incompatible types: 'Integer' and 'Char'
+TypeExpectedTokenSkipped.dpr(40,8) E2010: Incompatible types: 'Byte' and 'Char'
+TypeExpectedTokenSkipped.dpr(41,8) E2010: Incompatible types: 'Byte' and 'Char'

@@ -1,0 +1,60 @@
+UndeclaredSystemArgumentForms.dpr(38,8) E2003: Undeclared identifier: 'Foo'
+UndeclaredSystemArgumentForms.dpr(39,15) E2008: Incompatible types
+UndeclaredSystemArgumentForms.dpr(39,8) E2010: Incompatible types: 'Integer' and 'Length'
+UndeclaredSystemArgumentForms.dpr(40,8) E2010: Incompatible types: 'Integer' and 'Length'
+UndeclaredSystemArgumentForms.dpr(41,15) E2008: Incompatible types
+UndeclaredSystemArgumentForms.dpr(41,8) E2010: Incompatible types: 'Integer' and 'Length'
+UndeclaredSystemArgumentForms.dpr(42,15) E2017: Pointer type required
+UndeclaredSystemArgumentForms.dpr(42,8) E2010: Incompatible types: 'Integer' and 'Length'
+UndeclaredSystemArgumentForms.dpr(43,15) E2008: Incompatible types
+UndeclaredSystemArgumentForms.dpr(43,8) E2010: Incompatible types: 'Integer' and 'Length'
+UndeclaredSystemArgumentForms.dpr(44,15) E2008: Incompatible types
+UndeclaredSystemArgumentForms.dpr(44,8) E2010: Incompatible types: 'Integer' and 'Length'
+UndeclaredSystemArgumentForms.dpr(45,15) E2008: Incompatible types
+UndeclaredSystemArgumentForms.dpr(45,8) E2010: Incompatible types: 'Integer' and 'Length'
+UndeclaredSystemArgumentForms.dpr(46,13) E2008: Incompatible types
+UndeclaredSystemArgumentForms.dpr(48,13) E2008: Incompatible types
+UndeclaredSystemArgumentForms.dpr(49,8) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+UndeclaredSystemArgumentForms.dpr(49,47) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+UndeclaredSystemArgumentForms.dpr(50,8) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+UndeclaredSystemArgumentForms.dpr(50,48) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+UndeclaredSystemArgumentForms.dpr(51,8) E2250: There is no overloaded version of 'UpCase' that can be called with these arguments
+UndeclaredSystemArgumentForms.dpr(51,8) E2010: Incompatible types: 'Char' and 'AnsiChar'
+UndeclaredSystemArgumentForms.dpr(52,8) E2250: There is no overloaded version of 'UpCase' that can be called with these arguments
+UndeclaredSystemArgumentForms.dpr(52,8) E2010: Incompatible types: 'Char' and 'AnsiChar'
+UndeclaredSystemArgumentForms.dpr(53,13) E2008: Incompatible types
+UndeclaredSystemArgumentForms.dpr(55,13) E2008: Incompatible types
+UndeclaredSystemArgumentForms.dpr(56,7) E2064: Left side cannot be assigned to
+UndeclaredSystemArgumentForms.dpr(59,24) E2008: Incompatible types
+UndeclaredSystemArgumentForms.dpr(59,24) E2008: Incompatible types
+UndeclaredSystemArgumentForms.dpr(60,24) E2008: Incompatible types
+UndeclaredSystemArgumentForms.dpr(61,24) E2008: Incompatible types
+UndeclaredSystemArgumentForms.dpr(61,24) E2008: Incompatible types
+UndeclaredSystemArgumentForms.dpr(62,10) E2008: Incompatible types
+UndeclaredSystemArgumentForms.dpr(64,10) E2008: Incompatible types
+UndeclaredSystemArgumentForms.dpr(65,27) E2008: Incompatible types
+UndeclaredSystemArgumentForms.dpr(66,27) E2008: Incompatible types
+UndeclaredSystemArgumentForms.dpr(67,24) E2064: Left side cannot be assigned to
+UndeclaredSystemArgumentForms.dpr(69,12) E2008: Incompatible types
+UndeclaredSystemArgumentForms.dpr(70,9) E2008: Incompatible types
+UndeclaredSystemArgumentForms.dpr(71,9) E2008: Incompatible types
+UndeclaredSystemArgumentForms.dpr(72,12) E2197: Constant object cannot be passed as var parameter
+UndeclaredSystemArgumentForms.dpr(74,27) E2197: Constant object cannot be passed as var parameter
+UndeclaredSystemArgumentForms.dpr(75,10) E2008: Incompatible types
+UndeclaredSystemArgumentForms.dpr(76,11) E2008: Incompatible types
+UndeclaredSystemArgumentForms.dpr(77,3) E2197: Constant object cannot be passed as var parameter
+UndeclaredSystemArgumentForms.dpr(77,33) H2243: Expression needs no Initialize/Finalize
+UndeclaredSystemArgumentForms.dpr(78,34) H2243: Expression needs no Initialize/Finalize
+UndeclaredSystemArgumentForms.dpr(79,10) E2008: Incompatible types
+UndeclaredSystemArgumentForms.dpr(80,3) E2250: There is no overloaded version of 'UniqueString' that can be called with these arguments
+UndeclaredSystemArgumentForms.dpr(81,3) E2250: There is no overloaded version of 'UniqueString' that can be called with these arguments
+UndeclaredSystemArgumentForms.dpr(82,32) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+UndeclaredSystemArgumentForms.dpr(83,32) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+UndeclaredSystemArgumentForms.dpr(84,8) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+UndeclaredSystemArgumentForms.dpr(84,12) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+UndeclaredSystemArgumentForms.dpr(85,17) E2008: Incompatible types
+UndeclaredSystemArgumentForms.dpr(86,17) E2008: Incompatible types
+UndeclaredSystemArgumentForms.dpr(87,17) E2133: TYPEINFO standard function expects a type identifier
+UndeclaredSystemArgumentForms.dpr(88,15) E2019: Object type required
+UndeclaredSystemArgumentForms.dpr(89,16) E2537: DEFAULT standard function expects a type identifier
+UndeclaredSystemArgumentForms.dpr(95,8) E2250: There is no overloaded version of 'StringOfChar' that can be called with these arguments

@@ -1,0 +1,18 @@
+LocalClassMethods.dpr(26,5) E2059: Local class, interface or object types not allowed
+LocalClassMethods.dpr(30,5) E2059: Local class, interface or object types not allowed
+LocalClassMethods.dpr(35,8) E2010: Incompatible types: 'Integer' and ':1'
+LocalClassMethods.dpr(26,15) E2065: Unsatisfied forward or external declaration: 'TL.LM'
+LocalClassMethods.dpr(27,14) E2065: Unsatisfied forward or external declaration: 'TL.LF'
+LocalClassMethods.dpr(30,15) E2065: Unsatisfied forward or external declaration: 'TL2.L2M'
+LocalClassMethods.dpr(44,5) E2059: Local class, interface or object types not allowed
+LocalClassMethods.dpr(49,8) E2010: Incompatible types: 'Integer' and ':TC.:1'
+LocalClassMethods.dpr(44,15) E2065: Unsatisfied forward or external declaration: 'TML.MLM'
+LocalClassMethods.dpr(55,5) E2059: Local class, interface or object types not allowed
+LocalClassMethods.dpr(61,7) E2059: Local class, interface or object types not allowed
+LocalClassMethods.dpr(61,17) E2065: Unsatisfied forward or external declaration: 'TI.IM'
+LocalClassMethods.dpr(55,15) E2065: Unsatisfied forward or external declaration: 'TQ.QM'
+LocalClassMethods.dpr(76,8) E2010: Incompatible types: 'Integer' and ':3'
+LocalClassMethods.dpr(77,8) E2010: Incompatible types: 'Integer' and ':6'
+LocalClassMethods.dpr(78,8) E2010: Incompatible types: 'Integer' and ':01'
+LocalClassMethods.dpr(13,15) E2065: Unsatisfied forward or external declaration: 'TG.GM'
+LocalClassMethods.dpr(70,11) E2065: Unsatisfied forward or external declaration: 'Fwd'

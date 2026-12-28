@@ -1,0 +1,28 @@
+SystemRoutineArguments.dpr(33,10) E2008: Incompatible types
+SystemRoutineArguments.dpr(34,13) E2008: Incompatible types
+SystemRoutineArguments.dpr(35,3) E2197: Constant object cannot be passed as var parameter
+SystemRoutineArguments.dpr(36,3) E2197: Constant object cannot be passed as var parameter
+SystemRoutineArguments.dpr(37,3) E2035: Not enough actual parameters
+SystemRoutineArguments.dpr(38,10) E2008: Incompatible types
+SystemRoutineArguments.dpr(39,13) E2008: Incompatible types
+SystemRoutineArguments.dpr(47,12) E2008: Incompatible types
+SystemRoutineArguments.dpr(48,12) E2008: Incompatible types
+SystemRoutineArguments.dpr(49,12) E2029: Expression expected but ')' found
+SystemRoutineArguments.dpr(52,14) E2008: Incompatible types
+SystemRoutineArguments.dpr(53,14) E2008: Incompatible types
+SystemRoutineArguments.dpr(54,22) E2008: Incompatible types
+SystemRoutineArguments.dpr(55,17) E2036: Variable required
+SystemRoutineArguments.dpr(56,3) E2035: Not enough actual parameters
+SystemRoutineArguments.dpr(58,16) E2008: Incompatible types
+SystemRoutineArguments.dpr(59,16) E2008: Incompatible types
+SystemRoutineArguments.dpr(60,8) E2010: Incompatible types: 'Integer' and 'Boolean'
+SystemRoutineArguments.dpr(61,16) E2008: Incompatible types
+SystemRoutineArguments.dpr(62,17) E2029: Expression expected but ')' found
+SystemRoutineArguments.dpr(68,14) E2029: ')' expected but ',' found
+SystemRoutineArguments.dpr(73,13) E2029: ')' expected but ',' found
+SystemRoutineArguments.dpr(78,23) E2029: ')' expected but ',' found
+SystemRoutineArguments.dpr(83,18) E2029: ')' expected but ',' found
+SystemRoutineArguments.dpr(88,9) E2029: '(' expected but ';' found
+SystemRoutineArguments.dpr(89,1) E2029: Expression expected but 'END' found
+SystemRoutineArguments.dpr(93,11) E2029: '(' expected but ';' found
+SystemRoutineArguments.dpr(98,3) E2003: Undeclared identifier: 'Missing'

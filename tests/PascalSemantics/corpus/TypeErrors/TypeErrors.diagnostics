@@ -1,0 +1,13 @@
+TypeErrors.dpr(14,12) E2029: Type expected but real constant found
+TypeErrors.dpr(15,15) E2010: Incompatible types: 'Int64' and 'Char'
+TypeErrors.dpr(16,16) E2011: Low bound exceeds high bound
+TypeErrors.dpr(17,18) E2026: Constant expression expected
+TypeErrors.dpr(18,19) E2001: Ordinal type required
+TypeErrors.dpr(19,11) E2100: Data type too large: exceeds 2 GB
+TypeErrors.dpr(20,22) E2028: Sets may have at most 256 elements
+TypeErrors.dpr(21,23) E2028: Sets may have at most 256 elements
+TypeErrors.dpr(22,19) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+TypeErrors.dpr(23,18) E2056: String literals may have at most 255 elements
+TypeErrors.dpr(24,19) E2010: Incompatible types: 'Integer' and 'Char'
+TypeErrors.dpr(25,38) E2573: Illegal value for the ALIGN directive (valid for one of 1, 2, 4, 8 or 16)
+TypeErrors.dpr(26,44) E2026: Constant expression expected

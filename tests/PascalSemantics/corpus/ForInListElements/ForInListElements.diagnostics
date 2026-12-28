@@ -1,0 +1,29 @@
+ForInListElements.dpr(34,18) E2010: Incompatible types: 'AnsiChar' and 'Integer'
+ForInListElements.dpr(36,13) E2010: Incompatible types: 'Integer' and 'Char'
+ForInListElements.dpr(38,24) E2010: Incompatible types: 'string' and 'Integer'
+ForInListElements.dpr(40,18) E2010: Incompatible types: 'TColor' and 'Integer'
+ForInListElements.dpr(42,18) E2010: Incompatible types: 'Double' and 'Char'
+ForInListElements.dpr(44,16) E2010: Incompatible types: 'Integer' and 'Double'
+ForInListElements.dpr(46,9) W1019: For loop control variable must be simple local variable
+ForInListElements.dpr(46,18) E2010: Incompatible types: 'Char' and 'Boolean'
+ForInListElements.dpr(48,13) E2010: Incompatible types: 'Integer' and 'Char'
+ForInListElements.dpr(57,16) E2010: Incompatible types: 'Byte' and 'Char'
+ForInListElements.dpr(57,21) W1012: Constant expression violates subrange bounds
+ForInListElements.dpr(57,26) E2010: Incompatible types: 'Byte' and 'Char'
+ForInListElements.dpr(59,16) W1012: Constant expression violates subrange bounds
+ForInListElements.dpr(59,29) E2010: Incompatible types: 'Byte' and 'Char'
+ForInListElements.dpr(59,37) W1012: Constant expression violates subrange bounds
+ForInListElements.dpr(61,16) E2010: Incompatible types: 'Byte' and 'Char'
+ForInListElements.dpr(61,21) W1012: Constant expression violates subrange bounds
+ForInListElements.dpr(61,26) E2010: Incompatible types: 'Byte' and 'Char'
+ForInListElements.dpr(61,31) W1012: Constant expression violates subrange bounds
+ForInListElements.dpr(61,36) E2010: Incompatible types: 'Byte' and 'Char'
+ForInListElements.dpr(68,9) W1019: For loop control variable must be simple local variable
+ForInListElements.dpr(72,5) E2010: Incompatible types: 'Char' and 'Integer'
+ForInListElements.dpr(84,18) E1012: Constant expression violates subrange bounds
+ForInListElements.dpr(86,18) E1012: Constant expression violates subrange bounds
+ForInListElements.dpr(89,21) E2010: Incompatible types: 'TObject' and 'Integer'
+ForInListElements.dpr(104,9) W1019: For loop control variable must be simple local variable
+ForInListElements.dpr(104,13) E2010: Incompatible types: 'Char' and 'Integer'
+ForInListElements.dpr(109,18) E2010: Incompatible types: 'Char' and 'Integer'
+ForInListElements.dpr(111,13) E2010: Incompatible types: 'Integer' and 'Char'

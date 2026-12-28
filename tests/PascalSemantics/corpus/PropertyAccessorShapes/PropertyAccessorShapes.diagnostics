@@ -1,0 +1,71 @@
+PropertyAccessorShapes.dpr(77,31) E2008: Incompatible types
+PropertyAccessorShapes.dpr(78,32) E2008: Incompatible types
+PropertyAccessorShapes.dpr(79,31) E2008: Incompatible types
+PropertyAccessorShapes.dpr(80,32) E2008: Incompatible types
+PropertyAccessorShapes.dpr(81,31) E2008: Incompatible types
+PropertyAccessorShapes.dpr(82,31) E2010: Incompatible types: 'Integer' and 'string'
+PropertyAccessorShapes.dpr(83,28) E2010: Incompatible types: 'Byte' and 'Integer'
+PropertyAccessorShapes.dpr(84,31) E2008: Incompatible types
+PropertyAccessorShapes.dpr(85,32) E2008: Incompatible types
+PropertyAccessorShapes.dpr(86,32) E2008: Incompatible types
+PropertyAccessorShapes.dpr(87,33) E2008: Incompatible types
+PropertyAccessorShapes.dpr(88,32) E2008: Incompatible types
+PropertyAccessorShapes.dpr(95,33) E2282: Property setters cannot take var parameters
+PropertyAccessorShapes.dpr(96,33) E2282: Property setters cannot take var parameters
+PropertyAccessorShapes.dpr(97,32) E2250: There is no overloaded version of 'GetOv' that can be called with these arguments
+PropertyAccessorShapes.dpr(99,32) E2356: Property accessor must be an instance field or method
+PropertyAccessorShapes.dpr(100,32) E2356: Property accessor must be an instance field or method
+PropertyAccessorShapes.dpr(102,31) E2356: Property accessor must be an instance field or method
+PropertyAccessorShapes.dpr(103,33) E2356: Property accessor must be an instance field or method
+PropertyAccessorShapes.dpr(104,37) E2355: Class property accessor must be a class field or class static method
+PropertyAccessorShapes.dpr(105,37) E2355: Class property accessor must be a class field or class static method
+PropertyAccessorShapes.dpr(106,37) E2355: Class property accessor must be a class field or class static method
+PropertyAccessorShapes.dpr(109,37) E2008: Incompatible types
+PropertyAccessorShapes.dpr(110,37) E2010: Incompatible types: 'Integer' and 'string'
+PropertyAccessorShapes.dpr(111,37) E2355: Class property accessor must be a class field or class static method
+PropertyAccessorShapes.dpr(112,45) E2008: Incompatible types
+PropertyAccessorShapes.dpr(113,42) E2008: Incompatible types
+PropertyAccessorShapes.dpr(114,42) E2008: Incompatible types
+PropertyAccessorShapes.dpr(115,43) E2008: Incompatible types
+PropertyAccessorShapes.dpr(117,39) E2008: Incompatible types
+PropertyAccessorShapes.dpr(119,39) E2008: Incompatible types
+PropertyAccessorShapes.dpr(122,40) E2008: Incompatible types
+PropertyAccessorShapes.dpr(124,31) E2008: Incompatible types
+PropertyAccessorShapes.dpr(125,34) E2467: Record or object type required
+PropertyAccessorShapes.dpr(126,34) E2003: Undeclared identifier: 'Missing'
+PropertyAccessorShapes.dpr(128,31) E2010: Incompatible types: 'Integer' and 'string'
+PropertyAccessorShapes.dpr(130,40) E2003: Undeclared identifier: 'Missing'
+PropertyAccessorShapes.dpr(131,36) E2467: Record or object type required
+PropertyAccessorShapes.dpr(132,34) E2562: Field identifier required
+PropertyAccessorShapes.dpr(134,35) E2467: Record or object type required
+PropertyAccessorShapes.dpr(135,31) E2008: Incompatible types
+PropertyAccessorShapes.dpr(136,31) E2008: Incompatible types
+PropertyAccessorShapes.dpr(136,43) E2008: Incompatible types
+PropertyAccessorShapes.dpr(137,31) E2010: Incompatible types: 'Integer' and 'string'
+PropertyAccessorShapes.dpr(138,31) E2010: Incompatible types: 'Integer' and 'string'
+PropertyAccessorShapes.dpr(138,43) E2010: Incompatible types: 'Integer' and 'string'
+PropertyAccessorShapes.dpr(139,31) E2356: Property accessor must be an instance field or method
+PropertyAccessorShapes.dpr(139,40) E2008: Incompatible types
+PropertyAccessorShapes.dpr(140,31) E2008: Incompatible types
+PropertyAccessorShapes.dpr(140,42) E2282: Property setters cannot take var parameters
+PropertyAccessorShapes.dpr(141,31) E2250: There is no overloaded version of 'GetOv' that can be called with these arguments
+PropertyAccessorShapes.dpr(141,43) E2008: Incompatible types
+PropertyAccessorShapes.dpr(142,34) E2467: Record or object type required
+PropertyAccessorShapes.dpr(142,48) E2010: Incompatible types: 'Integer' and 'string'
+PropertyAccessorShapes.dpr(143,31) E2008: Incompatible types
+PropertyAccessorShapes.dpr(144,32) E2008: Incompatible types
+PropertyAccessorShapes.dpr(145,32) E2008: Incompatible types
+PropertyAccessorShapes.dpr(145,48) E2356: Property accessor must be an instance field or method
+PropertyAccessorShapes.dpr(146,32) E2008: Incompatible types
+PropertyAccessorShapes.dpr(146,49) E2356: Property accessor must be an instance field or method
+PropertyAccessorShapes.dpr(155,31) E2008: Incompatible types
+PropertyAccessorShapes.dpr(156,31) E2356: Property accessor must be an instance field or method
+PropertyAccessorShapes.dpr(157,37) E2355: Class property accessor must be a class field or class static method
+PropertyAccessorShapes.dpr(162,31) E2008: Incompatible types
+PropertyAccessorShapes.dpr(209,8) E2010: Incompatible types: 'string' and 'Integer'
+PropertyAccessorShapes.dpr(211,11) E2010: Incompatible types: 'Integer' and 'Char'
+PropertyAccessorShapes.dpr(213,8) E2010: Incompatible types: 'string' and 'Integer'
+PropertyAccessorShapes.dpr(218,10) E2010: Incompatible types: 'Integer' and 'Char'
+PropertyAccessorShapes.dpr(220,8) E2010: Incompatible types: 'string' and 'Integer'
+PropertyAccessorShapes.dpr(73,14) H2219: Private symbol 'GetOv' declared but never used
+PropertyAccessorShapes.dpr(75,14) H2219: Private symbol 'GetOv2' declared but never used

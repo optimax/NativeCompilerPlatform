@@ -1,0 +1,6 @@
+CommaAfterBracketConditional.dpr(17,20) E2029: ')' expected but ',' found
+CommaAfterBracketConditional.dpr(18,5) E2029: ')' expected but ']' found
+CommaAfterBracketConditional.dpr(20,5) E2066: Missing operator or semicolon
+CommaAfterBracketConditional.dpr(24,5) E2029: 'ELSE' expected but ':=' found
+CommaAfterBracketConditional.dpr(32,5) E2064: Left side cannot be assigned to
+CommaAfterBracketConditional.dpr(36,12) E2003: Undeclared identifier: 'After'

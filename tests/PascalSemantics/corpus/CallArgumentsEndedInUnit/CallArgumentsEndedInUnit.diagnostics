@@ -1,0 +1,11 @@
+CallArgumentsEndedU.pas(14,10) E2029: ')' expected but ';' found
+CallArgumentsEndedU.pas(15,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedU.pas(16,8) E2035: Not enough actual parameters
+CallArgumentsEndedU.pas(17,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedU.pas(18,9) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedU.pas(19,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedU.pas(20,13) E2029: ')' expected but ';' found
+CallArgumentsEndedU.pas(21,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedU.pas(22,12) E2029: ',' or ')' expected but ';' found
+CallArgumentsEndedU.pas(23,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedInUnit.dpr(9,3) F2063: Could not compile used unit 'CallArgumentsEndedU.pas'

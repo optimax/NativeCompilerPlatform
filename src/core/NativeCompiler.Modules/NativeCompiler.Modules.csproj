@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The .nlib native library file (Documents/architecture/nlib-v1-draft.md; TO-DO "Modules: The .nlib Container"):
+       its header, hashed sections and manifest, shared by every frontend. It references HNIR only (invariant 11). -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>NativeCompiler.Modules</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\NativeCompiler.HNIR\NativeCompiler.HNIR.csproj" />
+  </ItemGroup>
+</Project>

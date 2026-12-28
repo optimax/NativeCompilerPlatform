@@ -1,0 +1,40 @@
+ConstMissingEqualsWords.dpr(16,3) E2029: '=' expected but ')' found
+ConstMissingEqualsWords.dpr(21,3) E2026: Constant expression expected
+ConstMissingEqualsWords.dpr(23,3) E2029: '=' expected but 'VAR' found
+ConstMissingEqualsWords.dpr(29,3) E2026: Constant expression expected
+ConstMissingEqualsWords.dpr(31,3) E2029: '=' expected but ')' found
+ConstMissingEqualsWords.dpr(36,3) E2026: Constant expression expected
+ConstMissingEqualsWords.dpr(38,3) E2029: '=' expected but ')' found
+ConstMissingEqualsWords.dpr(45,3) E2026: Constant expression expected
+ConstMissingEqualsWords.dpr(49,3) E2029: '=' expected but ')' found
+ConstMissingEqualsWords.dpr(61,3) E2026: Constant expression expected
+ConstMissingEqualsWords.dpr(63,3) E2029: '=' expected but ')' found
+ConstMissingEqualsWords.dpr(64,3) E2029: Expression expected but 'TYPE' found
+ConstMissingEqualsWords.dpr(72,3) E2029: '=' expected but ')' found
+ConstMissingEqualsWords.dpr(73,3) E2029: Expression expected but 'THREADVAR' found
+ConstMissingEqualsWords.dpr(81,3) E2029: '=' expected but ')' found
+ConstMissingEqualsWords.dpr(82,3) E2029: Expression expected but 'LABEL' found
+ConstMissingEqualsWords.dpr(88,3) E2029: '=' expected but ')' found
+ConstMissingEqualsWords.dpr(89,3) E2029: Expression expected but 'RESOURCESTRING' found
+ConstMissingEqualsWords.dpr(97,3) E2029: '=' expected but '(' found
+ConstMissingEqualsWords.dpr(99,3) E2029: ')' expected but ',' found
+ConstMissingEqualsWords.dpr(114,3) E2029: '=' expected but '(' found
+ConstMissingEqualsWords.dpr(119,3) E2029: '=' expected but '-' found
+ConstMissingEqualsWords.dpr(125,3) E2029: '=' expected but ')' found
+ConstMissingEqualsWords.dpr(126,3) E2029: Expression expected but 'CONSTRUCTOR' found
+ConstMissingEqualsWords.dpr(128,3) E2003: Undeclared identifier: 'Make10'
+ConstMissingEqualsWords.dpr(136,5) E2029: '=' expected but ')' found
+ConstMissingEqualsWords.dpr(141,5) E2026: Constant expression expected
+ConstMissingEqualsWords.dpr(149,5) E2029: '=' expected but ')' found
+ConstMissingEqualsWords.dpr(154,5) E2026: Constant expression expected
+ConstMissingEqualsWords.dpr(163,5) E2029: '=' expected but ';' found
+ConstMissingEqualsWords.dpr(164,3) E2003: Undeclared identifier: 'public'
+ConstMissingEqualsWords.dpr(165,5) E2029: ';' expected but identifier 'W13' found
+ConstMissingEqualsWords.dpr(166,14) E2029: '=' expected but ';' found
+ConstMissingEqualsWords.dpr(173,5) E2029: '=' expected but identifier 'Y14' found
+ConstMissingEqualsWords.dpr(181,5) E2029: '=' expected but 'END' found
+ConstMissingEqualsWords.dpr(185,11) E2123: PROCEDURE, FUNCTION, PROPERTY, or VAR expected
+ConstMissingEqualsWords.dpr(186,7) E2029: ',' or ':' expected but '(' found
+ConstMissingEqualsWords.dpr(187,7) E2029: Identifier expected but 'CONST' found
+ConstMissingEqualsWords.dpr(189,7) E2029: '=' expected but ')' found
+ConstMissingEqualsWords.dpr(194,7) E2026: Constant expression expected

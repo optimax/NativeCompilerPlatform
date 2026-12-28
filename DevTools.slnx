@@ -1,0 +1,69 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/NativeCompiler.Compiler/NativeCompiler.Compiler.csproj" />
+  </Folder>
+  <Folder Name="/src/core/">
+    <Project Path="src/core/NativeCompiler.FrontendContract/NativeCompiler.FrontendContract.csproj" />
+    <Project Path="src/core/NativeCompiler.Generics/NativeCompiler.Generics.csproj" />
+    <Project Path="src/core/NativeCompiler.Helpers/NativeCompiler.Helpers.csproj" />
+    <Project Path="src/core/NativeCompiler.HNIR/NativeCompiler.HNIR.csproj" />
+    <Project Path="src/core/NativeCompiler.Linker/NativeCompiler.Linker.csproj" />
+    <Project Path="src/core/NativeCompiler.LLVM/NativeCompiler.LLVM.csproj" />
+    <Project Path="src/core/NativeCompiler.LNIR/NativeCompiler.LNIR.csproj" />
+    <Project Path="src/core/NativeCompiler.Modules/NativeCompiler.Modules.csproj" />
+    <Project Path="src/core/NativeCompiler.Platform/NativeCompiler.Platform.csproj" />
+  </Folder>
+  <Folder Name="/src/frontends/" />
+  <Folder Name="/src/frontends/csharp/">
+    <Project Path="src/frontends/csharp/NativeCSharp.Compiler/NativeCSharp.Compiler.csproj" />
+    <Project Path="src/frontends/csharp/NativeCSharp.Frontend/NativeCSharp.Frontend.csproj" />
+    <Project Path="src/frontends/csharp/NativeCSharp.Helpers/NativeCSharp.Helpers.csproj" />
+  </Folder>
+  <Folder Name="/src/frontends/pascal/">
+    <Project Path="src/frontends/pascal/NativePascal.Compiler/NativePascal.Compiler.csproj" />
+    <Project Path="src/frontends/pascal/NativePascal.Frontend/NativePascal.Frontend.csproj" />
+    <Project Path="src/frontends/pascal/NativePascal.Helpers/NativePascal.Helpers.csproj" />
+    <Project Path="src/frontends/pascal/NativePascal.Parser/NativePascal.Parser.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/BinderNative/BinderNative.csproj" />
+    <Project Path="tests/Exceptions/Exceptions.csproj" />
+    <Project Path="tests/FrontendContract/FrontendContract.csproj" />
+    <Project Path="tests/Generics/Generics.csproj" />
+    <Project Path="tests/Helpers/Helpers.csproj" />
+    <Project Path="tests/IRVerifier/IRVerifier.csproj" />
+    <Project Path="tests/Modules/Modules.csproj" />
+    <Project Path="tests/NativeExecution/NativeExecution.csproj" />
+    <Project Path="tests/ParserNative/ParserNative.csproj" />
+    <Project Path="tests/PascalExecution/PascalExecution.csproj" />
+    <Project Path="tests/PascalNative/PascalNative.csproj" />
+    <Project Path="tests/PascalParser/PascalParser.csproj" />
+    <Project Path="tests/PascalSemantics/PascalSemantics.csproj" />
+    <Project Path="tests/PlatformDrivers/PlatformDrivers.csproj" />
+    <Project Path="tests/RuntimeOwnership/RuntimeOwnership.csproj" />
+    <Project Path="tests/SelfHost/SelfHost.csproj" />
+  </Folder>
+  <Folder Name="/tests/Binder/">
+    <Project Path="tests/Binder/BinderCompatibility/BinderCompatibility.csproj" />
+  </Folder>
+  <Folder Name="/tests/Parser/">
+    <Project Path="tests/Parser/ParserCompatibility/ParserCompatibility.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/CoreSurfaceReport/CoreSurfaceReport.csproj" />
+    <Project Path="tools/CSpeed/CSpeed.csproj" />
+    <Project Path="tools/FrameworkAssemblies/FrameworkAssemblies.csproj" />
+    <Project Path="tools/FrontendGapReport/FrontendGapReport.csproj" />
+    <Project Path="tools/HashSpeed/HashSpeed.csproj" />
+    <Project Path="tools/HnirBinary/HnirBinary.csproj" />
+    <Project Path="tools/Linux/Linux.csproj" />
+    <Project Path="tools/MacOs/MacOs.csproj" />
+    <Project Path="tools/MathSpeed/MathSpeed.csproj" />
+    <Project Path="tools/UnicodeData/UnicodeData.csproj" />
+  </Folder>
+  <Folder Name="/tools/RoslynDependencyAudit/">
+    <Project Path="tools/RoslynDependencyAudit/ParserClosure/ParserClosure.csproj" />
+    <Project Path="tools/RoslynDependencyAudit/ParserExtract/ParserExtract.csproj" />
+    <Project Path="tools/RoslynDependencyAudit/TrimReport/TrimReport.csproj" />
+  </Folder>
+</Solution>

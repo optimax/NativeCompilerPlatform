@@ -1,0 +1,2 @@
+RecordMethodCapturedSelf.dpr(87,1) E2555: Cannot capture symbol 'Self'
+RecordMethodCapturedSelf.dpr(95,8) E2010: Incompatible types: 'Integer' and 'Char'

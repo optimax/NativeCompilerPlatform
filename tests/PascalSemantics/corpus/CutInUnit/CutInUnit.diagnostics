@@ -1,0 +1,12 @@
+CutInUnit.dpr(28,3) E2003: Undeclared identifier: 'Lost'
+CutInUnit.dpr(29,14) E2029: 'DO' expected but identifier 'Y' found
+CutInUnit.dpr(36,3) E2003: Undeclared identifier: 'Lost'
+CutInUnit.dpr(37,11) E2029: 'THEN' expected but identifier 'Y' found
+CutInUnit.dpr(41,13) E2010: Incompatible types: 'Integer' and 'Char'
+CutInUnit.dpr(47,3) E2003: Undeclared identifier: 'Lost'
+CutInUnit.dpr(48,12) E2029: ')' expected but identifier 'Y' found
+CutInUnit.dpr(53,8) E2010: Incompatible types: 'Integer' and 'Char'
+CutInUnit.dpr(54,12) E2003: Undeclared identifier: 'Lost'
+CutInUnit.dpr(55,5) E2081: Assignment to FOR-Loop variable 'I'
+CutInUnit.dpr(56,11) E2029: 'THEN' expected but identifier 'Z' found
+CutInUnit.dpr(60,10) E2010: Incompatible types: 'Integer' and 'Char'

@@ -1,0 +1,49 @@
+TypedAddressErrors.dpr(86,15) E2010: Incompatible types: 'PByte' and 'Pointer'
+TypedAddressErrors.dpr(90,14) E2010: Incompatible types: 'PByte' and 'Pointer'
+TypedAddressErrors.dpr(95,9) E2010: Incompatible types: 'PByte' and 'Pointer'
+TypedAddressErrors.dpr(96,9) E2010: Incompatible types: 'PByte' and 'Pointer'
+TypedAddressErrors.dpr(97,9) E2010: Incompatible types: 'PByte' and 'Pointer'
+TypedAddressErrors.dpr(103,9) E2010: Incompatible types: 'PByte' and 'Pointer'
+TypedAddressErrors.dpr(104,9) E2010: Incompatible types: 'PByte' and 'Pointer'
+TypedAddressErrors.dpr(105,9) E2010: Incompatible types: 'PByte' and 'Pointer'
+TypedAddressErrors.dpr(107,9) E2010: Incompatible types: 'PByte' and 'Pointer'
+TypedAddressErrors.dpr(113,9) E2010: Incompatible types: 'PByte' and 'Pointer'
+TypedAddressErrors.dpr(114,9) E2010: Incompatible types: 'PByte' and 'Pointer'
+TypedAddressErrors.dpr(115,9) E2010: Incompatible types: 'PByte' and 'Pointer'
+TypedAddressErrors.dpr(117,9) E2010: Incompatible types: 'PInteger' and 'Pointer'
+TypedAddressErrors.dpr(118,9) E2010: Incompatible types: 'PByte' and 'Pointer'
+TypedAddressErrors.dpr(120,9) E2010: Incompatible types: 'PByte' and 'Pointer'
+TypedAddressErrors.dpr(121,9) E2010: Incompatible types: 'PByte' and 'Pointer'
+TypedAddressErrors.dpr(122,9) E2010: Incompatible types: 'PByte' and 'Pointer'
+TypedAddressErrors.dpr(123,9) E2010: Incompatible types: 'PByte' and 'Pointer'
+TypedAddressErrors.dpr(124,10) E2010: Incompatible types: 'PAnsiChar' and 'Pointer'
+TypedAddressErrors.dpr(125,9) E2010: Incompatible types: 'PByte' and 'Pointer'
+TypedAddressErrors.dpr(126,9) E2010: Incompatible types: 'PByte' and 'Pointer'
+TypedAddressErrors.dpr(127,9) E2010: Incompatible types: 'PByte' and 'Pointer'
+TypedAddressErrors.dpr(128,9) E2010: Incompatible types: 'PByte' and 'Pointer'
+TypedAddressErrors.dpr(131,8) E2010: Incompatible types: 'Integer' and 'Pointer'
+TypedAddressErrors.dpr(132,8) E2010: Incompatible types: 'Integer' and 'Pointer'
+TypedAddressErrors.dpr(133,9) E2010: Incompatible types: 'PByte' and 'Pointer'
+TypedAddressErrors.dpr(135,9) E2010: Incompatible types: 'TProc' and 'Pointer'
+TypedAddressErrors.dpr(136,9) E2010: Incompatible types: 'TProc' and 'Pointer'
+TypedAddressErrors.dpr(137,9) E2010: Incompatible types: 'TProc' and 'Pointer'
+TypedAddressErrors.dpr(138,10) E2010: Incompatible types: 'TProcI' and 'Pointer'
+TypedAddressErrors.dpr(139,9) E2010: Incompatible types: 'TProc' and 'Pointer'
+TypedAddressErrors.dpr(140,9) E2010: Incompatible types: 'TProc' and 'Pointer'
+TypedAddressErrors.dpr(145,9) E2008: Incompatible types
+TypedAddressErrors.dpr(146,9) E2008: Incompatible types
+TypedAddressErrors.dpr(147,9) E2008: Incompatible types
+TypedAddressErrors.dpr(148,9) E2008: Incompatible types
+TypedAddressErrors.dpr(149,9) E2008: Incompatible types
+TypedAddressErrors.dpr(150,9) E2008: Incompatible types
+TypedAddressErrors.dpr(151,9) E2008: Incompatible types
+TypedAddressErrors.dpr(152,9) E2008: Incompatible types
+TypedAddressErrors.dpr(153,9) E2010: Incompatible types: 'PByte' and 'Pointer'
+TypedAddressErrors.dpr(154,10) E2008: Incompatible types
+TypedAddressErrors.dpr(160,10) E2008: Incompatible types
+TypedAddressErrors.dpr(161,10) E2010: Incompatible types: 'Pointer' and 'PByte'
+TypedAddressErrors.dpr(162,11) E2033: Types of actual and formal var parameters must be identical: Pointer and Pointer
+TypedAddressErrors.dpr(164,9) E2008: Incompatible types
+TypedAddressErrors.dpr(167,9) E2010: Incompatible types: 'PByte' and 'Pointer'
+TypedAddressErrors.dpr(183,9) E2008: Incompatible types
+TypedAddressErrors.dpr(184,15) E2010: Incompatible types: 'PByte' and 'Pointer'

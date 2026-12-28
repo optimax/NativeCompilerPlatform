@@ -1,0 +1,41 @@
+AssignmentAfterBracketCommaErrorCount.dpr(15,13) E2029: ',' or ')' expected but ']' found
+AssignmentAfterBracketCommaErrorCount.dpr(15,21) E2014: Statement expected, but expression of type 'Char' found
+AssignmentAfterBracketCommaErrorCount.dpr(18,13) E2029: ',' or ')' expected but ']' found
+AssignmentAfterBracketCommaErrorCount.dpr(18,21) E2014: Statement expected, but expression of type 'Char' found
+AssignmentAfterBracketCommaErrorCount.dpr(21,13) E2029: ',' or ')' expected but ']' found
+AssignmentAfterBracketCommaErrorCount.dpr(21,21) E2014: Statement expected, but expression of type 'Char' found
+AssignmentAfterBracketCommaErrorCount.dpr(24,13) E2029: ',' or ')' expected but ']' found
+AssignmentAfterBracketCommaErrorCount.dpr(24,21) E2014: Statement expected, but expression of type 'Char' found
+AssignmentAfterBracketCommaErrorCount.dpr(27,13) E2029: ',' or ')' expected but ']' found
+AssignmentAfterBracketCommaErrorCount.dpr(27,21) E2014: Statement expected, but expression of type 'Char' found
+AssignmentAfterBracketCommaErrorCount.dpr(30,13) E2029: ',' or ')' expected but ']' found
+AssignmentAfterBracketCommaErrorCount.dpr(30,21) E2014: Statement expected, but expression of type 'Char' found
+AssignmentAfterBracketCommaErrorCount.dpr(33,13) E2029: ',' or ')' expected but ']' found
+AssignmentAfterBracketCommaErrorCount.dpr(33,21) E2014: Statement expected, but expression of type 'Char' found
+AssignmentAfterBracketCommaErrorCount.dpr(36,13) E2029: ',' or ')' expected but ']' found
+AssignmentAfterBracketCommaErrorCount.dpr(36,21) E2014: Statement expected, but expression of type 'Char' found
+AssignmentAfterBracketCommaErrorCount.dpr(39,13) E2029: ',' or ')' expected but ']' found
+AssignmentAfterBracketCommaErrorCount.dpr(39,21) E2014: Statement expected, but expression of type 'Char' found
+AssignmentAfterBracketCommaErrorCount.dpr(42,13) E2029: ',' or ')' expected but ']' found
+AssignmentAfterBracketCommaErrorCount.dpr(42,21) E2014: Statement expected, but expression of type 'Char' found
+AssignmentAfterBracketCommaErrorCount.dpr(45,13) E2029: ',' or ')' expected but ']' found
+AssignmentAfterBracketCommaErrorCount.dpr(45,21) E2014: Statement expected, but expression of type 'Char' found
+AssignmentAfterBracketCommaErrorCount.dpr(48,13) E2029: ',' or ')' expected but ']' found
+AssignmentAfterBracketCommaErrorCount.dpr(48,21) E2014: Statement expected, but expression of type 'Char' found
+AssignmentAfterBracketCommaErrorCount.dpr(51,13) E2029: ',' or ')' expected but ']' found
+AssignmentAfterBracketCommaErrorCount.dpr(51,21) E2014: Statement expected, but expression of type 'Char' found
+AssignmentAfterBracketCommaErrorCount.dpr(54,13) E2029: ',' or ')' expected but ']' found
+AssignmentAfterBracketCommaErrorCount.dpr(54,21) E2014: Statement expected, but expression of type 'Char' found
+AssignmentAfterBracketCommaErrorCount.dpr(57,13) E2029: ',' or ')' expected but ']' found
+AssignmentAfterBracketCommaErrorCount.dpr(57,21) E2014: Statement expected, but expression of type 'Char' found
+AssignmentAfterBracketCommaErrorCount.dpr(60,13) E2029: ',' or ')' expected but ']' found
+AssignmentAfterBracketCommaErrorCount.dpr(60,21) E2014: Statement expected, but expression of type 'Char' found
+AssignmentAfterBracketCommaErrorCount.dpr(63,13) E2029: ',' or ')' expected but ']' found
+AssignmentAfterBracketCommaErrorCount.dpr(63,21) E2014: Statement expected, but expression of type 'Char' found
+AssignmentAfterBracketCommaErrorCount.dpr(66,13) E2029: ',' or ')' expected but ']' found
+AssignmentAfterBracketCommaErrorCount.dpr(66,21) E2014: Statement expected, but expression of type 'Char' found
+AssignmentAfterBracketCommaErrorCount.dpr(69,13) E2029: ',' or ')' expected but ']' found
+AssignmentAfterBracketCommaErrorCount.dpr(69,21) E2014: Statement expected, but expression of type 'Char' found
+AssignmentAfterBracketCommaErrorCount.dpr(72,13) E2029: ',' or ')' expected but ']' found
+AssignmentAfterBracketCommaErrorCount.dpr(72,21) E2014: Statement expected, but expression of type 'Char' found
+AssignmentAfterBracketCommaErrorCount.dpr(75,13) E2226: Compilation terminated; too many errors

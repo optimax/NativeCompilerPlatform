@@ -1,0 +1,8 @@
+ConstantTypeArgumentErrors.dpr(24,9) E2532: Couldn't infer generic type argument from different argument types for method 'Two'
+ConstantTypeArgumentErrors.dpr(25,9) E2532: Couldn't infer generic type argument from different argument types for method 'Two'
+ConstantTypeArgumentErrors.dpr(26,9) E2532: Couldn't infer generic type argument from different argument types for method 'Two'
+ConstantTypeArgumentErrors.dpr(27,9) E2532: Couldn't infer generic type argument from different argument types for method 'Two'
+ConstantTypeArgumentErrors.dpr(28,9) E2532: Couldn't infer generic type argument from different argument types for method 'Two'
+ConstantTypeArgumentErrors.dpr(29,9) E2532: Couldn't infer generic type argument from different argument types for method 'Two'
+ConstantTypeArgumentErrors.dpr(30,9) E2532: Couldn't infer generic type argument from different argument types for method 'Three'
+ConstantTypeArgumentErrors.dpr(31,9) E2532: Couldn't infer generic type argument from different argument types for method 'Three'

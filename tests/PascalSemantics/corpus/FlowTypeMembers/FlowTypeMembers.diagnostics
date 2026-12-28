@@ -1,0 +1,14 @@
+FlowTypeMembers.dpr(23,19) H2164: Variable 'R' is declared but never used in 'Q1'
+FlowTypeMembers.dpr(26,19) H2164: Variable 'R' is declared but never used in 'Q2'
+FlowTypeMembers.dpr(33,7) H2077: Value assigned to 'O' never used
+FlowTypeMembers.dpr(35,19) H2164: Variable 'R' is declared but never used in 'Q5'
+FlowTypeMembers.dpr(38,19) H2164: Variable 'A' is declared but never used in 'Q6'
+FlowTypeMembers.dpr(41,19) H2164: Variable 'I' is declared but never used in 'Q8'
+FlowTypeMembers.dpr(44,19) H2164: Variable 'I' is declared but never used in 'Q9'
+FlowTypeMembers.dpr(47,20) H2164: Variable 'S' is declared but never used in 'Q10'
+FlowTypeMembers.dpr(51,15) W1036: Variable 'C' might not have been initialized
+FlowTypeMembers.dpr(54,7) H2077: Value assigned to 'C' never used
+FlowTypeMembers.dpr(56,20) H2164: Variable 'R' is declared but never used in 'Q14'
+FlowTypeMembers.dpr(60,7) H2077: Value assigned to 'I' never used
+FlowTypeMembers.dpr(63,34) H2077: Value assigned to 'I' never used
+FlowTypeMembers.dpr(65,20) H2164: Variable 'C' is declared but never used in 'Q17'

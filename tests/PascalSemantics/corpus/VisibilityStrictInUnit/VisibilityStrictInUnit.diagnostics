@@ -1,0 +1,9 @@
+StrictUnit.pas(47,3) E2003: Undeclared identifier: 'FStrict'
+StrictUnit.pas(49,8) E2361: Cannot access private symbol TBase.FStrict
+StrictUnit.pas(50,9) E2362: Cannot access protected symbol TBase.FStrictProtected
+StrictUnit.pas(61,13) E2003: Undeclared identifier: 'FStrict'
+StrictUnit.pas(62,13) E2003: Undeclared identifier: 'FStrictProtected'
+StrictUnit.pas(63,9) E2362: Cannot access protected symbol TBase.ClassStrict
+StrictUnit.pas(70,13) E2003: Undeclared identifier: 'FStrict'
+StrictUnit.pas(71,5) E2362: Cannot access protected symbol TBase.FStrictProtected
+VisibilityStrictInUnit.dpr(9,3) F2063: Could not compile used unit 'StrictUnit.pas'

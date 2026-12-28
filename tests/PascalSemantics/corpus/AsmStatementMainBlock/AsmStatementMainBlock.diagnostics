@@ -1,0 +1,2 @@
+AsmStatementMainBlock.dpr(15,5) E1025: Unsupported language feature: 'ASM'
+AsmStatementMainBlock.dpr(17,8) W1011: Text after final 'END.' - ignored by compiler

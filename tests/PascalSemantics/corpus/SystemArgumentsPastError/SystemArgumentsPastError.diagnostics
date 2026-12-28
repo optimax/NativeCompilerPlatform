@@ -1,0 +1,84 @@
+SystemArgumentsPastError.dpr(44,20) E2008: Incompatible types
+SystemArgumentsPastError.dpr(46,5) E2008: Incompatible types
+SystemArgumentsPastError.dpr(47,5) E2003: Undeclared identifier: 'Missing2'
+SystemArgumentsPastError.dpr(49,5) E2003: Undeclared identifier: 'Missing3'
+SystemArgumentsPastError.dpr(50,5) E2008: Incompatible types
+SystemArgumentsPastError.dpr(51,13) E2003: Undeclared identifier: 'Missing4'
+SystemArgumentsPastError.dpr(52,5) E2008: Incompatible types
+SystemArgumentsPastError.dpr(54,13) E2008: Incompatible types
+SystemArgumentsPastError.dpr(57,7) E2064: Left side cannot be assigned to
+SystemArgumentsPastError.dpr(58,5) E2003: Undeclared identifier: 'Missing5'
+SystemArgumentsPastError.dpr(59,13) E2008: Incompatible types
+SystemArgumentsPastError.dpr(60,5) E2003: Undeclared identifier: 'Missing9'
+SystemArgumentsPastError.dpr(61,11) E2054: Illegal type in Write/Writeln statement
+SystemArgumentsPastError.dpr(62,5) E2003: Undeclared identifier: 'Missing15'
+SystemArgumentsPastError.dpr(63,5) E2054: Illegal type in Write/Writeln statement
+SystemArgumentsPastError.dpr(64,11) E2003: Undeclared identifier: 'Missing16'
+SystemArgumentsPastError.dpr(65,5) E2054: Illegal type in Write/Writeln statement
+SystemArgumentsPastError.dpr(66,12) E2003: Undeclared identifier: 'Missing18'
+SystemArgumentsPastError.dpr(67,6) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+SystemArgumentsPastError.dpr(69,5) E2008: Incompatible types
+SystemArgumentsPastError.dpr(70,5) E2003: Undeclared identifier: 'Missing22'
+SystemArgumentsPastError.dpr(72,5) E2008: Incompatible types
+SystemArgumentsPastError.dpr(73,5) E2003: Undeclared identifier: 'Missing23'
+SystemArgumentsPastError.dpr(75,5) E2003: Undeclared identifier: 'Missing24'
+SystemArgumentsPastError.dpr(76,5) E2008: Incompatible types
+SystemArgumentsPastError.dpr(77,10) E2003: Undeclared identifier: 'Missing25'
+SystemArgumentsPastError.dpr(78,5) E2008: Incompatible types
+SystemArgumentsPastError.dpr(80,10) E2003: Undeclared identifier: 'Missing26'
+SystemArgumentsPastError.dpr(81,5) E2008: Incompatible types
+SystemArgumentsPastError.dpr(84,5) E2003: Undeclared identifier: 'Missing27'
+SystemArgumentsPastError.dpr(85,5) E2008: Incompatible types
+SystemArgumentsPastError.dpr(86,7) E2003: Undeclared identifier: 'Missing28'
+SystemArgumentsPastError.dpr(87,5) E2008: Incompatible types
+SystemArgumentsPastError.dpr(89,5) E2003: Undeclared identifier: 'Missing29'
+SystemArgumentsPastError.dpr(91,5) E2003: Undeclared identifier: 'Missing30'
+SystemArgumentsPastError.dpr(96,7) E2064: Left side cannot be assigned to
+SystemArgumentsPastError.dpr(97,7) E2015: Operator not applicable to this operand type
+SystemArgumentsPastError.dpr(101,7) E2001: Ordinal type required
+SystemArgumentsPastError.dpr(103,7) E2064: Left side cannot be assigned to
+SystemArgumentsPastError.dpr(104,7) E2064: Left side cannot be assigned to
+SystemArgumentsPastError.dpr(106,5) E2064: Left side cannot be assigned to
+SystemArgumentsPastError.dpr(108,5) E2064: Left side cannot be assigned to
+SystemArgumentsPastError.dpr(110,5) E2015: Operator not applicable to this operand type
+SystemArgumentsPastError.dpr(112,5) E2001: Ordinal type required
+SystemArgumentsPastError.dpr(114,5) E2015: Operator not applicable to this operand type
+SystemArgumentsPastError.dpr(116,5) E2008: Incompatible types
+SystemArgumentsPastError.dpr(117,7) E2064: Left side cannot be assigned to
+SystemArgumentsPastError.dpr(120,5) E2008: Incompatible types
+SystemArgumentsPastError.dpr(122,5) E2008: Incompatible types
+SystemArgumentsPastError.dpr(124,5) E2008: Incompatible types
+SystemArgumentsPastError.dpr(129,8) E2010: Incompatible types: 'string' and 'array of Integer'
+SystemArgumentsPastError.dpr(130,23) E2008: Incompatible types
+SystemArgumentsPastError.dpr(132,16) E2008: Incompatible types
+SystemArgumentsPastError.dpr(133,16) E2008: Incompatible types
+SystemArgumentsPastError.dpr(134,13) E2008: Incompatible types
+SystemArgumentsPastError.dpr(136,8) E2035: Not enough actual parameters
+SystemArgumentsPastError.dpr(139,13) E2008: Incompatible types
+SystemArgumentsPastError.dpr(142,5) E2008: Incompatible types
+SystemArgumentsPastError.dpr(144,5) E2008: Incompatible types
+SystemArgumentsPastError.dpr(145,13) E2008: Incompatible types
+SystemArgumentsPastError.dpr(150,13) E2008: Incompatible types
+SystemArgumentsPastError.dpr(151,10) E2008: Incompatible types
+SystemArgumentsPastError.dpr(152,3) E2197: Constant object cannot be passed as var parameter
+SystemArgumentsPastError.dpr(154,16) E2008: Incompatible types
+SystemArgumentsPastError.dpr(155,10) E2008: Incompatible types
+SystemArgumentsPastError.dpr(158,15) E2008: Incompatible types
+SystemArgumentsPastError.dpr(162,5) E2197: Constant object cannot be passed as var parameter
+SystemArgumentsPastError.dpr(166,5) E2197: Constant object cannot be passed as var parameter
+SystemArgumentsPastError.dpr(170,5) E2197: Constant object cannot be passed as var parameter
+SystemArgumentsPastError.dpr(175,13) E2008: Incompatible types
+SystemArgumentsPastError.dpr(176,15) E2008: Incompatible types
+SystemArgumentsPastError.dpr(177,18) E2008: Incompatible types
+SystemArgumentsPastError.dpr(178,3) E2197: Constant object cannot be passed as var parameter
+SystemArgumentsPastError.dpr(181,5) E2008: Incompatible types
+SystemArgumentsPastError.dpr(183,5) E2008: Incompatible types
+SystemArgumentsPastError.dpr(185,5) E2008: Incompatible types
+SystemArgumentsPastError.dpr(186,15) E2010: Incompatible types: 'Char' and 'array of Integer'
+SystemArgumentsPastError.dpr(190,17) E2010: Incompatible types: 'Literal list' and 'array of Integer'
+SystemArgumentsPastError.dpr(195,5) E2197: Constant object cannot be passed as var parameter
+SystemArgumentsPastError.dpr(199,5) E2197: Constant object cannot be passed as var parameter
+SystemArgumentsPastError.dpr(204,8) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+SystemArgumentsPastError.dpr(205,8) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+SystemArgumentsPastError.dpr(206,8) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+SystemArgumentsPastError.dpr(207,8) E2250: There is no overloaded version of 'Pos' that can be called with these arguments

@@ -1,0 +1,8 @@
+RecordClassVarOtherDirectiveImplemented.dpr(10,28) E2379: Virtual methods not allowed in record types
+RecordClassVarOtherDirectiveImplemented.dpr(10,44) E2029: ',' or ':' expected but ';' found
+RecordClassVarOtherDirectiveImplemented.dpr(12,11) E2003: Undeclared identifier: 'TR'
+RecordClassVarOtherDirectiveImplemented.dpr(13,1) E2029: 'END' expected but 'BEGIN' found
+RecordClassVarOtherDirectiveImplemented.dpr(14,4) E2029: '.' expected but ';' found
+RecordClassVarOtherDirectiveImplemented.dpr(16,14) E2003: Undeclared identifier: 'B'
+RecordClassVarOtherDirectiveImplemented.dpr(10,25) E2065: Unsatisfied forward or external declaration: 'TR.A'
+RecordClassVarOtherDirectiveImplemented.dpr(10,78) E2065: Unsatisfied forward or external declaration: ':TR.:1.B'

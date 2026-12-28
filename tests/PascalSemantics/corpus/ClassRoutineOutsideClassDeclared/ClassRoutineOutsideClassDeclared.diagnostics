@@ -1,0 +1,5 @@
+ClassRoutineOutsideClassDeclared.dpr(17,17) E2004: Identifier redeclared: 'K'
+ClassRoutineOutsideClassDeclared.dpr(21,17) E2004: Identifier redeclared: 'Done'
+ClassRoutineOutsideClassDeclared.dpr(25,17) E2267: Previous declaration of 'Later' was not marked with the 'overload' directive
+ClassRoutineOutsideClassDeclared.dpr(29,16) E2003: Undeclared identifier: 'WriteLn'
+ClassRoutineOutsideClassDeclared.dpr(40,8) E2010: Incompatible types: 'Integer' and 'Char'

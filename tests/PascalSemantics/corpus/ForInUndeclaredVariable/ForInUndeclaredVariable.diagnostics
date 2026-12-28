@@ -1,0 +1,44 @@
+ForInUndeclaredVariable.dpr(21,7) E2003: Undeclared identifier: 'Gone'
+ForInUndeclaredVariable.dpr(21,7) W1019: For loop control variable must be simple local variable
+ForInUndeclaredVariable.dpr(21,12) E2029: ':=' expected but identifier 'X' found
+ForInUndeclaredVariable.dpr(24,1) E2029: Expression expected but 'END' found
+ForInUndeclaredVariable.dpr(30,7) E2003: Undeclared identifier: 'Gone'
+ForInUndeclaredVariable.dpr(30,7) W1019: For loop control variable must be simple local variable
+ForInUndeclaredVariable.dpr(30,12) E2029: ':=' expected but identifier 'X' found
+ForInUndeclaredVariable.dpr(33,3) E2029: Expression expected but 'BEGIN' found
+ForInUndeclaredVariable.dpr(34,10) E2010: Incompatible types: 'Integer' and 'Char'
+ForInUndeclaredVariable.dpr(36,8) E2010: Incompatible types: 'Integer' and 'Char'
+ForInUndeclaredVariable.dpr(43,7) E2003: Undeclared identifier: 'Gone'
+ForInUndeclaredVariable.dpr(43,7) W1019: For loop control variable must be simple local variable
+ForInUndeclaredVariable.dpr(43,12) E2029: ':=' expected but identifier 'X' found
+ForInUndeclaredVariable.dpr(45,19) E2010: Incompatible types: 'Integer' and 'Char'
+ForInUndeclaredVariable.dpr(48,10) E2010: Incompatible types: 'Integer' and 'Char'
+ForInUndeclaredVariable.dpr(50,8) E2010: Incompatible types: 'Integer' and 'Char'
+ForInUndeclaredVariable.dpr(56,7) E2003: Undeclared identifier: 'Gone'
+ForInUndeclaredVariable.dpr(56,7) W1019: For loop control variable must be simple local variable
+ForInUndeclaredVariable.dpr(56,12) E2029: ':=' expected but identifier 'X' found
+ForInUndeclaredVariable.dpr(59,13) E2010: Incompatible types: 'Integer' and 'Char'
+ForInUndeclaredVariable.dpr(60,6) E2029: 'DO' expected but ';' found
+ForInUndeclaredVariable.dpr(63,10) E2010: Incompatible types: 'Integer' and 'Char'
+ForInUndeclaredVariable.dpr(70,7) E2003: Undeclared identifier: 'Gone'
+ForInUndeclaredVariable.dpr(70,7) W1019: For loop control variable must be simple local variable
+ForInUndeclaredVariable.dpr(70,12) E2029: ':=' expected but identifier 'X' found
+ForInUndeclaredVariable.dpr(72,12) E2010: Incompatible types: 'Integer' and 'Char'
+ForInUndeclaredVariable.dpr(72,28) E2029: 'DO' expected but ';' found
+ForInUndeclaredVariable.dpr(79,7) E2003: Undeclared identifier: 'Gone'
+ForInUndeclaredVariable.dpr(79,7) W1019: For loop control variable must be simple local variable
+ForInUndeclaredVariable.dpr(79,12) E2029: ':=' expected but identifier 'X' found
+ForInUndeclaredVariable.dpr(82,10) E2010: Incompatible types: 'Integer' and 'Char'
+ForInUndeclaredVariable.dpr(83,10) E2029: 'DO' expected but ';' found
+ForInUndeclaredVariable.dpr(86,10) E2010: Incompatible types: 'Integer' and 'Char'
+ForInUndeclaredVariable.dpr(88,8) E2010: Incompatible types: 'Integer' and 'Char'
+ForInUndeclaredVariable.dpr(94,7) E2003: Undeclared identifier: 'Gone'
+ForInUndeclaredVariable.dpr(94,7) W1019: For loop control variable must be simple local variable
+ForInUndeclaredVariable.dpr(94,12) E2029: ':=' expected but identifier 'X' found
+ForInUndeclaredVariable.dpr(96,10) E2029: 'DO' expected but ';' found
+ForInUndeclaredVariable.dpr(103,7) E2003: Undeclared identifier: 'Gone'
+ForInUndeclaredVariable.dpr(103,7) W1019: For loop control variable must be simple local variable
+ForInUndeclaredVariable.dpr(103,12) E2029: ':=' expected but identifier 'X' found
+ForInUndeclaredVariable.dpr(105,8) E2018: Record, object or class type required
+ForInUndeclaredVariable.dpr(106,10) E2010: Incompatible types: 'Integer' and 'Char'
+ForInUndeclaredVariable.dpr(111,8) E2010: Incompatible types: 'Integer' and 'Char'

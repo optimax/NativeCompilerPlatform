@@ -1,0 +1,13 @@
+OrdinalObjectCastErrors.dpr(58,9) E2089: Invalid typecast
+OrdinalObjectCastErrors.dpr(59,9) E2089: Invalid typecast
+OrdinalObjectCastErrors.dpr(60,10) E2089: Invalid typecast
+OrdinalObjectCastErrors.dpr(61,8) E2089: Invalid typecast
+OrdinalObjectCastErrors.dpr(69,3) E2064: Left side cannot be assigned to
+OrdinalObjectCastErrors.dpr(70,3) E2064: Left side cannot be assigned to
+OrdinalObjectCastErrors.dpr(71,3) E2064: Left side cannot be assigned to
+OrdinalObjectCastErrors.dpr(72,3) E2064: Left side cannot be assigned to
+OrdinalObjectCastErrors.dpr(73,3) E2064: Left side cannot be assigned to
+OrdinalObjectCastErrors.dpr(74,7) E2064: Left side cannot be assigned to
+OrdinalObjectCastErrors.dpr(75,10) E2197: Constant object cannot be passed as var parameter
+OrdinalObjectCastErrors.dpr(76,10) E2197: Constant object cannot be passed as var parameter
+OrdinalObjectCastErrors.dpr(77,3) E2064: Left side cannot be assigned to

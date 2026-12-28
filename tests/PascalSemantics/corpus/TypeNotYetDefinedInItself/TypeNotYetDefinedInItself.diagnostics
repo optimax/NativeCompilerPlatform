@@ -1,0 +1,12 @@
+TypeNotYetDefinedInItself.dpr(9,18) E2086: Type 'TA' is not yet completely defined
+TypeNotYetDefinedInItself.dpr(11,8) E2086: Type 'TB' is not yet completely defined
+TypeNotYetDefinedInItself.dpr(12,8) E2086: Type 'TB' is not yet completely defined
+TypeNotYetDefinedInItself.dpr(14,21) E2086: Type 'TC' is not yet completely defined
+TypeNotYetDefinedInItself.dpr(15,23) E2086: Type 'TD' is not yet completely defined
+TypeNotYetDefinedInItself.dpr(16,17) E2086: Type 'TE' is not yet completely defined
+TypeNotYetDefinedInItself.dpr(17,15) E2086: Type 'TF' is not yet completely defined
+TypeNotYetDefinedInItself.dpr(18,18) E2086: Type 'TG' is not yet completely defined
+TypeNotYetDefinedInItself.dpr(19,33) E2086: Type 'TH' is not yet completely defined
+TypeNotYetDefinedInItself.dpr(20,38) E2086: Type 'TI' is not yet completely defined
+TypeNotYetDefinedInItself.dpr(40,8) E2010: Incompatible types: 'Integer' and 'Char'
+TypeNotYetDefinedInItself.dpr(41,8) E2010: Incompatible types: 'Integer' and 'Char'

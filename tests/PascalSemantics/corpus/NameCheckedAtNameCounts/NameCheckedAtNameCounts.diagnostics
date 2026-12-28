@@ -1,0 +1,16 @@
+NameCheckedAtNameCounts.dpr(23,23) E2029: ')' expected but ',' found
+NameCheckedAtNameCounts.dpr(26,18) E2029: ')' expected but ',' found
+NameCheckedAtNameCounts.dpr(29,15) E2029: ')' expected but ',' found
+NameCheckedAtNameCounts.dpr(32,29) E2029: ')' expected but ',' found
+NameCheckedAtNameCounts.dpr(35,23) E2029: ')' expected but ',' found
+NameCheckedAtNameCounts.dpr(38,20) E2029: ')' expected but ',' found
+NameCheckedAtNameCounts.dpr(41,18) E2029: ')' expected but ',' found
+NameCheckedAtNameCounts.dpr(44,26) E2029: ')' expected but ',' found
+NameCheckedAtNameCounts.dpr(47,34) E2029: ')' expected but ',' found
+NameCheckedAtNameCounts.dpr(50,19) E2029: ')' expected but ',' found
+NameCheckedAtNameCounts.dpr(53,17) E2029: ')' expected but ',' found
+NameCheckedAtNameCounts.dpr(56,24) E2029: ')' expected but ',' found
+NameCheckedAtNameCounts.dpr(59,21) E2029: ')' expected but ',' found
+NameCheckedAtNameCounts.dpr(62,27) E2029: ')' expected but ',' found
+NameCheckedAtNameCounts.dpr(65,13) E2029: ')' expected but ',' found
+NameCheckedAtNameCounts.dpr(65,15) E2226: Compilation terminated; too many errors

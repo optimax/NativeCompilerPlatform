@@ -1,0 +1,9 @@
+ExtraArgumentIfName.dpr(17,14) E2029: ')' expected but ',' found
+ExtraArgumentIfName.dpr(17,25) E2012: Type of expression must be BOOLEAN
+ExtraArgumentIfName.dpr(25,3) E2003: Undeclared identifier: 'J'
+ExtraArgumentIfName.dpr(28,11) E2070: Unknown directive: 'After'
+ExtraArgumentIfName.dpr(30,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentIfName.dpr(34,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentIfName.dpr(35,4) E2671: Record, object, class type, or type helper required
+ExtraArgumentIfName.dpr(37,1) E2029: 'END' expected but end of file found
+ExtraArgumentIfName.dpr(37,1) E2029: ';' expected but end of file found

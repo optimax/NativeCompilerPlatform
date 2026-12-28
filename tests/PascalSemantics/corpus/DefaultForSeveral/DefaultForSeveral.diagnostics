@@ -1,0 +1,6 @@
+DefaultForSeveral.dpr(10,26) E2237: Parameter 'Y' not allowed here due to default value
+DefaultForSeveral.dpr(13,19) E2237: Parameter 'C' not allowed here due to default value
+DefaultForSeveral.dpr(17,34) E2237: Parameter 'T' not allowed here due to default value
+DefaultForSeveral.dpr(21,20) E2237: Parameter 'B' not allowed here due to default value
+DefaultForSeveral.dpr(25,17) E2239: Default parameter 'A' must be by-value or const
+DefaultForSeveral.dpr(33,27) E2237: Parameter 'Y' not allowed here due to default value

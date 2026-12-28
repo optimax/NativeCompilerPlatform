@@ -1,0 +1,66 @@
+ExtraArgumentClosersFirst.dpr(25,18) E2029: ')' expected but ',' found
+ExtraArgumentClosersFirst.dpr(26,5) E2066: Missing operator or semicolon
+ExtraArgumentClosersFirst.dpr(29,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentClosersFirst.dpr(34,17) E2029: ')' expected but ',' found
+ExtraArgumentClosersFirst.dpr(35,5) E2066: Missing operator or semicolon
+ExtraArgumentClosersFirst.dpr(38,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentClosersFirst.dpr(43,20) E2029: ')' expected but ',' found
+ExtraArgumentClosersFirst.dpr(44,5) E2066: Missing operator or semicolon
+ExtraArgumentClosersFirst.dpr(48,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentClosersFirst.dpr(53,20) E2029: ')' expected but ',' found
+ExtraArgumentClosersFirst.dpr(54,5) E2066: Missing operator or semicolon
+ExtraArgumentClosersFirst.dpr(55,5) E2029: ')' expected but ']' found
+ExtraArgumentClosersFirst.dpr(58,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentClosersFirst.dpr(63,19) E2029: ')' expected but ',' found
+ExtraArgumentClosersFirst.dpr(64,5) E2066: Missing operator or semicolon
+ExtraArgumentClosersFirst.dpr(65,5) E2029: ',' or ')' expected but ']' found
+ExtraArgumentClosersFirst.dpr(68,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentClosersFirst.dpr(73,20) E2029: ')' expected but ',' found
+ExtraArgumentClosersFirst.dpr(74,5) E2066: Missing operator or semicolon
+ExtraArgumentClosersFirst.dpr(78,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentClosersFirst.dpr(83,21) E2029: ')' expected but ',' found
+ExtraArgumentClosersFirst.dpr(84,5) E2066: Missing operator or semicolon
+ExtraArgumentClosersFirst.dpr(88,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentClosersFirst.dpr(93,20) E2029: ')' expected but ',' found
+ExtraArgumentClosersFirst.dpr(94,5) E2066: Missing operator or semicolon
+ExtraArgumentClosersFirst.dpr(97,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentClosersFirst.dpr(102,20) E2029: ')' expected but ',' found
+ExtraArgumentClosersFirst.dpr(103,5) E2066: Missing operator or semicolon
+ExtraArgumentClosersFirst.dpr(104,5) E2029: ')' expected but ']' found
+ExtraArgumentClosersFirst.dpr(105,5) E2066: Missing operator or semicolon
+ExtraArgumentClosersFirst.dpr(106,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentClosersFirst.dpr(111,20) E2029: ')' expected but ',' found
+ExtraArgumentClosersFirst.dpr(112,5) E2066: Missing operator or semicolon
+ExtraArgumentClosersFirst.dpr(113,5) E2029: ')' expected but ']' found
+ExtraArgumentClosersFirst.dpr(115,5) E2066: Missing operator or semicolon
+ExtraArgumentClosersFirst.dpr(116,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentClosersFirst.dpr(121,19) E2029: ')' expected but ',' found
+ExtraArgumentClosersFirst.dpr(122,5) E2066: Missing operator or semicolon
+ExtraArgumentClosersFirst.dpr(123,5) E2029: ',' or ')' expected but ']' found
+ExtraArgumentClosersFirst.dpr(125,5) E2066: Missing operator or semicolon
+ExtraArgumentClosersFirst.dpr(126,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentClosersFirst.dpr(131,18) E2029: ')' expected but ',' found
+ExtraArgumentClosersFirst.dpr(132,5) E2066: Missing operator or semicolon
+ExtraArgumentClosersFirst.dpr(133,5) E2029: ')' expected but ']' found
+ExtraArgumentClosersFirst.dpr(141,18) E2029: ')' expected but ',' found
+ExtraArgumentClosersFirst.dpr(142,5) E2029: ']' expected but identifier 'I' found
+ExtraArgumentClosersFirst.dpr(143,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentClosersFirst.dpr(150,18) E2029: ')' expected but ',' found
+ExtraArgumentClosersFirst.dpr(151,5) E2066: Missing operator or semicolon
+ExtraArgumentClosersFirst.dpr(153,5) E2010: Incompatible types: 'string' and 'Integer'
+ExtraArgumentClosersFirst.dpr(154,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentClosersFirst.dpr(159,18) E2029: ')' expected but ',' found
+ExtraArgumentClosersFirst.dpr(160,5) E2066: Missing operator or semicolon
+ExtraArgumentClosersFirst.dpr(161,5) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentClosersFirst.dpr(163,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentClosersFirst.dpr(169,20) E2029: ')' expected but ',' found
+ExtraArgumentClosersFirst.dpr(170,7) E2066: Missing operator or semicolon
+ExtraArgumentClosersFirst.dpr(173,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentClosersFirst.dpr(179,20) E2029: ')' expected but ',' found
+ExtraArgumentClosersFirst.dpr(180,7) E2066: Missing operator or semicolon
+ExtraArgumentClosersFirst.dpr(183,10) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentClosersFirst.dpr(184,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentClosersFirst.dpr(190,20) E2029: ')' expected but ',' found
+ExtraArgumentClosersFirst.dpr(191,7) E2066: Missing operator or semicolon
+ExtraArgumentClosersFirst.dpr(194,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentClosersFirst.dpr(201,8) E2010: Incompatible types: 'Integer' and 'Char'

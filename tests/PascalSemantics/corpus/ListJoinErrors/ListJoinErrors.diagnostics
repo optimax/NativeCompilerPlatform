@@ -1,0 +1,25 @@
+ListJoinErrors.dpr(15,19) E2015: Operator not applicable to this operand type
+ListJoinErrors.dpr(16,15) E2010: Incompatible types: 'TInts' and 'Set'
+ListJoinErrors.dpr(17,22) E2010: Incompatible types: 'Integer' and 'Char'
+ListJoinErrors.dpr(32,8) E2010: Incompatible types: 'TInts' and 'Set'
+ListJoinErrors.dpr(36,15) E2015: Operator not applicable to this operand type
+ListJoinErrors.dpr(37,15) E2015: Operator not applicable to this operand type
+ListJoinErrors.dpr(38,15) E2010: Incompatible types: 'Integer' and 'Char'
+ListJoinErrors.dpr(39,9) E2010: Incompatible types: 'Integer' and 'Char'
+ListJoinErrors.dpr(40,8) E2010: Incompatible types: 'TArray<Integer>' and 'Set'
+ListJoinErrors.dpr(41,8) E2008: Incompatible types
+ListJoinErrors.dpr(42,18) E2015: Operator not applicable to this operand type
+ListJoinErrors.dpr(43,18) E2015: Operator not applicable to this operand type
+ListJoinErrors.dpr(44,9) E2010: Incompatible types: 'array[0..1] of Integer' and 'Set'
+ListJoinErrors.dpr(45,9) E2010: Incompatible types: 'Integer' and 'Char'
+ListJoinErrors.dpr(46,15) E2010: Incompatible types: 'Integer' and 'Pointer'
+ListJoinErrors.dpr(47,8) E2010: Incompatible types: 'TInts' and 'Set'
+ListJoinErrors.dpr(48,8) E2010: Incompatible types: 'TInts' and 'Set'
+ListJoinErrors.dpr(49,12) E2015: Operator not applicable to this operand type
+ListJoinErrors.dpr(50,14) E2015: Operator not applicable to this operand type
+ListJoinErrors.dpr(51,10) E2008: Incompatible types
+ListJoinErrors.dpr(52,8) E2010: Incompatible types: 'TInts' and 'Set'
+ListJoinErrors.dpr(53,12) E2015: Operator not applicable to this operand type
+ListJoinErrors.dpr(54,8) E2010: Incompatible types: 'Integer' and 'Char'
+ListJoinErrors.dpr(55,8) E2010: Incompatible types: 'TInts' and 'Set'
+ListJoinErrors.dpr(56,23) E2015: Operator not applicable to this operand type

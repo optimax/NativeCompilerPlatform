@@ -1,0 +1,204 @@
+Unit
+  unit
+  QualifiedName(Corpus . Types)
+  ;
+  InterfaceSection
+    interface
+    UsesClause(uses UsesItem(QualifiedName(System . Classes)) ;)
+    TypeSection
+      type
+      TypeDeclaration
+        TSuit
+        =
+        EnumType(( EnumMember(Clubs) , EnumMember(Diamonds) , EnumMember(Hearts) , EnumMember(Spades) ))
+        ;
+      TypeDeclaration
+        TLevel
+        =
+        EnumType(( EnumMember(Low = 1) , EnumMember(Middle = 5) , EnumMember(High = 10) ))
+        ;
+      TypeDeclaration(TRedSuit = SubrangeType(Diamonds .. Hearts) ;)
+      TypeDeclaration(TPercent = SubrangeType(0 .. 100) ;)
+      TypeDeclaration(TLetter = SubrangeType('A' .. 'Z') ;)
+      TypeDeclaration(TOffset = SubrangeType(Unary(- 128) .. 127) ;)
+      TypeDeclaration
+        TWide
+        =
+        SubrangeType
+          Binary(Invocation(Low ArgumentList(( Integer ))) div 2)
+          ..
+          Binary(Invocation(High ArgumentList(( Integer ))) div 2)
+        ;
+      TypeDeclaration(TScoped = SubrangeType(QualifiedName(TSuit . Clubs) .. MemberAccess(TSuit . Hearts)) ;)
+      TypeDeclaration(TSuits = SetType(set of TSuit) ;)
+      TypeDeclaration(TBits = SetType(set of SubrangeType(0 .. 7)) ;)
+      TypeDeclaration(TChars = SetType(set of AnsiChar) ;)
+      TypeDeclaration(TInline = SetType(set of EnumType(( EnumMember(First) , EnumMember(Second) ))) ;)
+      TypeDeclaration(TMatrix = ArrayType(array [ SubrangeType(0 .. 2) , SubrangeType(0 .. 2) ] of Double) ;)
+      TypeDeclaration(TBoard = ArrayType(array [ TSuit , Boolean ] of Integer) ;)
+      TypeDeclaration(TPacked = ArrayType(packed array [ SubrangeType(1 .. 16) ] of Byte) ;)
+      TypeDeclaration(TNumbers = ArrayType(array of Integer) ;)
+      TypeDeclaration(TGrid = ArrayType(array of ArrayType(array of Char)) ;)
+      TypeDeclaration(TNames = GenericName(TArray TypeArgumentList(< StringType(string) >)) ;)
+      TypeDeclaration(TShort = StringType(string [ 31 ]) ;)
+      TypeDeclaration(TLatin = type CodePageType(AnsiString ( 1252 )) ;)
+      TypeDeclaration(TPath = type StringType(string) ;)
+      TypeDeclaration(TCount = type Integer ;)
+      TypeDeclaration(PCount = PointerType(^ TCount) ;)
+      TypeDeclaration(PPoint = PointerType(^ TPoint) ;)
+      TypeDeclaration(TData = FileType(file of Byte) ;)
+      TypeDeclaration(TRaw = FileType(file) ;)
+      TypeDeclaration
+        TNotify
+        =
+        ProceduralType(procedure ParameterList(( Parameter(Sender : TObject) )) of object)
+        ;
+      TypeDeclaration
+        TCompare
+        =
+        ProceduralType(function ParameterList(( Parameter(const A , B : Integer) )) : Integer)
+        ;
+      TypeDeclaration
+        TStdCall
+        =
+        ProceduralType
+          function
+          ParameterList(( Parameter(Handle : NativeUInt) ))
+          :
+          Boolean
+          RoutineDirective(; stdcall)
+        ;
+      TypeDeclaration(TMethodCall = ProceduralType(procedure of object RoutineDirective(; register)) ;)
+      TypeDeclaration
+        TFunc2
+        =
+        ProceduralType(reference to function ParameterList(( Parameter(const X : Double) )) : Double)
+        ;
+      TypeDeclaration(TProc2 = ProceduralType(reference to procedure) ;)
+      TypeDeclaration
+        TVarArgs
+        =
+        ProceduralType
+          function
+          ParameterList(( Parameter(Format : PAnsiChar) ))
+          :
+          Integer
+          RoutineDirective(; cdecl)
+          RoutineDirective(varargs)
+        ;
+      TypeDeclaration
+        TCdeclMethod
+        =
+        ProceduralType
+          procedure
+          ParameterList(( Parameter(Sender : TObject) ))
+          RoutineDirective(cdecl)
+          of
+          object
+        ;
+      TypeDeclaration
+        TStdCallMethod
+        =
+        ProceduralType
+          function
+          ParameterList(( Parameter(Handle : NativeUInt) ))
+          :
+          Boolean
+          RoutineDirective(stdcall)
+          of
+          object
+        ;
+      TypeDeclaration
+        TConventionsMethod
+        =
+        ProceduralType
+          procedure
+          RoutineDirective(cdecl)
+          RoutineDirective(stdcall)
+          of
+          object
+          RoutineDirective(; register)
+        ;
+      TypeDeclaration(TPoint = RecordType(record VarDeclaration(X , Y : Integer ;) end) ;)
+      TypeDeclaration
+        TPair
+        =
+        RecordType
+          packed
+          record
+          VarDeclaration(Key : StringType(string) ;)
+          VarDeclaration(Value : Variant)
+          end
+        ;
+      TypeDeclaration
+        TVector
+        =
+        RecordType(record VarDeclaration(Low , High : Int64 ;) end RecordAlignment(align 16))
+        ;
+      TypeDeclaration
+        TEntry
+        =
+        RecordType(record VarDeclaration(Next : Pointer ;) end RecordAlignment(align Parenthesized(( 16 ))))
+        ;
+      TypeDeclaration
+        TShape
+        =
+        RecordType
+          record
+          VarDeclaration(Name : StringType(string) ;)
+          VariantPart
+            case
+            Kind
+            :
+            Byte
+            of
+            Variant(0 : ( VarDeclaration(Radius : Double) ) ;)
+            Variant(1 : ( VarDeclaration(Width , Height : Double) ) ;)
+            Variant
+              2
+              :
+              (
+              VarDeclaration(Points : ArrayType(array [ SubrangeType(0 .. 3) ] of TPoint) ;)
+              VariantPart
+                case
+                Closed
+                :
+                Boolean
+                of
+                Variant(True : ( VarDeclaration(Area : Double) ) ;)
+                Variant(False : ( ))
+              )
+              ;
+          end
+        ;
+      TypeDeclaration
+        TWord
+        =
+        RecordType
+          record
+          VariantPart
+            case
+            Integer
+            of
+            Variant(0 : ( VarDeclaration(Value : Word) ) ;)
+            Variant(1 : ( VarDeclaration(Lo , Hi : Byte) ) ;)
+          end
+        ;
+      TypeDeclaration(TComponentClass = ClassOfType(class of TComponent) ;)
+      TypeDeclaration
+        TCounter
+        =
+        ClassType
+          object
+          VarDeclaration(Count : Integer ;)
+          RoutineDeclaration(RoutineHeading(procedure Reset ;))
+          end
+        ;
+  ImplementationSection
+    implementation
+    RoutineDeclaration
+      RoutineHeading(procedure QualifiedName(TCounter . Reset) ;)
+      RoutineBody(Compound(begin Assignment(Count := 0) ; Empty end) ;)
+  end
+  .
+  

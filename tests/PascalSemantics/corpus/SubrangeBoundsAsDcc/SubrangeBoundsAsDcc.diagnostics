@@ -1,0 +1,34 @@
+SubrangeBoundsAsDcc.dpr(18,10) E2011: Low bound exceeds high bound
+SubrangeBoundsAsDcc.dpr(20,11) W1012: Constant expression violates subrange bounds
+SubrangeBoundsAsDcc.dpr(20,11) E2011: Low bound exceeds high bound
+SubrangeBoundsAsDcc.dpr(25,11) E2011: Low bound exceeds high bound
+SubrangeBoundsAsDcc.dpr(26,11) W1012: Constant expression violates subrange bounds
+SubrangeBoundsAsDcc.dpr(27,11) W1012: Constant expression violates subrange bounds
+SubrangeBoundsAsDcc.dpr(27,11) E2011: Low bound exceeds high bound
+SubrangeBoundsAsDcc.dpr(28,11) E2011: Low bound exceeds high bound
+SubrangeBoundsAsDcc.dpr(29,12) W1012: Constant expression violates subrange bounds
+SubrangeBoundsAsDcc.dpr(29,12) E2011: Low bound exceeds high bound
+SubrangeBoundsAsDcc.dpr(30,12) W1012: Constant expression violates subrange bounds
+SubrangeBoundsAsDcc.dpr(34,17) E2029: ';' expected but '(' found
+SubrangeBoundsAsDcc.dpr(34,32) E2029: '=' expected but '(' found
+SubrangeBoundsAsDcc.dpr(35,13) E2029: ';' expected but '(' found
+SubrangeBoundsAsDcc.dpr(36,13) E2029: ';' expected but '(' found
+SubrangeBoundsAsDcc.dpr(37,15) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+SubrangeBoundsAsDcc.dpr(37,19) E2029: ';' expected but '(' found
+SubrangeBoundsAsDcc.dpr(37,30) E2029: Identifier expected but number found
+SubrangeBoundsAsDcc.dpr(38,13) E2029: ';' expected but '(' found
+SubrangeBoundsAsDcc.dpr(38,24) E2029: Identifier expected but number found
+SubrangeBoundsAsDcc.dpr(39,19) E2029: ';' expected but '(' found
+SubrangeBoundsAsDcc.dpr(40,15) E2029: ';' expected but '(' found
+SubrangeBoundsAsDcc.dpr(42,16) E2029: ';' expected but '(' found
+SubrangeBoundsAsDcc.dpr(42,31) E2029: ',' or ':' expected but '(' found
+SubrangeBoundsAsDcc.dpr(53,10) E2029: ';' expected but '(' found
+SubrangeBoundsAsDcc.dpr(54,14) E2029: ';' expected but '(' found
+SubrangeBoundsAsDcc.dpr(54,29) E2029: ',' or ':' expected but '(' found
+SubrangeBoundsAsDcc.dpr(57,9) E2010: Incompatible types: 'Enumeration' and 'Integer'
+SubrangeBoundsAsDcc.dpr(58,9) E2010: Incompatible types: 'Enumeration' and 'Integer'
+SubrangeBoundsAsDcc.dpr(59,9) E2010: Incompatible types: 'Enumeration' and 'Char'
+SubrangeBoundsAsDcc.dpr(60,12) E2008: Incompatible types
+SubrangeBoundsAsDcc.dpr(61,8) E2010: Incompatible types: 'Integer' and 'Enumeration'
+SubrangeBoundsAsDcc.dpr(62,9) E2010: Incompatible types: 'Enumeration' and 'TAnon'
+SubrangeBoundsAsDcc.dpr(63,3) E2014: Statement expected, but expression of type 'Enumeration' found

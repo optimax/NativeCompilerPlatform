@@ -1,0 +1,5 @@
+NewBareTryMainBlock.dpr(13,28) E2010: Incompatible types: 'Integer' and 'Char'
+NewBareTryMainBlock.dpr(16,8) E2010: Incompatible types: 'Integer' and 'Char'
+NewBareTryMainBlock.dpr(17,6) E2029: '(' expected but ';' found
+NewBareTryMainBlock.dpr(18,3) E2029: Identifier expected but 'TRY' found
+NewBareTryMainBlock.dpr(21,6) W1011: Text after final 'END.' - ignored by compiler

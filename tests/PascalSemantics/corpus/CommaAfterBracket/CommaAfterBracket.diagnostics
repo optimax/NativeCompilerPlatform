@@ -1,0 +1,11 @@
+CommaAfterBracket.dpr(16,20) E2029: ')' expected but ',' found
+CommaAfterBracket.dpr(17,5) E2029: ')' expected but ']' found
+CommaAfterBracket.dpr(19,5) E2066: Missing operator or semicolon
+CommaAfterBracket.dpr(25,5) E2010: Incompatible types: 'Integer' and 'Char'
+CommaAfterBracket.dpr(26,8) E2010: Incompatible types: 'Integer' and 'Char'
+CommaAfterBracket.dpr(31,20) E2029: ')' expected but ',' found
+CommaAfterBracket.dpr(32,5) E2029: ')' expected but ']' found
+CommaAfterBracket.dpr(34,5) E2066: Missing operator or semicolon
+CommaAfterBracket.dpr(35,5) E2014: Statement expected, but expression of type 'Integer' found
+CommaAfterBracket.dpr(36,8) E2010: Incompatible types: 'Integer' and 'Char'
+CommaAfterBracket.dpr(41,8) E2010: Incompatible types: 'Integer' and 'Char'

@@ -1,0 +1,14 @@
+ForInUndeclaredVariableUnit.dpr(19,7) E2003: Undeclared identifier: 'Gone'
+ForInUndeclaredVariableUnit.dpr(19,7) W1019: For loop control variable must be simple local variable
+ForInUndeclaredVariableUnit.dpr(19,12) E2029: ':=' expected but identifier 'X' found
+ForInUndeclaredVariableUnit.dpr(22,13) E2010: Incompatible types: 'Integer' and 'Char'
+ForInUndeclaredVariableUnit.dpr(23,6) E2029: 'DO' expected but ';' found
+ForInUndeclaredVariableUnit.dpr(26,10) E2010: Incompatible types: 'Integer' and 'Char'
+ForInUndeclaredVariableUnit.dpr(32,7) E2003: Undeclared identifier: 'Gone'
+ForInUndeclaredVariableUnit.dpr(32,19) E2015: Operator not applicable to this operand type
+ForInUndeclaredVariableUnit.dpr(35,3) E2029: Expression expected but 'BEGIN' found
+ForInUndeclaredVariableUnit.dpr(36,10) E2010: Incompatible types: 'Integer' and 'Char'
+ForInUndeclaredVariableUnit.dpr(40,7) W1019: For loop control variable must be simple local variable
+ForInUndeclaredVariableUnit.dpr(40,12) E2029: ':=' expected but identifier 'X' found
+ForInUndeclaredVariableUnit.dpr(40,24) E2029: 'TO' expected but 'DO' found
+ForInUndeclaredVariableUnit.dpr(43,1) E2029: Expression expected but 'END' found

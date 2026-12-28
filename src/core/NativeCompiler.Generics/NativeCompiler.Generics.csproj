@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The specialization pass (NC-005; Documents/architecture/generics-v1-draft.md): HNIR with generic templates in,
+       HNIR without them out. Like HNIR, it must not reference Roslyn or any frontend (invariant 11). -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>NativeCompiler.Generics</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\NativeCompiler.HNIR\NativeCompiler.HNIR.csproj" />
+  </ItemGroup>
+</Project>

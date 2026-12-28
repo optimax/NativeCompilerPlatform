@@ -1,0 +1,4 @@
+FlowMainGlobals.dpr(31,3) H2077: Value assigned to 'H' never used
+FlowMainGlobals.dpr(26,11) W1036: Variable 'H' might not have been initialized
+FlowMainGlobals.dpr(35,1) H2164: Variable 'I' is declared but never used in 'FlowMainGlobals'
+FlowMainGlobals.dpr(15,12) H2164: Variable 'Unused' is declared but never used in 'FlowMainGlobals'

@@ -1,0 +1,8 @@
+Undeclared.dpr(16,44) E2168: Field or method identifier expected
+Undeclared.dpr(32,13) E2003: Undeclared identifier: 'Paint'
+Undeclared.dpr(37,3) E2003: Undeclared identifier: 'Result'
+Undeclared.dpr(43,12) E2003: Undeclared identifier: 'TUnknown'
+Undeclared.dpr(49,12) E2003: Undeclared identifier: 'Countt'
+Undeclared.dpr(51,5) E2003: Undeclared identifier: 'Z'
+Undeclared.dpr(52,3) E2003: Undeclared identifier: 'Undefined'
+Undeclared.dpr(53,8) E2003: Undeclared identifier: 'Finish'

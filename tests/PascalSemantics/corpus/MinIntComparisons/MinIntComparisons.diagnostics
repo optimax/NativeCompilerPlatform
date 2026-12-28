@@ -1,0 +1,144 @@
+MinIntComparisons.dpr(17,14) E2099: Overflow in conversion or arithmetic operation
+MinIntComparisons.dpr(36,13) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(37,14) W1022: Comparison always evaluates to True
+MinIntComparisons.dpr(42,12) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(43,13) W1022: Comparison always evaluates to True
+MinIntComparisons.dpr(44,12) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(45,13) W1022: Comparison always evaluates to True
+MinIntComparisons.dpr(46,12) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(47,13) W1022: Comparison always evaluates to True
+MinIntComparisons.dpr(48,23) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(49,24) W1022: Comparison always evaluates to True
+MinIntComparisons.dpr(50,12) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(51,13) W1022: Comparison always evaluates to True
+MinIntComparisons.dpr(52,13) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(53,14) W1022: Comparison always evaluates to True
+MinIntComparisons.dpr(54,24) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(55,25) W1022: Comparison always evaluates to True
+MinIntComparisons.dpr(56,14) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(57,14) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(58,14) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(59,14) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(60,13) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(61,13) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(62,13) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(63,13) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(66,24) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(67,24) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(68,24) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(69,15) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(70,15) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(71,15) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(72,12) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(73,12) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(74,12) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(79,22) W1023: Comparing signed and unsigned types - widened both operands
+MinIntComparisons.dpr(80,23) W1023: Comparing signed and unsigned types - widened both operands
+MinIntComparisons.dpr(85,22) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(86,23) W1022: Comparison always evaluates to True
+MinIntComparisons.dpr(91,22) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(92,23) W1022: Comparison always evaluates to True
+MinIntComparisons.dpr(97,22) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(98,23) W1022: Comparison always evaluates to True
+MinIntComparisons.dpr(103,14) W1023: Comparing signed and unsigned types - widened both operands
+MinIntComparisons.dpr(104,15) W1023: Comparing signed and unsigned types - widened both operands
+MinIntComparisons.dpr(109,14) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(110,15) W1022: Comparison always evaluates to True
+MinIntComparisons.dpr(115,14) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(116,15) W1022: Comparison always evaluates to True
+MinIntComparisons.dpr(121,14) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(122,15) W1022: Comparison always evaluates to True
+MinIntComparisons.dpr(127,24) W1023: Comparing signed and unsigned types - widened both operands
+MinIntComparisons.dpr(128,25) W1023: Comparing signed and unsigned types - widened both operands
+MinIntComparisons.dpr(133,24) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(134,25) W1022: Comparison always evaluates to True
+MinIntComparisons.dpr(139,24) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(140,25) W1022: Comparison always evaluates to True
+MinIntComparisons.dpr(145,24) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(146,25) W1022: Comparison always evaluates to True
+MinIntComparisons.dpr(147,13) W1023: Comparing signed and unsigned types - widened both operands
+MinIntComparisons.dpr(148,13) W1023: Comparing signed and unsigned types - widened both operands
+MinIntComparisons.dpr(150,13) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(151,13) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(152,13) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(153,13) W1023: Comparing signed and unsigned types - widened both operands
+MinIntComparisons.dpr(154,15) W1023: Comparing signed and unsigned types - widened both operands
+MinIntComparisons.dpr(155,15) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(157,15) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(158,15) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(159,15) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(160,15) W1023: Comparing signed and unsigned types - widened both operands
+MinIntComparisons.dpr(161,15) W1023: Comparing signed and unsigned types - widened both operands
+MinIntComparisons.dpr(162,15) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(164,15) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(165,15) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(166,15) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(167,15) W1023: Comparing signed and unsigned types - widened both operands
+MinIntComparisons.dpr(168,17) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(169,17) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(171,17) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(172,17) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(173,17) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(174,17) W1023: Comparing signed and unsigned types - widened both operands
+MinIntComparisons.dpr(175,17) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(176,17) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(178,17) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(179,17) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(180,17) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(181,17) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(182,17) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(183,17) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(185,17) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(186,17) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(187,17) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(188,17) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(189,14) W1023: Comparing signed and unsigned types - widened both operands
+MinIntComparisons.dpr(190,14) W1023: Comparing signed and unsigned types - widened both operands
+MinIntComparisons.dpr(192,14) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(193,14) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(194,14) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(195,14) W1023: Comparing signed and unsigned types - widened both operands
+MinIntComparisons.dpr(196,14) W1023: Comparing signed and unsigned types - widened both operands
+MinIntComparisons.dpr(197,14) W1023: Comparing signed and unsigned types - widened both operands
+MinIntComparisons.dpr(199,14) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(200,14) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(201,14) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(202,14) W1023: Comparing signed and unsigned types - widened both operands
+MinIntComparisons.dpr(203,14) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(204,14) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(206,14) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(207,14) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(208,14) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(209,14) W1023: Comparing signed and unsigned types - widened both operands
+MinIntComparisons.dpr(210,14) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(211,14) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(213,14) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(214,14) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(215,14) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(216,14) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(217,14) W1023: Comparing signed and unsigned types - widened both operands
+MinIntComparisons.dpr(218,14) W1023: Comparing signed and unsigned types - widened both operands
+MinIntComparisons.dpr(220,14) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(221,14) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(222,14) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(223,14) W1023: Comparing signed and unsigned types - widened both operands
+MinIntComparisons.dpr(224,15) W1023: Comparing signed and unsigned types - widened both operands
+MinIntComparisons.dpr(225,15) W1023: Comparing signed and unsigned types - widened both operands
+MinIntComparisons.dpr(227,15) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(228,15) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(229,15) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(230,15) W1023: Comparing signed and unsigned types - widened both operands
+MinIntComparisons.dpr(231,19) W1023: Comparing signed and unsigned types - widened both operands
+MinIntComparisons.dpr(232,19) W1023: Comparing signed and unsigned types - widened both operands
+MinIntComparisons.dpr(234,19) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(235,19) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(236,19) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(237,19) W1023: Comparing signed and unsigned types - widened both operands
+MinIntComparisons.dpr(238,23) W1023: Comparing signed and unsigned types - widened both operands
+MinIntComparisons.dpr(239,23) W1023: Comparing signed and unsigned types - widened both operands
+MinIntComparisons.dpr(241,23) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(242,23) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(243,23) W1021: Comparison always evaluates to False
+MinIntComparisons.dpr(244,23) W1023: Comparing signed and unsigned types - widened both operands
+MinIntComparisons.dpr(250,16) W1022: Comparison always evaluates to True
+MinIntComparisons.dpr(251,21) W1022: Comparison always evaluates to True

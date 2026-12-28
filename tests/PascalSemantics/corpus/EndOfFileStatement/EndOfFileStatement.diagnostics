@@ -1,0 +1,2 @@
+EndOfFileStatement.dpr(11,1) E2057: Unexpected end of file in comment started on line 10
+EndOfFileStatement.dpr(12,1) E2029: Statement expected but end of file found

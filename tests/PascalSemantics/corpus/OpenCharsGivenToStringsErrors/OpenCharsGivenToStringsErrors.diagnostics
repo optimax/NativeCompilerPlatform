@@ -1,0 +1,25 @@
+OpenCharsGivenToStringsErrors.dpr(36,8) W1057: Implicit string cast from 'AnsiChar' to 'string'
+OpenCharsGivenToStringsErrors.dpr(37,9) W1057: Implicit string cast from 'AnsiChar' to 'WideString'
+OpenCharsGivenToStringsErrors.dpr(38,10) W1058: Implicit string cast with potential data loss from 'Char' to 'AnsiString'
+OpenCharsGivenToStringsErrors.dpr(39,8) W1058: Implicit string cast with potential data loss from 'Char' to 'TA1251'
+OpenCharsGivenToStringsErrors.dpr(40,9) W1057: Implicit string cast from 'Char' to 'UTF8String'
+OpenCharsGivenToStringsErrors.dpr(41,9) E2008: Incompatible types
+OpenCharsGivenToStringsErrors.dpr(42,9) E2008: Incompatible types
+OpenCharsGivenToStringsErrors.dpr(43,10) E2008: Incompatible types
+OpenCharsGivenToStringsErrors.dpr(44,9) E2089: Invalid typecast
+OpenCharsGivenToStringsErrors.dpr(45,9) E2089: Invalid typecast
+OpenCharsGivenToStringsErrors.dpr(46,9) E2089: Invalid typecast
+OpenCharsGivenToStringsErrors.dpr(47,8) E2089: Invalid typecast
+OpenCharsGivenToStringsErrors.dpr(48,8) E2010: Incompatible types: 'Pointer' and 'array of Char'
+OpenCharsGivenToStringsErrors.dpr(49,3) E2251: Ambiguous overloaded call to 'UR'
+OpenCharsGivenToStringsErrors.dpr(50,3) E2251: Ambiguous overloaded call to 'UR'
+OpenCharsGivenToStringsErrors.dpr(50,6) W1057: Implicit string cast from 'Char' to 'UTF8String'
+OpenCharsGivenToStringsErrors.dpr(51,3) E2251: Ambiguous overloaded call to 'AR'
+OpenCharsGivenToStringsErrors.dpr(52,3) E2251: Ambiguous overloaded call to 'AR'
+OpenCharsGivenToStringsErrors.dpr(52,6) W1058: Implicit string cast with potential data loss from 'Char' to 'AnsiString'
+OpenCharsGivenToStringsErrors.dpr(54,3) E2251: Ambiguous overloaded call to 'UA'
+OpenCharsGivenToStringsErrors.dpr(54,6) W1057: Implicit string cast from 'Char' to 'UTF8String'
+OpenCharsGivenToStringsErrors.dpr(55,21) W1057: Implicit string cast from 'AnsiString' to 'string'
+OpenCharsGivenToStringsErrors.dpr(55,37) W1057: Implicit string cast from 'ShortString' to 'string'
+OpenCharsGivenToStringsErrors.dpr(55,54) W1057: Implicit string cast from 'ShortString' to 'string'
+OpenCharsGivenToStringsErrors.dpr(55,72) W1057: Implicit string cast from 'UTF8String' to 'string'

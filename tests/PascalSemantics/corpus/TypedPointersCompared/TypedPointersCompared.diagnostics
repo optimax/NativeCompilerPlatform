@@ -1,0 +1,13 @@
+TypedPointersCompared.dpr(25,17) E2010: Incompatible types: 'PInteger' and 'PByte'
+TypedPointersCompared.dpr(25,29) E2010: Incompatible types: 'PA' and 'PInteger'
+TypedPointersCompared.dpr(33,9) E2010: Incompatible types: 'PWideChar' and 'PAnsiChar'
+TypedPointersCompared.dpr(35,9) E2010: Incompatible types: 'Pointer' and 'PWideChar'
+TypedPointersCompared.dpr(43,10) E2010: Incompatible types: 'PA' and 'PInteger'
+TypedPointersCompared.dpr(44,10) E2008: Incompatible types
+TypedPointersCompared.dpr(50,13) E2010: Incompatible types: '^T' and 'PInteger'
+TypedPointersCompared.dpr(58,11) E2010: Incompatible types: 'Pointer' and 'PByte'
+TypedPointersCompared.dpr(61,11) E2008: Incompatible types
+TypedPointersCompared.dpr(64,11) E2010: Incompatible types: 'PWideChar' and 'PAnsiChar'
+TypedPointersCompared.dpr(65,11) E2010: Incompatible types: 'PInteger' and 'PByte'
+TypedPointersCompared.dpr(67,11) E2010: Incompatible types: 'PInteger' and 'PByte'
+TypedPointersCompared.dpr(68,11) E2010: Incompatible types: 'PInteger' and 'PAnsiChar'

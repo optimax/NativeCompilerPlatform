@@ -1,0 +1,9 @@
+PropertyAccessorEndSecondReading.dpr(21,30) E2356: Property accessor must be an instance field or method
+PropertyAccessorEndSecondReading.dpr(22,30) E2356: Property accessor must be an instance field or method
+PropertyAccessorEndSecondReading.dpr(23,3) E2029: Type expected but 'END' found
+PropertyAccessorEndSecondReading.dpr(25,30) E2356: Property accessor must be an instance field or method
+PropertyAccessorEndSecondReading.dpr(27,30) E2356: Property accessor must be an instance field or method
+PropertyAccessorEndSecondReading.dpr(28,5) E2029: Type expected but 'PROPERTY' found
+PropertyAccessorEndSecondReading.dpr(28,25) E2029: ',' or ':' expected but identifier 'read' found
+PropertyAccessorEndSecondReading.dpr(29,3) E2029: Type expected but 'END' found
+PropertyAccessorEndSecondReading.dpr(26,15) E2065: Unsatisfied forward or external declaration: 'T2.M'

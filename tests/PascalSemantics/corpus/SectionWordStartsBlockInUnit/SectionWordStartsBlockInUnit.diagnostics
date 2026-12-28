@@ -1,0 +1,8 @@
+SectionWordStartsBlockU.pas(13,1) E2029: Declaration expected but 'FINALIZATION' found
+SectionWordStartsBlockU.pas(14,8) E2010: Incompatible types: 'Integer' and 'Char'
+SectionWordStartsBlockU.pas(21,1) E2029: 'BEGIN' expected but 'INITIALIZATION' found
+SectionWordStartsBlockU.pas(22,8) E2010: Incompatible types: 'Integer' and 'Char'
+SectionWordStartsBlockU.pas(23,11) E2003: Undeclared identifier: 'Missing'
+SectionWordStartsBlockU.pas(24,4) E2029: ';' expected but '.' found
+SectionWordStartsBlockU.pas(26,1) E2029: Declaration expected but end of file found
+SectionWordStartsBlockInUnit.dpr(10,3) F2063: Could not compile used unit 'SectionWordStartsBlockU.pas'

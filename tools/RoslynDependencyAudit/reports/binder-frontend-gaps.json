@@ -1,0 +1,1816 @@
+{
+  "modules": [
+    {
+      "module": "Microsoft.CodeAnalysis\u002BCSharp",
+      "files": 2046,
+      "namespaceStubs": 6,
+      "csharpErrors": 0,
+      "refusals": 0,
+      "failures": 0,
+      "erroneousMembers": 0,
+      "behindErrors": 0,
+      "firstErrors": [],
+      "stages": [
+        {
+          "stage": "verify",
+          "errors": 0,
+          "crash": null,
+          "functions": 53094,
+          "seconds": 3.9,
+          "objectBytes": null
+        },
+        {
+          "stage": "specialize",
+          "errors": 0,
+          "crash": null,
+          "functions": 183113,
+          "seconds": 55.5,
+          "objectBytes": null
+        },
+        {
+          "stage": "verify specialized",
+          "errors": 0,
+          "crash": null,
+          "functions": 183113,
+          "seconds": 11.6,
+          "objectBytes": null
+        },
+        {
+          "stage": "lifetime lowering",
+          "errors": 0,
+          "crash": null,
+          "functions": 183113,
+          "seconds": 17.5,
+          "objectBytes": null
+        },
+        {
+          "stage": "backend",
+          "errors": 0,
+          "crash": null,
+          "functions": 183113,
+          "seconds": 332.5,
+          "objectBytes": 204648116
+        }
+      ]
+    }
+  ],
+  "refusals": 0,
+  "constructs": [],
+  "failures": [],
+  "csharpErrorKinds": [],
+  "stageErrors": [],
+  "dotnetMembers": [
+    {
+      "member": "System.Diagnostics.Debug.Assert",
+      "uses": 9357
+    },
+    {
+      "member": "System.Collections.Generic.KeyValuePair\u003CTKey, TValue\u003E.Value",
+      "uses": 161
+    },
+    {
+      "member": "System.Collections.Generic.KeyValuePair\u003CTKey, TValue\u003E.Key",
+      "uses": 150
+    },
+    {
+      "member": "System.Nullable\u003CT\u003E.HasValue",
+      "uses": 90
+    },
+    {
+      "member": "object.GetType",
+      "uses": 90
+    },
+    {
+      "member": "System.Nullable\u003CT\u003E.Value",
+      "uses": 82
+    },
+    {
+      "member": "System.Nullable\u003CT\u003E.GetValueOrDefault",
+      "uses": 75
+    },
+    {
+      "member": "int.MaxValue",
+      "uses": 68
+    },
+    {
+      "member": "System.StringComparison.Ordinal",
+      "uses": 65
+    },
+    {
+      "member": "ushort.MaxValue",
+      "uses": 56
+    },
+    {
+      "member": "int.GetHashCode",
+      "uses": 53
+    },
+    {
+      "member": "System.Globalization.CultureInfo.InvariantCulture",
+      "uses": 52
+    },
+    {
+      "member": "System.StringComparison.OrdinalIgnoreCase",
+      "uses": 50
+    },
+    {
+      "member": "object..ctor",
+      "uses": 41
+    },
+    {
+      "member": "System.Collections.Generic.ICollection\u003CT\u003E.Count",
+      "uses": 31
+    },
+    {
+      "member": "System.Collections.Generic.IReadOnlyCollection\u003CT\u003E.Count",
+      "uses": 30
+    },
+    {
+      "member": "System.Collections.Generic.KeyValuePair\u003CTKey, TValue\u003E..ctor",
+      "uses": 29
+    },
+    {
+      "member": "System.Linq.Enumerable.Any",
+      "uses": 29
+    },
+    {
+      "member": "System.MemoryExtensions.AsSpan",
+      "uses": 28
+    },
+    {
+      "member": "uint.MaxValue",
+      "uses": 27
+    },
+    {
+      "member": "System.Enum.ToString",
+      "uses": 26
+    },
+    {
+      "member": "System.Diagnostics.Debug.Fail",
+      "uses": 25
+    },
+    {
+      "member": "System.Collections.Generic.IEqualityComparer\u003CT\u003E.Equals",
+      "uses": 24
+    },
+    {
+      "member": "System.Runtime.Intrinsics.Vector128\u003CT\u003E.Count",
+      "uses": 24
+    },
+    {
+      "member": "System.Collections.Generic.IEnumerable\u003CT\u003E.GetEnumerator",
+      "uses": 23
+    },
+    {
+      "member": "System.Collections.Generic.IReadOnlyList\u003CT\u003E.this[]",
+      "uses": 23
+    },
+    {
+      "member": "System.Linq.Enumerable.Select",
+      "uses": 23
+    },
+    {
+      "member": "System.Runtime.Intrinsics.Vector128.Load",
+      "uses": 22
+    },
+    {
+      "member": "System.Reflection.MemberInfo.Name",
+      "uses": 21
+    },
+    {
+      "member": "byte.MaxValue",
+      "uses": 21
+    },
+    {
+      "member": "string.GetHashCode",
+      "uses": 21
+    },
+    {
+      "member": "System.Collections.Generic.IReadOnlyDictionary\u003CTKey, TValue\u003E.TryGetValue",
+      "uses": 19
+    },
+    {
+      "member": "System.Globalization.CultureInfo.CurrentUICulture",
+      "uses": 19
+    },
+    {
+      "member": "System.Linq.Enumerable.First",
+      "uses": 19
+    },
+    {
+      "member": "System.Reflection.IntrospectionExtensions.GetTypeInfo",
+      "uses": 16
+    },
+    {
+      "member": "System.Runtime.Intrinsics.Vector128.Store",
+      "uses": 15
+    },
+    {
+      "member": "System.Type.IsValueType",
+      "uses": 15
+    },
+    {
+      "member": "System.AttributeTargets.Field",
+      "uses": 14
+    },
+    {
+      "member": "System.Enum.HasFlag",
+      "uses": 14
+    },
+    {
+      "member": "System.Runtime.Intrinsics.Vector256.Load",
+      "uses": 14
+    },
+    {
+      "member": "System.Runtime.Intrinsics.Vector256\u003CT\u003E.Count",
+      "uses": 14
+    },
+    {
+      "member": "System.Collections.Generic.IEnumerator\u003CT\u003E.Current",
+      "uses": 13
+    },
+    {
+      "member": "System.Collections.IEnumerator.MoveNext",
+      "uses": 13
+    },
+    {
+      "member": "System.Func\u003CT, TResult\u003E.Invoke",
+      "uses": 13
+    },
+    {
+      "member": "System.Linq.Enumerable.OrderBy",
+      "uses": 13
+    },
+    {
+      "member": "int.MinValue",
+      "uses": 13
+    },
+    {
+      "member": "System.Linq.Enumerable.Single",
+      "uses": 12
+    },
+    {
+      "member": "System.Linq.Enumerable.ToArray",
+      "uses": 12
+    },
+    {
+      "member": "System.Linq.IGrouping\u003CTKey, TElement\u003E.Key",
+      "uses": 12
+    },
+    {
+      "member": "System.Reflection.AssemblyContentType.WindowsRuntime",
+      "uses": 12
+    },
+    {
+      "member": "System.Runtime.Intrinsics.Vector128.Create",
+      "uses": 12
+    },
+    {
+      "member": "long.MaxValue",
+      "uses": 11
+    },
+    {
+      "member": "System.Collections.Generic.ICollection\u003CT\u003E.Add",
+      "uses": 10
+    },
+    {
+      "member": "System.Collections.Generic.ICollection\u003CT\u003E.CopyTo",
+      "uses": 10
+    },
+    {
+      "member": "System.Reflection.TypeAttributes.Public",
+      "uses": 10
+    },
+    {
+      "member": "System.Version.Major",
+      "uses": 10
+    },
+    {
+      "member": "System.Version.Minor",
+      "uses": 10
+    },
+    {
+      "member": "long.MinValue",
+      "uses": 10
+    },
+    {
+      "member": "short.MaxValue",
+      "uses": 10
+    },
+    {
+      "member": "uint.MinValue",
+      "uses": 10
+    },
+    {
+      "member": "ulong.MaxValue",
+      "uses": 10
+    },
+    {
+      "member": "System.AttributeTargets.Class",
+      "uses": 9
+    },
+    {
+      "member": "System.Collections.Generic.IEqualityComparer\u003CT\u003E.GetHashCode",
+      "uses": 9
+    },
+    {
+      "member": "System.Collections.Generic.IReadOnlyDictionary\u003CTKey, TValue\u003E.ContainsKey",
+      "uses": 9
+    },
+    {
+      "member": "System.Collections.Generic.IReadOnlyDictionary\u003CTKey, TValue\u003E.this[]",
+      "uses": 9
+    },
+    {
+      "member": "System.Linq.Enumerable.All",
+      "uses": 9
+    },
+    {
+      "member": "System.Linq.Enumerable.FirstOrDefault",
+      "uses": 9
+    },
+    {
+      "member": "System.Reflection.AssemblyContentType.Default",
+      "uses": 9
+    },
+    {
+      "member": "System.Reflection.MethodImplAttributes.Runtime",
+      "uses": 9
+    },
+    {
+      "member": "System.Runtime.Intrinsics.Vector256.Store",
+      "uses": 9
+    },
+    {
+      "member": "ulong.MinValue",
+      "uses": 9
+    },
+    {
+      "member": "System.AttributeTargets.Delegate",
+      "uses": 8
+    },
+    {
+      "member": "System.AttributeTargets.Parameter",
+      "uses": 8
+    },
+    {
+      "member": "System.AttributeTargets.Property",
+      "uses": 8
+    },
+    {
+      "member": "System.Collections.Generic.ICollection\u003CT\u003E.Contains",
+      "uses": 8
+    },
+    {
+      "member": "System.Collections.Generic.IDictionary\u003CTKey, TValue\u003E.Add",
+      "uses": 8
+    },
+    {
+      "member": "System.Collections.IDictionary.this[]",
+      "uses": 8
+    },
+    {
+      "member": "System.DateTime.Ticks",
+      "uses": 8
+    },
+    {
+      "member": "System.IO.SeekOrigin.Begin",
+      "uses": 8
+    },
+    {
+      "member": "System.Runtime.InteropServices.LayoutKind.Explicit",
+      "uses": 8
+    },
+    {
+      "member": "System.Runtime.Intrinsics.Vector256.Create",
+      "uses": 8
+    },
+    {
+      "member": "System.Version.Build",
+      "uses": 8
+    },
+    {
+      "member": "bool.GetHashCode",
+      "uses": 8
+    },
+    {
+      "member": "System.AttributeTargets.Event",
+      "uses": 7
+    },
+    {
+      "member": "System.AttributeTargets.Interface",
+      "uses": 7
+    },
+    {
+      "member": "System.AttributeTargets.Struct",
+      "uses": 7
+    },
+    {
+      "member": "System.Collections.ICollection.CopyTo",
+      "uses": 7
+    },
+    {
+      "member": "System.Environment.ProcessorCount",
+      "uses": 7
+    },
+    {
+      "member": "System.Linq.Enumerable.OfType",
+      "uses": 7
+    },
+    {
+      "member": "System.Predicate\u003CT\u003E.Invoke",
+      "uses": 7
+    },
+    {
+      "member": "System.Runtime.InteropServices.LayoutKind.Sequential",
+      "uses": 7
+    },
+    {
+      "member": "System.Type.Assembly",
+      "uses": 7
+    },
+    {
+      "member": "System.Version.Revision",
+      "uses": 7
+    },
+    {
+      "member": "sbyte.MaxValue",
+      "uses": 7
+    },
+    {
+      "member": "System.Action\u003CT\u003E.Invoke",
+      "uses": 6
+    },
+    {
+      "member": "System.AttributeTargets.Enum",
+      "uses": 6
+    },
+    {
+      "member": "System.AttributeTargets.GenericParameter",
+      "uses": 6
+    },
+    {
+      "member": "System.AttributeTargets.Method",
+      "uses": 6
+    },
+    {
+      "member": "System.AttributeTargets.Module",
+      "uses": 6
+    },
+    {
+      "member": "System.AttributeTargets.ReturnValue",
+      "uses": 6
+    },
+    {
+      "member": "System.Collections.ICollection.SyncRoot",
+      "uses": 6
+    },
+    {
+      "member": "System.Globalization.NumberStyles.None",
+      "uses": 6
+    },
+    {
+      "member": "System.IEquatable\u003CT\u003E.Equals",
+      "uses": 6
+    },
+    {
+      "member": "System.Linq.Enumerable.Concat",
+      "uses": 6
+    },
+    {
+      "member": "System.Linq.Enumerable.Contains",
+      "uses": 6
+    },
+    {
+      "member": "System.Linq.Enumerable.Count",
+      "uses": 6
+    },
+    {
+      "member": "System.Linq.Enumerable.SelectMany",
+      "uses": 6
+    },
+    {
+      "member": "System.Reflection.GenericParameterAttributes.NotNullableValueTypeConstraint",
+      "uses": 6
+    },
+    {
+      "member": "System.Runtime.CompilerServices.Unsafe.AsRef",
+      "uses": 6
+    },
+    {
+      "member": "System.Runtime.InteropServices.CharSet.Ansi",
+      "uses": 6
+    },
+    {
+      "member": "System.Runtime.Intrinsics.Vector128.IsHardwareAccelerated",
+      "uses": 6
+    },
+    {
+      "member": "System.Runtime.Intrinsics.Vector256.IsHardwareAccelerated",
+      "uses": 6
+    },
+    {
+      "member": "System.Type.IsEnum",
+      "uses": 6
+    },
+    {
+      "member": "System.ValueType.Equals",
+      "uses": 6
+    },
+    {
+      "member": "double.PositiveInfinity",
+      "uses": 6
+    },
+    {
+      "member": "float.PositiveInfinity",
+      "uses": 6
+    },
+    {
+      "member": "nint.Zero",
+      "uses": 6
+    },
+    {
+      "member": "sbyte.MinValue",
+      "uses": 6
+    },
+    {
+      "member": "System.Array.Rank",
+      "uses": 5
+    },
+    {
+      "member": "System.Collections.Generic.IReadOnlySet\u003CT\u003E.Contains",
+      "uses": 5
+    },
+    {
+      "member": "System.Linq.Enumerable.Distinct",
+      "uses": 5
+    },
+    {
+      "member": "System.Linq.Enumerable.GroupBy",
+      "uses": 5
+    },
+    {
+      "member": "System.Reflection.FieldAttributes.Static",
+      "uses": 5
+    },
+    {
+      "member": "System.Reflection.MethodImplAttributes.PreserveSig",
+      "uses": 5
+    },
+    {
+      "member": "System.Reflection.TypeAttributes.Interface",
+      "uses": 5
+    },
+    {
+      "member": "System.Reflection.TypeAttributes.WindowsRuntime",
+      "uses": 5
+    },
+    {
+      "member": "System.Runtime.InteropServices.LayoutKind.Auto",
+      "uses": 5
+    },
+    {
+      "member": "System.Type.FullName",
+      "uses": 5
+    },
+    {
+      "member": "System.Type.GetHashCode",
+      "uses": 5
+    },
+    {
+      "member": "System.Type.IsPrimitive",
+      "uses": 5
+    },
+    {
+      "member": "byte.MinValue",
+      "uses": 5
+    },
+    {
+      "member": "char.MaxValue",
+      "uses": 5
+    },
+    {
+      "member": "short.MinValue",
+      "uses": 5
+    },
+    {
+      "member": "ushort.MinValue",
+      "uses": 5
+    },
+    {
+      "member": "System.AttributeTargets.All",
+      "uses": 4
+    },
+    {
+      "member": "System.AttributeTargets.Constructor",
+      "uses": 4
+    },
+    {
+      "member": "System.Collections.Generic.ICollection\u003CT\u003E.IsReadOnly",
+      "uses": 4
+    },
+    {
+      "member": "System.Collections.Generic.IDictionary\u003CTKey, TValue\u003E.TryGetValue",
+      "uses": 4
+    },
+    {
+      "member": "System.Linq.Enumerable.SequenceEqual",
+      "uses": 4
+    },
+    {
+      "member": "System.Linq.Enumerable.Where",
+      "uses": 4
+    },
+    {
+      "member": "System.MemoryExtensions.SequenceEqual",
+      "uses": 4
+    },
+    {
+      "member": "System.MemoryExtensions.TrimStart",
+      "uses": 4
+    },
+    {
+      "member": "System.Reflection.AssemblyNameFlags.PublicKey",
+      "uses": 4
+    },
+    {
+      "member": "System.Reflection.AssemblyNameFlags.Retargetable",
+      "uses": 4
+    },
+    {
+      "member": "System.Reflection.MethodAttributes.MemberAccessMask",
+      "uses": 4
+    },
+    {
+      "member": "System.Reflection.MethodAttributes.Static",
+      "uses": 4
+    },
+    {
+      "member": "System.Reflection.TypeAttributes.Abstract",
+      "uses": 4
+    },
+    {
+      "member": "System.Reflection.TypeAttributes.Import",
+      "uses": 4
+    },
+    {
+      "member": "System.Reflection.TypeAttributes.Sealed",
+      "uses": 4
+    },
+    {
+      "member": "System.Reflection.TypeAttributes.SpecialName",
+      "uses": 4
+    },
+    {
+      "member": "System.Reflection.TypeAttributes.VisibilityMask",
+      "uses": 4
+    },
+    {
+      "member": "System.Runtime.Intrinsics.Vector128.Shuffle",
+      "uses": 4
+    },
+    {
+      "member": "System.Threading.Tasks.TaskCreationOptions.RunContinuationsAsynchronously",
+      "uses": 4
+    },
+    {
+      "member": "char.MinValue",
+      "uses": 4
+    },
+    {
+      "member": "double.NegativeInfinity",
+      "uses": 4
+    },
+    {
+      "member": "float.NegativeInfinity",
+      "uses": 4
+    },
+    {
+      "member": "ulong.GetHashCode",
+      "uses": 4
+    },
+    {
+      "member": "System.AttributeTargets.Assembly",
+      "uses": 3
+    },
+    {
+      "member": "System.Collections.Generic.CollectionExtensions.GetValueOrDefault",
+      "uses": 3
+    },
+    {
+      "member": "System.Collections.IDictionary.Contains",
+      "uses": 3
+    },
+    {
+      "member": "System.Collections.IEnumerable.GetEnumerator",
+      "uses": 3
+    },
+    {
+      "member": "System.Globalization.UnicodeCategory.Surrogate",
+      "uses": 3
+    },
+    {
+      "member": "System.IO.FileAccess.Read",
+      "uses": 3
+    },
+    {
+      "member": "System.IO.FileMode.Open",
+      "uses": 3
+    },
+    {
+      "member": "System.IO.FileShare.Read",
+      "uses": 3
+    },
+    {
+      "member": "System.IO.Path.DirectorySeparatorChar",
+      "uses": 3
+    },
+    {
+      "member": "System.Linq.Enumerable.Sum",
+      "uses": 3
+    },
+    {
+      "member": "System.MemoryExtensions.IndexOf",
+      "uses": 3
+    },
+    {
+      "member": "System.MemoryExtensions.IndexOfAny",
+      "uses": 3
+    },
+    {
+      "member": "System.Reflection.AssemblyName.ContentType",
+      "uses": 3
+    },
+    {
+      "member": "System.Reflection.AssemblyName.CultureName",
+      "uses": 3
+    },
+    {
+      "member": "System.Reflection.AssemblyName.Flags",
+      "uses": 3
+    },
+    {
+      "member": "System.Reflection.AssemblyName.Name",
+      "uses": 3
+    },
+    {
+      "member": "System.Reflection.AssemblyName.Version",
+      "uses": 3
+    },
+    {
+      "member": "System.Reflection.FieldAttributes.FieldAccessMask",
+      "uses": 3
+    },
+    {
+      "member": "System.Reflection.GenericParameterAttributes.ReferenceTypeConstraint",
+      "uses": 3
+    },
+    {
+      "member": "System.Reflection.MethodAttributes.Private",
+      "uses": 3
+    },
+    {
+      "member": "System.Reflection.MethodAttributes.RTSpecialName",
+      "uses": 3
+    },
+    {
+      "member": "System.Reflection.MethodAttributes.SpecialName",
+      "uses": 3
+    },
+    {
+      "member": "System.Reflection.MethodAttributes.Virtual",
+      "uses": 3
+    },
+    {
+      "member": "System.Reflection.MethodImplAttributes.InternalCall",
+      "uses": 3
+    },
+    {
+      "member": "System.Runtime.InteropServices.CharSet.Unicode",
+      "uses": 3
+    },
+    {
+      "member": "System.Runtime.Intrinsics.Vector128.AsUInt64",
+      "uses": 3
+    },
+    {
+      "member": "System.Runtime.Intrinsics.Vector256.AsUInt64",
+      "uses": 3
+    },
+    {
+      "member": "System.Type.DeclaringType",
+      "uses": 3
+    },
+    {
+      "member": "System.Type.GenericTypeArguments",
+      "uses": 3
+    },
+    {
+      "member": "decimal.MaxValue",
+      "uses": 3
+    },
+    {
+      "member": "long.GetHashCode",
+      "uses": 3
+    },
+    {
+      "member": "System.Collections.Generic.ICollection\u003CT\u003E.Clear",
+      "uses": 2
+    },
+    {
+      "member": "System.Collections.Generic.IDictionary\u003CTKey, TValue\u003E.ContainsKey",
+      "uses": 2
+    },
+    {
+      "member": "System.Collections.Generic.IList\u003CT\u003E.this[]",
+      "uses": 2
+    },
+    {
+      "member": "System.Collections.Generic.ISet\u003CT\u003E.Add",
+      "uses": 2
+    },
+    {
+      "member": "System.Collections.Generic.ISet\u003CT\u003E.SetEquals",
+      "uses": 2
+    },
+    {
+      "member": "System.Collections.IDictionary.Add",
+      "uses": 2
+    },
+    {
+      "member": "System.Collections.IDictionary.IsReadOnly",
+      "uses": 2
+    },
+    {
+      "member": "System.Collections.IDictionary.Remove",
+      "uses": 2
+    },
+    {
+      "member": "System.DateTime.MaxValue",
+      "uses": 2
+    },
+    {
+      "member": "System.DateTime.MinValue",
+      "uses": 2
+    },
+    {
+      "member": "System.Diagnostics.DebuggerBrowsableState.Never",
+      "uses": 2
+    },
+    {
+      "member": "System.Environment.TickCount",
+      "uses": 2
+    },
+    {
+      "member": "System.Globalization.NumberStyles.AllowHexSpecifier",
+      "uses": 2
+    },
+    {
+      "member": "System.IDisposable.Dispose",
+      "uses": 2
+    },
+    {
+      "member": "System.IFormattable.ToString",
+      "uses": 2
+    },
+    {
+      "member": "System.IO.HandleInheritability.None",
+      "uses": 2
+    },
+    {
+      "member": "System.Linq.Enumerable.Cast",
+      "uses": 2
+    },
+    {
+      "member": "System.Linq.Enumerable.Max",
+      "uses": 2
+    },
+    {
+      "member": "System.Linq.Enumerable.Take",
+      "uses": 2
+    },
+    {
+      "member": "System.Linq.Enumerable.ToList",
+      "uses": 2
+    },
+    {
+      "member": "System.Reflection.AssemblyNameFlags.None",
+      "uses": 2
+    },
+    {
+      "member": "System.Reflection.CustomAttributeExtensions.GetCustomAttribute",
+      "uses": 2
+    },
+    {
+      "member": "System.Reflection.FieldAttributes.Assembly",
+      "uses": 2
+    },
+    {
+      "member": "System.Reflection.FieldAttributes.Literal",
+      "uses": 2
+    },
+    {
+      "member": "System.Reflection.FieldAttributes.Private",
+      "uses": 2
+    },
+    {
+      "member": "System.Reflection.FieldAttributes.PrivateScope",
+      "uses": 2
+    },
+    {
+      "member": "System.Reflection.FieldAttributes.Public",
+      "uses": 2
+    },
+    {
+      "member": "System.Reflection.GenericParameterAttributes.DefaultConstructorConstraint",
+      "uses": 2
+    },
+    {
+      "member": "System.Reflection.MethodAttributes.Abstract",
+      "uses": 2
+    },
+    {
+      "member": "System.Reflection.MethodAttributes.Assembly",
+      "uses": 2
+    },
+    {
+      "member": "System.Reflection.MethodAttributes.HideBySig",
+      "uses": 2
+    },
+    {
+      "member": "System.Reflection.MethodAttributes.PinvokeImpl",
+      "uses": 2
+    },
+    {
+      "member": "System.Reflection.MethodAttributes.PrivateScope",
+      "uses": 2
+    },
+    {
+      "member": "System.Reflection.MethodAttributes.Public",
+      "uses": 2
+    },
+    {
+      "member": "System.Reflection.MethodImplAttributes.Synchronized",
+      "uses": 2
+    },
+    {
+      "member": "System.Reflection.ParameterAttributes.HasDefault",
+      "uses": 2
+    },
+    {
+      "member": "System.Reflection.ParameterAttributes.Out",
+      "uses": 2
+    },
+    {
+      "member": "System.Reflection.ProcessorArchitecture.MSIL",
+      "uses": 2
+    },
+    {
+      "member": "System.Reflection.ProcessorArchitecture.None",
+      "uses": 2
+    },
+    {
+      "member": "System.Reflection.TypeAttributes.LayoutMask",
+      "uses": 2
+    },
+    {
+      "member": "System.Reflection.TypeInfo.GenericTypeParameters",
+      "uses": 2
+    },
+    {
+      "member": "System.Runtime.CompilerServices.MethodImplOptions.Async",
+      "uses": 2
+    },
+    {
+      "member": "System.Runtime.InteropServices.GCHandleType.Pinned",
+      "uses": 2
+    },
+    {
+      "member": "System.Runtime.InteropServices.UnmanagedType.ByValArray",
+      "uses": 2
+    },
+    {
+      "member": "System.Runtime.InteropServices.UnmanagedType.ByValTStr",
+      "uses": 2
+    },
+    {
+      "member": "System.Runtime.InteropServices.UnmanagedType.IUnknown",
+      "uses": 2
+    },
+    {
+      "member": "System.Runtime.InteropServices.UnmanagedType.Interface",
+      "uses": 2
+    },
+    {
+      "member": "System.Runtime.InteropServices.UnmanagedType.LPArray",
+      "uses": 2
+    },
+    {
+      "member": "System.Runtime.Intrinsics.Vector128.GetLower",
+      "uses": 2
+    },
+    {
+      "member": "System.Runtime.Intrinsics.Vector256.Shuffle",
+      "uses": 2
+    },
+    {
+      "member": "System.TimeSpan.TotalSeconds",
+      "uses": 2
+    },
+    {
+      "member": "System.Type.IsArray",
+      "uses": 2
+    },
+    {
+      "member": "System.Type.IsGenericType",
+      "uses": 2
+    },
+    {
+      "member": "System.Type.Namespace",
+      "uses": 2
+    },
+    {
+      "member": "System.ValueType.GetHashCode",
+      "uses": 2
+    },
+    {
+      "member": "decimal.MinValue",
+      "uses": 2
+    },
+    {
+      "member": "double.Epsilon",
+      "uses": 2
+    },
+    {
+      "member": "double.NaN",
+      "uses": 2
+    },
+    {
+      "member": "float.Epsilon",
+      "uses": 2
+    },
+    {
+      "member": "float.NaN",
+      "uses": 2
+    },
+    {
+      "member": "object.MemberwiseClone",
+      "uses": 2
+    },
+    {
+      "member": "uint.GetHashCode",
+      "uses": 2
+    },
+    {
+      "member": "System.Action.Invoke",
+      "uses": 1
+    },
+    {
+      "member": "System.Action\u003CT1, T2\u003E.Invoke",
+      "uses": 1
+    },
+    {
+      "member": "System.Array.LongLength",
+      "uses": 1
+    },
+    {
+      "member": "System.Collections.Generic.ICollection\u003CT\u003E.Remove",
+      "uses": 1
+    },
+    {
+      "member": "System.Collections.Generic.IComparer\u003CT\u003E.Compare",
+      "uses": 1
+    },
+    {
+      "member": "System.Collections.Generic.IDictionary\u003CTKey, TValue\u003E.Keys",
+      "uses": 1
+    },
+    {
+      "member": "System.Collections.Generic.IDictionary\u003CTKey, TValue\u003E.this[]",
+      "uses": 1
+    },
+    {
+      "member": "System.Collections.Generic.IList\u003CT\u003E.IndexOf",
+      "uses": 1
+    },
+    {
+      "member": "System.Collections.Generic.IReadOnlySet\u003CT\u003E.IsProperSubsetOf",
+      "uses": 1
+    },
+    {
+      "member": "System.Collections.Generic.IReadOnlySet\u003CT\u003E.IsProperSupersetOf",
+      "uses": 1
+    },
+    {
+      "member": "System.Collections.Generic.IReadOnlySet\u003CT\u003E.IsSubsetOf",
+      "uses": 1
+    },
+    {
+      "member": "System.Collections.Generic.IReadOnlySet\u003CT\u003E.IsSupersetOf",
+      "uses": 1
+    },
+    {
+      "member": "System.Collections.Generic.IReadOnlySet\u003CT\u003E.Overlaps",
+      "uses": 1
+    },
+    {
+      "member": "System.Collections.Generic.IReadOnlySet\u003CT\u003E.SetEquals",
+      "uses": 1
+    },
+    {
+      "member": "System.Collections.Generic.ISet\u003CT\u003E.IntersectWith",
+      "uses": 1
+    },
+    {
+      "member": "System.Collections.Generic.ISet\u003CT\u003E.IsProperSubsetOf",
+      "uses": 1
+    },
+    {
+      "member": "System.Collections.Generic.ISet\u003CT\u003E.IsProperSupersetOf",
+      "uses": 1
+    },
+    {
+      "member": "System.Collections.Generic.ISet\u003CT\u003E.IsSubsetOf",
+      "uses": 1
+    },
+    {
+      "member": "System.Collections.Generic.ISet\u003CT\u003E.IsSupersetOf",
+      "uses": 1
+    },
+    {
+      "member": "System.Collections.Generic.ISet\u003CT\u003E.Overlaps",
+      "uses": 1
+    },
+    {
+      "member": "System.Collections.ICollection.Count",
+      "uses": 1
+    },
+    {
+      "member": "System.Collections.ICollection.IsSynchronized",
+      "uses": 1
+    },
+    {
+      "member": "System.Collections.IDictionary.GetEnumerator",
+      "uses": 1
+    },
+    {
+      "member": "System.Collections.IDictionary.IsFixedSize",
+      "uses": 1
+    },
+    {
+      "member": "System.Collections.IDictionaryEnumerator.Entry",
+      "uses": 1
+    },
+    {
+      "member": "System.Collections.IEnumerator.Current",
+      "uses": 1
+    },
+    {
+      "member": "System.Collections.IList.Clear",
+      "uses": 1
+    },
+    {
+      "member": "System.Collections.IList.Contains",
+      "uses": 1
+    },
+    {
+      "member": "System.Collections.IList.IndexOf",
+      "uses": 1
+    },
+    {
+      "member": "System.DateTime.Date",
+      "uses": 1
+    },
+    {
+      "member": "System.DateTime.Now",
+      "uses": 1
+    },
+    {
+      "member": "System.DateTime.TimeOfDay",
+      "uses": 1
+    },
+    {
+      "member": "System.DateTime.UtcNow",
+      "uses": 1
+    },
+    {
+      "member": "System.EventHandler\u003CTEventArgs\u003E.Invoke",
+      "uses": 1
+    },
+    {
+      "member": "System.Globalization.CultureInfo.TextInfo",
+      "uses": 1
+    },
+    {
+      "member": "System.Globalization.NumberFormatInfo.InvariantInfo",
+      "uses": 1
+    },
+    {
+      "member": "System.Globalization.NumberStyles.AllowDecimalPoint",
+      "uses": 1
+    },
+    {
+      "member": "System.Globalization.NumberStyles.AllowExponent",
+      "uses": 1
+    },
+    {
+      "member": "System.Globalization.UnicodeCategory.ConnectorPunctuation",
+      "uses": 1
+    },
+    {
+      "member": "System.Globalization.UnicodeCategory.Control",
+      "uses": 1
+    },
+    {
+      "member": "System.Globalization.UnicodeCategory.DecimalDigitNumber",
+      "uses": 1
+    },
+    {
+      "member": "System.Globalization.UnicodeCategory.Format",
+      "uses": 1
+    },
+    {
+      "member": "System.Globalization.UnicodeCategory.LetterNumber",
+      "uses": 1
+    },
+    {
+      "member": "System.Globalization.UnicodeCategory.LineSeparator",
+      "uses": 1
+    },
+    {
+      "member": "System.Globalization.UnicodeCategory.LowercaseLetter",
+      "uses": 1
+    },
+    {
+      "member": "System.Globalization.UnicodeCategory.ModifierLetter",
+      "uses": 1
+    },
+    {
+      "member": "System.Globalization.UnicodeCategory.NonSpacingMark",
+      "uses": 1
+    },
+    {
+      "member": "System.Globalization.UnicodeCategory.OtherLetter",
+      "uses": 1
+    },
+    {
+      "member": "System.Globalization.UnicodeCategory.OtherNotAssigned",
+      "uses": 1
+    },
+    {
+      "member": "System.Globalization.UnicodeCategory.ParagraphSeparator",
+      "uses": 1
+    },
+    {
+      "member": "System.Globalization.UnicodeCategory.SpaceSeparator",
+      "uses": 1
+    },
+    {
+      "member": "System.Globalization.UnicodeCategory.SpacingCombiningMark",
+      "uses": 1
+    },
+    {
+      "member": "System.Globalization.UnicodeCategory.TitlecaseLetter",
+      "uses": 1
+    },
+    {
+      "member": "System.Globalization.UnicodeCategory.UppercaseLetter",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Enumerable.Last",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Enumerable.LastOrDefault",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Enumerable.Min",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Enumerable.OrderByDescending",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Enumerable.SingleOrDefault",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Enumerable.Skip",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Enumerable.ThenBy",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Enumerable.TryGetNonEnumeratedCount",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Expressions.ExpressionType.Add",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Expressions.ExpressionType.AddAssign",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Expressions.ExpressionType.And",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Expressions.ExpressionType.AndAssign",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Expressions.ExpressionType.Decrement",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Expressions.ExpressionType.Divide",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Expressions.ExpressionType.DivideAssign",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Expressions.ExpressionType.Equal",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Expressions.ExpressionType.ExclusiveOr",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Expressions.ExpressionType.ExclusiveOrAssign",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Expressions.ExpressionType.GreaterThan",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Expressions.ExpressionType.GreaterThanOrEqual",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Expressions.ExpressionType.Increment",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Expressions.ExpressionType.IsFalse",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Expressions.ExpressionType.IsTrue",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Expressions.ExpressionType.LeftShift",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Expressions.ExpressionType.LeftShiftAssign",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Expressions.ExpressionType.LessThan",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Expressions.ExpressionType.LessThanOrEqual",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Expressions.ExpressionType.Modulo",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Expressions.ExpressionType.ModuloAssign",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Expressions.ExpressionType.Multiply",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Expressions.ExpressionType.MultiplyAssign",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Expressions.ExpressionType.Negate",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Expressions.ExpressionType.Not",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Expressions.ExpressionType.NotEqual",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Expressions.ExpressionType.OnesComplement",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Expressions.ExpressionType.Or",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Expressions.ExpressionType.OrAssign",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Expressions.ExpressionType.RightShift",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Expressions.ExpressionType.RightShiftAssign",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Expressions.ExpressionType.Subtract",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Expressions.ExpressionType.SubtractAssign",
+      "uses": 1
+    },
+    {
+      "member": "System.Linq.Expressions.ExpressionType.UnaryPlus",
+      "uses": 1
+    },
+    {
+      "member": "System.MemoryExtensions.Count",
+      "uses": 1
+    },
+    {
+      "member": "System.MemoryExtensions.LastIndexOf",
+      "uses": 1
+    },
+    {
+      "member": "System.MemoryExtensions.Trim",
+      "uses": 1
+    },
+    {
+      "member": "System.Nullable\u003CT\u003E.Equals",
+      "uses": 1
+    },
+    {
+      "member": "System.ReadOnlySpan\u003CT\u003E.Length",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.Assembly.Location",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.AssemblyInformationalVersionAttribute.InformationalVersion",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.AssemblyName.HashAlgorithm",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.AssemblyName.ProcessorArchitecture",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.AssemblyNameFlags.EnableJITcompileOptimizer",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.AssemblyNameFlags.EnableJITcompileTracking",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.BindingFlags.NonPublic",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.BindingFlags.Static",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.EventAttributes.RTSpecialName",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.EventAttributes.SpecialName",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.FieldAttributes.FamANDAssem",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.FieldAttributes.FamORAssem",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.FieldAttributes.Family",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.FieldAttributes.InitOnly",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.FieldAttributes.RTSpecialName",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.FieldInfo.FieldType",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.FieldInfo.IsLiteral",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.GenericParameterAttributes.VarianceMask",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.MethodAttributes.FamANDAssem",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.MethodAttributes.FamORAssem",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.MethodAttributes.Family",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.MethodAttributes.Final",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.MethodAttributes.HasSecurity",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.MethodAttributes.NewSlot",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.MethodImplAttributes.Async",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.MethodImplAttributes.IL",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.MethodImplAttributes.Managed",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.ParameterAttributes.HasFieldMarshal",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.ParameterAttributes.In",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.ParameterAttributes.Optional",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.ProcessorArchitecture.Amd64",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.ProcessorArchitecture.Arm",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.ProcessorArchitecture.IA64",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.ProcessorArchitecture.X86",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.PropertyAttributes.RTSpecialName",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.PropertyAttributes.SpecialName",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.TypeAttributes.AutoLayout",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.TypeAttributes.ExplicitLayout",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.TypeAttributes.HasSecurity",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.TypeAttributes.NestedAssembly",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.TypeAttributes.NestedFamANDAssem",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.TypeAttributes.NestedFamORAssem",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.TypeAttributes.NestedFamily",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.TypeAttributes.NestedPrivate",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.TypeAttributes.NestedPublic",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.TypeAttributes.NotPublic",
+      "uses": 1
+    },
+    {
+      "member": "System.Reflection.TypeAttributes.SequentialLayout",
+      "uses": 1
+    },
+    {
+      "member": "System.Runtime.CompilerServices.Unsafe.AddByteOffset",
+      "uses": 1
+    },
+    {
+      "member": "System.Runtime.CompilerServices.Unsafe.AreSame",
+      "uses": 1
+    },
+    {
+      "member": "System.Runtime.CompilerServices.Unsafe.As",
+      "uses": 1
+    },
+    {
+      "member": "System.Runtime.CompilerServices.Unsafe.AsPointer",
+      "uses": 1
+    },
+    {
+      "member": "System.Runtime.InteropServices.CallingConvention.Cdecl",
+      "uses": 1
+    },
+    {
+      "member": "System.Runtime.InteropServices.CallingConvention.StdCall",
+      "uses": 1
+    },
+    {
+      "member": "System.Runtime.InteropServices.CallingConvention.ThisCall",
+      "uses": 1
+    },
+    {
+      "member": "System.Runtime.InteropServices.CallingConvention.Winapi",
+      "uses": 1
+    },
+    {
+      "member": "System.Runtime.InteropServices.ClassInterfaceType.None",
+      "uses": 1
+    },
+    {
+      "member": "System.Runtime.InteropServices.ComInterfaceType.InterfaceIsIInspectable",
+      "uses": 1
+    },
+    {
+      "member": "System.Runtime.InteropServices.ComInterfaceType.InterfaceIsIUnknown",
+      "uses": 1
+    },
+    {
+      "member": "System.Runtime.Intrinsics.Arm.AdvSimd.IsSupported",
+      "uses": 1
+    },
+    {
+      "member": "System.Runtime.Intrinsics.Vector128.ShiftRightLogical",
+      "uses": 1
+    },
+    {
+      "member": "System.Runtime.Intrinsics.Vector256.ShiftRightLogical",
+      "uses": 1
+    },
+    {
+      "member": "System.Runtime.Intrinsics.X86.Avx2.IsSupported",
+      "uses": 1
+    },
+    {
+      "member": "System.Runtime.Intrinsics.X86.Sse2.IsSupported",
+      "uses": 1
+    },
+    {
+      "member": "System.Span\u003CT\u003E.Fill",
+      "uses": 1
+    },
+    {
+      "member": "System.Span\u003CT\u003E.ToArray",
+      "uses": 1
+    },
+    {
+      "member": "System.StringSplitOptions.None",
+      "uses": 1
+    },
+    {
+      "member": "System.StringSplitOptions.RemoveEmptyEntries",
+      "uses": 1
+    },
+    {
+      "member": "System.Threading.LockRecursionPolicy.NoRecursion",
+      "uses": 1
+    },
+    {
+      "member": "System.TimeSpan.TotalDays",
+      "uses": 1
+    },
+    {
+      "member": "System.Type.AssemblyQualifiedName",
+      "uses": 1
+    },
+    {
+      "member": "System.Type.ContainsGenericParameters",
+      "uses": 1
+    },
+    {
+      "member": "System.Type.GetFields",
+      "uses": 1
+    },
+    {
+      "member": "System.Type.IsByRef",
+      "uses": 1
+    },
+    {
+      "member": "System.Type.IsGenericTypeDefinition",
+      "uses": 1
+    },
+    {
+      "member": "System.Type.IsPointer",
+      "uses": 1
+    },
+    {
+      "member": "System.Version.GetHashCode",
+      "uses": 1
+    },
+    {
+      "member": "byte.GetHashCode",
+      "uses": 1
+    },
+    {
+      "member": "decimal.MinusOne",
+      "uses": 1
+    },
+    {
+      "member": "decimal.One",
+      "uses": 1
+    },
+    {
+      "member": "decimal.Zero",
+      "uses": 1
+    },
+    {
+      "member": "double.MaxValue",
+      "uses": 1
+    },
+    {
+      "member": "double.MinValue",
+      "uses": 1
+    },
+    {
+      "member": "float.MaxValue",
+      "uses": 1
+    },
+    {
+      "member": "float.MinValue",
+      "uses": 1
+    },
+    {
+      "member": "nint.Size",
+      "uses": 1
+    },
+    {
+      "member": "sbyte.GetHashCode",
+      "uses": 1
+    },
+    {
+      "member": "short.GetHashCode",
+      "uses": 1
+    }
+  ]
+}

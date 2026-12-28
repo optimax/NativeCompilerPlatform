@@ -1,0 +1,22 @@
+NestedRoutineValues.dpr(45,8) E2094: Local procedure/function 'InM' assigned to procedure variable
+NestedRoutineValues.dpr(46,9) E2094: Local procedure/function 'InM' assigned to procedure variable
+NestedRoutineValues.dpr(47,9) E2094: Local procedure/function 'InM' assigned to procedure variable
+NestedRoutineValues.dpr(48,9) E2094: Local procedure/function 'InM' assigned to procedure variable
+NestedRoutineValues.dpr(57,13) E2094: Local procedure/function 'L2' assigned to procedure variable
+NestedRoutineValues.dpr(81,10) E2094: Local procedure/function 'Inner' assigned to procedure variable
+NestedRoutineValues.dpr(82,10) E2094: Local procedure/function 'Local' assigned to procedure variable
+NestedRoutineValues.dpr(95,8) E2094: Local procedure/function 'Local' assigned to procedure variable
+NestedRoutineValues.dpr(96,8) E2094: Local procedure/function 'LocalP' assigned to procedure variable
+NestedRoutineValues.dpr(97,9) E2094: Local procedure/function 'Local' assigned to procedure variable
+NestedRoutineValues.dpr(98,9) E2094: Local procedure/function 'LocalP' assigned to procedure variable
+NestedRoutineValues.dpr(101,11) E2094: Local procedure/function 'Local' assigned to procedure variable
+NestedRoutineValues.dpr(102,10) E2010: Incompatible types: 'TF' and 'Integer'
+NestedRoutineValues.dpr(103,10) E2010: Incompatible types: 'TF' and 'Integer'
+NestedRoutineValues.dpr(104,10) E2094: Local procedure/function 'LocalP' assigned to procedure variable
+NestedRoutineValues.dpr(109,10) E2009: Incompatible types: 'method pointer and regular procedure'
+NestedRoutineValues.dpr(111,11) E2094: Local procedure/function 'LocalP' assigned to procedure variable
+NestedRoutineValues.dpr(115,9) E2009: Incompatible types: 'Parameter lists differ'
+NestedRoutineValues.dpr(116,8) E2089: Invalid typecast
+NestedRoutineValues.dpr(117,9) E2010: Incompatible types: 'TF' and 'Integer'
+NestedRoutineValues.dpr(119,11) E2094: Local procedure/function 'Local' assigned to procedure variable
+NestedRoutineValues.dpr(120,11) E2094: Local procedure/function 'Local' assigned to procedure variable

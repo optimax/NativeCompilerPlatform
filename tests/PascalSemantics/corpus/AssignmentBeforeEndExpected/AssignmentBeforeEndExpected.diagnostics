@@ -1,0 +1,6 @@
+AssignmentBeforeEndExpected.dpr(14,8) E2010: Incompatible types: 'Integer' and 'Char'
+AssignmentBeforeEndExpected.dpr(17,8) E2010: Incompatible types: 'Integer' and 'Char'
+AssignmentBeforeEndExpected.dpr(20,29) E2010: Incompatible types: 'Integer' and 'Boolean'
+AssignmentBeforeEndExpected.dpr(23,8) E2010: Incompatible types: 'Integer' and 'Char'
+AssignmentBeforeEndExpected.dpr(26,8) E2010: Incompatible types: 'Integer' and 'Char'
+AssignmentBeforeEndExpected.dpr(29,10) E2008: Incompatible types

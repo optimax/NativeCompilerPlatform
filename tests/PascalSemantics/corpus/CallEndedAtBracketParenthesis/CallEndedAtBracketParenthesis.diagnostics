@@ -1,0 +1,11 @@
+CallEndedAtBracketParenthesis.dpr(17,5) E2029: ',' or ')' expected but ']' found
+CallEndedAtBracketParenthesis.dpr(19,5) E2066: Missing operator or semicolon
+CallEndedAtBracketParenthesis.dpr(20,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtBracketParenthesis.dpr(26,5) E2029: ',' or ')' expected but 'THEN' found
+CallEndedAtBracketParenthesis.dpr(28,5) E2066: Missing operator or semicolon
+CallEndedAtBracketParenthesis.dpr(29,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtBracketParenthesis.dpr(35,5) E2029: ')' expected but ']' found
+CallEndedAtBracketParenthesis.dpr(38,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtBracketParenthesis.dpr(44,5) E2029: ',' or ')' expected but ']' found
+CallEndedAtBracketParenthesis.dpr(47,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtBracketParenthesis.dpr(52,8) E2010: Incompatible types: 'Integer' and 'Char'

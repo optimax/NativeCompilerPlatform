@@ -1,0 +1,64 @@
+CharArraysBesideArrays.dpr(28,11) E2008: Incompatible types
+CharArraysBesideArrays.dpr(29,11) E2008: Incompatible types
+CharArraysBesideArrays.dpr(30,11) E2008: Incompatible types
+CharArraysBesideArrays.dpr(31,11) E2008: Incompatible types
+CharArraysBesideArrays.dpr(32,11) E2008: Incompatible types
+CharArraysBesideArrays.dpr(33,11) E2008: Incompatible types
+CharArraysBesideArrays.dpr(34,11) E2008: Incompatible types
+CharArraysBesideArrays.dpr(35,11) E2008: Incompatible types
+CharArraysBesideArrays.dpr(36,8) W1057: Implicit string cast from 'ShortString' to 'string'
+CharArraysBesideArrays.dpr(37,8) W1057: Implicit string cast from 'ShortString' to 'string'
+CharArraysBesideArrays.dpr(38,11) E2015: Operator not applicable to this operand type
+CharArraysBesideArrays.dpr(39,11) E2015: Operator not applicable to this operand type
+CharArraysBesideArrays.dpr(40,11) E2015: Operator not applicable to this operand type
+CharArraysBesideArrays.dpr(41,11) E2015: Operator not applicable to this operand type
+CharArraysBesideArrays.dpr(42,11) E2015: Operator not applicable to this operand type
+CharArraysBesideArrays.dpr(43,11) E2015: Operator not applicable to this operand type
+CharArraysBesideArrays.dpr(44,11) E2015: Operator not applicable to this operand type
+CharArraysBesideArrays.dpr(45,11) E2015: Operator not applicable to this operand type
+CharArraysBesideArrays.dpr(46,11) E2015: Operator not applicable to this operand type
+CharArraysBesideArrays.dpr(47,11) E2015: Operator not applicable to this operand type
+CharArraysBesideArrays.dpr(48,11) E2015: Operator not applicable to this operand type
+CharArraysBesideArrays.dpr(49,11) E2015: Operator not applicable to this operand type
+CharArraysBesideArrays.dpr(50,10) E2015: Operator not applicable to this operand type
+CharArraysBesideArrays.dpr(51,11) E2015: Operator not applicable to this operand type
+CharArraysBesideArrays.dpr(52,12) E2015: Operator not applicable to this operand type
+CharArraysBesideArrays.dpr(53,11) E2015: Operator not applicable to this operand type
+CharArraysBesideArrays.dpr(54,11) E2008: Incompatible types
+CharArraysBesideArrays.dpr(55,11) E2008: Incompatible types
+CharArraysBesideArrays.dpr(56,11) E2008: Incompatible types
+CharArraysBesideArrays.dpr(57,11) E2008: Incompatible types
+CharArraysBesideArrays.dpr(58,11) E2008: Incompatible types
+CharArraysBesideArrays.dpr(59,11) E2008: Incompatible types
+CharArraysBesideArrays.dpr(60,11) E2008: Incompatible types
+CharArraysBesideArrays.dpr(61,11) E2008: Incompatible types
+CharArraysBesideArrays.dpr(62,12) E2008: Incompatible types
+CharArraysBesideArrays.dpr(63,8) W1057: Implicit string cast from 'AnsiString' to 'string'
+CharArraysBesideArrays.dpr(64,11) E2008: Incompatible types
+CharArraysBesideArrays.dpr(65,11) E2008: Incompatible types
+CharArraysBesideArrays.dpr(66,11) E2008: Incompatible types
+CharArraysBesideArrays.dpr(67,11) E2008: Incompatible types
+CharArraysBesideArrays.dpr(68,11) E2008: Incompatible types
+CharArraysBesideArrays.dpr(69,12) E2008: Incompatible types
+CharArraysBesideArrays.dpr(70,11) E2008: Incompatible types
+CharArraysBesideArrays.dpr(71,11) E2008: Incompatible types
+CharArraysBesideArrays.dpr(72,11) E2008: Incompatible types
+CharArraysBesideArrays.dpr(73,11) E2008: Incompatible types
+CharArraysBesideArrays.dpr(74,19) E2015: Operator not applicable to this operand type
+CharArraysBesideArrays.dpr(75,18) E2015: Operator not applicable to this operand type
+CharArraysBesideArrays.dpr(76,19) E2015: Operator not applicable to this operand type
+CharArraysBesideArrays.dpr(77,19) E2015: Operator not applicable to this operand type
+CharArraysBesideArrays.dpr(78,20) E2015: Operator not applicable to this operand type
+CharArraysBesideArrays.dpr(79,19) E2015: Operator not applicable to this operand type
+CharArraysBesideArrays.dpr(80,19) E2008: Incompatible types
+CharArraysBesideArrays.dpr(81,19) E2008: Incompatible types
+CharArraysBesideArrays.dpr(82,19) E2008: Incompatible types
+CharArraysBesideArrays.dpr(83,11) E2010: Incompatible types: 'PWideChar' and 'PAnsiChar'
+CharArraysBesideArrays.dpr(84,11) E2010: Incompatible types: 'PAnsiChar' and 'PWideChar'
+CharArraysBesideArrays.dpr(85,11) E2010: Incompatible types: 'PInteger' and 'PInt2'
+CharArraysBesideArrays.dpr(86,11) E2010: Incompatible types: 'PInteger' and 'PInt2'
+CharArraysBesideArrays.dpr(87,11) E2010: Incompatible types: 'PInteger' and 'Pointer'
+CharArraysBesideArrays.dpr(89,11) E2010: Incompatible types: 'PByte' and 'PAnsiChar'
+CharArraysBesideArrays.dpr(90,11) E2010: Incompatible types: 'PRec' and 'PRec2'
+CharArraysBesideArrays.dpr(91,11) E2010: Incompatible types: 'PInteger' and 'PShortInt'
+CharArraysBesideArrays.dpr(98,11) E2015: Operator not applicable to this operand type

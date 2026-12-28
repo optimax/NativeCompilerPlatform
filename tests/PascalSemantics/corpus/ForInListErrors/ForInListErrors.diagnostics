@@ -1,0 +1,4 @@
+ForInListErrors.dpr(19,16) W1012: Constant expression violates subrange bounds
+ForInListErrors.dpr(20,16) E2010: Incompatible types: 'Integer' and 'Char'
+ForInListErrors.dpr(21,18) E2010: Incompatible types: 'Char' and 'Integer'
+ForInListErrors.dpr(22,18) E2010: Incompatible types: 'TColor' and 'Integer'

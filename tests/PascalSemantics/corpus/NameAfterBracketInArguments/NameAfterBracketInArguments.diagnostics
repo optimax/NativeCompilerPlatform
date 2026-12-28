@@ -1,0 +1,45 @@
+NameAfterBracketInArguments.dpr(17,23) E2029: ')' expected but ',' found
+NameAfterBracketInArguments.dpr(18,5) E2029: ')' expected but ']' found
+NameAfterBracketInArguments.dpr(19,5) E2029: ',' or ')' expected but identifier 'J' found
+NameAfterBracketInArguments.dpr(22,5) E2010: Incompatible types: 'Integer' and 'Char'
+NameAfterBracketInArguments.dpr(23,8) E2010: Incompatible types: 'Integer' and 'Char'
+NameAfterBracketInArguments.dpr(28,23) E2029: ')' expected but ',' found
+NameAfterBracketInArguments.dpr(29,5) E2029: ')' expected but ']' found
+NameAfterBracketInArguments.dpr(31,5) E2029: ',' or ')' expected but identifier 'J' found
+NameAfterBracketInArguments.dpr(34,5) E2010: Incompatible types: 'Integer' and 'Char'
+NameAfterBracketInArguments.dpr(35,8) E2010: Incompatible types: 'Integer' and 'Char'
+NameAfterBracketInArguments.dpr(40,23) E2029: ')' expected but ',' found
+NameAfterBracketInArguments.dpr(41,5) E2029: ')' expected but 'THEN' found
+NameAfterBracketInArguments.dpr(42,5) E2029: ',' or ')' expected but identifier 'J' found
+NameAfterBracketInArguments.dpr(45,5) E2010: Incompatible types: 'Integer' and 'Char'
+NameAfterBracketInArguments.dpr(46,8) E2010: Incompatible types: 'Integer' and 'Char'
+NameAfterBracketInArguments.dpr(51,22) E2029: ')' expected but ',' found
+NameAfterBracketInArguments.dpr(52,5) E2029: ')' expected but ']' found
+NameAfterBracketInArguments.dpr(53,5) E2029: ')' expected but identifier 'J' found
+NameAfterBracketInArguments.dpr(56,5) E2010: Incompatible types: 'Integer' and 'Char'
+NameAfterBracketInArguments.dpr(57,8) E2010: Incompatible types: 'Integer' and 'Char'
+NameAfterBracketInArguments.dpr(62,21) E2029: ')' expected but ',' found
+NameAfterBracketInArguments.dpr(63,5) E2029: ')' expected but ']' found
+NameAfterBracketInArguments.dpr(64,5) E2029: ')' expected but identifier 'J' found
+NameAfterBracketInArguments.dpr(67,5) E2010: Incompatible types: 'Integer' and 'Char'
+NameAfterBracketInArguments.dpr(68,8) E2010: Incompatible types: 'Integer' and 'Char'
+NameAfterBracketInArguments.dpr(73,22) E2029: ')' expected but ',' found
+NameAfterBracketInArguments.dpr(74,5) E2029: ')' expected but ']' found
+NameAfterBracketInArguments.dpr(75,5) E2029: ']' expected but identifier 'J' found
+NameAfterBracketInArguments.dpr(78,5) E2010: Incompatible types: 'Integer' and 'Char'
+NameAfterBracketInArguments.dpr(79,8) E2010: Incompatible types: 'Integer' and 'Char'
+NameAfterBracketInArguments.dpr(84,26) E2029: ')' expected but ',' found
+NameAfterBracketInArguments.dpr(85,5) E2029: ')' expected but ']' found
+NameAfterBracketInArguments.dpr(86,5) E2029: ')' expected but identifier 'J' found
+NameAfterBracketInArguments.dpr(89,5) E2010: Incompatible types: 'Integer' and 'Char'
+NameAfterBracketInArguments.dpr(90,8) E2010: Incompatible types: 'Integer' and 'Char'
+NameAfterBracketInArguments.dpr(95,24) E2029: ')' expected but ',' found
+NameAfterBracketInArguments.dpr(96,5) E2029: ')' expected but ']' found
+NameAfterBracketInArguments.dpr(97,5) E2029: ')' expected but identifier 'J' found
+NameAfterBracketInArguments.dpr(100,5) E2010: Incompatible types: 'Integer' and 'Char'
+NameAfterBracketInArguments.dpr(101,8) E2010: Incompatible types: 'Integer' and 'Char'
+NameAfterBracketInArguments.dpr(106,23) E2029: ')' expected but ',' found
+NameAfterBracketInArguments.dpr(107,5) E2029: ')' expected but ']' found
+NameAfterBracketInArguments.dpr(108,5) E2029: ',' or ')' expected but identifier 'J' found
+NameAfterBracketInArguments.dpr(109,5) E2014: Statement expected, but expression of type 'Integer' found
+NameAfterBracketInArguments.dpr(116,8) E2010: Incompatible types: 'Integer' and 'Char'

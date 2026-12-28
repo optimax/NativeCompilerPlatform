@@ -1,0 +1,46 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build-and-check:
+    runs-on: windows-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up .NET 10 SDK
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "10.0.x"
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build solution (Release)
+        run: dotnet build DevTools.slnx -c Release
+
+      - name: Check decision inventory
+        run: python tools/DecisionInventory/decision_inventory.py --check
+
+      - name: Check Aster generated syntax nodes
+        run: python tools/AsterSyntax/generate.py --check
+
+      - name: Run IRVerifier
+        run: dotnet run -c Release --no-build --project tests/IRVerifier
+
+      - name: Run Helpers
+        run: dotnet run -c Release --no-build --project tests/Helpers
+
+      - name: Run Modules
+        run: dotnet run -c Release --no-build --project tests/Modules
+
+      - name: Run PascalParser
+        run: dotnet run -c Release --no-build --project tests/PascalParser

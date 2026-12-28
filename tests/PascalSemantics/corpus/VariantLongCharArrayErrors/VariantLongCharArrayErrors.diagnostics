@@ -1,0 +1,20 @@
+VariantLongCharArrayErrors.dpr(21,10) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantLongCharArrayErrors.dpr(22,19) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantLongCharArrayErrors.dpr(33,10) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantLongCharArrayErrors.dpr(33,10) E2008: Incompatible types
+VariantLongCharArrayErrors.dpr(34,10) E2008: Incompatible types
+VariantLongCharArrayErrors.dpr(35,10) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantLongCharArrayErrors.dpr(35,10) E2008: Incompatible types
+VariantLongCharArrayErrors.dpr(36,10) E2008: Incompatible types
+VariantLongCharArrayErrors.dpr(37,10) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantLongCharArrayErrors.dpr(37,10) E2008: Incompatible types
+VariantLongCharArrayErrors.dpr(38,18) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantLongCharArrayErrors.dpr(38,18) E2008: Incompatible types
+VariantLongCharArrayErrors.dpr(39,18) E2008: Incompatible types
+VariantLongCharArrayErrors.dpr(40,18) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantLongCharArrayErrors.dpr(41,10) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantLongCharArrayErrors.dpr(42,10) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantLongCharArrayErrors.dpr(43,10) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantLongCharArrayErrors.dpr(44,18) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantLongCharArrayErrors.dpr(45,10) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantLongCharArrayErrors.dpr(46,11) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'

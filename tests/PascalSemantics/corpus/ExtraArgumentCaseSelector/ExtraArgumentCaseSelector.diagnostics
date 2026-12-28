@@ -1,0 +1,43 @@
+ExtraArgumentCaseSelector.dpr(21,16) E2029: ')' expected but ',' found
+ExtraArgumentCaseSelector.dpr(22,5) E2066: Missing operator or semicolon
+ExtraArgumentCaseSelector.dpr(23,5) E2029: 'OF' expected but ')' found
+ExtraArgumentCaseSelector.dpr(25,13) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentCaseSelector.dpr(27,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentCaseSelector.dpr(32,16) E2029: ')' expected but ',' found
+ExtraArgumentCaseSelector.dpr(33,5) E2029: 'OF' expected but identifier 'I' found
+ExtraArgumentCaseSelector.dpr(34,5) E2026: Constant expression expected
+ExtraArgumentCaseSelector.dpr(36,13) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentCaseSelector.dpr(38,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentCaseSelector.dpr(43,16) E2029: ')' expected but ',' found
+ExtraArgumentCaseSelector.dpr(44,5) E2029: 'OF' expected but identifier 'K' found
+ExtraArgumentCaseSelector.dpr(45,5) E2029: ',' or ':' expected but ')' found
+ExtraArgumentCaseSelector.dpr(47,13) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentCaseSelector.dpr(49,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentCaseSelector.dpr(54,16) E2029: ')' expected but ',' found
+ExtraArgumentCaseSelector.dpr(55,5) E2066: Missing operator or semicolon
+ExtraArgumentCaseSelector.dpr(56,5) E2029: 'OF' expected but ')' found
+ExtraArgumentCaseSelector.dpr(58,5) E2010: Incompatible types: 'Char' and 'Integer'
+ExtraArgumentCaseSelector.dpr(60,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentCaseSelector.dpr(65,16) E2029: ')' expected but ',' found
+ExtraArgumentCaseSelector.dpr(67,5) E2029: 'OF' expected but ')' found
+ExtraArgumentCaseSelector.dpr(69,13) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentCaseSelector.dpr(71,8) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentCaseSelector.dpr(74,43) E2029: ')' expected but ',' found
+ExtraArgumentCaseSelector.dpr(74,54) E2066: Missing operator or semicolon
+ExtraArgumentCaseSelector.dpr(74,65) E2029: 'OF' expected but ')' found
+ExtraArgumentCaseSelector.dpr(74,78) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentCaseSelector.dpr(74,93) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentCaseSelector.dpr(75,40) E2029: ')' expected but ',' found
+ExtraArgumentCaseSelector.dpr(75,56) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentCaseSelector.dpr(75,71) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentCaseSelector.dpr(76,51) E2029: ')' expected but ',' found
+ExtraArgumentCaseSelector.dpr(76,62) E2029: 'OF' expected but identifier 'K' found
+ExtraArgumentCaseSelector.dpr(76,73) E2029: ',' or ':' expected but ')' found
+ExtraArgumentCaseSelector.dpr(76,86) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentCaseSelector.dpr(76,101) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentCaseSelector.dpr(77,47) E2029: ')' expected but ',' found
+ExtraArgumentCaseSelector.dpr(77,58) E2029: 'OF' expected but identifier 'I' found
+ExtraArgumentCaseSelector.dpr(77,69) E2026: Constant expression expected
+ExtraArgumentCaseSelector.dpr(77,82) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentCaseSelector.dpr(77,97) E2010: Incompatible types: 'Integer' and 'Char'
+ExtraArgumentCaseSelector.dpr(81,8) E2010: Incompatible types: 'Integer' and 'Char'

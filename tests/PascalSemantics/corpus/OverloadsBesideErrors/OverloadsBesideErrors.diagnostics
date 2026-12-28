@@ -1,0 +1,55 @@
+OverloadsBesideErrors.dpr(77,6) E2003: Undeclared identifier: 'Missing'
+OverloadsBesideErrors.dpr(78,3) E2250: There is no overloaded version of 'O2' that can be called with these arguments
+OverloadsBesideErrors.dpr(79,3) E2250: There is no overloaded version of 'O2' that can be called with these arguments
+OverloadsBesideErrors.dpr(81,3) E2250: There is no overloaded version of 'O2' that can be called with these arguments
+OverloadsBesideErrors.dpr(82,3) E2250: There is no overloaded version of 'O2' that can be called with these arguments
+OverloadsBesideErrors.dpr(83,3) E2250: There is no overloaded version of 'O2' that can be called with these arguments
+OverloadsBesideErrors.dpr(86,3) E2250: There is no overloaded version of 'PairO' that can be called with these arguments
+OverloadsBesideErrors.dpr(87,3) E2250: There is no overloaded version of 'PairO' that can be called with these arguments
+OverloadsBesideErrors.dpr(90,3) E2250: There is no overloaded version of 'O3' that can be called with these arguments
+OverloadsBesideErrors.dpr(91,3) E2250: There is no overloaded version of 'O3' that can be called with these arguments
+OverloadsBesideErrors.dpr(93,3) E2250: There is no overloaded version of 'OD' that can be called with these arguments
+OverloadsBesideErrors.dpr(95,3) E2250: There is no overloaded version of 'OV' that can be called with these arguments
+OverloadsBesideErrors.dpr(96,3) E2250: There is no overloaded version of 'OV' that can be called with these arguments
+OverloadsBesideErrors.dpr(97,3) E2250: There is no overloaded version of 'OV' that can be called with these arguments
+OverloadsBesideErrors.dpr(100,3) E2250: There is no overloaded version of 'OBool' that can be called with these arguments
+OverloadsBesideErrors.dpr(101,3) E2250: There is no overloaded version of 'OChar' that can be called with these arguments
+OverloadsBesideErrors.dpr(102,3) E2250: There is no overloaded version of 'OAnsiChar' that can be called with these arguments
+OverloadsBesideErrors.dpr(111,3) E2250: There is no overloaded version of 'OStr' that can be called with these arguments
+OverloadsBesideErrors.dpr(112,3) E2250: There is no overloaded version of 'OShort' that can be called with these arguments
+OverloadsBesideErrors.dpr(113,3) E2250: There is no overloaded version of 'OSet' that can be called with these arguments
+OverloadsBesideErrors.dpr(114,3) E2250: There is no overloaded version of 'ORec' that can be called with these arguments
+OverloadsBesideErrors.dpr(115,3) E2250: There is no overloaded version of 'OOpen' that can be called with these arguments
+OverloadsBesideErrors.dpr(116,3) E2250: There is no overloaded version of 'ODyn' that can be called with these arguments
+OverloadsBesideErrors.dpr(117,3) E2250: There is no overloaded version of 'OProc' that can be called with these arguments
+OverloadsBesideErrors.dpr(118,3) E2250: There is no overloaded version of 'OIntf' that can be called with these arguments
+OverloadsBesideErrors.dpr(119,3) E2250: There is no overloaded version of 'OClassRef' that can be called with these arguments
+OverloadsBesideErrors.dpr(120,3) E2250: There is no overloaded version of 'OPChar' that can be called with these arguments
+OverloadsBesideErrors.dpr(121,3) E2250: There is no overloaded version of 'OPointer' that can be called with these arguments
+OverloadsBesideErrors.dpr(122,3) E2250: There is no overloaded version of 'OObject' that can be called with these arguments
+OverloadsBesideErrors.dpr(124,3) E2250: There is no overloaded version of 'OVarInt' that can be called with these arguments
+OverloadsBesideErrors.dpr(126,3) E2250: There is no overloaded version of 'OEnum' that can be called with these arguments
+OverloadsBesideErrors.dpr(127,10) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+OverloadsBesideErrors.dpr(127,3) E2250: There is no overloaded version of 'OStr' that can be called with these arguments
+OverloadsBesideErrors.dpr(128,3) E2250: There is no overloaded version of 'OStr' that can be called with these arguments
+OverloadsBesideErrors.dpr(129,3) E2250: There is no overloaded version of 'OStr' that can be called with these arguments
+OverloadsBesideErrors.dpr(130,10) E2003: Undeclared identifier: 'Absent'
+OverloadsBesideErrors.dpr(131,8) E2003: Undeclared identifier: 'Absent2'
+OverloadsBesideErrors.dpr(132,8) E2003: Undeclared identifier: 'Unknown'
+OverloadsBesideErrors.dpr(133,6) E2250: There is no overloaded version of 'H' that can be called with these arguments
+OverloadsBesideErrors.dpr(134,3) E2250: There is no overloaded version of 'O2' that can be called with these arguments
+OverloadsBesideErrors.dpr(135,6) E2250: There is no overloaded version of 'H' that can be called with these arguments
+OverloadsBesideErrors.dpr(137,6) E2250: There is no overloaded version of 'HN' that can be called with these arguments
+OverloadsBesideErrors.dpr(139,6) E2250: There is no overloaded version of 'HN' that can be called with these arguments
+OverloadsBesideErrors.dpr(140,3) E2250: There is no overloaded version of 'O2' that can be called with these arguments
+OverloadsBesideErrors.dpr(141,6) E2035: Not enough actual parameters
+OverloadsBesideErrors.dpr(142,3) E2250: There is no overloaded version of 'O2' that can be called with these arguments
+OverloadsBesideErrors.dpr(143,6) E2250: There is no overloaded version of 'PP' that can be called with these arguments
+OverloadsBesideErrors.dpr(144,3) E2250: There is no overloaded version of 'O2' that can be called with these arguments
+OverloadsBesideErrors.dpr(145,6) E2003: Undeclared identifier: 'Missing8'
+OverloadsBesideErrors.dpr(146,8) E2250: There is no overloaded version of 'O2' that can be called with these arguments
+OverloadsBesideErrors.dpr(147,6) E2003: Undeclared identifier: 'Missing7'
+OverloadsBesideErrors.dpr(147,3) E2250: There is no overloaded version of 'O2' that can be called with these arguments
+OverloadsBesideErrors.dpr(148,6) E2003: Undeclared identifier: 'M6'
+OverloadsBesideErrors.dpr(149,6) E2003: Undeclared identifier: 'Missing5'
+OverloadsBesideErrors.dpr(149,3) E2250: There is no overloaded version of 'O2' that can be called with these arguments

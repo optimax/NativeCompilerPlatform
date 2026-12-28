@@ -1,0 +1,6 @@
+CaseLabelRecovery.dpr(18,5) E2029: Expression expected but 'BEGIN' found
+CaseLabelRecovery.dpr(19,5) E2029: Expression expected but ':' found
+CaseLabelRecovery.dpr(22,7) E2029: ',' or ':' expected but identifier 'J' found
+CaseLabelRecovery.dpr(24,5) E2066: Missing operator or semicolon
+CaseLabelRecovery.dpr(25,8) E2029: Expression expected but ':' found
+CaseLabelRecovery.dpr(32,5) E2029: Expression expected but ')' found

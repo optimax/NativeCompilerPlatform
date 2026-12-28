@@ -1,0 +1,5 @@
+VariantAbsSqrTypes.dpr(15,8) E2010: Incompatible types: 'Integer' and 'Double'
+VariantAbsSqrTypes.dpr(16,8) E2010: Incompatible types: 'string' and 'Double'
+VariantAbsSqrTypes.dpr(17,8) E2010: Incompatible types: 'Integer' and 'Double'
+VariantAbsSqrTypes.dpr(18,3) E2014: Statement expected, but expression of type 'Double' found
+VariantAbsSqrTypes.dpr(19,3) E2014: Statement expected, but expression of type 'Double' found

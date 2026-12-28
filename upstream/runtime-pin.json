@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/dotnet/runtime.git",
+  "revision": "5eaa18a9f3398d54ba9b8c0974d88171663be892",
+  "tag": "v10.0.9",
+  "status": "PINNED: the runtime the pinned Roslyn builds against (its reference pack Microsoft.NETCore.App.Ref 10.0.9), for the source of System.Reflection.Metadata (user decision (a), TO-DO \"M6: Binder: System.Reflection.Metadata\", 2026-10-31); and of System.Text.RegularExpressions, added to the sparse checkout and fetched at the same revision (user decisions (a), TO-DO \"M6: Binder: Regular Expressions\", 2026-11-02)",
+  "selection_policy": "The dotnet/runtime tag whose version is that of Microsoft.NETCore.App.Ref in upstream\\roslyn\\.dotnet\\packs; move it only with the Roslyn pin",
+  "sparseCheckout": [
+    "src/libraries/System.Reflection.Metadata",
+    "src/libraries/Common/src",
+    "src/libraries/System.Text.RegularExpressions"
+  ]
+}

@@ -1,0 +1,33 @@
+ClassOperatorErrors.dpr(17,11) E2123: PROCEDURE, FUNCTION, PROPERTY, or VAR expected
+ClassOperatorErrors.dpr(18,7) E2029: ',' or ':' expected but '(' found
+ClassOperatorErrors.dpr(22,7) E2029: ',' or ')' expected but ':' found
+ClassOperatorErrors.dpr(23,7) E2004: Identifier redeclared: 'TAdd'
+ClassOperatorErrors.dpr(25,7) E2029: ';' expected but ':' found
+ClassOperatorErrors.dpr(27,7) E2029: ',' or ':' expected but ';' found
+ClassOperatorErrors.dpr(28,3) E2029: Type expected but 'END' found
+ClassOperatorErrors.dpr(32,11) E2123: PROCEDURE, FUNCTION, PROPERTY, or VAR expected
+ClassOperatorErrors.dpr(32,25) E2029: ',' or ':' expected but '(' found
+ClassOperatorErrors.dpr(32,39) E2029: ',' or ')' expected but ':' found
+ClassOperatorErrors.dpr(32,54) E2029: ',' or ':' expected but ';' found
+ClassOperatorErrors.dpr(33,15) E2070: Unknown directive: 'Show'
+ClassOperatorErrors.dpr(37,11) E2123: PROCEDURE, FUNCTION, PROPERTY, or VAR expected
+ClassOperatorErrors.dpr(37,28) E2029: ',' or ':' expected but ';' found
+ClassOperatorErrors.dpr(38,3) E2029: Type expected but 'END' found
+ClassOperatorErrors.dpr(45,11) E2123: PROCEDURE, FUNCTION, PROPERTY, or VAR expected
+ClassOperatorErrors.dpr(46,7) E2029: 'END' expected but '(' found
+ClassOperatorErrors.dpr(47,7) E2599: Field definition not allowed in helper type
+ClassOperatorErrors.dpr(48,7) E2029: 'END' expected but ',' found
+ClassOperatorErrors.dpr(49,7) E2599: Field definition not allowed in helper type
+ClassOperatorErrors.dpr(50,7) E2029: 'END' expected but ':' found
+ClassOperatorErrors.dpr(51,7) E2599: Field definition not allowed in helper type
+ClassOperatorErrors.dpr(52,7) E2029: 'END' expected but ')' found
+ClassOperatorErrors.dpr(54,7) E2599: Field definition not allowed in helper type
+ClassOperatorErrors.dpr(55,7) E2029: 'END' expected but ';' found
+ClassOperatorErrors.dpr(60,11) E2123: PROCEDURE, FUNCTION, PROPERTY, or VAR expected
+ClassOperatorErrors.dpr(60,28) E2029: 'END' expected but '(' found
+ClassOperatorErrors.dpr(60,42) E2029: 'END' expected but ':' found
+ClassOperatorErrors.dpr(60,54) E2599: Field definition not allowed in helper type
+ClassOperatorErrors.dpr(71,16) E2037: Declaration of 'TAdd' differs from previous declaration
+ClassOperatorErrors.dpr(77,3) E2003: Undeclared identifier: 'Subtract'
+ClassOperatorErrors.dpr(86,3) E2003: Undeclared identifier: 'Divide'
+ClassOperatorErrors.dpr(98,8) E2010: Incompatible types: 'Integer' and 'Char'

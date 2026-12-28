@@ -1,0 +1,44 @@
+ResetArgumentErrors.dpr(33,34) E2008: Incompatible types
+ResetArgumentErrors.dpr(34,34) E2008: Incompatible types
+ResetArgumentErrors.dpr(35,34) E2008: Incompatible types
+ResetArgumentErrors.dpr(36,34) E2008: Incompatible types
+ResetArgumentErrors.dpr(37,36) E2008: Incompatible types
+ResetArgumentErrors.dpr(38,34) E2008: Incompatible types
+ResetArgumentErrors.dpr(39,34) E2008: Incompatible types
+ResetArgumentErrors.dpr(40,34) E2008: Incompatible types
+ResetArgumentErrors.dpr(41,34) E2008: Incompatible types
+ResetArgumentErrors.dpr(42,34) E2008: Incompatible types
+ResetArgumentErrors.dpr(43,36) E2008: Incompatible types
+ResetArgumentErrors.dpr(44,36) E2008: Incompatible types
+ResetArgumentErrors.dpr(45,31) E2008: Incompatible types
+ResetArgumentErrors.dpr(46,31) E2008: Incompatible types
+ResetArgumentErrors.dpr(47,31) E2008: Incompatible types
+ResetArgumentErrors.dpr(48,31) E2008: Incompatible types
+ResetArgumentErrors.dpr(49,31) E2008: Incompatible types
+ResetArgumentErrors.dpr(50,32) E2034: Too many actual parameters
+ResetArgumentErrors.dpr(51,35) E2034: Too many actual parameters
+ResetArgumentErrors.dpr(52,31) E2034: Too many actual parameters
+ResetArgumentErrors.dpr(53,34) E2034: Too many actual parameters
+ResetArgumentErrors.dpr(54,37) E2034: Too many actual parameters
+ResetArgumentErrors.dpr(55,36) E2034: Too many actual parameters
+ResetArgumentErrors.dpr(56,36) E2034: Too many actual parameters
+ResetArgumentErrors.dpr(57,37) E2034: Too many actual parameters
+ResetArgumentErrors.dpr(58,34) E2034: Too many actual parameters
+ResetArgumentErrors.dpr(59,31) E2008: Incompatible types
+ResetArgumentErrors.dpr(60,31) E2008: Incompatible types
+ResetArgumentErrors.dpr(62,34) E2003: Undeclared identifier: 'Foo'
+ResetArgumentErrors.dpr(63,35) E2029: ')' expected but ',' found
+ResetArgumentErrors.dpr(64,27) E2010: Incompatible types: 'Integer' and 'Char'
+ResetArgumentErrors.dpr(65,37) E2029: ')' expected but ',' found
+ResetArgumentErrors.dpr(66,27) E2010: Incompatible types: 'Integer' and 'Char'
+ResetArgumentErrors.dpr(67,27) E2010: Incompatible types: 'TE' and 'Integer'
+ResetArgumentErrors.dpr(68,27) E2010: Incompatible types: 'TE' and 'Integer'
+ResetArgumentErrors.dpr(69,27) E2010: Incompatible types: 'string' and 'Integer'
+ResetArgumentErrors.dpr(70,27) E2010: Incompatible types: 'TE' and 'Integer'
+ResetArgumentErrors.dpr(71,27) E2010: Incompatible types: 'TE' and 'Integer'
+ResetArgumentErrors.dpr(72,27) E2010: Incompatible types: 'TE' and 'Integer'
+ResetArgumentErrors.dpr(73,27) E2010: Incompatible types: 'TE' and 'Int64'
+ResetArgumentErrors.dpr(74,35) E2003: Undeclared identifier: 'Foo'
+ResetArgumentErrors.dpr(74,27) E2010: Incompatible types: 'TE' and 'Integer'
+ResetArgumentErrors.dpr(75,36) E2003: Undeclared identifier: 'Foo'
+ResetArgumentErrors.dpr(75,27) E2010: Incompatible types: 'TE' and 'Integer'

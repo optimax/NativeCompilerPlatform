@@ -1,0 +1,48 @@
+ClassOperatorConstSection.dpr(20,11) E2123: PROCEDURE, FUNCTION, PROPERTY, or VAR expected
+ClassOperatorConstSection.dpr(21,7) E2029: ',' or ':' expected but '(' found
+ClassOperatorConstSection.dpr(22,7) E2029: Identifier expected but 'CONST' found
+ClassOperatorConstSection.dpr(24,7) E2029: '=' expected but ',' found
+ClassOperatorConstSection.dpr(25,7) E2003: Undeclared identifier: 'R1'
+ClassOperatorConstSection.dpr(26,7) E2029: ';' expected but ':' found
+ClassOperatorConstSection.dpr(28,7) E2029: '=' expected but ')' found
+ClassOperatorConstSection.dpr(31,7) E2026: Constant expression expected
+ClassOperatorConstSection.dpr(36,11) E2123: PROCEDURE, FUNCTION, PROPERTY, or VAR expected
+ClassOperatorConstSection.dpr(36,25) E2029: ',' or ':' expected but '(' found
+ClassOperatorConstSection.dpr(36,37) E2029: '=' expected but ',' found
+ClassOperatorConstSection.dpr(36,50) E2029: '=' expected but ')' found
+ClassOperatorConstSection.dpr(42,11) E2123: PROCEDURE, FUNCTION, PROPERTY, or VAR expected
+ClassOperatorConstSection.dpr(43,7) E2029: ',' or ':' expected but '(' found
+ClassOperatorConstSection.dpr(44,7) E2029: Identifier expected but 'CONST' found
+ClassOperatorConstSection.dpr(48,7) E2029: '=' expected but ')' found
+ClassOperatorConstSection.dpr(51,7) E2026: Constant expression expected
+ClassOperatorConstSection.dpr(57,11) E2123: PROCEDURE, FUNCTION, PROPERTY, or VAR expected
+ClassOperatorConstSection.dpr(58,7) E2029: ',' or ':' expected but '(' found
+ClassOperatorConstSection.dpr(59,7) E2029: Identifier expected but 'CONST' found
+ClassOperatorConstSection.dpr(63,7) E2029: '=' expected but ';' found
+ClassOperatorConstSection.dpr(68,7) E2029: '=' expected but ')' found
+ClassOperatorConstSection.dpr(71,7) E2010: Incompatible types: 'TSub' and 'class of TSub'
+ClassOperatorConstSection.dpr(76,11) E2123: PROCEDURE, FUNCTION, PROPERTY, or VAR expected
+ClassOperatorConstSection.dpr(77,7) E2029: ',' or ':' expected but '(' found
+ClassOperatorConstSection.dpr(78,7) E2029: Identifier expected but 'CONST' found
+ClassOperatorConstSection.dpr(84,7) E2029: ';' expected but ')' found
+ClassOperatorConstSection.dpr(87,7) E2029: '=' expected but ';' found
+ClassOperatorConstSection.dpr(88,3) E2029: Expression expected but 'END' found
+ClassOperatorConstSection.dpr(92,11) E2123: PROCEDURE, FUNCTION, PROPERTY, or VAR expected
+ClassOperatorConstSection.dpr(93,7) E2029: ',' or ':' expected but '(' found
+ClassOperatorConstSection.dpr(94,7) E2029: Identifier expected but 'CONST' found
+ClassOperatorConstSection.dpr(96,7) E2029: '=' expected but ',' found
+ClassOperatorConstSection.dpr(97,7) E2003: Undeclared identifier: 'R6'
+ClassOperatorConstSection.dpr(98,7) E2029: ';' expected but ':' found
+ClassOperatorConstSection.dpr(100,7) E2029: '=' expected but ')' found
+ClassOperatorConstSection.dpr(102,3) E2029: Expression expected but 'END' found
+ClassOperatorConstSection.dpr(109,11) E2123: PROCEDURE, FUNCTION, PROPERTY, or VAR expected
+ClassOperatorConstSection.dpr(110,7) E2029: 'END' expected but '(' found
+ClassOperatorConstSection.dpr(111,7) E2029: ';' expected but 'CONST' found
+ClassOperatorConstSection.dpr(113,7) E2029: '=' expected but ',' found
+ClassOperatorConstSection.dpr(114,7) E2003: Undeclared identifier: 'R7'
+ClassOperatorConstSection.dpr(115,7) E2029: ';' expected but ':' found
+ClassOperatorConstSection.dpr(117,7) E2029: '=' expected but ')' found
+ClassOperatorConstSection.dpr(120,7) E2026: Constant expression expected
+ClassOperatorConstSection.dpr(116,7) E2004: Identifier redeclared: 'TBase2'
+ClassOperatorConstSection.dpr(132,19) E2003: Undeclared identifier: 'Shown'
+ClassOperatorConstSection.dpr(139,8) E2010: Incompatible types: 'Integer' and 'Char'

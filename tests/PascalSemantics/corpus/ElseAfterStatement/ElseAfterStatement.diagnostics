@@ -1,0 +1,7 @@
+ElseAfterStatement.dpr(20,3) E2029: 'END' expected but 'ELSE' found
+ElseAfterStatement.dpr(31,5) E2029: 'END' expected but 'ELSE' found
+ElseAfterStatement.dpr(34,3) E2029: Declaration expected but identifier 'I' found
+ElseAfterStatement.dpr(35,4) E2029: '.' expected but ';' found
+ElseAfterStatement.dpr(41,3) E2153: ';' not allowed before 'ELSE'
+ElseAfterStatement.dpr(43,8) E2010: Incompatible types: 'Integer' and 'Char'
+ElseAfterStatement.dpr(52,3) E2029: 'END' expected but 'ELSE' found

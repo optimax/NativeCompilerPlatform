@@ -1,0 +1,64 @@
+UnmarkedOverloads.dpr(13,15) E2254: Overloaded procedure 'C1' must be marked with the 'overload' directive
+UnmarkedOverloads.dpr(14,5) E2252: Method 'C1' with identical parameters already exists
+UnmarkedOverloads.dpr(15,15) E2254: Overloaded procedure 'C2' must be marked with the 'overload' directive
+UnmarkedOverloads.dpr(20,15) E2254: Overloaded procedure 'A1' must be marked with the 'overload' directive
+UnmarkedOverloads.dpr(22,15) E2254: Overloaded procedure 'A2' must be marked with the 'overload' directive
+UnmarkedOverloads.dpr(24,15) E2267: Previous declaration of 'A3' was not marked with the 'overload' directive
+UnmarkedOverloads.dpr(26,14) E2254: Overloaded procedure 'A4' must be marked with the 'overload' directive
+UnmarkedOverloads.dpr(27,5) E2252: Method 'A4' with identical parameters already exists
+UnmarkedOverloads.dpr(28,15) E2254: Overloaded procedure 'A5' must be marked with the 'overload' directive
+UnmarkedOverloads.dpr(29,5) E2252: Method 'A5' with identical parameters already exists
+UnmarkedOverloads.dpr(30,15) E2254: Overloaded procedure 'A6' must be marked with the 'overload' directive
+UnmarkedOverloads.dpr(31,5) E2252: Method 'A6' with identical parameters already exists
+UnmarkedOverloads.dpr(33,7) E2254: Overloaded procedure 'B1' must be marked with the 'overload' directive
+UnmarkedOverloads.dpr(36,5) E2252: Method 'B1' with identical parameters already exists
+UnmarkedOverloads.dpr(36,29) E2252: Method 'B2' with identical parameters already exists
+UnmarkedOverloads.dpr(38,15) E2267: Previous declaration of 'B3' was not marked with the 'overload' directive
+UnmarkedOverloads.dpr(39,5) E2252: Method 'B3' with identical parameters already exists
+UnmarkedOverloads.dpr(40,14) E2254: Overloaded procedure 'B4' must be marked with the 'overload' directive
+UnmarkedOverloads.dpr(42,5) E2252: Method 'B4' with identical parameters already exists
+UnmarkedOverloads.dpr(43,15) E2254: Overloaded procedure 'B5' must be marked with the 'overload' directive
+UnmarkedOverloads.dpr(45,5) E2252: Method 'B5' with identical parameters already exists
+UnmarkedOverloads.dpr(47,15) E2254: Overloaded procedure 'B6' must be marked with the 'overload' directive
+UnmarkedOverloads.dpr(49,15) E2267: Previous declaration of 'B7' was not marked with the 'overload' directive
+UnmarkedOverloads.dpr(50,5) E2252: Method 'B7' with identical parameters already exists
+UnmarkedOverloads.dpr(52,15) E2254: Overloaded procedure 'B8' must be marked with the 'overload' directive
+UnmarkedOverloads.dpr(53,3) E2252: Method 'B8' with identical parameters already exists
+UnmarkedOverloads.dpr(57,21) E2003: Undeclared identifier: 'Missing1'
+UnmarkedOverloads.dpr(59,15) E2254: Overloaded procedure 'D2' must be marked with the 'overload' directive
+UnmarkedOverloads.dpr(59,46) E2003: Undeclared identifier: 'Missing2'
+UnmarkedOverloads.dpr(61,11) E2254: Overloaded procedure 'D3' must be marked with the 'overload' directive
+UnmarkedOverloads.dpr(61,11) E2252: Method 'D3' with identical parameters already exists
+UnmarkedOverloads.dpr(66,15) E2254: Overloaded procedure 'R1' must be marked with the 'overload' directive
+UnmarkedOverloads.dpr(67,5) E2252: Method 'R1' with identical parameters already exists
+UnmarkedOverloads.dpr(68,15) E2254: Overloaded procedure 'R2' must be marked with the 'overload' directive
+UnmarkedOverloads.dpr(73,15) E2254: Overloaded procedure 'H1' must be marked with the 'overload' directive
+UnmarkedOverloads.dpr(74,5) E2252: Method 'H1' with identical parameters already exists
+UnmarkedOverloads.dpr(75,15) E2254: Overloaded procedure 'H2' must be marked with the 'overload' directive
+UnmarkedOverloads.dpr(80,15) E2254: Overloaded procedure 'E1' must be marked with the 'overload' directive
+UnmarkedOverloads.dpr(81,3) E2252: Method 'E1' with identical parameters already exists
+UnmarkedOverloads.dpr(102,24) E2005: 'Missing1' is not a type identifier
+UnmarkedOverloads.dpr(103,24) E2005: 'Missing2' is not a type identifier
+UnmarkedOverloads.dpr(20,15) E2065: Unsatisfied forward or external declaration: 'TC.A1'
+UnmarkedOverloads.dpr(22,15) E2065: Unsatisfied forward or external declaration: 'TC.A2'
+UnmarkedOverloads.dpr(24,15) E2065: Unsatisfied forward or external declaration: 'TC.A3'
+UnmarkedOverloads.dpr(26,14) E2065: Unsatisfied forward or external declaration: 'TC.A4'
+UnmarkedOverloads.dpr(28,15) E2065: Unsatisfied forward or external declaration: 'TC.A5'
+UnmarkedOverloads.dpr(30,15) E2065: Unsatisfied forward or external declaration: 'TC.A6'
+UnmarkedOverloads.dpr(33,7) E2065: Unsatisfied forward or external declaration: 'TC.B1'
+UnmarkedOverloads.dpr(36,29) E2065: Unsatisfied forward or external declaration: 'TC.B2'
+UnmarkedOverloads.dpr(38,15) E2065: Unsatisfied forward or external declaration: 'TC.B3'
+UnmarkedOverloads.dpr(40,14) E2065: Unsatisfied forward or external declaration: 'TC.B4'
+UnmarkedOverloads.dpr(43,15) E2065: Unsatisfied forward or external declaration: 'TC.B5'
+UnmarkedOverloads.dpr(47,15) E2065: Unsatisfied forward or external declaration: 'TC.B6'
+UnmarkedOverloads.dpr(49,15) E2065: Unsatisfied forward or external declaration: 'TC.B7'
+UnmarkedOverloads.dpr(50,15) E2065: Unsatisfied forward or external declaration: 'TC.B7'
+UnmarkedOverloads.dpr(52,15) E2065: Unsatisfied forward or external declaration: 'TC.B8'
+UnmarkedOverloads.dpr(57,55) E2065: Unsatisfied forward or external declaration: 'TFlood.D1'
+UnmarkedOverloads.dpr(59,15) E2065: Unsatisfied forward or external declaration: 'TFlood.D2'
+UnmarkedOverloads.dpr(61,11) E2065: Unsatisfied forward or external declaration: 'TFlood.D3'
+UnmarkedOverloads.dpr(66,15) E2065: Unsatisfied forward or external declaration: 'TR.R1'
+UnmarkedOverloads.dpr(68,15) E2065: Unsatisfied forward or external declaration: 'TR.R2'
+UnmarkedOverloads.dpr(73,15) E2065: Unsatisfied forward or external declaration: 'TH.H1'
+UnmarkedOverloads.dpr(75,15) E2065: Unsatisfied forward or external declaration: 'TH.H2'
+UnmarkedOverloads.dpr(80,15) E2065: Unsatisfied forward or external declaration: 'TRH.E1'

@@ -1,0 +1,19 @@
+CallArgumentsEndedHeaders.dpr(23,14) E2029: ')' expected but 'THEN' found
+CallArgumentsEndedHeaders.dpr(24,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedHeaders.dpr(27,17) E2029: ')' expected but 'DO' found
+CallArgumentsEndedHeaders.dpr(28,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedHeaders.dpr(31,16) E2029: ')' expected but 'OF' found
+CallArgumentsEndedHeaders.dpr(32,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedHeaders.dpr(35,21) E2029: ')' expected but ';' found
+CallArgumentsEndedHeaders.dpr(36,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedHeaders.dpr(39,21) E2034: Too many actual parameters
+CallArgumentsEndedHeaders.dpr(40,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedHeaders.dpr(43,19) E2029: ')' expected but identifier 'J' found
+CallArgumentsEndedHeaders.dpr(47,9) W1019: For loop control variable must be simple local variable
+CallArgumentsEndedHeaders.dpr(47,20) E2029: ')' expected but 'TO' found
+CallArgumentsEndedHeaders.dpr(48,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedHeaders.dpr(51,6) E2035: Not enough actual parameters
+CallArgumentsEndedHeaders.dpr(52,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedHeaders.dpr(55,12) E2035: Not enough actual parameters
+CallArgumentsEndedHeaders.dpr(56,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedHeaders.dpr(60,8) E2010: Incompatible types: 'Integer' and 'Char'

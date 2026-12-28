@@ -1,0 +1,20 @@
+ProcedureImplementsFunction.dpr(33,13) E2037: Declaration of 'C' differs from previous declaration
+ProcedureImplementsFunction.dpr(37,14) E2037: Declaration of 'D' differs from previous declaration
+ProcedureImplementsFunction.dpr(41,14) E2037: Declaration of 'E' differs from previous declaration
+ProcedureImplementsFunction.dpr(45,13) E2037: Declaration of 'G' differs from previous declaration
+ProcedureImplementsFunction.dpr(49,20) E2037: Declaration of 'H' differs from previous declaration
+ProcedureImplementsFunction.dpr(53,14) E2037: Declaration of 'B' differs from previous declaration
+ProcedureImplementsFunction.dpr(57,14) E2037: Declaration of 'B' differs from previous declaration
+ProcedureImplementsFunction.dpr(62,11) E2267: Previous declaration of 'F' was not marked with the 'overload' directive
+ProcedureImplementsFunction.dpr(63,11) E2037: Declaration of 'F' differs from previous declaration
+ProcedureImplementsFunction.dpr(68,10) E2267: Previous declaration of 'P' was not marked with the 'overload' directive
+ProcedureImplementsFunction.dpr(73,11) E2037: Declaration of 'F3' differs from previous declaration
+ProcedureImplementsFunction.dpr(14,15) E2065: Unsatisfied forward or external declaration: 'TC.C'
+ProcedureImplementsFunction.dpr(15,14) E2065: Unsatisfied forward or external declaration: 'TC.D'
+ProcedureImplementsFunction.dpr(16,14) E2065: Unsatisfied forward or external declaration: 'TC.E'
+ProcedureImplementsFunction.dpr(17,15) E2065: Unsatisfied forward or external declaration: 'TC.G'
+ProcedureImplementsFunction.dpr(18,20) E2065: Unsatisfied forward or external declaration: 'TC.H'
+ProcedureImplementsFunction.dpr(22,14) E2065: Unsatisfied forward or external declaration: 'TR.B'
+ProcedureImplementsFunction.dpr(25,14) E2065: Unsatisfied forward or external declaration: 'TH.B'
+ProcedureImplementsFunction.dpr(62,11) E2065: Unsatisfied forward or external declaration: 'F'
+ProcedureImplementsFunction.dpr(67,11) E2065: Unsatisfied forward or external declaration: 'P'

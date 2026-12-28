@@ -1,0 +1,22 @@
+AbsoluteLastDeclaration.dpr(23,29) E2671: Record, object, class type, or type helper required
+AbsoluteLastDeclaration.dpr(24,1) E2029: Type expected but 'BEGIN' found
+AbsoluteLastDeclaration.dpr(29,33) E2671: Record, object, class type, or type helper required
+AbsoluteLastDeclaration.dpr(38,29) E2671: Record, object, class type, or type helper required
+AbsoluteLastDeclaration.dpr(39,1) E2029: Type expected but 'CONST' found
+AbsoluteLastDeclaration.dpr(47,25) E2671: Record, object, class type, or type helper required
+AbsoluteLastDeclaration.dpr(48,1) E2029: Type expected but 'TYPE' found
+AbsoluteLastDeclaration.dpr(55,25) E2671: Record, object, class type, or type helper required
+AbsoluteLastDeclaration.dpr(56,1) E2029: Type expected but 'VAR' found
+AbsoluteLastDeclaration.dpr(65,25) E2671: Record, object, class type, or type helper required
+AbsoluteLastDeclaration.dpr(66,1) E2029: Type expected but 'LABEL' found
+AbsoluteLastDeclaration.dpr(75,25) E2671: Record, object, class type, or type helper required
+AbsoluteLastDeclaration.dpr(76,1) E2029: Type expected but 'RESOURCESTRING' found
+AbsoluteLastDeclaration.dpr(84,23) E1030: Invalid compiler directive: 'absolute'
+AbsoluteLastDeclaration.dpr(93,25) E1030: Invalid compiler directive: 'absolute'
+AbsoluteLastDeclaration.dpr(102,23) E1030: Invalid compiler directive: 'absolute'
+AbsoluteLastDeclaration.dpr(108,23) E1030: Invalid compiler directive: 'absolute'
+AbsoluteLastDeclaration.dpr(114,31) E1030: Invalid compiler directive: 'absolute'
+AbsoluteLastDeclaration.dpr(120,23) E1030: Invalid compiler directive: 'absolute'
+AbsoluteLastDeclaration.dpr(120,36) E2029: Expression expected but ';' found
+AbsoluteLastDeclaration.dpr(125,25) E2671: Record, object, class type, or type helper required
+AbsoluteLastDeclaration.dpr(126,1) E2029: Type expected but 'THREADVAR' found

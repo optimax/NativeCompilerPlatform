@@ -1,0 +1,30 @@
+ObjectMethodDirectives.dpr(40,15) E2037: Declaration of 'V' differs from previous declaration
+ObjectMethodDirectives.dpr(40,18) E2169: Field definition not allowed after methods or properties
+ObjectMethodDirectives.dpr(42,27) E2169: Field definition not allowed after methods or properties
+ObjectMethodDirectives.dpr(50,15) E2037: Declaration of 'Again' differs from previous declaration
+ObjectMethodDirectives.dpr(51,15) E2037: Declaration of 'Params' differs from previous declaration
+ObjectMethodDirectives.dpr(54,14) E2037: Declaration of 'Res' differs from previous declaration
+ObjectMethodDirectives.dpr(55,16) E2037: Declaration of 'Kind' differs from previous declaration
+ObjectMethodDirectives.dpr(56,15) E2037: Declaration of 'Proc' differs from previous declaration
+ObjectMethodDirectives.dpr(57,15) E2037: Declaration of 'ByVar' differs from previous declaration
+ObjectMethodDirectives.dpr(58,15) E2037: Declaration of 'ByValue' differs from previous declaration
+ObjectMethodDirectives.dpr(59,15) E2037: Declaration of 'Convention' differs from previous declaration
+ObjectMethodDirectives.dpr(62,16) E2037: Declaration of 'Done' differs from previous declaration
+ObjectMethodDirectives.dpr(66,20) E2169: Field definition not allowed after methods or properties
+ObjectMethodDirectives.dpr(68,21) E2169: Field definition not allowed after methods or properties
+ObjectMethodDirectives.dpr(70,23) E2169: Field definition not allowed after methods or properties
+ObjectMethodDirectives.dpr(72,23) E2169: Field definition not allowed after methods or properties
+ObjectMethodDirectives.dpr(74,24) E2169: Field definition not allowed after methods or properties
+ObjectMethodDirectives.dpr(76,25) E2169: Field definition not allowed after methods or properties
+ObjectMethodDirectives.dpr(78,20) E2169: Field definition not allowed after methods or properties
+ObjectMethodDirectives.dpr(80,20) E2169: Field definition not allowed after methods or properties
+ObjectMethodDirectives.dpr(82,20) E2169: Field definition not allowed after methods or properties
+ObjectMethodDirectives.dpr(92,27) E2010: Incompatible types: 'Int64' and 'Integer'
+ObjectMethodDirectives.dpr(93,27) E2010: Incompatible types: 'Int64' and 'Integer'
+ObjectMethodDirectives.dpr(94,27) E2010: Incompatible types: 'UInt64' and 'Integer'
+ObjectMethodDirectives.dpr(95,27) E2010: Incompatible types: 'TE' and 'Integer'
+ObjectMethodDirectives.dpr(96,28) E2010: Incompatible types: 'Char' and 'Integer'
+ObjectMethodDirectives.dpr(97,28) E2010: Incompatible types: 'string' and 'Integer'
+ObjectMethodDirectives.dpr(98,28) E2010: Incompatible types: 'Boolean' and 'Integer'
+ObjectMethodDirectives.dpr(99,28) E2010: Incompatible types: 'Pointer' and 'Integer'
+ObjectMethodDirectives.dpr(107,26) E2026: Constant expression expected

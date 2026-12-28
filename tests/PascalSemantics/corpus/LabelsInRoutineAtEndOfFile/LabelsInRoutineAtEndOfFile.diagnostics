@@ -1,0 +1,4 @@
+LabelsInRoutineAtEndOfFile.dpr(17,1) E2029: Statement expected but end of file found
+LabelsInRoutineAtEndOfFile.dpr(9,7) E2074: Label declared and referenced, but not set: 'L1'
+LabelsInRoutineAtEndOfFile.dpr(17,1) E2029: ';' expected but end of file found
+LabelsInRoutineAtEndOfFile.dpr(6,11) E2065: Unsatisfied forward or external declaration: 'Fwd'

@@ -1,0 +1,19 @@
+CallEndedAtWordMore.dpr(16,16) E2029: ',' or ')' expected but 'DO' found
+CallEndedAtWordMore.dpr(16,24) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWordMore.dpr(17,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWordMore.dpr(20,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWordMore.dpr(23,24) E2029: ',' or ')' expected but 'DO' found
+CallEndedAtWordMore.dpr(23,32) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWordMore.dpr(24,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWordMore.dpr(27,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWordMore.dpr(30,20) E2029: ',' or ')' expected but 'UNTIL' found
+CallEndedAtWordMore.dpr(30,42) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWordMore.dpr(31,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWordMore.dpr(34,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWordMore.dpr(37,13) E2029: ',' or ')' expected but 'THEN' found
+CallEndedAtWordMore.dpr(37,23) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWordMore.dpr(41,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWordMore.dpr(44,13) E2029: ',' or ')' expected but ']' found
+CallEndedAtWordMore.dpr(44,22) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWordMore.dpr(45,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallEndedAtWordMore.dpr(48,8) E2010: Incompatible types: 'Integer' and 'Char'

@@ -1,0 +1,7 @@
+InitEndedUnit.pas(12,3) H2077: Value assigned to 'I' never used
+InitEndedUnit.pas(11,3) H2077: Value assigned to 'I' never used
+InitEndedUnit.pas(8,6) H2164: Variable 'K' is declared but never used in 'InitEndedUnit'
+InitEndedUnit.pas(12,10) E2029: 'END' expected but ')' found
+InitEndedUnit.pas(15,1) E2029: '.' expected but 'PROCEDURE' found
+InitEndedUnit.pas(17,8) E2010: Incompatible types: 'Integer' and 'Char'
+InitializationEndedEarly.dpr(10,3) F2063: Could not compile used unit 'InitEndedUnit.pas'

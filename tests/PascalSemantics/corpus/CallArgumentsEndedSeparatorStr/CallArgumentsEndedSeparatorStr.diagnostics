@@ -1,0 +1,41 @@
+CallArgumentsEndedSeparatorStr.dpr(18,8) E2035: Not enough actual parameters
+CallArgumentsEndedSeparatorStr.dpr(19,5) E2029: ')' expected but ':=' found
+CallArgumentsEndedSeparatorStr.dpr(19,3) W1057: Implicit string cast from 'ShortString' to 'string'
+CallArgumentsEndedSeparatorStr.dpr(19,8) E2066: Missing operator or semicolon
+CallArgumentsEndedSeparatorStr.dpr(20,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedSeparatorStr.dpr(23,8) E2035: Not enough actual parameters
+CallArgumentsEndedSeparatorStr.dpr(24,5) E2029: ')' expected but ':=' found
+CallArgumentsEndedSeparatorStr.dpr(24,3) W1057: Implicit string cast from 'ShortString' to 'string'
+CallArgumentsEndedSeparatorStr.dpr(24,8) E2066: Missing operator or semicolon
+CallArgumentsEndedSeparatorStr.dpr(25,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedSeparatorStr.dpr(28,8) E2035: Not enough actual parameters
+CallArgumentsEndedSeparatorStr.dpr(29,5) E2029: ')' expected but ':=' found
+CallArgumentsEndedSeparatorStr.dpr(29,3) W1057: Implicit string cast from 'ShortString' to 'string'
+CallArgumentsEndedSeparatorStr.dpr(29,8) E2066: Missing operator or semicolon
+CallArgumentsEndedSeparatorStr.dpr(30,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedSeparatorStr.dpr(33,8) E2035: Not enough actual parameters
+CallArgumentsEndedSeparatorStr.dpr(34,4) E2029: ')' expected but ';' found
+CallArgumentsEndedSeparatorStr.dpr(34,3) W1057: Implicit string cast from 'ShortString' to 'string'
+CallArgumentsEndedSeparatorStr.dpr(35,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedSeparatorStr.dpr(38,8) E2035: Not enough actual parameters
+CallArgumentsEndedSeparatorStr.dpr(39,5) E2029: ')' expected but ':=' found
+CallArgumentsEndedSeparatorStr.dpr(39,3) W1057: Implicit string cast from 'ShortString' to 'string'
+CallArgumentsEndedSeparatorStr.dpr(39,8) E2066: Missing operator or semicolon
+CallArgumentsEndedSeparatorStr.dpr(40,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedSeparatorStr.dpr(43,8) E2035: Not enough actual parameters
+CallArgumentsEndedSeparatorStr.dpr(44,5) E2029: ')' expected but ':=' found
+CallArgumentsEndedSeparatorStr.dpr(44,3) W1057: Implicit string cast from 'ShortString' to 'string'
+CallArgumentsEndedSeparatorStr.dpr(44,8) E2066: Missing operator or semicolon
+CallArgumentsEndedSeparatorStr.dpr(44,8) E2014: Statement expected, but expression of type 'string' found
+CallArgumentsEndedSeparatorStr.dpr(45,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedSeparatorStr.dpr(48,16) E2035: Not enough actual parameters
+CallArgumentsEndedSeparatorStr.dpr(49,5) E2029: ')' expected but ':=' found
+CallArgumentsEndedSeparatorStr.dpr(50,8) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedSeparatorStr.dpr(53,8) E2035: Not enough actual parameters
+CallArgumentsEndedSeparatorStr.dpr(54,3) E2008: Incompatible types
+CallArgumentsEndedSeparatorStr.dpr(57,8) E2035: Not enough actual parameters
+CallArgumentsEndedSeparatorStr.dpr(57,10) W1057: Implicit string cast from 'ShortString' to 'string'
+CallArgumentsEndedSeparatorStr.dpr(57,18) E2010: Incompatible types: 'Integer' and 'Char'
+CallArgumentsEndedSeparatorStr.dpr(60,8) E2035: Not enough actual parameters
+CallArgumentsEndedSeparatorStr.dpr(60,18) E2014: Statement expected, but expression of type 'Char' found
+CallArgumentsEndedSeparatorStr.dpr(61,8) E2010: Incompatible types: 'Integer' and 'Char'

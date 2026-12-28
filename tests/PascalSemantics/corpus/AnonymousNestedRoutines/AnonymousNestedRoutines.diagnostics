@@ -1,0 +1,6 @@
+AnonymousNestedRoutines.dpr(39,7) E2555: Cannot capture symbol 'Inner'
+AnonymousNestedRoutines.dpr(40,7) E2555: Cannot capture symbol 'Plain'
+AnonymousNestedRoutines.dpr(41,12) E2555: Cannot capture symbol 'Value'
+AnonymousNestedRoutines.dpr(42,13) E2555: Cannot capture symbol 'Plain'
+AnonymousNestedRoutines.dpr(45,12) E2555: Cannot capture symbol 'Value'
+AnonymousNestedRoutines.dpr(46,7) E2555: Cannot capture symbol 'Inner'

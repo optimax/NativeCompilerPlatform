@@ -1,0 +1,80 @@
+VariantSetElements.dpr(54,14) E2001: Ordinal type required
+VariantSetElements.dpr(55,9) E2001: Ordinal type required
+VariantSetElements.dpr(56,17) E2010: Incompatible types: 'Integer' and 'Variant'
+VariantSetElements.dpr(57,14) E2001: Ordinal type required
+VariantSetElements.dpr(58,17) E2010: Incompatible types: 'Integer' and 'Variant'
+VariantSetElements.dpr(59,12) E2010: Incompatible types: 'Integer' and 'Variant'
+VariantSetElements.dpr(60,9) E2001: Ordinal type required
+VariantSetElements.dpr(61,9) E2010: Incompatible types: 'Integer' and 'Variant'
+VariantSetElements.dpr(62,13) E2001: Ordinal type required
+VariantSetElements.dpr(63,9) E2001: Ordinal type required
+VariantSetElements.dpr(64,9) E2001: Ordinal type required
+VariantSetElements.dpr(65,14) E2001: Ordinal type required
+VariantSetElements.dpr(66,9) E2001: Ordinal type required
+VariantSetElements.dpr(67,15) E2010: Incompatible types: 'TColor' and 'Variant'
+VariantSetElements.dpr(68,17) E2010: Incompatible types: 'TColor' and 'Variant'
+VariantSetElements.dpr(69,15) E2001: Ordinal type required
+VariantSetElements.dpr(69,33) E2010: Incompatible types: 'Integer' and 'Variant'
+VariantSetElements.dpr(70,19) E2001: Ordinal type required
+VariantSetElements.dpr(71,14) E2001: Ordinal type required
+VariantSetElements.dpr(72,14) E2001: Ordinal type required
+VariantSetElements.dpr(74,12) E2001: Ordinal type required
+VariantSetElements.dpr(75,14) E2001: Ordinal type required
+VariantSetElements.dpr(76,17) E2010: Incompatible types: 'Integer' and 'Double'
+VariantSetElements.dpr(77,14) E2001: Ordinal type required
+VariantSetElements.dpr(78,17) E2010: Incompatible types: 'Integer' and 'string'
+VariantSetElements.dpr(79,14) E2001: Ordinal type required
+VariantSetElements.dpr(80,17) E2010: Incompatible types: 'Integer' and 'Pointer'
+VariantSetElements.dpr(81,17) E2010: Incompatible types: 'Integer' and 'Double'
+VariantSetElements.dpr(82,14) E2001: Ordinal type required
+VariantSetElements.dpr(83,17) E2010: Incompatible types: 'Integer' and 'string'
+VariantSetElements.dpr(84,14) E2001: Ordinal type required
+VariantSetElements.dpr(85,17) E2010: Incompatible types: 'Integer' and 'Pointer'
+VariantSetElements.dpr(86,13) E2010: Incompatible types: 'Integer' and 'AnsiChar'
+VariantSetElements.dpr(87,12) E2010: Incompatible types: 'Integer' and 'TColor'
+VariantSetElements.dpr(88,14) E2010: Incompatible types: 'Integer' and 'AnsiChar'
+VariantSetElements.dpr(89,12) E2010: Incompatible types: 'AnsiChar' and 'Byte'
+VariantSetElements.dpr(90,12) E2010: Incompatible types: 'TColor' and 'TSub'
+VariantSetElements.dpr(91,14) E2010: Incompatible types: 'Integer' and 'Double'
+VariantSetElements.dpr(92,12) E2010: Incompatible types: 'Integer' and 'Variant'
+VariantSetElements.dpr(93,12) E2010: Incompatible types: 'Integer' and 'Currency'
+VariantSetElements.dpr(94,16) E2010: Incompatible types: 'Integer' and 'Variant'
+VariantSetElements.dpr(95,9) E2010: Incompatible types: 'Integer' and 'Double'
+VariantSetElements.dpr(96,9) E2010: Incompatible types: 'AnsiChar' and 'Variant'
+VariantSetElements.dpr(97,19) E2010: Incompatible types: 'AnsiChar' and 'Variant'
+VariantSetElements.dpr(97,10) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+VariantSetElements.dpr(98,17) E2010: Incompatible types: 'AnsiChar' and 'Variant'
+VariantSetElements.dpr(98,10) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+VariantSetElements.dpr(99,17) E2010: Incompatible types: 'AnsiChar' and 'Variant'
+VariantSetElements.dpr(99,10) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+VariantSetElements.dpr(100,19) E2010: Incompatible types: 'AnsiChar' and 'Integer'
+VariantSetElements.dpr(100,10) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+VariantSetElements.dpr(101,19) E2010: Incompatible types: 'AnsiChar' and 'Double'
+VariantSetElements.dpr(101,10) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+VariantSetElements.dpr(102,19) E2010: Incompatible types: 'AnsiChar' and 'Integer'
+VariantSetElements.dpr(102,10) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+VariantSetElements.dpr(103,19) E2010: Incompatible types: 'AnsiChar' and 'Variant'
+VariantSetElements.dpr(103,10) W1050: WideChar reduced to byte char in set expressions.  Consider using 'CharInSet' function in 'System.SysUtils' unit, or 'TCharHelper.IsInArray' function in 'System.Character' unit.
+VariantSetElements.dpr(104,17) E2010: Incompatible types: 'Integer' and 'Variant'
+VariantSetElements.dpr(105,14) E2001: Ordinal type required
+VariantSetElements.dpr(106,19) E2010: Incompatible types: 'AnsiChar' and 'Variant'
+VariantSetElements.dpr(107,19) E2010: Incompatible types: 'AnsiChar' and 'Variant'
+VariantSetElements.dpr(108,12) E2001: Ordinal type required
+VariantSetElements.dpr(109,15) E2010: Incompatible types: 'Integer' and 'Variant'
+VariantSetElements.dpr(110,15) E2010: Incompatible types: 'Integer' and 'AnsiChar'
+VariantSetElements.dpr(111,17) E2010: Incompatible types: 'AnsiChar' and 'Integer'
+VariantSetElements.dpr(112,12) E2001: Ordinal type required
+VariantSetElements.dpr(113,15) E2010: Incompatible types: 'Integer' and 'Double'
+VariantSetElements.dpr(114,11) E2010: Incompatible types: 'TS' and 'Set'
+VariantSetElements.dpr(115,12) E2010: Incompatible types: 'Integer' and 'Variant'
+VariantSetElements.dpr(116,16) E2010: Incompatible types: 'TColor' and 'Variant'
+VariantSetElements.dpr(117,14) E2010: Incompatible types: 'TColor' and 'Integer'
+VariantSetElements.dpr(124,13) E2001: Ordinal type required
+VariantSetElements.dpr(125,13) E2010: Incompatible types: 'Integer' and 'Variant'
+VariantSetElements.dpr(126,10) E2015: Operator not applicable to this operand type
+VariantSetElements.dpr(127,10) E2015: Operator not applicable to this operand type
+VariantSetElements.dpr(128,10) E2015: Operator not applicable to this operand type
+VariantSetElements.dpr(129,10) E2015: Operator not applicable to this operand type
+VariantSetElements.dpr(130,10) E2015: Operator not applicable to this operand type
+VariantSetElements.dpr(131,10) E2015: Operator not applicable to this operand type
+VariantSetElements.dpr(132,14) E2003: Undeclared identifier: 'Missing'

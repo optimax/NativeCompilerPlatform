@@ -1,0 +1,22 @@
+FileConstantReadOn.dpr(28,24) E2071: This type cannot be initialized
+FileConstantReadOn.dpr(29,9) E2029: Identifier expected but ')' found
+FileConstantReadOn.dpr(32,8) E2071: This type cannot be initialized
+FileConstantReadOn.dpr(33,9) E2029: '..' expected but ')' found
+FileConstantReadOn.dpr(34,24) E2071: This type cannot be initialized
+FileConstantReadOn.dpr(35,5) E2004: Identifier redeclared: 'B'
+FileConstantReadOn.dpr(36,23) E2071: This type cannot be initialized
+FileConstantReadOn.dpr(37,9) E2029: '..' expected but ')' found
+FileConstantReadOn.dpr(38,19) E2071: This type cannot be initialized
+FileConstantReadOn.dpr(39,24) E2071: This type cannot be initialized
+FileConstantReadOn.dpr(40,3) E2004: Identifier redeclared: 'X1'
+FileConstantReadOn.dpr(41,24) E2071: This type cannot be initialized
+FileConstantReadOn.dpr(42,9) E2029: '..' expected but ')' found
+FileConstantReadOn.dpr(43,17) E2026: Constant expression expected
+FileConstantReadOn.dpr(44,29) E2071: This type cannot be initialized
+FileConstantReadOn.dpr(45,9) E2029: '..' expected but ')' found
+FileConstantReadOn.dpr(47,8) E2029: Identifier expected but ')' found
+FileConstantReadOn.dpr(49,8) E2029: '..' expected but ')' found
+FileConstantReadOn.dpr(53,24) E2071: This type cannot be initialized
+FileConstantReadOn.dpr(54,5) E2004: Identifier redeclared: 'B'
+FileConstantReadOn.dpr(59,18) E2071: This type cannot be initialized
+FileConstantReadOn.dpr(61,9) E2029: '..' expected but ')' found

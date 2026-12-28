@@ -1,0 +1,21 @@
+StrTextRefusedTwice.dpr(21,5) E2008: Incompatible types
+StrTextRefusedTwice.dpr(22,5) E2008: Incompatible types
+StrTextRefusedTwice.dpr(23,8) E2010: Incompatible types: 'Integer' and 'Char'
+StrTextRefusedTwice.dpr(31,5) E2008: Incompatible types
+StrTextRefusedTwice.dpr(32,5) E2008: Incompatible types
+StrTextRefusedTwice.dpr(33,8) E2010: Incompatible types: 'Integer' and 'Char'
+StrTextRefusedTwice.dpr(41,5) E2008: Incompatible types
+StrTextRefusedTwice.dpr(42,5) E2008: Incompatible types
+StrTextRefusedTwice.dpr(43,8) E2010: Incompatible types: 'Integer' and 'Char'
+StrTextRefusedTwice.dpr(51,5) E2008: Incompatible types
+StrTextRefusedTwice.dpr(52,5) E2008: Incompatible types
+StrTextRefusedTwice.dpr(53,8) E2010: Incompatible types: 'Integer' and 'Char'
+StrTextRefusedTwice.dpr(61,5) E2008: Incompatible types
+StrTextRefusedTwice.dpr(62,5) E2008: Incompatible types
+StrTextRefusedTwice.dpr(63,8) E2010: Incompatible types: 'Integer' and 'Char'
+StrTextRefusedTwice.dpr(71,5) E2008: Incompatible types
+StrTextRefusedTwice.dpr(72,5) E2008: Incompatible types
+StrTextRefusedTwice.dpr(73,8) E2010: Incompatible types: 'Integer' and 'Char'
+StrTextRefusedTwice.dpr(78,10) E2008: Incompatible types
+StrTextRefusedTwice.dpr(79,8) E2010: Incompatible types: 'Integer' and 'Char'
+StrTextRefusedTwice.dpr(84,8) E2010: Incompatible types: 'Integer' and 'Char'

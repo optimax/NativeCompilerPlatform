@@ -1,0 +1,48 @@
+DirectiveSemicolonBeforeEnd.dpr(19,3) E2029: ';' expected but 'END' found
+DirectiveSemicolonBeforeEnd.dpr(22,3) E2029: ';' expected but 'END' found
+DirectiveSemicolonBeforeEnd.dpr(25,3) E2029: ';' expected but 'END' found
+DirectiveSemicolonBeforeEnd.dpr(28,3) E2029: ';' expected but 'END' found
+DirectiveSemicolonBeforeEnd.dpr(31,3) E2029: ';' expected but 'END' found
+DirectiveSemicolonBeforeEnd.dpr(34,3) E2029: ';' expected but 'END' found
+DirectiveSemicolonBeforeEnd.dpr(36,23) E2029: ';' expected but 'END' found
+DirectiveSemicolonBeforeEnd.dpr(39,25) E2029: ';' expected but 'END' found
+DirectiveSemicolonBeforeEnd.dpr(42,26) E2029: ';' expected but 'END' found
+DirectiveSemicolonBeforeEnd.dpr(45,26) E2029: ';' expected but 'END' found
+DirectiveSemicolonBeforeEnd.dpr(48,24) E2029: ';' expected but 'END' found
+DirectiveSemicolonBeforeEnd.dpr(51,24) E2029: ';' expected but 'END' found
+DirectiveSemicolonBeforeEnd.dpr(54,28) E2029: ';' expected but 'END' found
+DirectiveSemicolonBeforeEnd.dpr(57,26) E2029: ';' expected but 'END' found
+DirectiveSemicolonBeforeEnd.dpr(60,30) E2029: ';' expected but 'END' found
+DirectiveSemicolonBeforeEnd.dpr(63,24) E2029: ';' expected but 'END' found
+DirectiveSemicolonBeforeEnd.dpr(66,24) E2029: ';' expected but 'END' found
+DirectiveSemicolonBeforeEnd.dpr(69,26) E2029: ';' expected but 'END' found
+DirectiveSemicolonBeforeEnd.dpr(73,3) E2029: ';' expected but 'END' found
+DirectiveSemicolonBeforeEnd.dpr(75,32) E2029: ';' expected but 'END' found
+DirectiveSemicolonBeforeEnd.dpr(79,3) E2029: ';' expected but 'END' found
+DirectiveSemicolonBeforeEnd.dpr(81,30) E2029: ';' expected but 'END' found
+DirectiveSemicolonBeforeEnd.dpr(84,37) E2169: Field definition not allowed after methods or properties
+DirectiveSemicolonBeforeEnd.dpr(85,3) E2029: ',' or ':' expected but 'END' found
+DirectiveSemicolonBeforeEnd.dpr(87,24) E2029: ';' expected but 'END' found
+DirectiveSemicolonBeforeEnd.dpr(18,15) E2065: Unsatisfied forward or external declaration: 'T0.M'
+DirectiveSemicolonBeforeEnd.dpr(21,15) E2065: Unsatisfied forward or external declaration: 'T1.M'
+DirectiveSemicolonBeforeEnd.dpr(27,15) E2065: Unsatisfied forward or external declaration: 'T3.M'
+DirectiveSemicolonBeforeEnd.dpr(30,15) E2065: Unsatisfied forward or external declaration: 'T4.M'
+DirectiveSemicolonBeforeEnd.dpr(33,15) E2065: Unsatisfied forward or external declaration: 'T5.M'
+DirectiveSemicolonBeforeEnd.dpr(36,15) E2065: Unsatisfied forward or external declaration: 'T6.M'
+DirectiveSemicolonBeforeEnd.dpr(39,15) E2065: Unsatisfied forward or external declaration: 'T7.M'
+DirectiveSemicolonBeforeEnd.dpr(42,15) E2065: Unsatisfied forward or external declaration: 'T8.M'
+DirectiveSemicolonBeforeEnd.dpr(45,15) E2065: Unsatisfied forward or external declaration: 'T9.M'
+DirectiveSemicolonBeforeEnd.dpr(48,15) E2065: Unsatisfied forward or external declaration: 'T10.M'
+DirectiveSemicolonBeforeEnd.dpr(51,15) E2065: Unsatisfied forward or external declaration: 'T11.M'
+DirectiveSemicolonBeforeEnd.dpr(54,15) E2065: Unsatisfied forward or external declaration: 'T12.M'
+DirectiveSemicolonBeforeEnd.dpr(57,15) E2065: Unsatisfied forward or external declaration: 'T13.M'
+DirectiveSemicolonBeforeEnd.dpr(60,15) E2065: Unsatisfied forward or external declaration: 'T14.M'
+DirectiveSemicolonBeforeEnd.dpr(63,15) E2065: Unsatisfied forward or external declaration: 'T15.M'
+DirectiveSemicolonBeforeEnd.dpr(66,15) E2065: Unsatisfied forward or external declaration: 'T16.M'
+DirectiveSemicolonBeforeEnd.dpr(69,15) E2065: Unsatisfied forward or external declaration: 'T17.M'
+DirectiveSemicolonBeforeEnd.dpr(72,15) E2065: Unsatisfied forward or external declaration: 'T18.M'
+DirectiveSemicolonBeforeEnd.dpr(75,15) E2065: Unsatisfied forward or external declaration: 'T19.M'
+DirectiveSemicolonBeforeEnd.dpr(78,15) E2065: Unsatisfied forward or external declaration: 'T20.V'
+DirectiveSemicolonBeforeEnd.dpr(81,21) E2065: Unsatisfied forward or external declaration: 'T21.M'
+DirectiveSemicolonBeforeEnd.dpr(84,15) E2065: Unsatisfied forward or external declaration: 'T22.M'
+DirectiveSemicolonBeforeEnd.dpr(87,15) E2065: Unsatisfied forward or external declaration: 'T23.M'

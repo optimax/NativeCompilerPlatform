@@ -1,0 +1,28 @@
+DirectiveFieldReadOn.dpr(16,41) E2169: Field definition not allowed after methods or properties
+DirectiveFieldReadOn.dpr(17,3) E2029: Type expected but 'END' found
+DirectiveFieldReadOn.dpr(20,41) E2169: Field definition not allowed after methods or properties
+DirectiveFieldReadOn.dpr(21,15) E2070: Unknown directive: 'N'
+DirectiveFieldReadOn.dpr(25,38) E2029: 'END' expected but number found
+DirectiveFieldReadOn.dpr(29,38) E2029: 'END' expected but number found
+DirectiveFieldReadOn.dpr(34,27) E2169: Field definition not allowed after methods or properties
+DirectiveFieldReadOn.dpr(35,3) E2029: Type expected but 'END' found
+DirectiveFieldReadOn.dpr(38,27) E2169: Field definition not allowed after methods or properties
+DirectiveFieldReadOn.dpr(39,15) E2070: Unknown directive: 'N'
+DirectiveFieldReadOn.dpr(43,36) E2169: Field definition not allowed after methods or properties
+DirectiveFieldReadOn.dpr(48,27) E2169: Field definition not allowed after methods or properties
+DirectiveFieldReadOn.dpr(49,14) E2023: Function needs result type
+DirectiveFieldReadOn.dpr(50,3) E2029: Type expected but 'END' found
+DirectiveFieldReadOn.dpr(53,27) E2169: Field definition not allowed after methods or properties
+DirectiveFieldReadOn.dpr(54,5) E2029: Type expected but 'PROPERTY' found
+DirectiveFieldReadOn.dpr(54,25) E2029: ',' or ':' expected but identifier 'read' found
+DirectiveFieldReadOn.dpr(55,5) E2004: Identifier redeclared: 'F'
+DirectiveFieldReadOn.dpr(59,37) E2169: Field definition not allowed after methods or properties
+DirectiveFieldReadOn.dpr(59,48) E2029: ',' or ':' expected but string constant found
+DirectiveFieldReadOn.dpr(60,3) E2029: Type expected but 'END' found
+DirectiveFieldReadOn.dpr(63,26) E2169: Field definition not allowed after methods or properties
+DirectiveFieldReadOn.dpr(64,3) E2029: Type expected but 'END' found
+DirectiveFieldReadOn.dpr(67,7) E2029: ',' or ':' expected but string constant found
+DirectiveFieldReadOn.dpr(68,3) E2029: Type expected but 'END' found
+DirectiveFieldReadOn.dpr(71,7) E2029: ',' or ':' expected but number found
+DirectiveFieldReadOn.dpr(77,15) E2003: Undeclared identifier: 'N'
+DirectiveFieldReadOn.dpr(83,15) E2003: Undeclared identifier: 'N'

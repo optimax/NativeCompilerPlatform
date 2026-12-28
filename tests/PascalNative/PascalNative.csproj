@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- TO-DO-PAS "npas Natively": npas built natively by Stage 0 from its own C# source (Aster, the frontend and the platform),
+       then checked: its imports, and programs it builds against Stage 0's builds of them. A console program that returns 1 if
+       the build or a check fails; tests\PascalExecution with the option compiler runs the Pascal checks through the native npas. See
+       implementation.md. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\core\NativeCompiler.Platform\NativeCompiler.Platform.csproj" />
+    <ProjectReference Include="..\..\src\frontends\csharp\NativeCSharp.Frontend\NativeCSharp.Frontend.csproj" />
+    <ProjectReference Include="..\..\src\frontends\pascal\NativePascal.Frontend\NativePascal.Frontend.csproj" />
+  </ItemGroup>
+</Project>

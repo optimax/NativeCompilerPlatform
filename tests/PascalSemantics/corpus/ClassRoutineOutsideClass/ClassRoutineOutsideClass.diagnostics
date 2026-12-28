@@ -1,0 +1,7 @@
+ClassRoutineOutsideClass.dpr(11,16) E2003: Undeclared identifier: 'NoClass'
+ClassRoutineOutsideClass.dpr(13,13) E2010: Incompatible types: 'Integer' and 'Char'
+ClassRoutineOutsideClass.dpr(16,17) E2003: Undeclared identifier: 'NoProc'
+ClassRoutineOutsideClass.dpr(20,8) E2010: Incompatible types: 'Integer' and 'Char'
+ClassRoutineOutsideClass.dpr(23,17) E2003: Undeclared identifier: 'WithStatic'
+ClassRoutineOutsideClass.dpr(27,16) E2003: Undeclared identifier: 'Twice'
+ClassRoutineOutsideClass.dpr(41,8) E2010: Incompatible types: 'Integer' and 'Char'

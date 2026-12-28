@@ -1,0 +1,11 @@
+CutOperatorFarAlongU.pas(11,31) E2671: Record, object, class type, or type helper required
+CutOperatorFarAlongU.pas(11,31) E2029: ',' or ')' expected but identifier 'Y' found
+CutOperatorFarAlongU.pas(11,31) E2014: Statement expected, but expression of type 'Integer' found
+CutOperatorFarAlongU.pas(19,34) E2671: Record, object, class type, or type helper required
+CutOperatorFarAlongU.pas(19,34) E2029: ',' or ')' expected but identifier 'Y' found
+CutOperatorFarAlongU.pas(19,47) E2029: ':=' expected but ':' found
+CutOperatorFarAlongU.pas(27,31) E2671: Record, object, class type, or type helper required
+CutOperatorFarAlongU.pas(27,31) E2029: ',' or ')' expected but identifier 'Y' found
+CutOperatorFarAlongU.pas(27,31) E2014: Statement expected, but expression of type 'Integer' found
+CutOperatorFarAlongU.pas(28,8) E2010: Incompatible types: 'Integer' and 'Char'
+CutOperatorFarAlongInUnit.dpr(9,3) F2063: Could not compile used unit 'CutOperatorFarAlongU.pas'

@@ -1,0 +1,10 @@
+GenericSizeOfConstantErrors.dpr(19,9) E2001: Ordinal type required
+GenericSizeOfConstantErrors.dpr(20,12) E2010: Incompatible types: 'Integer' and 'Int64'
+GenericSizeOfConstantErrors.dpr(26,10) E2015: Operator not applicable to this operand type
+GenericSizeOfConstantErrors.dpr(29,10) E2010: Incompatible types: 'string' and 'Int64'
+GenericSizeOfConstantErrors.dpr(35,10) E2015: Operator not applicable to this operand type
+GenericSizeOfConstantErrors.dpr(36,15) E2015: Operator not applicable to this operand type
+GenericSizeOfConstantErrors.dpr(44,7) E2026: Constant expression expected
+GenericSizeOfConstantErrors.dpr(45,7) E2026: Constant expression expected
+GenericSizeOfConstantErrors.dpr(51,9) E2001: Ordinal type required
+GenericSizeOfConstantErrors.dpr(51,24) E2010: Incompatible types: 'Integer' and 'Int64'

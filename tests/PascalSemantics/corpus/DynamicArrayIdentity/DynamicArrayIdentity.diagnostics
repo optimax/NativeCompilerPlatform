@@ -1,0 +1,17 @@
+DynamicArrayIdentity.dpr(51,8) E2008: Incompatible types
+DynamicArrayIdentity.dpr(52,9) E2008: Incompatible types
+DynamicArrayIdentity.dpr(53,8) E2010: Incompatible types: 'TArray<Integer>' and 'TInts'
+DynamicArrayIdentity.dpr(54,8) E2010: Incompatible types: 'TInts' and 'TArray<Integer>'
+DynamicArrayIdentity.dpr(55,8) E2010: Incompatible types: 'array of Integer' and 'TInts'
+DynamicArrayIdentity.dpr(56,9) E2010: Incompatible types: 'TArray<Byte>' and 'array of Integer'
+DynamicArrayIdentity.dpr(65,9) E2010: Incompatible types: 'TInts' and 'array of Integer'
+DynamicArrayIdentity.dpr(79,13) E2008: Incompatible types
+DynamicArrayIdentity.dpr(80,13) E2010: Incompatible types: 'TInts' and 'TArray<Integer>'
+DynamicArrayIdentity.dpr(81,13) E2010: Incompatible types: 'TArray<Integer>' and 'TInts'
+DynamicArrayIdentity.dpr(82,13) E2010: Incompatible types: 'TInts' and 'array of Integer'
+DynamicArrayIdentity.dpr(83,14) E2010: Incompatible types: 'TBytes2' and 'TInts'
+DynamicArrayIdentity.dpr(84,17) E2010: Incompatible types: 'Literal list' and 'TInts'
+DynamicArrayIdentity.dpr(85,15) E2010: Incompatible types: 'Literal list' and 'TStrs'
+DynamicArrayIdentity.dpr(86,13) E2010: Incompatible types: 'TStrs' and 'TInts'
+DynamicArrayIdentity.dpr(87,15) E2010: Incompatible types: 'Char' and 'TInts'
+DynamicArrayIdentity.dpr(88,14) E2010: Incompatible types: 'string' and 'TInts'

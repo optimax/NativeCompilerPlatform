@@ -1,0 +1,6 @@
+FilePositionErrors.dpr(25,17) E2008: Incompatible types
+FilePositionErrors.dpr(26,17) E2008: Incompatible types
+FilePositionErrors.dpr(27,17) E2008: Incompatible types
+FilePositionErrors.dpr(28,16) E2008: Incompatible types
+FilePositionErrors.dpr(29,17) E2008: Incompatible types
+FilePositionErrors.dpr(31,16) E2029: Expression expected but ')' found

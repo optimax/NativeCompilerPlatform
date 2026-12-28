@@ -1,0 +1,12 @@
+[submodule "upstream/roslyn"]
+	path = upstream/roslyn
+	url = https://github.com/dotnet/roslyn.git
+	shallow = true
+[submodule "upstream/runtime"]
+	path = upstream/runtime
+	url = https://github.com/dotnet/runtime.git
+	shallow = true
+[submodule "upstream/core-math"]
+	path = upstream/core-math
+	url = https://gitlab.inria.fr/core-math/core-math.git
+	shallow = true

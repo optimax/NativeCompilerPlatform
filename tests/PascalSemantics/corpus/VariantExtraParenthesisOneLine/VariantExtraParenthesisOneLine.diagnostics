@@ -1,0 +1,7 @@
+VariantExtraParenthesisOneLine.dpr(16,22) E2029: ';' expected but '(' found
+VariantExtraParenthesisOneLine.dpr(17,12) E2029: ';' expected but ':' found
+VariantExtraParenthesisOneLine.dpr(17,30) E2029: ';' expected but ')' found
+VariantExtraParenthesisOneLine.dpr(18,7) E2029: Declaration expected but number found
+VariantExtraParenthesisOneLine.dpr(19,6) E2029: '.' expected but ';' found
+VariantExtraParenthesisOneLine.dpr(27,8) E2010: Incompatible types: 'Integer' and 'Char'
+VariantExtraParenthesisOneLine.dpr(28,10) E2010: Incompatible types: 'Integer' and 'Char'

@@ -1,0 +1,29 @@
+ExtraArgumentParametersWanted.dpr(51,18) E2029: ')' expected but ',' found
+ExtraArgumentParametersWanted.dpr(52,5) E2035: Not enough actual parameters
+ExtraArgumentParametersWanted.dpr(53,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentParametersWanted.dpr(63,19) E2029: ')' expected but ',' found
+ExtraArgumentParametersWanted.dpr(64,5) E2035: Not enough actual parameters
+ExtraArgumentParametersWanted.dpr(65,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentParametersWanted.dpr(75,13) E2029: ')' expected but ',' found
+ExtraArgumentParametersWanted.dpr(76,5) E2035: Not enough actual parameters
+ExtraArgumentParametersWanted.dpr(77,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentParametersWanted.dpr(87,22) E2029: ')' expected but ',' found
+ExtraArgumentParametersWanted.dpr(88,5) E2035: Not enough actual parameters
+ExtraArgumentParametersWanted.dpr(89,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentParametersWanted.dpr(99,20) E2029: ')' expected but ',' found
+ExtraArgumentParametersWanted.dpr(100,5) E2035: Not enough actual parameters
+ExtraArgumentParametersWanted.dpr(101,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentParametersWanted.dpr(112,21) E2029: ')' expected but ',' found
+ExtraArgumentParametersWanted.dpr(113,5) E2029: ')' expected but identifier 'I' found
+ExtraArgumentParametersWanted.dpr(114,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentParametersWanted.dpr(122,18) E2029: ')' expected but ',' found
+ExtraArgumentParametersWanted.dpr(123,5) E2029: ')' expected but identifier 'I' found
+ExtraArgumentParametersWanted.dpr(124,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentParametersWanted.dpr(134,13) E2029: ')' expected but ',' found
+ExtraArgumentParametersWanted.dpr(135,5) E2029: ')' expected but identifier 'I' found
+ExtraArgumentParametersWanted.dpr(136,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentParametersWanted.dpr(144,19) E2029: ')' expected but ',' found
+ExtraArgumentParametersWanted.dpr(145,5) E2029: ',' or ')' expected but identifier 'I' found
+ExtraArgumentParametersWanted.dpr(146,5) E2014: Statement expected, but expression of type 'Integer' found
+ExtraArgumentParametersWanted.dpr(156,18) E2029: ')' expected but ',' found
+ExtraArgumentParametersWanted.dpr(162,8) E2010: Incompatible types: 'Integer' and 'Char'

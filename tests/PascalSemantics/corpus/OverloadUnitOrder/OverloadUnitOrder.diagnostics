@@ -1,0 +1,6 @@
+OverloadUnitOrder.dpr(26,8) E2251: Ambiguous overloaded call to 'StrLen'
+OverloadUnitOrder.dpr(26,8) W1000: Symbol 'StrLen' is deprecated: 'Moved to the AnsiStrings unit'
+OverloadUnitOrder.dpr(27,8) E2251: Ambiguous overloaded call to 'P'
+OverloadUnitOrder.dpr(27,8) W1000: Symbol 'P' is deprecated: 'First'
+OverloadUnitOrder.dpr(29,5) E2250: There is no overloaded version of 'Q' that can be called with these arguments
+OverloadUnitOrder.dpr(30,5) E2010: Incompatible types: 'Boolean' and 'Integer'

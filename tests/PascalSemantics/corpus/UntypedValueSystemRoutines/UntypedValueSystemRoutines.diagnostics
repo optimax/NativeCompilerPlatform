@@ -1,0 +1,81 @@
+UntypedValueSystemRoutines.dpr(30,7) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(31,7) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(32,7) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(33,10) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(34,7) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(35,12) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(36,13) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(37,13) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(38,13) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(39,12) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(40,12) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(41,12) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(42,12) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(43,14) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(44,14) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(45,11) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(46,13) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(47,12) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(48,17) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(49,15) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(50,11) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(56,15) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(57,13) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(58,16) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(59,13) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(60,16) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(61,10) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(62,13) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(63,15) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(64,10) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(65,16) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(66,8) E2010: Incompatible types: 'string' and 'procedure, untyped pointer or untyped parameter'
+UntypedValueSystemRoutines.dpr(67,3) E2250: There is no overloaded version of 'UniqueString' that can be called with these arguments
+UntypedValueSystemRoutines.dpr(68,16) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(69,8) E2250: There is no overloaded version of 'UpCase' that can be called with these arguments
+UntypedValueSystemRoutines.dpr(70,8) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+UntypedValueSystemRoutines.dpr(70,15) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+UntypedValueSystemRoutines.dpr(71,8) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+UntypedValueSystemRoutines.dpr(71,12) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+UntypedValueSystemRoutines.dpr(71,15) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(76,8) E2250: There is no overloaded version of 'Sqrt' that can be called with these arguments
+UntypedValueSystemRoutines.dpr(77,8) E2250: There is no overloaded version of 'Sin' that can be called with these arguments
+UntypedValueSystemRoutines.dpr(78,8) E2250: There is no overloaded version of 'Frac' that can be called with these arguments
+UntypedValueSystemRoutines.dpr(79,8) E2250: There is no overloaded version of 'Int' that can be called with these arguments
+UntypedValueSystemRoutines.dpr(84,7) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(85,11) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(86,10) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(87,13) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(88,11) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(89,17) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(90,12) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(91,14) E2010: Incompatible types: 'Int64' and 'procedure, untyped pointer or untyped parameter'
+UntypedValueSystemRoutines.dpr(92,15) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(93,18) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(94,19) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(95,18) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(96,15) E2019: Object type required
+UntypedValueSystemRoutines.dpr(101,14) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(102,9) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(103,11) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(104,9) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(105,12) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(106,12) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(107,16) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(108,21) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(109,13) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(114,8) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(115,12) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(116,10) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(117,16) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(118,13) H2243: Expression needs no Initialize/Finalize
+UntypedValueSystemRoutines.dpr(119,15) H2243: Expression needs no Initialize/Finalize
+UntypedValueSystemRoutines.dpr(120,15) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(120,16) H2243: Expression needs no Initialize/Finalize
+UntypedValueSystemRoutines.dpr(121,18) H2243: Expression needs no Initialize/Finalize
+UntypedValueSystemRoutines.dpr(143,5) E2010: Incompatible types: 'string' and 'procedure, untyped pointer or untyped parameter'
+UntypedValueSystemRoutines.dpr(149,5) E2250: There is no overloaded version of 'Pos' that can be called with these arguments
+UntypedValueSystemRoutines.dpr(149,5) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+UntypedValueSystemRoutines.dpr(149,5) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(153,5) E2008: Incompatible types
+UntypedValueSystemRoutines.dpr(160,5) H2243: Expression needs no Initialize/Finalize

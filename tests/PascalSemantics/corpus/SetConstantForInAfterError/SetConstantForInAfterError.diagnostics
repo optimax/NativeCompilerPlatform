@@ -1,0 +1,9 @@
+SetConstantForInAfterError.dpr(13,9) E2001: Ordinal type required
+SetConstantForInAfterError.dpr(14,14) E2001: Ordinal type required
+SetConstantForInAfterError.dpr(15,12) E2010: Incompatible types: 'Integer' and 'AnsiChar'
+SetConstantForInAfterError.dpr(16,15) E2001: Ordinal type required
+SetConstantForInAfterError.dpr(22,3) H2135: FOR or WHILE loop executes zero times - deleted
+SetConstantForInAfterError.dpr(24,3) H2135: FOR or WHILE loop executes zero times - deleted
+SetConstantForInAfterError.dpr(26,3) H2135: FOR or WHILE loop executes zero times - deleted
+SetConstantForInAfterError.dpr(36,8) E2010: Incompatible types: 'Integer' and 'Char'
+SetConstantForInAfterError.dpr(37,3) H2135: FOR or WHILE loop executes zero times - deleted

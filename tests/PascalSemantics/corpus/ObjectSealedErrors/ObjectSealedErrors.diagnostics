@@ -1,0 +1,5 @@
+ObjectSealedErrors.dpr(20,5) E2353: Cannot extend sealed class 'TSealed'
+ObjectSealedErrors.dpr(23,20) E2353: Cannot extend sealed class 'TDer'
+ObjectSealedErrors.dpr(27,5) E2353: Cannot extend sealed class 'TSealed'
+ObjectSealedErrors.dpr(30,35) E2029: 'END' expected but ';' found
+ObjectSealedErrors.dpr(31,38) E2029: 'END' expected but ';' found

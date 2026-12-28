@@ -1,0 +1,9 @@
+ProcedureResultTypeBodies.dpr(12,25) E2025: Procedure cannot have a result type
+ProcedureResultTypeBodies.dpr(13,18) E2025: Procedure cannot have a result type
+ProcedureResultTypeBodies.dpr(16,24) E2025: Procedure cannot have a result type
+ProcedureResultTypeBodies.dpr(18,13) E2010: Incompatible types: 'Integer' and 'Char'
+ProcedureResultTypeBodies.dpr(21,17) E2025: Procedure cannot have a result type
+ProcedureResultTypeBodies.dpr(23,13) E2010: Incompatible types: 'string' and 'Integer'
+ProcedureResultTypeBodies.dpr(26,14) E2025: Procedure cannot have a result type
+ProcedureResultTypeBodies.dpr(31,28) E2025: Procedure cannot have a result type
+ProcedureResultTypeBodies.dpr(33,13) E2010: Incompatible types: 'Integer' and 'Char'

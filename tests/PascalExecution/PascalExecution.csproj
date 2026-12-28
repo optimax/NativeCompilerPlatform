@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The checks of Native Pascal's programs (TO-DO-PAS "Native Pascal: The First Programs"): each program of programs\ built
+       by the Native Pascal frontend and the platform into a native executable, unoptimized and optimized, run, and its
+       output and exit code compared with those written in the program. A console program that returns 1 if any check fails.
+       See implementation-pas.md and src/frontends/pascal/NativePascal.Frontend/implementation.md. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\core\NativeCompiler.Platform\NativeCompiler.Platform.csproj" />
+    <ProjectReference Include="..\..\src\frontends\pascal\NativePascal.Frontend\NativePascal.Frontend.csproj" />
+    <ProjectReference Include="..\..\src\frontends\pascal\NativePascal.Compiler\NativePascal.Compiler.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- The log that a death of the process naming no exception leaves behind, NativeExecution's too. -->
+    <Compile Include="..\NativeExecution\ExceptionsSeen.cs" />
+  </ItemGroup>
+</Project>

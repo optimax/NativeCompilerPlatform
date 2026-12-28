@@ -1,0 +1,96 @@
+CharNilOperands.dpr(36,10) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+CharNilOperands.dpr(36,10) E2008: Incompatible types
+CharNilOperands.dpr(37,10) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+CharNilOperands.dpr(37,10) E2008: Incompatible types
+CharNilOperands.dpr(38,10) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+CharNilOperands.dpr(38,10) E2008: Incompatible types
+CharNilOperands.dpr(39,10) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+CharNilOperands.dpr(39,10) E2008: Incompatible types
+CharNilOperands.dpr(40,10) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+CharNilOperands.dpr(40,10) E2008: Incompatible types
+CharNilOperands.dpr(41,10) E2008: Incompatible types
+CharNilOperands.dpr(42,10) E2008: Incompatible types
+CharNilOperands.dpr(43,12) E2008: Incompatible types
+CharNilOperands.dpr(44,12) E2008: Incompatible types
+CharNilOperands.dpr(45,12) E2008: Incompatible types
+CharNilOperands.dpr(46,11) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+CharNilOperands.dpr(46,11) E2008: Incompatible types
+CharNilOperands.dpr(47,11) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+CharNilOperands.dpr(47,11) E2008: Incompatible types
+CharNilOperands.dpr(48,11) E2008: Incompatible types
+CharNilOperands.dpr(49,11) E2008: Incompatible types
+CharNilOperands.dpr(50,12) E2008: Incompatible types
+CharNilOperands.dpr(51,12) E2008: Incompatible types
+CharNilOperands.dpr(52,10) E2015: Operator not applicable to this operand type
+CharNilOperands.dpr(53,10) E2015: Operator not applicable to this operand type
+CharNilOperands.dpr(54,10) E2015: Operator not applicable to this operand type
+CharNilOperands.dpr(55,10) E2015: Operator not applicable to this operand type
+CharNilOperands.dpr(56,17) E2008: Incompatible types
+CharNilOperands.dpr(57,16) E2008: Incompatible types
+CharNilOperands.dpr(58,10) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+CharNilOperands.dpr(58,10) E2008: Incompatible types
+CharNilOperands.dpr(59,11) W1058: Implicit string cast with potential data loss from 'string' to 'ShortString'
+CharNilOperands.dpr(59,11) E2008: Incompatible types
+CharNilOperands.dpr(60,10) E2008: Incompatible types
+CharNilOperands.dpr(61,10) E2008: Incompatible types
+CharNilOperands.dpr(62,10) E2008: Incompatible types
+CharNilOperands.dpr(63,12) E2008: Incompatible types
+CharNilOperands.dpr(64,12) E2008: Incompatible types
+CharNilOperands.dpr(65,8) W1062: Narrowing given wide string constant lost information
+CharNilOperands.dpr(65,11) E2008: Incompatible types
+CharNilOperands.dpr(66,8) W1062: Narrowing given wide string constant lost information
+CharNilOperands.dpr(66,11) E2008: Incompatible types
+CharNilOperands.dpr(67,11) E2008: Incompatible types
+CharNilOperands.dpr(68,11) E2008: Incompatible types
+CharNilOperands.dpr(69,12) E2008: Incompatible types
+CharNilOperands.dpr(70,13) E2010: Incompatible types: 'string' and 'Pointer'
+CharNilOperands.dpr(71,12) E2008: Incompatible types
+CharNilOperands.dpr(72,10) E2015: Operator not applicable to this operand type
+CharNilOperands.dpr(73,10) E2008: Incompatible types
+CharNilOperands.dpr(74,10) E2015: Operator not applicable to this operand type
+CharNilOperands.dpr(75,10) E2015: Operator not applicable to this operand type
+CharNilOperands.dpr(76,12) E2008: Incompatible types
+CharNilOperands.dpr(77,10) E2015: Operator not applicable to this operand type
+CharNilOperands.dpr(78,13) E2008: Incompatible types
+CharNilOperands.dpr(79,12) E2008: Incompatible types
+CharNilOperands.dpr(80,12) E2008: Incompatible types
+CharNilOperands.dpr(81,12) E2015: Operator not applicable to this operand type
+CharNilOperands.dpr(82,12) E2015: Operator not applicable to this operand type
+CharNilOperands.dpr(83,13) E2015: Operator not applicable to this operand type
+CharNilOperands.dpr(84,12) E2015: Operator not applicable to this operand type
+CharNilOperands.dpr(85,12) E2015: Operator not applicable to this operand type
+CharNilOperands.dpr(86,10) E2015: Operator not applicable to this operand type
+CharNilOperands.dpr(87,12) E2008: Incompatible types
+CharNilOperands.dpr(88,12) E2008: Incompatible types
+CharNilOperands.dpr(89,8) W1062: Narrowing given wide string constant lost information
+CharNilOperands.dpr(89,11) E2008: Incompatible types
+CharNilOperands.dpr(90,11) E2015: Operator not applicable to this operand type
+CharNilOperands.dpr(91,8) W1062: Narrowing given wide string constant lost information
+CharNilOperands.dpr(91,13) E2008: Incompatible types
+CharNilOperands.dpr(92,8) W1062: Narrowing given wide string constant lost information
+CharNilOperands.dpr(92,13) E2008: Incompatible types
+CharNilOperands.dpr(93,11) E2008: Incompatible types
+CharNilOperands.dpr(94,11) E2008: Incompatible types
+CharNilOperands.dpr(95,8) W1062: Narrowing given wide string constant lost information
+CharNilOperands.dpr(95,22) E2008: Incompatible types
+CharNilOperands.dpr(96,8) W1062: Narrowing given wide string constant lost information
+CharNilOperands.dpr(96,11) E2008: Incompatible types
+CharNilOperands.dpr(97,8) W1062: Narrowing given wide string constant lost information
+CharNilOperands.dpr(97,11) E2008: Incompatible types
+CharNilOperands.dpr(98,8) W1062: Narrowing given wide string constant lost information
+CharNilOperands.dpr(98,11) E2008: Incompatible types
+CharNilOperands.dpr(99,8) W1062: Narrowing given wide string constant lost information
+CharNilOperands.dpr(99,11) E2008: Incompatible types
+CharNilOperands.dpr(100,11) E2008: Incompatible types
+CharNilOperands.dpr(101,11) E2008: Incompatible types
+CharNilOperands.dpr(102,8) W1062: Narrowing given wide string constant lost information
+CharNilOperands.dpr(102,11) E2008: Incompatible types
+CharNilOperands.dpr(103,8) W1062: Narrowing given wide string constant lost information
+CharNilOperands.dpr(103,11) E2008: Incompatible types
+CharNilOperands.dpr(106,11) E2015: Operator not applicable to this operand type
+CharNilOperands.dpr(107,8) W1062: Narrowing given wide string constant lost information
+CharNilOperands.dpr(107,11) E2008: Incompatible types
+CharNilOperands.dpr(108,8) W1062: Narrowing given wide string constant lost information
+CharNilOperands.dpr(108,14) E2008: Incompatible types
+CharNilOperands.dpr(109,13) E2003: Undeclared identifier: 'Missing'
+CharNilOperands.dpr(109,8) W1062: Narrowing given wide string constant lost information

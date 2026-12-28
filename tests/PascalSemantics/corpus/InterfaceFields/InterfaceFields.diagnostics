@@ -1,0 +1,20 @@
+InterfaceFields.dpr(13,5) E2209: Field declarations not allowed in interface type
+InterfaceFields.dpr(19,36) E2209: Field declarations not allowed in interface type
+InterfaceFields.dpr(20,15) E2070: Unknown directive: 'M'
+InterfaceFields.dpr(25,36) E2209: Field declarations not allowed in interface type
+InterfaceFields.dpr(26,3) E2029: Type expected but 'END' found
+InterfaceFields.dpr(30,36) E2209: Field declarations not allowed in interface type
+InterfaceFields.dpr(30,48) E2029: ',' or ':' expected but ';' found
+InterfaceFields.dpr(32,5) E2029: ',' or ':' expected but 'PROCEDURE' found
+InterfaceFields.dpr(37,39) E2209: Field declarations not allowed in interface type
+InterfaceFields.dpr(38,3) E2029: Type expected but 'END' found
+InterfaceFields.dpr(42,36) E2169: Field definition not allowed after methods or properties
+InterfaceFields.dpr(43,15) E2070: Unknown directive: 'M'
+InterfaceFields.dpr(44,15) E2065: Unsatisfied forward or external declaration: 'TC.Q'
+InterfaceFields.dpr(52,11) E2065: Unsatisfied forward or external declaration: 'Forwarded'
+InterfaceFields.dpr(13,5) H2219: Private symbol 'X' declared but never used
+InterfaceFields.dpr(19,36) H2219: Private symbol 'deprecated' declared but never used
+InterfaceFields.dpr(25,36) H2219: Private symbol 'platform' declared but never used
+InterfaceFields.dpr(30,36) H2219: Private symbol 'experimental' declared but never used
+InterfaceFields.dpr(31,3) H2219: Private symbol 'public' declared but never used
+InterfaceFields.dpr(37,39) H2219: Private symbol 'deprecated' declared but never used

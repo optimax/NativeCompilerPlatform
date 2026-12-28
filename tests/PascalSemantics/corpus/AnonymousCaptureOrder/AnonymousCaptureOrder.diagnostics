@@ -1,0 +1,5 @@
+AnonymousCaptureOrder.dpr(22,7) E2555: Cannot capture symbol 'V'
+AnonymousCaptureOrder.dpr(23,7) E2003: Undeclared identifier: 'Undeclared1'
+AnonymousCaptureOrder.dpr(24,7) E2555: Cannot capture symbol 'O'
+AnonymousCaptureOrder.dpr(40,7) E2003: Undeclared identifier: 'Undeclared2'
+AnonymousCaptureOrder.dpr(46,51) E2003: Undeclared identifier: 'Undeclared3'

@@ -1,0 +1,26 @@
+ValuesOfTypesInError.dpr(11,8) E2003: Undeclared identifier: 'LostT'
+ValuesOfTypesInError.dpr(12,8) E2003: Undeclared identifier: 'LostC'
+ValuesOfTypesInError.dpr(15,3) E2004: Identifier redeclared: 'LostT'
+ValuesOfTypesInError.dpr(19,3) E2004: Identifier redeclared: 'LostC'
+ValuesOfTypesInError.dpr(24,11) E2004: Identifier redeclared: 'LostC'
+ValuesOfTypesInError.dpr(28,3) E2003: Undeclared identifier: 'F'
+ValuesOfTypesInError.dpr(29,8) E2010: Incompatible types: 'Integer' and 'Char'
+ValuesOfTypesInError.dpr(30,3) E2003: Undeclared identifier: 'Self'
+ValuesOfTypesInError.dpr(33,16) E2003: Undeclared identifier: 'Gone'
+ValuesOfTypesInError.dpr(35,5) E2066: Missing operator or semicolon
+ValuesOfTypesInError.dpr(39,16) E2005: 'Gone' is not a type identifier
+ValuesOfTypesInError.dpr(41,10) E2066: Missing operator or semicolon
+ValuesOfTypesInError.dpr(46,6) E2007: Constant or type identifier expected
+ValuesOfTypesInError.dpr(49,5) E2066: Missing operator or semicolon
+ValuesOfTypesInError.dpr(50,8) E2010: Incompatible types: 'Integer' and 'Char'
+ValuesOfTypesInError.dpr(54,6) E2007: Constant or type identifier expected
+ValuesOfTypesInError.dpr(55,7) E2007: Constant or type identifier expected
+ValuesOfTypesInError.dpr(62,5) E2066: Missing operator or semicolon
+ValuesOfTypesInError.dpr(63,10) E2066: Missing operator or semicolon
+ValuesOfTypesInError.dpr(64,5) E2066: Missing operator or semicolon
+ValuesOfTypesInError.dpr(65,6) E2066: Missing operator or semicolon
+ValuesOfTypesInError.dpr(66,8) E2066: Missing operator or semicolon
+ValuesOfTypesInError.dpr(67,14) E2029: 'TO' expected but identifier 'X' found
+ValuesOfTypesInError.dpr(68,5) E2081: Assignment to FOR-Loop variable 'I'
+ValuesOfTypesInError.dpr(69,8) E2010: Incompatible types: 'Integer' and 'Char'
+ValuesOfTypesInError.dpr(21,15) E2065: Unsatisfied forward or external declaration: ':2.M'

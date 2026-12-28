@@ -1,0 +1,6 @@
+FlatSB_GetScrollInfo
+FlatSB_GetScrollPos
+FlatSB_SetScrollInfo
+FlatSB_SetScrollPos
+FlatSB_SetScrollProp
+InitializeFlatSB

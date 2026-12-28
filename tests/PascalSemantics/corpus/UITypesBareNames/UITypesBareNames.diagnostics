@@ -1,0 +1,8 @@
+UITypesBareNames.dpr(21,14) E2003: Undeclared identifier: 'mbYesNoCancel'
+UITypesBareNames.dpr(21,30) E2003: Undeclared identifier: 'mbOKCancel'
+UITypesBareNames.dpr(24,8) E2003: Undeclared identifier: 'mtError'
+UITypesBareNames.dpr(25,8) E2003: Undeclared identifier: 'mbOK'
+UITypesBareNames.dpr(26,8) E2003: Undeclared identifier: 'mbLeft'
+UITypesBareNames.dpr(27,9) E2003: Undeclared identifier: 'fsBold'
+UITypesBareNames.dpr(28,8) E2003: Undeclared identifier: 'mbNo'
+UITypesBareNames.dpr(29,26) E2003: Undeclared identifier: 'mbYesNo'

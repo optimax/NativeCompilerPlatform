@@ -1,0 +1,31 @@
+FailedSetConstantType.dpr(16,9) E2001: Ordinal type required
+FailedSetConstantType.dpr(17,12) W1012: Constant expression violates subrange bounds
+FailedSetConstantType.dpr(17,12) E1012: Constant expression violates subrange bounds
+FailedSetConstantType.dpr(18,9) E2001: Ordinal type required
+FailedSetConstantType.dpr(19,9) E2001: Ordinal type required
+FailedSetConstantType.dpr(21,9) E2001: Ordinal type required
+FailedSetConstantType.dpr(22,10) E2001: Ordinal type required
+FailedSetConstantType.dpr(23,9) E2001: Ordinal type required
+FailedSetConstantType.dpr(41,9) E2001: Ordinal type required
+FailedSetConstantType.dpr(43,8) E2010: Incompatible types: 'string' and 'Set'
+FailedSetConstantType.dpr(47,8) E2010: Incompatible types: 'string' and 'Set'
+FailedSetConstantType.dpr(48,8) E2010: Incompatible types: 'Integer' and 'Set'
+FailedSetConstantType.dpr(49,5) E2010: Incompatible types: 'string' and 'Set'
+FailedSetConstantType.dpr(54,8) E2008: Incompatible types
+FailedSetConstantType.dpr(55,8) E2008: Incompatible types
+FailedSetConstantType.dpr(56,8) E2010: Incompatible types: 'string' and 'Set'
+FailedSetConstantType.dpr(58,8) E2008: Incompatible types
+FailedSetConstantType.dpr(59,8) E2010: Incompatible types: 'string' and 'Set'
+FailedSetConstantType.dpr(60,8) E2008: Incompatible types
+FailedSetConstantType.dpr(61,8) E2010: Incompatible types: 'string' and 'Set'
+FailedSetConstantType.dpr(62,8) E2010: Incompatible types: 'string' and 'Set'
+FailedSetConstantType.dpr(63,8) E2010: Incompatible types: 'string' and 'Set'
+FailedSetConstantType.dpr(64,8) E2010: Incompatible types: 'string' and 'Set'
+FailedSetConstantType.dpr(65,8) E2010: Incompatible types: 'string' and 'Set'
+FailedSetConstantType.dpr(66,8) E2008: Incompatible types
+FailedSetConstantType.dpr(67,8) E2010: Incompatible types: 'string' and 'Boolean'
+FailedSetConstantType.dpr(68,8) E2010: Incompatible types: 'string' and 'Boolean'
+FailedSetConstantType.dpr(69,11) E2054: Illegal type in Write/Writeln statement
+FailedSetConstantType.dpr(70,12) E2008: Incompatible types
+FailedSetConstantType.dpr(71,8) E2089: Invalid typecast
+FailedSetConstantType.dpr(73,13) E2010: Incompatible types: 'Integer' and 'Set'

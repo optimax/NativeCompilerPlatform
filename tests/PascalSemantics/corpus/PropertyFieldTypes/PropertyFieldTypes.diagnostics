@@ -1,0 +1,16 @@
+PropertyFieldTypes.dpr(22,34) E2008: Incompatible types
+PropertyFieldTypes.dpr(26,29) E2010: Incompatible types: 'string' and 'ShortString'
+PropertyFieldTypes.dpr(30,27) E2010: Incompatible types: 'TS20' and 'ShortString'
+PropertyFieldTypes.dpr(34,34) E2010: Incompatible types: 'ShortString' and 'TS20'
+PropertyFieldTypes.dpr(38,34) E2008: Incompatible types
+PropertyFieldTypes.dpr(42,34) E2010: Incompatible types: 'ShortString' and 'TS255'
+PropertyFieldTypes.dpr(46,27) E2010: Incompatible types: 'TS20' and 'ShortString'
+PropertyFieldTypes.dpr(50,34) E2008: Incompatible types
+PropertyFieldTypes.dpr(54,27) E2010: Incompatible types: 'TS20' and 'ShortString'
+PropertyFieldTypes.dpr(58,28) E2010: Incompatible types: 'TInts' and 'array of Integer'
+PropertyFieldTypes.dpr(62,38) E2010: Incompatible types: 'TArray<Integer>' and 'TInts'
+PropertyFieldTypes.dpr(66,29) E2010: Incompatible types: 'TInts2' and 'TInts'
+PropertyFieldTypes.dpr(70,38) E2010: Incompatible types: 'TArray<Integer>' and 'array of Byte'
+PropertyFieldTypes.dpr(74,28) E2010: Incompatible types: 'TInts' and 'TArray<Integer>'
+PropertyFieldTypes.dpr(86,38) E2010: Incompatible types: 'TArray<Integer>' and 'array[0..2] of Integer'
+PropertyFieldTypes.dpr(118,36) E2010: Incompatible types: 'TArray<TInts>' and 'array of array of Integer'

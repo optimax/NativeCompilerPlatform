@@ -1,0 +1,65 @@
+VariantBesideReferences.dpr(25,28) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantBesideReferences.dpr(25,28) E2008: Incompatible types
+VariantBesideReferences.dpr(26,28) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantBesideReferences.dpr(26,28) E2008: Incompatible types
+VariantBesideReferences.dpr(27,28) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantBesideReferences.dpr(27,28) E2008: Incompatible types
+VariantBesideReferences.dpr(28,28) E2015: Operator not applicable to this operand type
+VariantBesideReferences.dpr(29,28) E2015: Operator not applicable to this operand type
+VariantBesideReferences.dpr(30,28) E2015: Operator not applicable to this operand type
+VariantBesideReferences.dpr(31,28) E2008: Incompatible types
+VariantBesideReferences.dpr(32,28) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantBesideReferences.dpr(32,28) E2008: Incompatible types
+VariantBesideReferences.dpr(33,29) E2008: Incompatible types
+VariantBesideReferences.dpr(34,29) E2015: Operator not applicable to this operand type
+VariantBesideReferences.dpr(35,29) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantBesideReferences.dpr(35,29) E2008: Incompatible types
+VariantBesideReferences.dpr(36,29) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantBesideReferences.dpr(36,29) E2008: Incompatible types
+VariantBesideReferences.dpr(37,29) E2015: Operator not applicable to this operand type
+VariantBesideReferences.dpr(38,29) E2015: Operator not applicable to this operand type
+VariantBesideReferences.dpr(39,29) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantBesideReferences.dpr(39,29) E2008: Incompatible types
+VariantBesideReferences.dpr(40,29) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantBesideReferences.dpr(40,29) E2008: Incompatible types
+VariantBesideReferences.dpr(44,29) E2015: Operator not applicable to this operand type
+VariantBesideReferences.dpr(45,29) E2015: Operator not applicable to this operand type
+VariantBesideReferences.dpr(46,29) E2015: Operator not applicable to this operand type
+VariantBesideReferences.dpr(47,29) E2008: Incompatible types
+VariantBesideReferences.dpr(48,29) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantBesideReferences.dpr(48,29) E2008: Incompatible types
+VariantBesideReferences.dpr(49,29) E2015: Operator not applicable to this operand type
+VariantBesideReferences.dpr(50,27) E2015: Operator not applicable to this operand type
+VariantBesideReferences.dpr(51,27) E2015: Operator not applicable to this operand type
+VariantBesideReferences.dpr(52,32) E2008: Incompatible types
+VariantBesideReferences.dpr(53,29) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantBesideReferences.dpr(53,29) E2008: Incompatible types
+VariantBesideReferences.dpr(54,32) E2015: Operator not applicable to this operand type
+VariantBesideReferences.dpr(55,29) E2015: Operator not applicable to this operand type
+VariantBesideReferences.dpr(59,29) E2008: Incompatible types
+VariantBesideReferences.dpr(60,29) E2015: Operator not applicable to this operand type
+VariantBesideReferences.dpr(61,29) E2015: Operator not applicable to this operand type
+VariantBesideReferences.dpr(62,29) E2015: Operator not applicable to this operand type
+VariantBesideReferences.dpr(63,29) E2015: Operator not applicable to this operand type
+VariantBesideReferences.dpr(64,28) E2015: Operator not applicable to this operand type
+VariantBesideReferences.dpr(65,28) E2015: Operator not applicable to this operand type
+VariantBesideReferences.dpr(66,29) E2015: Operator not applicable to this operand type
+VariantBesideReferences.dpr(67,28) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantBesideReferences.dpr(67,28) E2008: Incompatible types
+VariantBesideReferences.dpr(68,29) W1058: Implicit string cast with potential data loss from 'OleVariant' to 'ShortString'
+VariantBesideReferences.dpr(68,29) E2008: Incompatible types
+VariantBesideReferences.dpr(69,29) W1058: Implicit string cast with potential data loss from 'OleVariant' to 'ShortString'
+VariantBesideReferences.dpr(69,29) E2008: Incompatible types
+VariantBesideReferences.dpr(70,28) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantBesideReferences.dpr(70,28) E2008: Incompatible types
+VariantBesideReferences.dpr(71,28) E2015: Operator not applicable to this operand type
+VariantBesideReferences.dpr(72,28) E2008: Incompatible types
+VariantBesideReferences.dpr(73,29) W1058: Implicit string cast with potential data loss from 'Variant' to 'ShortString'
+VariantBesideReferences.dpr(73,29) E2008: Incompatible types
+VariantBesideReferences.dpr(74,29) E2015: Operator not applicable to this operand type
+VariantBesideReferences.dpr(75,29) E2015: Operator not applicable to this operand type
+VariantBesideReferences.dpr(76,29) E2015: Operator not applicable to this operand type
+VariantBesideReferences.dpr(77,29) E2015: Operator not applicable to this operand type
+VariantBesideReferences.dpr(78,29) E2008: Incompatible types
+VariantBesideReferences.dpr(79,29) E2008: Incompatible types
+VariantBesideReferences.dpr(80,30) E2015: Operator not applicable to this operand type

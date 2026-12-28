@@ -1,0 +1,593 @@
+# Aster's syntax nodes (TO-DO-PAS "Aster: The Syntax Tree"). tools/AsterSyntax/generate.py writes SyntaxNodes.Generated.cs
+# and the node kinds of SyntaxKind.cs from this file; run it after a change, and with --check among the checks.
+#
+#   abstract Name : Base -- summary     a base class of nodes
+#   node Name : Base -- summary         a node class, whose kind is its name without "Syntax"
+# and under a node, its children in source order:
+#   token Name                          a token, never null (a missing one where the source lacks it)
+#   token? Name                         a token, or null
+#   node Name Type                      a node, never null
+#   node? Name Type                     a node, or null
+#   list Name Type                      a SyntaxList<Type>, never null, empty where there are none
+#   seplist Name Type                   a SeparatedSyntaxList<Type>, its separator tokens between the nodes
+#   tokens Name                         a SyntaxTokenList, never null
+
+abstract ExpressionSyntax : SyntaxNode -- An expression.
+abstract TypeSyntax : ExpressionSyntax -- A type; a type is an expression too, as a typecast's callee (string(X)) or a generic type's member access.
+abstract NameSyntax : TypeSyntax -- A name: an identifier, a generic name or a qualified one.
+abstract SimpleNameSyntax : NameSyntax -- An identifier, or one with type arguments.
+abstract StatementSyntax : SyntaxNode -- A statement.
+abstract DeclarationSyntax : SyntaxNode -- A declaration section or a declaration in one, or a member of a class, record or interface.
+abstract CompilationUnitSyntax : SyntaxNode -- A source file: a program, library, unit or package.
+
+# ----- Names -----
+
+node IdentifierNameSyntax : SimpleNameSyntax -- An identifier (string as a name of a type is a StringTypeSyntax).
+  token Identifier
+node GenericNameSyntax : SimpleNameSyntax -- An identifier with type arguments: TList<Integer>.
+  token Identifier
+  node TypeArguments TypeArgumentListSyntax
+node QualifiedNameSyntax : NameSyntax -- A dotted name: System.SysUtils, TOuter.TInner, TList<T>.Add.
+  node Left NameSyntax
+  token Dot
+  node Right SimpleNameSyntax
+node TypeArgumentListSyntax : SyntaxNode -- <Integer, string>.
+  token LessThan
+  seplist Arguments TypeSyntax
+  token GreaterThan
+
+# ----- Compilation units -----
+
+node ProgramSyntax : CompilationUnitSyntax -- A program or a library: its heading, uses clause, declarations and main block.
+  token? Keyword -- program or library; null where the heading is left out
+  node? Name NameSyntax
+  node? Parameters ProgramParameterListSyntax
+  token? Semicolon
+  node? Uses UsesClauseSyntax
+  list Declarations DeclarationSyntax
+  node? Body CompoundStatementSyntax -- the main block; null for a library that ends with end. alone
+  token? EndKeyword -- a library's end without begin
+  token Dot
+  node? Rest ProgramRestSyntax -- what follows the block's end where the dot is missing; null where the dot or the end of file follows it
+  token EndOfFile
+node ProgramRestSyntax : SyntaxNode -- What a program has after its block's end where its dot is missing: declarations and a block once more, which dcc64 37.0 reads and binds.
+  list Declarations DeclarationSyntax
+  node? Body CompoundStatementSyntax -- null where the declarations end at end or at the end of file
+  token? EndKeyword -- an end without begin
+  token? Dot -- null where it is missing too, the text after the end then ignored (W1011)
+node ProgramParameterListSyntax : SyntaxNode -- program Name(Input, Output): parameters Delphi ignores.
+  token OpenParen
+  seplist Names IdentifierNameSyntax
+  token CloseParen
+node UnitSyntax : CompilationUnitSyntax -- A unit.
+  token? PartialKeyword -- Native Pascal's multi-file partial unit modifier
+  token UnitKeyword
+  node Name NameSyntax
+  list Hints HintDirectiveSyntax
+  token Semicolon
+  node Interface InterfaceSectionSyntax
+  node Implementation ImplementationSectionSyntax
+  node? Initialization InitializationSectionSyntax
+  node? Finalization FinalizationSectionSyntax
+  token EndKeyword
+  token Dot
+  node? Rest UnitRestSyntax -- what follows its end where the dot is missing; null where the dot or the end of file follows it, or its end is missing too
+  token EndOfFile
+node UnitRestSyntax : SyntaxNode -- What a unit has after its end where its dot is missing: its implementation's declarations, sections and end once more, which dcc64 37.0 reads and binds.
+  list Declarations DeclarationSyntax
+  node? Initialization InitializationSectionSyntax
+  node? Finalization FinalizationSectionSyntax
+  token? EndKeyword -- null where the declarations end at the end of file
+  token? Dot -- null where it is missing too, the text after the end then ignored (W1011)
+node InterfaceSectionSyntax : SyntaxNode -- A unit's interface section.
+  token InterfaceKeyword
+  node? Uses UsesClauseSyntax
+  list Declarations DeclarationSyntax
+node ImplementationSectionSyntax : SyntaxNode -- A unit's implementation section.
+  token ImplementationKeyword
+  node? Uses UsesClauseSyntax
+  list Declarations DeclarationSyntax
+node InitializationSectionSyntax : SyntaxNode -- initialization, or begin, and its statements.
+  token Keyword
+  seplist Statements StatementSyntax
+node FinalizationSectionSyntax : SyntaxNode -- finalization and its statements.
+  token FinalizationKeyword
+  seplist Statements StatementSyntax
+node PackageSyntax : CompilationUnitSyntax -- A package: its requires and contains clauses.
+  token PackageKeyword
+  node Name NameSyntax
+  token Semicolon
+  node? Requires UsesClauseSyntax
+  node? Contains UsesClauseSyntax
+  token EndKeyword
+  token Dot
+  token EndOfFile
+node UsesClauseSyntax : SyntaxNode -- uses (or a package's requires or contains) and its units.
+  token Keyword
+  seplist Units UsesItemSyntax
+  token Semicolon
+node UsesItemSyntax : SyntaxNode -- A unit in a uses clause, with its file and its short name: Unit1 in 'Unit1.pas', Vendor.Text as TextA.
+  node Name NameSyntax
+  token? InKeyword
+  token? Path
+  token? AsKeyword -- Native Pascal's: the short name the clause gives the unit (TO-DO-PAS "Native Pascal: Units of One Name From Two Modules").
+  token? Alias
+
+# ----- Declarations -----
+
+node LabelSectionSyntax : DeclarationSyntax -- label L1, 10;
+  token LabelKeyword
+  seplist Labels ExpressionSyntax
+  token Semicolon
+node ConstSectionSyntax : DeclarationSyntax -- const or resourcestring and its declarations.
+  token Keyword
+  list Declarations ConstDeclarationSyntax
+node ConstDeclarationSyntax : DeclarationSyntax -- A constant: X = 5; or a typed one: Y: Integer = 5;
+  list Attributes AttributeListSyntax
+  token Identifier
+  token? Colon
+  node? Type TypeSyntax
+  token EqualsToken
+  node Value ExpressionSyntax
+  list Hints HintDirectiveSyntax
+  token Semicolon
+node TypeSectionSyntax : DeclarationSyntax -- type and its declarations.
+  token TypeKeyword
+  list Declarations TypeDeclarationSyntax
+node TypeDeclarationSyntax : DeclarationSyntax -- A type: TFoo<T> = class … end; TBar = type Integer;
+  list Attributes AttributeListSyntax
+  token Identifier
+  node? TypeParameters TypeParameterListSyntax
+  token EqualsToken
+  token? TypeKeyword -- a distinct type
+  node Type TypeSyntax
+  list Hints HintDirectiveSyntax
+  token Semicolon
+node VarSectionSyntax : DeclarationSyntax -- var or threadvar, or a class's class var, and its declarations.
+  token? ClassKeyword
+  token Keyword
+  list Declarations VarDeclarationSyntax
+node VarDeclarationSyntax : DeclarationSyntax -- Variables or fields: A, B: Integer = 0; X: Integer absolute Y;
+  list Attributes AttributeListSyntax
+  seplist Names IdentifierNameSyntax
+  token Colon
+  node Type TypeSyntax
+  token? InitializerToken -- = or absolute
+  node? Initializer ExpressionSyntax
+  list Hints HintDirectiveSyntax
+  token? Semicolon -- null for the last field of a record or variant before its end
+node RoutineDeclarationSyntax : DeclarationSyntax -- A procedure, function, constructor, destructor or operator: its heading, directives and body.
+  list Attributes AttributeListSyntax
+  node Heading RoutineHeadingSyntax
+  list Directives RoutineDirectiveSyntax
+  node? Body RoutineBodySyntax -- null for a declaration in a class or interface, forward or external
+node RoutineHeadingSyntax : SyntaxNode -- [partial] [class] procedure|function TFoo<T>.Bar<U: class>(X: U): T;
+  token? PartialKeyword -- Native Pascal's partial method modifier
+  token? ClassKeyword
+  token Keyword -- procedure, function, constructor, destructor, or the directive operator
+  node Name NameSyntax
+  node? TypeParameters TypeParameterListSyntax
+  node? Parameters ParameterListSyntax
+  token? Colon
+  list ReturnAttributes AttributeListSyntax
+  node? ReturnType TypeSyntax
+  token? Semicolon
+node RoutineDirectiveSyntax : SyntaxNode -- A directive: virtual; message WM_X; external 'lib' name 'X' delayed; stdcall in a procedural type.
+  token? LeadingSemicolon
+  token Keyword
+  node? Argument ExpressionSyntax
+  list Specifiers DirectiveSpecifierSyntax
+  token? Semicolon
+  node? SecondArgument ExpressionSyntax -- an object type's message method's second constant: message 5; 6;
+  token? SecondSemicolon
+node DirectiveSpecifierSyntax : SyntaxNode -- A part of a directive or property: name 'X', index 3, read FX, implements IA, IB, nodefault.
+  token Keyword
+  seplist Values ExpressionSyntax
+node RoutineBodySyntax : SyntaxNode -- A routine's local declarations and block, and the semicolon after it.
+  list Declarations DeclarationSyntax
+  node Block StatementSyntax -- a compound statement, or an asm block
+  token Semicolon
+node ParameterListSyntax : SyntaxNode -- (const A, B: Integer; var C) or a property's [Index: Integer].
+  token OpenToken
+  seplist Parameters ParameterSyntax
+  token CloseToken
+node ParameterSyntax : SyntaxNode -- [Ref] const X: T = Default, or an untyped var X.
+  list Attributes AttributeListSyntax
+  token? Modifier -- var, const, out
+  list ModifierAttributes AttributeListSyntax -- const [Ref] X
+  seplist Names IdentifierNameSyntax
+  token? Colon
+  node? Type TypeSyntax
+  token? EqualsToken
+  node? Default ExpressionSyntax
+node HintDirectiveSyntax : SyntaxNode -- platform, library, experimental, or deprecated with its message.
+  token Keyword
+  node? Message ExpressionSyntax
+node AttributeListSyntax : SyntaxNode -- [Attr1, Attr2(1, 'x')], or [Result: Unsafe].
+  token OpenBracket
+  seplist Attributes AttributeSyntax
+  token CloseBracket
+node AttributeSyntax : SyntaxNode -- An attribute with its target and arguments.
+  token? Target
+  token? TargetColon
+  node Name NameSyntax
+  node? Arguments ArgumentListSyntax
+node TypeParameterListSyntax : SyntaxNode -- <K, V: class; T: IComparable<T>>.
+  token LessThan
+  seplist Parameters TypeParameterSyntax
+  token GreaterThan
+node TypeParameterSyntax : SyntaxNode -- A type parameter with its constraints, which apply to the parameters before it up to the last ;.
+  list Attributes AttributeListSyntax
+  token Identifier
+  token? Colon
+  seplist Constraints ConstraintSyntax
+node ConstraintSyntax : SyntaxNode -- class, record, constructor, or a class or interface type.
+  token? Keyword
+  node? Type TypeSyntax
+node ExportsSectionSyntax : DeclarationSyntax -- exports Foo, Bar name 'Baz' index 3;
+  token ExportsKeyword
+  seplist Items ExportItemSyntax
+  token Semicolon
+node ExportItemSyntax : SyntaxNode -- An exported routine with its parameters, name and index.
+  node Name NameSyntax
+  node? Parameters ParameterListSyntax
+  list Specifiers DirectiveSpecifierSyntax
+node StatementSectionSyntax : DeclarationSyntax -- initialization or finalization and its statements among a unit's interface declarations, which dcc64 37.0 refuses and reads on.
+  token Keyword
+  seplist Statements StatementSyntax
+
+# ----- Members of classes, records and interfaces -----
+
+node VisibilitySyntax : DeclarationSyntax -- strict private, protected, public, published, automated.
+  token? StrictKeyword
+  token Keyword
+node PropertyDeclarationSyntax : DeclarationSyntax -- property Items[I: Integer]: T read GetItem write SetItem; default;
+  list Attributes AttributeListSyntax
+  token? ClassKeyword
+  token PropertyKeyword
+  token Identifier
+  node? Parameters ParameterListSyntax
+  token? Colon
+  node? Type TypeSyntax
+  list Specifiers DirectiveSpecifierSyntax
+  token Semicolon
+  list Directives RoutineDirectiveSyntax -- default; after the semicolon (a property takes no hint)
+node MethodResolutionSyntax : DeclarationSyntax -- procedure IFoo.Bar = MyBar;
+  token Keyword
+  node InterfaceMethod NameSyntax
+  token EqualsToken
+  node Implementation NameSyntax
+  token Semicolon
+
+# ----- Types -----
+
+node StringTypeSyntax : TypeSyntax -- string, or a short string: string[20].
+  token StringKeyword
+  token? OpenBracket
+  node? Length ExpressionSyntax
+  token? CloseBracket
+node CodePageTypeSyntax : TypeSyntax -- A string type with its code page: AnsiString(1252).
+  node Name NameSyntax
+  token OpenParen
+  node CodePage ExpressionSyntax
+  token CloseParen
+node SubrangeTypeSyntax : TypeSyntax -- 1..10, 'a'..'z', Low(T)..High(T).
+  node Low ExpressionSyntax
+  token DotDot
+  node High ExpressionSyntax
+node EnumTypeSyntax : TypeSyntax -- (Red, Green = 5, Blue).
+  token OpenParen
+  seplist Members EnumMemberSyntax
+  token CloseParen
+node EnumMemberSyntax : SyntaxNode -- An enumeration's member with its value.
+  list Attributes AttributeListSyntax
+  token Identifier
+  token? EqualsToken
+  node? Value ExpressionSyntax
+node SetTypeSyntax : TypeSyntax -- set of TEnum.
+  token? PackedKeyword
+  token SetKeyword
+  token OfKeyword
+  node ElementType TypeSyntax
+node ArrayTypeSyntax : TypeSyntax -- array[0..9, TEnum] of T, or a dynamic or open array: array of T.
+  token? PackedKeyword
+  token ArrayKeyword
+  token? OpenBracket
+  seplist Indexes TypeSyntax
+  token? CloseBracket
+  token OfKeyword
+  node ElementType TypeSyntax
+node ConstTypeSyntax : TypeSyntax -- const as the element of array of const.
+  token ConstKeyword
+node PointerTypeSyntax : TypeSyntax -- ^T.
+  token Caret
+  node Type TypeSyntax
+node FileTypeSyntax : TypeSyntax -- file, or file of T.
+  token FileKeyword
+  token? OfKeyword
+  node? Type TypeSyntax
+node ProceduralTypeSyntax : TypeSyntax -- procedure(X: Integer) of object; reference to function: T; with calling conventions.
+  token? ReferenceKeyword
+  token? ToKeyword
+  token Keyword
+  node? Parameters ParameterListSyntax
+  token? Colon
+  node? ReturnType TypeSyntax
+  list Conventions RoutineDirectiveSyntax -- The calling conventions before of object (procedure(X: Integer) cdecl of object), as dcc64 37.0 takes them.
+  token? OfKeyword
+  token? ObjectKeyword
+  list Directives RoutineDirectiveSyntax
+node ClassOfTypeSyntax : TypeSyntax -- class of TFoo.
+  token ClassKeyword
+  token OfKeyword
+  node Type TypeSyntax
+node ClassTypeSyntax : TypeSyntax -- A class or an old-style object, with its heritage and members; without end where it is forward or short (class(Exception);).
+  token? PackedKeyword
+  token? PartialKeyword -- Native Pascal's partial class modifier
+  token Keyword
+  tokens Modifiers -- abstract and sealed, as many as are written (class abstract sealed)
+  node? Heritage HeritageSyntax
+  list Members DeclarationSyntax
+  token? EndKeyword
+node HeritageSyntax : SyntaxNode -- (TBase, IFoo).
+  token OpenParen
+  seplist Types TypeSyntax
+  token CloseParen
+node HelperTypeSyntax : TypeSyntax -- class helper (TBase) for TFoo … end, record helper for Integer … end.
+  token Keyword
+  token HelperKeyword
+  node? Heritage HeritageSyntax
+  token ForKeyword
+  node ExtendedType TypeSyntax
+  list Members DeclarationSyntax
+  token EndKeyword
+node RecordTypeSyntax : TypeSyntax -- A record with its members and variant part.
+  token? PackedKeyword
+  token RecordKeyword
+  list Members DeclarationSyntax
+  node? VariantPart VariantPartSyntax
+  token EndKeyword
+  node? Alignment RecordAlignmentSyntax
+node RecordAlignmentSyntax : SyntaxNode -- align 16 or align(16) after a record's end: the record's alignment (Delphi 13).
+  token AlignKeyword
+  node Value ExpressionSyntax
+node VariantPartSyntax : SyntaxNode -- case Tag: Integer of 0: (…); 1: (…);
+  token CaseKeyword
+  token? TagName
+  token? Colon
+  node TagType TypeSyntax
+  token OfKeyword
+  list Variants VariantSyntax
+node VariantSyntax : SyntaxNode -- 0, 1: (X, Y: Integer; case … of …);
+  seplist Labels ExpressionSyntax
+  token Colon
+  token OpenParen
+  list Fields VarDeclarationSyntax
+  node? VariantPart VariantPartSyntax
+  token CloseParen
+  token? Semicolon
+node InterfaceTypeSyntax : TypeSyntax -- An interface or dispinterface, with its heritage, GUID and members; without end where it is forward.
+  token Keyword
+  node? Heritage HeritageSyntax
+  node? Guid GuidSyntax
+  list Members DeclarationSyntax
+  token? EndKeyword
+node GuidSyntax : SyntaxNode -- An interface's ['{…}'].
+  token OpenBracket
+  node Value ExpressionSyntax
+  token CloseBracket
+
+# ----- Statements -----
+
+node EmptyStatementSyntax : StatementSyntax -- No statement, between two semicolons or before end.
+node CompoundStatementSyntax : StatementSyntax -- begin … end.
+  token BeginKeyword
+  seplist Statements StatementSyntax
+  token EndKeyword
+node AssignmentStatementSyntax : StatementSyntax -- X := Y.
+  node Target ExpressionSyntax
+  token ColonEquals
+  node Value ExpressionSyntax
+node ExpressionStatementSyntax : StatementSyntax -- A call, or a routine named alone.
+  node Expression ExpressionSyntax
+node LabeledStatementSyntax : StatementSyntax -- L: statement.
+  token Label
+  token Colon
+  node Statement StatementSyntax
+node IfStatementSyntax : StatementSyntax -- if … then … else ….
+  token IfKeyword
+  node Condition ExpressionSyntax
+  token ThenKeyword
+  node Statement StatementSyntax
+  token? ElseKeyword
+  node? ElseStatement StatementSyntax
+node CaseStatementSyntax : StatementSyntax -- case X of …: …; else …; end.
+  token CaseKeyword
+  node Selector ExpressionSyntax
+  token OfKeyword
+  list Items CaseItemSyntax
+  token? ElseKeyword
+  seplist ElseStatements StatementSyntax
+  token EndKeyword
+node CaseItemSyntax : SyntaxNode -- 1, 3..5: statement;
+  seplist Labels ExpressionSyntax
+  token Colon
+  node Statement StatementSyntax
+  token? Semicolon
+node ForStatementSyntax : StatementSyntax -- for [var] I[: T] := A to B do ….
+  token ForKeyword
+  token? VarKeyword
+  token Variable -- missing where VariableExpression is the variable
+  node? VariableExpression ExpressionSyntax -- a variable that is no identifier alone (R.X, A[0], P^, (I)), which dcc64 refuses (E1019)
+  token? Colon
+  node? Type TypeSyntax
+  token ColonEquals
+  node Start ExpressionSyntax
+  token Direction -- to or downto
+  node Finish ExpressionSyntax
+  token DoKeyword
+  node Statement StatementSyntax
+node ForInStatementSyntax : StatementSyntax -- for [var] X[: T] in C do ….
+  token ForKeyword
+  token? VarKeyword
+  token Variable -- missing where VariableExpression is the variable
+  node? VariableExpression ExpressionSyntax -- a variable that is no identifier alone (R.X, A[0], P^, (I)), which dcc64 refuses (E1019)
+  token? Colon
+  node? Type TypeSyntax
+  token InKeyword
+  node Collection ExpressionSyntax
+  token DoKeyword
+  node Statement StatementSyntax
+node WhileStatementSyntax : StatementSyntax -- while … do ….
+  token WhileKeyword
+  node Condition ExpressionSyntax
+  token DoKeyword
+  node Statement StatementSyntax
+node RepeatStatementSyntax : StatementSyntax -- repeat … until ….
+  token RepeatKeyword
+  seplist Statements StatementSyntax
+  token UntilKeyword
+  node Condition ExpressionSyntax
+node WithStatementSyntax : StatementSyntax -- with A, B do ….
+  token WithKeyword
+  seplist Objects ExpressionSyntax
+  token DoKeyword
+  node Statement StatementSyntax
+node TryStatementSyntax : StatementSyntax -- try … except … end, try … finally … end, or Native Pascal's try … except … finally … end.
+  token TryKeyword
+  seplist Statements StatementSyntax
+  node? Except ExceptClauseSyntax
+  node? Finally FinallyClauseSyntax
+  token EndKeyword
+node ExceptClauseSyntax : SyntaxNode -- except and its statements, or its handlers and else.
+  token ExceptKeyword
+  seplist Statements StatementSyntax
+  list Handlers ExceptionHandlerSyntax
+  token? ElseKeyword
+  seplist ElseStatements StatementSyntax
+node ExceptionHandlerSyntax : SyntaxNode -- on E: EFoo [when Filter] do statement;
+  token OnKeyword
+  token? Identifier
+  token? Colon
+  node Type TypeSyntax
+  token? WhenKeyword
+  node? Filter ExpressionSyntax
+  token DoKeyword
+  node Statement StatementSyntax
+  token? Semicolon
+node FinallyClauseSyntax : SyntaxNode -- finally and its statements.
+  token FinallyKeyword
+  seplist Statements StatementSyntax
+node RaiseStatementSyntax : StatementSyntax -- raise, raise E, raise E at Address.
+  token RaiseKeyword
+  node? Exception ExpressionSyntax
+  token? AtKeyword
+  node? Address ExpressionSyntax
+node GotoStatementSyntax : StatementSyntax -- goto L.
+  token GotoKeyword
+  token Label
+node InlineVarStatementSyntax : StatementSyntax -- Delphi 10.3's var A, B: T; var X: T := V; var X := V; among statements.
+  token VarKeyword
+  seplist Names IdentifierNameSyntax
+  token? Colon
+  node? Type TypeSyntax
+  token? ColonEquals
+  node? Value ExpressionSyntax
+node InlineConstStatementSyntax : StatementSyntax -- Delphi 10.3's const X[: T] = V; among statements.
+  token ConstKeyword
+  token Identifier
+  token? Colon
+  node? Type TypeSyntax
+  token EqualsToken
+  node Value ExpressionSyntax
+node AsmStatementSyntax : StatementSyntax -- An asm block, its tokens kept as they are.
+  token AsmKeyword
+  tokens Body
+  token EndKeyword
+
+# ----- Expressions -----
+
+node ControlCharacterSyntax : ExpressionSyntax -- ^H: a control character written with a caret and a letter, #8.
+  token Caret
+  token Letter
+node LiteralExpressionSyntax : ExpressionSyntax -- A number, a character string or nil.
+  token Token
+node ParenthesizedExpressionSyntax : ExpressionSyntax -- (X).
+  token OpenParen
+  node Expression ExpressionSyntax
+  token CloseParen
+node UnaryExpressionSyntax : ExpressionSyntax -- not X, -X, +X.
+  token OperatorToken
+  node Operand ExpressionSyntax
+node AddressOfExpressionSyntax : ExpressionSyntax -- @X, @@X.
+  token OperatorToken
+  node Operand ExpressionSyntax
+node BinaryExpressionSyntax : ExpressionSyntax -- A binary operation; Delphi 13's is not and not in have two operator tokens, in source order.
+  node Left ExpressionSyntax
+  token OperatorToken
+  token? SecondOperatorToken
+  node Right ExpressionSyntax
+node MemberAccessExpressionSyntax : ExpressionSyntax -- X.Name, X.Name<T>.
+  node Expression ExpressionSyntax
+  token Dot
+  node Name SimpleNameSyntax
+node InvocationExpressionSyntax : ExpressionSyntax -- A call or a typecast: F(X), TFoo(X), string(X).
+  node Expression ExpressionSyntax
+  node Arguments ArgumentListSyntax
+node ArgumentListSyntax : SyntaxNode -- (A, B).
+  token OpenParen
+  seplist Arguments ArgumentSyntax
+  token CloseParen
+node ArgumentSyntax : SyntaxNode -- An argument, with Write's width and precision: X:10:2.
+  node Expression ExpressionSyntax
+  token? WidthColon
+  node? Width ExpressionSyntax
+  token? PrecisionColon
+  node? Precision ExpressionSyntax
+node IndexExpressionSyntax : ExpressionSyntax -- A[I, J].
+  node Expression ExpressionSyntax
+  token OpenBracket
+  seplist Indexes ExpressionSyntax
+  token CloseBracket
+node DereferenceExpressionSyntax : ExpressionSyntax -- P^.
+  node Expression ExpressionSyntax
+  token Caret
+node SetConstructorSyntax : ExpressionSyntax -- A set or dynamic array constructor: [A, B..C].
+  token OpenBracket
+  seplist Elements ExpressionSyntax
+  token CloseBracket
+node RangeExpressionSyntax : ExpressionSyntax -- A..B in a set constructor or a case label.
+  node Low ExpressionSyntax
+  token DotDot
+  node High ExpressionSyntax
+node InheritedExpressionSyntax : ExpressionSyntax -- inherited, or inherited Name.
+  token InheritedKeyword
+  node? Name SimpleNameSyntax
+node ConditionalExpressionSyntax : ExpressionSyntax -- Delphi 13's if C then A else B.
+  token IfKeyword
+  node Condition ExpressionSyntax
+  token ThenKeyword
+  node WhenTrue ExpressionSyntax
+  token ElseKeyword
+  node WhenFalse ExpressionSyntax
+node AnonymousMethodExpressionSyntax : ExpressionSyntax -- function(X: Integer): Integer begin … end.
+  token Keyword
+  node? Parameters ParameterListSyntax
+  token? Colon
+  node? ReturnType TypeSyntax
+  list Declarations DeclarationSyntax
+  node Block CompoundStatementSyntax
+node InlineDeclarationExpressionSyntax : ExpressionSyntax -- An inline variable's or constant's declaration where an operand should be (X := var K: Integer := 1;) or where a constant's value is read after its = is missing (N var V: Integer;), which dcc64 37.0 reads as among statements, a declaration of no value.
+  node Declaration StatementSyntax
+node ArrayConstantSyntax : ExpressionSyntax -- A typed constant's array: (1, 2, 3).
+  token OpenParen
+  seplist Elements ExpressionSyntax
+  token CloseParen
+node RecordConstantSyntax : ExpressionSyntax -- A typed constant's record: (X: 1; Y: 2).
+  token OpenParen
+  seplist Fields RecordFieldConstantSyntax
+  token CloseParen
+node RecordFieldConstantSyntax : SyntaxNode -- X: 1 in a record constant.
+  token Identifier
+  token Colon
+  node Value ExpressionSyntax

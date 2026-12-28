@@ -1,0 +1,2 @@
+CapturedInitialization.pas(36,1) E2555: Cannot capture symbol 'R'
+RecordMethodCapturedInitialization.dpr(9,3) F2063: Could not compile used unit 'CapturedInitialization.pas'

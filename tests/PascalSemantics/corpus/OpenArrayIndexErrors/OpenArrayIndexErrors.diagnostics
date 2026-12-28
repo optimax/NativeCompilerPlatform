@@ -1,0 +1,16 @@
+OpenArrayIndexErrors.dpr(36,10) E2010: Incompatible types: '.' and 'Char'
+OpenArrayIndexErrors.dpr(38,10) E2010: Incompatible types: '.' and 'Boolean'
+OpenArrayIndexErrors.dpr(40,10) E2010: Incompatible types: '.' and 'TColor'
+OpenArrayIndexErrors.dpr(42,10) E2010: Incompatible types: '.' and 'string'
+OpenArrayIndexErrors.dpr(44,10) E2010: Incompatible types: '.' and 'Variant'
+OpenArrayIndexErrors.dpr(46,11) E2010: Incompatible types: '.' and 'Char'
+OpenArrayIndexErrors.dpr(48,10) E2010: Incompatible types: '.' and 'Char'
+OpenArrayIndexErrors.dpr(50,5) E2010: Incompatible types: '.' and 'Char'
+OpenArrayIndexErrors.dpr(52,10) E1012: Constant expression violates subrange bounds
+OpenArrayIndexErrors.dpr(54,10) E2010: Incompatible types: '.' and 'TColor'
+OpenArrayIndexErrors.dpr(56,10) E2010: Incompatible types: '.' and 'Boolean'
+OpenArrayIndexErrors.dpr(58,10) E2010: Incompatible types: '.' and 'Char'
+OpenArrayIndexErrors.dpr(60,10) E1012: Constant expression violates subrange bounds
+OpenArrayIndexErrors.dpr(62,10) E2010: Incompatible types: '.' and 'procedure, untyped pointer or untyped parameter'
+OpenArrayIndexErrors.dpr(64,10) E1012: Constant expression violates subrange bounds
+OpenArrayIndexErrors.dpr(66,10) E1012: Constant expression violates subrange bounds

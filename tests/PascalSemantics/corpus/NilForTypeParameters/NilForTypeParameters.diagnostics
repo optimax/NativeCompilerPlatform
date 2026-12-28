@@ -1,0 +1,8 @@
+NilForTypeParameters.dpr(53,13) E2010: Incompatible types: 'T' and 'Pointer'
+NilForTypeParameters.dpr(62,8) E2010: Incompatible types: 'T' and 'Pointer'
+NilForTypeParameters.dpr(63,8) E2010: Incompatible types: 'T' and 'Pointer'
+NilForTypeParameters.dpr(64,7) E2010: Incompatible types: 'T' and 'Pointer'
+NilForTypeParameters.dpr(88,13) E2010: Incompatible types: 'T' and 'Pointer'
+NilForTypeParameters.dpr(95,8) E2010: Incompatible types: 'T' and 'Pointer'
+NilForTypeParameters.dpr(131,13) E2010: Incompatible types: 'T' and 'Pointer'
+NilForTypeParameters.dpr(136,13) E2010: Incompatible types: 'T' and 'Pointer'

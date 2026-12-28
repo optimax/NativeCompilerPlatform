@@ -1,0 +1,28 @@
+CutNameFarAlong.dpr(22,33) E2671: Record, object, class type, or type helper required
+CutNameFarAlong.dpr(22,33) E2029: ',' or ')' expected but identifier 'Y' found
+CutNameFarAlong.dpr(22,48) E2029: 'END' expected but ')' found
+CutNameFarAlong.dpr(30,14) E2029: '(' expected but ')' found
+CutNameFarAlong.dpr(30,34) E2029: ')' expected but identifier 'Y' found
+CutNameFarAlong.dpr(30,49) E2029: 'END' expected but ')' found
+CutNameFarAlong.dpr(38,33) E2671: Record, object, class type, or type helper required
+CutNameFarAlong.dpr(38,3) E2035: Not enough actual parameters
+CutNameFarAlong.dpr(38,47) E2029: 'END' expected but ',' found
+CutNameFarAlong.dpr(46,31) E2671: Record, object, class type, or type helper required
+CutNameFarAlong.dpr(46,31) E2029: ',' or ')' expected but identifier 'Y' found
+CutNameFarAlong.dpr(47,8) E2010: Incompatible types: 'Integer' and 'Char'
+CutNameFarAlong.dpr(54,29) E2671: Record, object, class type, or type helper required
+CutNameFarAlong.dpr(54,29) E2029: ')' expected but identifier 'Y' found
+CutNameFarAlong.dpr(54,42) E2029: 'END' expected but ')' found
+CutNameFarAlong.dpr(62,11) E2003: Undeclared identifier: 'Lost'
+CutNameFarAlong.dpr(62,3) E2035: Not enough actual parameters
+CutNameFarAlong.dpr(62,46) E2029: 'END' expected but ',' found
+CutNameFarAlong.dpr(70,37) E2671: Record, object, class type, or type helper required
+CutNameFarAlong.dpr(70,37) E2029: ')' expected but identifier 'Y' found
+CutNameFarAlong.dpr(70,48) E2029: 'END' expected but ')' found
+CutNameFarAlong.dpr(78,37) E2671: Record, object, class type, or type helper required
+CutNameFarAlong.dpr(78,37) E2029: ')' expected but identifier 'Y' found
+CutNameFarAlong.dpr(79,8) E2010: Incompatible types: 'Integer' and 'Char'
+CutNameFarAlong.dpr(86,31) E2671: Record, object, class type, or type helper required
+CutNameFarAlong.dpr(86,31) E2029: ',' or ')' expected but identifier 'Y' found
+CutNameFarAlong.dpr(86,44) E2066: Missing operator or semicolon
+CutNameFarAlong.dpr(94,8) E2010: Incompatible types: 'Integer' and 'Char'

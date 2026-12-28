@@ -1,0 +1,604 @@
+Unit
+  unit
+  QualifiedName(Corpus . Classes)
+  ;
+  InterfaceSection
+    interface
+    UsesClause
+      uses
+      UsesItem(QualifiedName(System . SysUtils))
+      ,
+      UsesItem(QualifiedName(System . Classes))
+      ,
+      UsesItem(QualifiedName(QualifiedName(System . Generics) . Collections))
+      ;
+    ConstSection(const ConstDeclaration(SIDrawable = '{6F1D2A40-1C9B-4E52-9E6A-2B7D0C3E5A10}' ;))
+    TypeSection
+      type
+      TypeDeclaration(TShape = ClassType(class) ;)
+      TypeDeclaration(IDrawable = InterfaceType(interface) ;)
+      TypeDeclaration
+        AttributeList([ Attribute(ComponentPlatforms ArgumentList(( pidWin64 ))) ])
+        IShape
+        =
+        InterfaceType
+          interface
+          Heritage(( IInterface ))
+          Guid([ '{6F1D2A40-1C9B-4E52-9E6A-2B7D0C3E5A11}' ])
+          RoutineDeclaration(RoutineHeading(function GetArea : Double ;))
+          RoutineDeclaration(RoutineHeading(procedure Scale ParameterList(( Parameter(Factor : Double) )) ;))
+          PropertyDeclaration(property Area : Double DirectiveSpecifier(read GetArea) ;)
+          end
+        ;
+      TypeDeclaration
+        IDrawable
+        =
+        InterfaceType(interface Guid([ SIDrawable ]) RoutineDeclaration(RoutineHeading(procedure Draw ;)) end)
+        ;
+      TypeDeclaration
+        IDispatcher
+        =
+        InterfaceType
+          dispinterface
+          Guid([ '{6F1D2A40-1C9B-4E52-9E6A-2B7D0C3E5A12}' ])
+          PropertyDeclaration
+            property
+            Name
+            :
+            WideString
+            DirectiveSpecifier(readonly)
+            DirectiveSpecifier(dispid 1)
+            ;
+          RoutineDeclaration
+            RoutineHeading(procedure Run ParameterList(( Parameter(Count : Integer) )) ;)
+            RoutineDirective(dispid 2 ;)
+          end
+        ;
+      TypeDeclaration(EShapeError = ClassType(class Heritage(( Exception ))) ;)
+      TypeDeclaration
+        EScaleError
+        =
+        ClassType(class Heritage(( EShapeError )))
+        HintDirective(deprecated 'Use EShapeError')
+        ;
+      TypeDeclaration
+        TShape
+        =
+        ClassType
+          class
+          abstract
+          Heritage(( TInterfacedObject , IShape , IDrawable ))
+          Visibility(strict private)
+          VarDeclaration(FName : StringType(string) ;)
+          VarSection(class var VarDeclaration(FCount : Integer ;))
+          Visibility(private)
+          VarDeclaration(AttributeList([ Attribute(Weak) ]) FOwner : TShape ;)
+          RoutineDeclaration
+            RoutineHeading(function GetName : StringType(string) ;)
+            RoutineDirective(inline ;)
+          Visibility(protected)
+          ConstSection(const ConstDeclaration(DefaultName = 'shape' ;))
+          TypeSection(type TypeDeclaration(TKind = EnumType(( EnumMember(skCircle) , EnumMember(skRect) )) ;))
+          VarSection(var VarDeclaration(FKind : TKind ;))
+          MethodResolution(procedure QualifiedName(IDrawable . Draw) = Render ;)
+          RoutineDeclaration
+            RoutineHeading(procedure Render ;)
+            RoutineDirective(virtual ;)
+            RoutineDirective(abstract ;)
+          RoutineDeclaration(RoutineHeading(function GetTag : NativeInt ;))
+          RoutineDeclaration
+            RoutineHeading(procedure SetTag ParameterList(( Parameter(Value : NativeInt) )) ;)
+          Visibility(public)
+          RoutineDeclaration
+            RoutineHeading
+              constructor
+              Create
+              ParameterList(( Parameter(const AName : StringType(string) = DefaultName) ))
+              ;
+            RoutineDirective(overload ;)
+          RoutineDeclaration(RoutineHeading(constructor Create ;) RoutineDirective(overload ;))
+          RoutineDeclaration(RoutineHeading(destructor Destroy ;) RoutineDirective(override ;))
+          RoutineDeclaration(RoutineHeading(class constructor Initialize ;))
+          RoutineDeclaration(RoutineHeading(class destructor Finalize ;))
+          RoutineDeclaration(RoutineHeading(class function Count : Integer ;) RoutineDirective(static ;))
+          RoutineDeclaration
+            RoutineHeading(function GetArea : Double ;)
+            RoutineDirective(virtual ;)
+            RoutineDirective(abstract ;)
+          RoutineDeclaration
+            RoutineHeading(procedure Scale ParameterList(( Parameter(Factor : Double) )) ;)
+            RoutineDirective(virtual ;)
+          RoutineDeclaration
+            RoutineHeading(procedure Notify ParameterList(( Parameter(var Msg : TMessage) )) ;)
+            RoutineDirective(message WM_USER ;)
+          PropertyDeclaration
+            property
+            Name
+            :
+            StringType(string)
+            DirectiveSpecifier(read GetName)
+            DirectiveSpecifier(write FName)
+            ;
+          PropertyDeclaration
+            property
+            Owner
+            :
+            TShape
+            DirectiveSpecifier(read FOwner)
+            DirectiveSpecifier(write FOwner)
+            DirectiveSpecifier(stored False)
+            ;
+          PropertyDeclaration
+            property
+            Kind
+            :
+            TKind
+            DirectiveSpecifier(read FKind)
+            DirectiveSpecifier(write FKind)
+            DirectiveSpecifier(default skCircle)
+            ;
+          PropertyDeclaration(class property Total : Integer DirectiveSpecifier(read FCount) ;)
+          Visibility(published)
+          PropertyDeclaration
+            property
+            Tag
+            :
+            NativeInt
+            DirectiveSpecifier(index 3)
+            DirectiveSpecifier(read GetTag)
+            DirectiveSpecifier(write SetTag)
+            DirectiveSpecifier(nodefault)
+            ;
+          end
+        ;
+      TypeDeclaration
+        TCircle
+        =
+        ClassType
+          class
+          sealed
+          Heritage(( TShape ))
+          Visibility(private)
+          VarDeclaration(FRadius : Double ;)
+          Visibility(public)
+          RoutineDeclaration
+            RoutineHeading(constructor Create ParameterList(( Parameter(ARadius : Double) )) ;)
+            RoutineDirective(reintroduce ;)
+          RoutineDeclaration
+            RoutineHeading(function GetArea : Double ;)
+            RoutineDirective(override ;)
+            RoutineDirective(final ;)
+          RoutineDeclaration(RoutineHeading(procedure Render ;) RoutineDirective(override ;))
+          PropertyDeclaration(property Radius : Double DirectiveSpecifier(read FRadius) ;)
+          end
+        ;
+      TypeDeclaration
+        TShapeList
+        TypeParameterList(< TypeParameter(T : Constraint(TShape) , Constraint(constructor)) >)
+        =
+        ClassType
+          class
+          Heritage(( GenericName(TObjectList TypeArgumentList(< T >)) ))
+          Visibility(public)
+          TypeSection
+            type
+            TypeDeclaration
+              TFilter
+              =
+              ProceduralType(reference to function ParameterList(( Parameter(const Shape : T) )) : Boolean)
+              ;
+          RoutineDeclaration
+            RoutineHeading
+              function
+              Add
+              TypeParameterList(< TypeParameter(U : Constraint(T) , Constraint(constructor)) >)
+              :
+              U
+              ;
+          RoutineDeclaration
+            RoutineHeading
+              function
+              Where
+              ParameterList(( Parameter(const Filter : TFilter) ))
+              :
+              GenericName(TArray TypeArgumentList(< T >))
+              ;
+          RoutineDeclaration
+            RoutineHeading(function GetItem ParameterList(( Parameter(Index : Integer) )) : T ;)
+          PropertyDeclaration
+            property
+            Items
+            ParameterList([ Parameter(Index : Integer) ])
+            :
+            T
+            DirectiveSpecifier(read GetItem)
+            ;
+            RoutineDirective(default ;)
+          end
+        ;
+      TypeDeclaration
+        TPair
+        TypeParameterList(< TypeParameter(TKey) ; TypeParameter(TValue : Constraint(class)) >)
+        =
+        RecordType
+          record
+          VarDeclaration(Key : TKey ;)
+          VarDeclaration(Value : TValue ;)
+          RoutineDeclaration
+            RoutineHeading
+              class
+              function
+              Create
+              ParameterList(( Parameter(const AKey : TKey) ; Parameter(AValue : TValue) ))
+              :
+              GenericName(TPair TypeArgumentList(< TKey , TValue >))
+              ;
+            RoutineDirective(static ;)
+          end
+        ;
+      TypeDeclaration
+        TVector
+        =
+        RecordType
+          record
+          Visibility(private)
+          VarDeclaration(FX , FY : Double ;)
+          Visibility(public)
+          RoutineDeclaration
+            RoutineHeading(constructor Create ParameterList(( Parameter(AX , AY : Double) )) ;)
+          RoutineDeclaration
+            RoutineHeading(class operator Add ParameterList(( Parameter(const A , B : TVector) )) : TVector ;)
+          RoutineDeclaration
+            RoutineHeading
+              class
+              operator
+              Implicit
+              ParameterList(( Parameter(const V : TVector) ))
+              :
+              StringType(string)
+              ;
+          RoutineDeclaration
+            RoutineHeading
+              class
+              operator
+              Equal
+              ParameterList(( Parameter(const A , B : TVector) ))
+              :
+              Boolean
+              ;
+          RoutineDeclaration
+            RoutineHeading(class operator Initialize ParameterList(( Parameter(out Dest : TVector) )) ;)
+          RoutineDeclaration(RoutineHeading(function Length : Double ;))
+          PropertyDeclaration(property X : Double DirectiveSpecifier(read FX) DirectiveSpecifier(write FX) ;)
+          end
+        ;
+      TypeDeclaration
+        TShapeHelper
+        =
+        HelperType
+          class
+          helper
+          for
+          TShape
+          RoutineDeclaration(RoutineHeading(function Describe : StringType(string) ;))
+          end
+        ;
+      TypeDeclaration
+        TIntegerHelper
+        =
+        HelperType
+          record
+          helper
+          for
+          Integer
+          RoutineDeclaration(RoutineHeading(function IsEven : Boolean ;))
+          end
+        ;
+      TypeDeclaration
+        TNamed
+        =
+        ClassType
+          class
+          Heritage(( TInterfacedObject , IInterface ))
+          RoutineDeclaration(RoutineHeading(procedure AfterConstruction ;) RoutineDirective(override ;))
+          end
+        HintDirective(deprecated)
+        ;
+  ImplementationSection
+    implementation
+    RoutineDeclaration
+      RoutineHeading
+        constructor
+        QualifiedName(TShape . Create)
+        ParameterList(( Parameter(const AName : StringType(string)) ))
+        ;
+      RoutineBody
+        Compound(begin Expression(Inherited(inherited Create)) ; Assignment(FName := AName) ; Empty end)
+        ;
+    RoutineDeclaration
+      RoutineHeading(constructor QualifiedName(TShape . Create) ;)
+      RoutineBody(Compound(begin Expression(Invocation(Create ArgumentList(( DefaultName )))) ; Empty end) ;)
+    RoutineDeclaration
+      RoutineHeading(destructor QualifiedName(TShape . Destroy) ;)
+      RoutineBody(Compound(begin Assignment(FOwner := nil) ; Expression(Inherited(inherited)) ; Empty end) ;)
+    RoutineDeclaration
+      RoutineHeading(class constructor QualifiedName(TShape . Initialize) ;)
+      RoutineBody(Compound(begin Assignment(FCount := 0) ; Empty end) ;)
+    RoutineDeclaration
+      RoutineHeading(class destructor QualifiedName(TShape . Finalize) ;)
+      RoutineBody(Compound(begin Empty end) ;)
+    RoutineDeclaration
+      RoutineHeading(class function QualifiedName(TShape . Count) : Integer ;)
+      RoutineBody(Compound(begin Assignment(Result := FCount) ; Empty end) ;)
+    RoutineDeclaration
+      RoutineHeading(function QualifiedName(TShape . GetName) : StringType(string) ;)
+      RoutineBody(Compound(begin Assignment(Result := FName) ; Empty end) ;)
+    RoutineDeclaration
+      RoutineHeading(function QualifiedName(TShape . GetTag) : NativeInt ;)
+      RoutineBody(Compound(begin Assignment(Result := 0) ; Empty end) ;)
+    RoutineDeclaration
+      RoutineHeading
+        procedure
+        QualifiedName(TShape . SetTag)
+        ParameterList(( Parameter(Value : NativeInt) ))
+        ;
+      RoutineBody(Compound(begin Empty end) ;)
+    RoutineDeclaration
+      RoutineHeading(procedure QualifiedName(TShape . Scale) ParameterList(( Parameter(Factor : Double) )) ;)
+      RoutineBody
+        Compound
+          begin
+          If
+            if
+            Binary(Factor <= 0)
+            then
+            Raise
+              raise
+              Invocation
+                MemberAccess(EScaleError . CreateFmt)
+                ArgumentList(( 'Bad factor %g' , SetConstructor([ Factor ]) ))
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading
+        procedure
+        QualifiedName(TShape . Notify)
+        ParameterList(( Parameter(var Msg : TMessage) ))
+        ;
+      RoutineBody(Compound(begin Expression(Inherited(inherited)) ; Empty end) ;)
+    RoutineDeclaration
+      RoutineHeading
+        constructor
+        QualifiedName(TCircle . Create)
+        ParameterList(( Parameter(ARadius : Double) ))
+        ;
+      RoutineBody
+        Compound
+          begin
+          Expression(Invocation(Inherited(inherited Create) ArgumentList(( 'circle' ))))
+          ;
+          Assignment(FRadius := ARadius)
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading(function QualifiedName(TCircle . GetArea) : Double ;)
+      RoutineBody(Compound(begin Assignment(Result := Binary(Binary(Pi * FRadius) * FRadius)) ; Empty end) ;)
+    RoutineDeclaration
+      RoutineHeading(procedure QualifiedName(TCircle . Render) ;)
+      RoutineBody(Compound(begin Empty end) ;)
+    RoutineDeclaration
+      RoutineHeading
+        function
+        QualifiedName(GenericName(TShapeList TypeArgumentList(< T >)) . Add)
+        TypeParameterList(< TypeParameter(U) >)
+        :
+        U
+        ;
+      RoutineBody
+        Compound
+          begin
+          Assignment(Result := MemberAccess(U . Create))
+          ;
+          Expression(Invocation(Inherited(inherited Add) ArgumentList(( Result ))))
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading
+        function
+        QualifiedName(GenericName(TShapeList TypeArgumentList(< T >)) . Where)
+        ParameterList(( Parameter(const Filter : TFilter) ))
+        :
+        GenericName(TArray TypeArgumentList(< T >))
+        ;
+      RoutineBody
+        VarSection(var VarDeclaration(Shape : T ;))
+        Compound
+          begin
+          Assignment(Result := SetConstructor([ ]))
+          ;
+          ForIn
+            for
+            Shape
+            in
+            Self
+            do
+            If
+              if
+              Invocation(Filter ArgumentList(( Shape )))
+              then
+              Assignment(Result := Binary(Result + SetConstructor([ Shape ])))
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading
+        function
+        QualifiedName(GenericName(TShapeList TypeArgumentList(< T >)) . GetItem)
+        ParameterList(( Parameter(Index : Integer) ))
+        :
+        T
+        ;
+      RoutineBody
+        Compound(begin Assignment(Result := Index(Inherited(inherited Items) [ Index ])) ; Empty end)
+        ;
+    RoutineDeclaration
+      RoutineHeading
+        class
+        function
+        QualifiedName(GenericName(TPair TypeArgumentList(< TKey , TValue >)) . Create)
+        ParameterList(( Parameter(const AKey : TKey) ; Parameter(AValue : TValue) ))
+        :
+        GenericName(TPair TypeArgumentList(< TKey , TValue >))
+        ;
+      RoutineBody
+        Compound
+          begin
+          Assignment(MemberAccess(Result . Key) := AKey)
+          ;
+          Assignment(MemberAccess(Result . Value) := AValue)
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading
+        constructor
+        QualifiedName(TVector . Create)
+        ParameterList(( Parameter(AX , AY : Double) ))
+        ;
+      RoutineBody(Compound(begin Assignment(FX := AX) ; Assignment(FY := AY) ; Empty end) ;)
+    RoutineDeclaration
+      RoutineHeading
+        class
+        operator
+        QualifiedName(TVector . Add)
+        ParameterList(( Parameter(const A , B : TVector) ))
+        :
+        TVector
+        ;
+      RoutineBody
+        Compound
+          begin
+          Assignment
+            Result
+            :=
+            Invocation
+              MemberAccess(TVector . Create)
+              ArgumentList
+                (
+                Binary(MemberAccess(A . X) + MemberAccess(B . X))
+                ,
+                Binary(MemberAccess(A . Y) + MemberAccess(B . Y))
+                )
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading
+        class
+        operator
+        QualifiedName(TVector . Implicit)
+        ParameterList(( Parameter(const V : TVector) ))
+        :
+        StringType(string)
+        ;
+      RoutineBody
+        Compound
+          begin
+          Assignment
+            Result
+            :=
+            Invocation
+              Format
+              ArgumentList(( '(%g, %g)' , SetConstructor([ MemberAccess(V . X) , MemberAccess(V . Y) ]) ))
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading
+        class
+        operator
+        QualifiedName(TVector . Equal)
+        ParameterList(( Parameter(const A , B : TVector) ))
+        :
+        Boolean
+        ;
+      RoutineBody
+        Compound
+          begin
+          Assignment
+            Result
+            :=
+            Binary
+              Parenthesized(( Binary(MemberAccess(A . X) = MemberAccess(B . X)) ))
+              and
+              Parenthesized(( Binary(MemberAccess(A . Y) = MemberAccess(B . Y)) ))
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading
+        class
+        operator
+        QualifiedName(TVector . Initialize)
+        ParameterList(( Parameter(out Dest : TVector) ))
+        ;
+      RoutineBody
+        Compound
+          begin
+          Assignment(MemberAccess(Dest . FX) := 0)
+          ;
+          Assignment(MemberAccess(Dest . FY) := 0)
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading(function QualifiedName(TVector . Length) : Double ;)
+      RoutineBody
+        Compound
+          begin
+          Assignment
+            Result
+            :=
+            Invocation
+              Sqrt
+              ArgumentList
+                (
+                Binary(Invocation(Sqr ArgumentList(( FX ))) + Invocation(Sqr ArgumentList(( FY ))))
+                )
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading(function QualifiedName(TShapeHelper . Describe) : StringType(string) ;)
+      RoutineBody
+        Compound
+          begin
+          Assignment(Result := Binary(Binary(Name + ': ') + Invocation(FloatToStr ArgumentList(( GetArea )))))
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading(function QualifiedName(TIntegerHelper . IsEven) : Boolean ;)
+      RoutineBody
+        Compound(begin Assignment(Result := Unary(not Invocation(Odd ArgumentList(( Self ))))) ; Empty end)
+        ;
+    RoutineDeclaration
+      RoutineHeading(procedure QualifiedName(TNamed . AfterConstruction) ;)
+      RoutineBody(Compound(begin Expression(Inherited(inherited AfterConstruction)) ; Empty end) ;)
+  end
+  .
+  

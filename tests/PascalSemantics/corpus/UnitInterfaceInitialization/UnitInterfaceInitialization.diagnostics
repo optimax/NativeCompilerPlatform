@@ -1,0 +1,5 @@
+UnitInterfaceInitialization.dpr(13,1) E2050: Statements not allowed in interface part
+UnitInterfaceInitialization.dpr(14,8) E2003: Undeclared identifier: 'Missing1'
+UnitInterfaceInitialization.dpr(16,1) E2029: Statement expected but 'IMPLEMENTATION' found
+UnitInterfaceInitialization.dpr(16,1) E2029: 'END' expected but 'IMPLEMENTATION' found
+UnitInterfaceInitialization.dpr(20,8) E2003: Undeclared identifier: 'Missing2'

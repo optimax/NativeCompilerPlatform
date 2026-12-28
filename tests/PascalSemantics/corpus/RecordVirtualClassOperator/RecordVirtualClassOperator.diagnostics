@@ -1,0 +1,7 @@
+RecordVirtualClassOperator.dpr(11,18) E2379: Virtual methods not allowed in record types
+RecordVirtualClassOperator.dpr(12,20) E2029: ',' or ':' expected but identifier 'Implicit' found
+RecordVirtualClassOperator.dpr(12,40) E2029: ';' expected but ':' found
+RecordVirtualClassOperator.dpr(13,15) E2070: Unknown directive: 'B'
+RecordVirtualClassOperator.dpr(17,14) E2003: Undeclared identifier: 'B'
+RecordVirtualClassOperator.dpr(20,13) E2029: '..' expected but ';' found
+RecordVirtualClassOperator.dpr(22,8) E2003: Undeclared identifier: 'Gone'

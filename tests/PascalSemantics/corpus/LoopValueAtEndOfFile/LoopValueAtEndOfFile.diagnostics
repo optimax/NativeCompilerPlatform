@@ -1,0 +1,2 @@
+LoopValueAtEndOfFile.dpr(11,3) H2077: Value assigned to 'K' never used
+LoopValueAtEndOfFile.dpr(17,1) E2029: Statement expected but end of file found

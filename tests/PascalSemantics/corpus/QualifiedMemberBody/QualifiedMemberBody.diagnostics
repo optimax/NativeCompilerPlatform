@@ -1,0 +1,6 @@
+QualifiedMemberBody.dpr(13,13) E2003: Undeclared identifier: 'TC'
+QualifiedMemberBody.dpr(14,3) E2029: 'END' expected but 'BEGIN' found
+QualifiedMemberBody.dpr(15,5) E2003: Undeclared identifier: 'Gone1'
+QualifiedMemberBody.dpr(16,6) E2029: '.' expected but ';' found
+QualifiedMemberBody.dpr(21,8) E2003: Undeclared identifier: 'Gone'
+QualifiedMemberBody.dpr(12,15) E2065: Unsatisfied forward or external declaration: 'TC.B'

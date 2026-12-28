@@ -1,0 +1,24 @@
+ConstantCalledList.dpr(15,5) E2066: Missing operator or semicolon
+ConstantCalledList.dpr(22,5) E2066: Missing operator or semicolon
+ConstantCalledList.dpr(27,5) E2066: Missing operator or semicolon
+ConstantCalledList.dpr(34,5) E2066: Missing operator or semicolon
+ConstantCalledList.dpr(41,5) E2066: Missing operator or semicolon
+ConstantCalledList.dpr(47,32) E2072: Number of elements (1) differs from declaration (7)
+ConstantCalledList.dpr(48,32) E2072: Number of elements (1) differs from declaration (5)
+ConstantCalledList.dpr(49,32) E2072: Number of elements (1) differs from declaration (5)
+ConstantCalledList.dpr(57,5) E2066: Missing operator or semicolon
+ConstantCalledList.dpr(62,5) E2014: Statement expected, but expression of type 'Integer' found
+ConstantCalledList.dpr(64,5) E2066: Missing operator or semicolon
+ConstantCalledList.dpr(71,5) E2066: Missing operator or semicolon
+ConstantCalledList.dpr(79,5) E2066: Missing operator or semicolon
+ConstantCalledList.dpr(86,5) E2014: Statement expected, but expression of type 'Integer' found
+ConstantCalledList.dpr(88,5) E2066: Missing operator or semicolon
+ConstantCalledList.dpr(93,5) E2014: Statement expected, but expression of type 'Integer' found
+ConstantCalledList.dpr(95,5) E2066: Missing operator or semicolon
+ConstantCalledList.dpr(102,5) E2066: Missing operator or semicolon
+ConstantCalledList.dpr(109,5) E2066: Missing operator or semicolon
+ConstantCalledList.dpr(112,5) E2003: Undeclared identifier: 'Lost'
+ConstantCalledList.dpr(116,5) E2066: Missing operator or semicolon
+ConstantCalledList.dpr(120,5) E2008: Incompatible types
+ConstantCalledList.dpr(123,5) E2066: Missing operator or semicolon
+ConstantCalledList.dpr(131,8) E2010: Incompatible types: 'Integer' and 'Char'

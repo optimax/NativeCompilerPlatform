@@ -1,0 +1,7 @@
+ProceduralAddressErrors.dpr(39,9) E2010: Incompatible types: 'TRef0' and 'Pointer'
+ProceduralAddressErrors.dpr(40,3) E2064: Left side cannot be assigned to
+ProceduralAddressErrors.dpr(41,3) E2064: Left side cannot be assigned to
+ProceduralAddressErrors.dpr(42,11) E2036: Variable required
+ProceduralAddressErrors.dpr(43,15) E2036: Variable required
+ProceduralAddressErrors.dpr(44,11) E2036: Variable required
+ProceduralAddressErrors.dpr(45,11) E2036: Variable required

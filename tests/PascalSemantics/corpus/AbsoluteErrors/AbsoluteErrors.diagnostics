@@ -1,0 +1,25 @@
+AbsoluteErrors.dpr(34,15) E2190: Thread local variables cannot be ABSOLUTE
+AbsoluteErrors.dpr(39,21) E2088: Variable name expected
+AbsoluteErrors.dpr(40,24) E2088: Variable name expected
+AbsoluteErrors.dpr(42,24) E2088: Variable name expected
+AbsoluteErrors.dpr(43,24) E2088: Variable name expected
+AbsoluteErrors.dpr(44,24) E2088: Variable name expected
+AbsoluteErrors.dpr(45,24) E2003: Undeclared identifier: 'Missing'
+AbsoluteErrors.dpr(46,24) E2088: Variable name expected
+AbsoluteErrors.dpr(48,25) E2088: Variable name expected
+AbsoluteErrors.dpr(49,21) E2088: Variable name expected
+AbsoluteErrors.dpr(50,21) E2088: Variable name expected
+AbsoluteErrors.dpr(58,24) E2088: Variable name expected
+AbsoluteErrors.dpr(59,24) E2088: Variable name expected
+AbsoluteErrors.dpr(60,24) E2088: Variable name expected
+AbsoluteErrors.dpr(67,21) E2088: Variable name expected
+AbsoluteErrors.dpr(78,3) E2064: Left side cannot be assigned to
+AbsoluteErrors.dpr(79,3) E2064: Left side cannot be assigned to
+AbsoluteErrors.dpr(80,3) E2064: Left side cannot be assigned to
+AbsoluteErrors.dpr(81,7) E2064: Left side cannot be assigned to
+AbsoluteErrors.dpr(94,10) E1019: For loop control variable must be simple local variable
+AbsoluteErrors.dpr(101,3) E2064: Left side cannot be assigned to
+AbsoluteErrors.dpr(105,3) E2064: Left side cannot be assigned to
+AbsoluteErrors.dpr(106,10) E2197: Constant object cannot be passed as var parameter
+AbsoluteErrors.dpr(107,3) E2064: Left side cannot be assigned to
+AbsoluteErrors.dpr(109,3) E2064: Left side cannot be assigned to

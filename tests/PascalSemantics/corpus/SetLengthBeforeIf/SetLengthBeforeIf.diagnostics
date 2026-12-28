@@ -1,0 +1,18 @@
+SetLengthBeforeIf.dpr(17,14) E2035: Not enough actual parameters
+SetLengthBeforeIf.dpr(18,19) E2029: 'ELSE' expected but ':=' found
+SetLengthBeforeIf.dpr(22,5) E2029: ')' expected but ':=' found
+SetLengthBeforeIf.dpr(25,14) E2035: Not enough actual parameters
+SetLengthBeforeIf.dpr(26,19) E2029: 'ELSE' expected but ':=' found
+SetLengthBeforeIf.dpr(30,5) E2029: ')' expected but ':=' found
+SetLengthBeforeIf.dpr(33,14) E2035: Not enough actual parameters
+SetLengthBeforeIf.dpr(34,27) E2029: 'ELSE' expected but ';' found
+SetLengthBeforeIf.dpr(38,3) E2010: Incompatible types: 'procedure, untyped pointer or untyped parameter' and 'Integer'
+SetLengthBeforeIf.dpr(41,14) E2035: Not enough actual parameters
+SetLengthBeforeIf.dpr(42,19) E2029: 'ELSE' expected but ':=' found
+SetLengthBeforeIf.dpr(48,5) E2029: ')' expected but ':=' found
+SetLengthBeforeIf.dpr(51,14) E2035: Not enough actual parameters
+SetLengthBeforeIf.dpr(52,27) E2029: 'ELSE' expected but ';' found
+SetLengthBeforeIf.dpr(56,3) E2010: Incompatible types: 'procedure, untyped pointer or untyped parameter' and 'Integer'
+SetLengthBeforeIf.dpr(59,14) E2035: Not enough actual parameters
+SetLengthBeforeIf.dpr(60,8) E2008: Incompatible types
+SetLengthBeforeIf.dpr(64,5) E2029: ')' expected but ':=' found

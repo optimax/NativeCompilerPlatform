@@ -1,0 +1,10 @@
+InheritedOutsideMethods.dpr(56,3) E2075: This form of method call only allowed in methods of derived types
+InheritedOutsideMethods.dpr(57,8) E2010: Incompatible types: 'Integer' and 'Char'
+InheritedOutsideMethods.dpr(62,3) E2075: This form of method call only allowed in methods of derived types
+InheritedOutsideMethods.dpr(67,3) E2075: This form of method call only allowed in methods of derived types
+InheritedOutsideMethods.dpr(75,15) E2075: This form of method call only allowed in methods of derived types
+InheritedOutsideMethods.dpr(76,8) E2075: This form of method call only allowed in methods of derived types
+InheritedOutsideMethods.dpr(77,6) E2075: This form of method call only allowed in methods of derived types
+InheritedOutsideMethods.dpr(85,3) E2075: This form of method call only allowed in methods of derived types
+InheritedOutsideMethods.dpr(86,8) E2010: Incompatible types: 'Integer' and 'Char'
+InheritedOutsideMethods.dpr(87,3) E2075: This form of method call only allowed in methods of derived types

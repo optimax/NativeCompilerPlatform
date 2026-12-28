@@ -1,0 +1,2 @@
+FinalizationOnly.pas(18,1) E2029: Declaration expected but 'FINALIZATION' found
+FinalizationWithoutInitialization.dpr(8,3) F2063: Could not compile used unit 'FinalizationOnly.pas'

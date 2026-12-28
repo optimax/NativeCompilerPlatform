@@ -1,0 +1,12 @@
+ConstantCalled.dpr(20,9) E2066: Missing operator or semicolon
+ConstantCalled.dpr(25,5) E2066: Missing operator or semicolon
+ConstantCalled.dpr(30,5) E2066: Missing operator or semicolon
+ConstantCalled.dpr(35,5) E2066: Missing operator or semicolon
+ConstantCalled.dpr(38,5) E2014: Statement expected, but expression of type 'Integer' found
+ConstantCalled.dpr(39,9) E2066: Missing operator or semicolon
+ConstantCalled.dpr(40,9) E2066: Missing operator or semicolon
+ConstantCalled.dpr(41,9) E2066: Missing operator or semicolon
+ConstantCalled.dpr(42,12) E2066: Missing operator or semicolon
+ConstantCalled.dpr(44,5) E2066: Missing operator or semicolon
+ConstantCalled.dpr(49,5) E2066: Missing operator or semicolon
+ConstantCalled.dpr(52,5) E2014: Statement expected, but expression of type 'Integer' found

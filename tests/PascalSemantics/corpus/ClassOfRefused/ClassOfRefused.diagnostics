@@ -1,0 +1,8 @@
+ClassOfRefused.dpr(17,34) E2029: ';' expected but identifier 'deprecated' found
+ClassOfRefused.dpr(18,36) E2029: ';' expected but identifier 'experimental' found
+ClassOfRefused.dpr(18,48) E2029: '=' expected but ';' found
+ClassOfRefused.dpr(21,28) E2029: ';' expected but '.' found
+ClassOfRefused.dpr(23,25) E2029: Identifier expected but 'CLASS' found
+ClassOfRefused.dpr(28,33) E2029: Identifier expected but '^' found
+ClassOfRefused.dpr(32,22) E2029: Identifier expected but 'CLASS' found
+ClassOfRefused.dpr(37,24) E2029: Identifier expected but 'CLASS' found

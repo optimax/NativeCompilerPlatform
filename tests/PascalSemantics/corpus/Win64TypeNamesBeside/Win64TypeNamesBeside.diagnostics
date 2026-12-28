@@ -1,0 +1,2 @@
+Win64TypeNamesBeside.dpr(10,26) E2010: Incompatible types: 'Int64' and 'Integer'
+Win64TypeNamesBeside.dpr(11,26) E2010: Incompatible types: 'UInt64' and 'Integer'

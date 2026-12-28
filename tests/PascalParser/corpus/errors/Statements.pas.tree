@@ -1,0 +1,110 @@
+! 12,3 E2066: Missing operator or semicolon
+! 18,5 E2029: 'THEN' expected but identifier 'WriteLn' found
+! 25,3 E2153: ';' not allowed before 'ELSE'
+! 31,18 E2029: ')' expected but ';' found
+! 32,13 E2029: 'END' expected but ')' found
+! 37,12 E2029: Expression expected but ';' found
+! 38,8 E2029: Expression expected but '*' found
+! 44,5 E2029: 'DO' expected but identifier 'Dec' found
+! 45,14 E2066: Missing operator or semicolon
+! 49,1 E2029: 'UNTIL' expected but 'END' found
+! 55,3 E2125: EXCEPT or FINALLY expected
+Unit
+  unit
+  QualifiedName(QualifiedName(Corpus . Errors) . Statements)
+  ;
+  InterfaceSection(interface)
+  ImplementationSection
+    implementation
+    RoutineDeclaration
+      RoutineHeading(procedure MissingSemicolon ;)
+      RoutineBody
+        Compound
+          begin
+          Expression(Invocation(WriteLn ArgumentList(( 'one' ))))
+          ?;
+          Expression(Invocation(WriteLn ArgumentList(( 'two' ))))
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading(procedure MissingThen ParameterList(( Parameter(X : Integer) )) ;)
+      RoutineBody
+        Compound
+          begin
+          If(if Binary(X > 0) ?then Expression(Invocation(WriteLn ArgumentList(( 'positive' )))))
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading(procedure SemicolonBeforeElse ParameterList(( Parameter(X : Integer) )) ;)
+      RoutineBody
+        Compound
+          begin
+          If(if Binary(X > 0) then Expression(Invocation(WriteLn ArgumentList(( 'positive' )))))
+          ;
+          Expression(Invocation(WriteLn ArgumentList(( 'not positive' ))))
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading(procedure UnbalancedParentheses ParameterList(( Parameter(X : Integer) )) ;)
+      RoutineBody
+        Compound
+          begin
+          Assignment(X := Parenthesized(( Binary(X + Binary(1 * 2)) ?)))
+          ;
+          Assignment(X := Binary(X + 1))
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading(procedure MissingOperand ParameterList(( Parameter(X : Integer) )) ;)
+      RoutineBody
+        Compound
+          begin
+          Assignment(X := Binary(X + ?Identifier))
+          ;
+          Assignment(X := Binary(?Identifier * 2))
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading(procedure BrokenLoops ParameterList(( Parameter(X : Integer) )) ;)
+      RoutineBody
+        Compound
+          begin
+          While(while Binary(X > 0) ?do Expression(Invocation(Dec ArgumentList(( X )))))
+          ;
+          For
+            for
+            X
+            :=
+            Binary(1 ?None 10)
+            ?to
+            ?Identifier
+            do
+            Expression(Invocation(WriteLn ArgumentList(( X ))))
+          ;
+          Repeat(repeat Expression(Invocation(Dec ArgumentList(( X )))) ; Empty ?until ?Identifier)
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading(procedure BrokenTry ;)
+      RoutineBody
+        Compound
+          begin
+          Try(try Expression(Invocation(WriteLn ArgumentList(( 'try' )))) ; Empty FinallyClause(?finally) end)
+          ;
+          Empty
+          end
+        ;
+    RoutineDeclaration
+      RoutineHeading(procedure Fine ;)
+      RoutineBody(Compound(begin Expression(Invocation(WriteLn ArgumentList(( 'fine' )))) ; Empty end) ;)
+  end
+  .
+  

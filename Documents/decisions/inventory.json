@@ -1,0 +1,811 @@
+{
+  "generatedBy": "tools/DecisionInventory/decision_inventory.py",
+  "decisions": [
+    {
+      "id": "NC-001",
+      "title": "Native classes",
+      "file": "Documents/decisions/NC-001-native-classes.md",
+      "status": "Approved",
+      "statusClasses": [
+        "approved"
+      ],
+      "binding": "yes",
+      "planSections": [
+        "§1.1",
+        "§2",
+        "§3.2",
+        "§4.1–§4.3"
+      ],
+      "amends": null,
+      "amendedBy": null
+    },
+    {
+      "id": "NC-002 amendment",
+      "title": "`using` frees; generic `FreeAndNil` (2026-10-30)",
+      "file": "Documents/decisions/NC-002-amendment-using-frees.md",
+      "status": "Approved (user decisions)",
+      "statusClasses": [
+        "approved"
+      ],
+      "binding": "yes",
+      "planSections": [
+        "§2.2",
+        "§3.2",
+        "§4.2",
+        "§4.7",
+        "§4.8",
+        "§9.3",
+        "§14.2"
+      ],
+      "amends": "NC-002",
+      "amendedBy": null
+    },
+    {
+      "id": "NC-002",
+      "title": "Explicit destruction",
+      "file": "Documents/decisions/NC-002-explicit-destruction.md",
+      "status": "Approved, amended (by the user's decision of 2026-10-30)",
+      "statusClasses": [
+        "approved-amended"
+      ],
+      "binding": "yes",
+      "planSections": [
+        "§1.1",
+        "§2",
+        "§2.2",
+        "§3.2",
+        "§4.2",
+        "§4.7",
+        "§9.3"
+      ],
+      "amends": null,
+      "amendedBy": "NC-002 amendment"
+    },
+    {
+      "id": "NC-003",
+      "title": "Construction and destruction",
+      "file": "Documents/decisions/NC-003-construction-and-destruction.md",
+      "status": "Approved",
+      "statusClasses": [
+        "approved"
+      ],
+      "binding": "yes",
+      "planSections": [
+        "§2",
+        "§3.2",
+        "§4.7",
+        "§5.1",
+        "§9.3"
+      ],
+      "amends": null,
+      "amendedBy": null
+    },
+    {
+      "id": "NC-003.1 amendment",
+      "title": "`--trace` as the debug mode (2026-11-16)",
+      "file": "Documents/decisions/NC-003.1-amendment-trace.md",
+      "status": "Approved (user decision)",
+      "statusClasses": [
+        "approved"
+      ],
+      "binding": "yes",
+      "planSections": [
+        "§2",
+        "§4.7",
+        "§14.4"
+      ],
+      "amends": "NC-003.1",
+      "amendedBy": null
+    },
+    {
+      "id": "NC-003.1",
+      "title": "Debug allocation registry",
+      "file": "Documents/decisions/NC-003.1-debug-allocation-registry.md",
+      "status": "Approved, amended (by the user's decision of 2026-11-16)",
+      "statusClasses": [
+        "approved-amended"
+      ],
+      "binding": "yes",
+      "planSections": [
+        "§2",
+        "§4.2",
+        "§4.7",
+        "§13.1",
+        "§14.4"
+      ],
+      "amends": null,
+      "amendedBy": "NC-003.1 amendment"
+    },
+    {
+      "id": "NC-004 amendment",
+      "title": "Common object header (per NC-007 Rev. 2)",
+      "file": "Documents/decisions/NC-004-amendment-common-object-header.md",
+      "status": "Approved, as part of NC-007 Rev. 2",
+      "statusClasses": [
+        "approved"
+      ],
+      "binding": "yes",
+      "planSections": [
+        "Opening note",
+        "§2",
+        "§2.1",
+        "§4.1"
+      ],
+      "amends": "NC-004",
+      "amendedBy": null
+    },
+    {
+      "id": "NC-004",
+      "title": "Native primitives, structs, strings, arrays, interfaces, delegates and ABI",
+      "file": "Documents/decisions/NC-004-native-types-and-abi.md",
+      "status": "Approved, amended (by NC-007 Rev. 2)",
+      "statusClasses": [
+        "approved-amended"
+      ],
+      "binding": "yes",
+      "planSections": [
+        "§2",
+        "§2.1",
+        "§3.2",
+        "§4.1–§4.6",
+        "§5.2",
+        "§5.3"
+      ],
+      "amends": null,
+      "amendedBy": "NC-004 amendment"
+    },
+    {
+      "id": "NC-005",
+      "title": "Generic specialization",
+      "file": "Documents/decisions/NC-005-generic-specialization.md",
+      "status": "Approved",
+      "statusClasses": [
+        "approved"
+      ],
+      "binding": "yes",
+      "planSections": [
+        "§1.1",
+        "§2",
+        "§3.2",
+        "§6"
+      ],
+      "amends": null,
+      "amendedBy": null
+    },
+    {
+      "id": "NC-006 amendment",
+      "title": "Access violations as exceptions (2026-11-30)",
+      "file": "Documents/decisions/NC-006-amendment-faults.md",
+      "status": "Approved (user decisions)",
+      "statusClasses": [
+        "approved"
+      ],
+      "binding": "yes",
+      "planSections": [
+        "§2",
+        "§7"
+      ],
+      "amends": "NC-006",
+      "amendedBy": null
+    },
+    {
+      "id": "NC-006",
+      "title": "Native exceptions",
+      "file": "Documents/decisions/NC-006-native-exceptions.md",
+      "status": "Approved, amended (by the user's decisions of 2026-11-29 and 2026-11-30)",
+      "statusClasses": [
+        "approved-amended"
+      ],
+      "binding": "yes",
+      "planSections": [
+        "§1.1",
+        "§2",
+        "§3.2",
+        "§7",
+        "§13 (M4A",
+        "M8)"
+      ],
+      "amends": null,
+      "amendedBy": "NC-006 amendment"
+    },
+    {
+      "id": "NC-007",
+      "title": "Object model (Rev. 1 recorded inside, rejected)",
+      "file": "Documents/decisions/NC-007-rev2-object-model.md",
+      "status": "Rev. 2 (.1–.15): Approved; Rev. 1: Rejected/superseded",
+      "statusClasses": [
+        "approved",
+        "rejected"
+      ],
+      "binding": "partly",
+      "planSections": [
+        "Opening note",
+        "§1.1",
+        "§2",
+        "§2.1",
+        "§4",
+        "§5.3",
+        "§8.5",
+        "§11"
+      ],
+      "amends": "NC-004",
+      "amendedBy": null
+    },
+    {
+      "id": "NC-008",
+      "title": "Bootstrap and Roslyn strategy",
+      "file": "Documents/decisions/NC-008-bootstrap-and-roslyn-strategy.md",
+      "status": "NC-008.1: Approved; NC-008.19–.25: Agreed architectural direction; NC-008.2–.18: Proposed; not blanket-approved",
+      "statusClasses": [
+        "approved",
+        "direction",
+        "proposed"
+      ],
+      "binding": "partly",
+      "planSections": [
+        "§1",
+        "§1.1",
+        "§2",
+        "§8.1–§8.3",
+        "§8.6",
+        "§9",
+        "§10"
+      ],
+      "amends": null,
+      "amendedBy": null
+    },
+    {
+      "id": "NC-009",
+      "title": "Roslyn source portability program",
+      "file": "Documents/decisions/NC-009-portability-assessment.md",
+      "status": "Approved (.1–.10)",
+      "statusClasses": [
+        "approved"
+      ],
+      "binding": "yes",
+      "planSections": [
+        "§2",
+        "§3.3",
+        "§4.8",
+        "§8.1",
+        "§8.4",
+        "§8.5",
+        "§9.3",
+        "§12 (WS-C to WS-E)"
+      ],
+      "amends": null,
+      "amendedBy": null
+    },
+    {
+      "id": "NC-010",
+      "title": "Multilanguage architecture",
+      "file": "Documents/decisions/NC-010-multilanguage-architecture.md",
+      "status": "Approved (.1–.10)",
+      "statusClasses": [
+        "approved"
+      ],
+      "binding": "yes",
+      "planSections": [
+        "§1",
+        "§1.1",
+        "§2",
+        "§8.2",
+        "§8A",
+        "§13 (M2A",
+        "M15",
+        "M16)",
+        "§17"
+      ],
+      "amends": null,
+      "amendedBy": null
+    }
+  ],
+  "features": [
+    {
+      "table": "C# Feature Areas",
+      "feature": "Classes",
+      "source": "Plan §3.3; [NC-001](../decisions/NC-001-native-classes.md)",
+      "parsed": "partial (corpus)",
+      "bound": "not started",
+      "lowered": "partial (M6)",
+      "executable": "partial (M6)",
+      "conformant": "partial (M6)"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "Structs",
+      "source": "Plan §3.3, §5.2; [NC-004](../decisions/NC-004-native-types-and-abi.md)",
+      "parsed": "partial (corpus)",
+      "bound": "not started",
+      "lowered": "partial (M7)",
+      "executable": "partial (M7)",
+      "conformant": "partial (M7)"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "Enums",
+      "source": "Plan §3.3",
+      "parsed": "not started",
+      "bound": "not started",
+      "lowered": "partial (M7)",
+      "executable": "partial (M7)",
+      "conformant": "partial (M7)"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "Interfaces",
+      "source": "Plan §3.3, §4.6; [NC-007 Rev. 2](../decisions/NC-007-rev2-object-model.md)",
+      "parsed": "partial (corpus)",
+      "bound": "not started",
+      "lowered": "partial (M7)",
+      "executable": "partial (M7)",
+      "conformant": "partial (M7)"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "Inheritance",
+      "source": "Plan §3.3",
+      "parsed": "partial (corpus)",
+      "bound": "not started",
+      "lowered": "partial (M6)",
+      "executable": "partial (M6)",
+      "conformant": "partial (M6)"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "Virtual calls (`virtual`, `override`)",
+      "source": "Plan §3.3; draft §8",
+      "parsed": "not started",
+      "bound": "not started",
+      "lowered": "partial (M7)",
+      "executable": "partial (M7)",
+      "conformant": "partial (M7)"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "Constructors (`this(...)`, `base(...)`, field initializers)",
+      "source": "Plan §3.3, §5.1; [NC-003](../decisions/NC-003-construction-and-destruction.md)",
+      "parsed": "not started",
+      "bound": "not started",
+      "lowered": "partial (M6)",
+      "executable": "partial (M6)",
+      "conformant": "partial (M6)"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "Destructors (`~ClassName()`)",
+      "source": "Plan §3.2, §5.1; [NC-003](../decisions/NC-003-construction-and-destruction.md)",
+      "parsed": "not started",
+      "bound": "not started",
+      "lowered": "partial (M7)",
+      "executable": "partial (M7)",
+      "conformant": "partial (M7)"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "`using` (statement, declaration, expression form, several resources)",
+      "source": "Plan §4.7; [NC-002 amendment](../decisions/NC-002-amendment-using-frees.md)",
+      "parsed": "not started",
+      "bound": "not started",
+      "lowered": "partial (M7)",
+      "executable": "partial (M7)",
+      "conformant": "partial (M7)"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "Methods and static members",
+      "source": "Draft §8",
+      "parsed": "partial (corpus)",
+      "bound": "not started",
+      "lowered": "partial (M7)",
+      "executable": "partial (M7)",
+      "conformant": "partial (M7)"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "Properties and indexers",
+      "source": "Plan §8A.1; draft §8",
+      "parsed": "partial (corpus)",
+      "bound": "not started",
+      "lowered": "partial (M7)",
+      "executable": "partial (M7)",
+      "conformant": "partial (M7)"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "Control flow (branches, loops, `switch`, `break`, `goto`, `return`)",
+      "source": "Plan §3.3, §14.2",
+      "parsed": "partial (corpus)",
+      "bound": "not started",
+      "lowered": "partial (M6)",
+      "executable": "partial (M6)",
+      "conformant": "partial (M6)"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "Operators, conversions and overload resolution",
+      "source": "Plan §8.3, §14.1",
+      "parsed": "partial (corpus)",
+      "bound": "not started",
+      "lowered": "partial (M6)",
+      "executable": "partial (M6)",
+      "conformant": "partial (M6)"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "Strings",
+      "source": "Plan §3.3, §4.4; [NC-004](../decisions/NC-004-native-types-and-abi.md)",
+      "parsed": "partial (corpus)",
+      "bound": "not started",
+      "lowered": "partial (M3)",
+      "executable": "partial (M3)",
+      "conformant": "partial (M3)"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "Arrays, including covariance and store checks",
+      "source": "Plan §3.3, §4.5; [NC-004](../decisions/NC-004-native-types-and-abi.md)",
+      "parsed": "partial (corpus)",
+      "bound": "not started",
+      "lowered": "partial (M3)",
+      "executable": "partial (M3)",
+      "conformant": "partial (M3)"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "`object`, boxing and unboxing",
+      "source": "Plan §4.2, §4.6; [NC-007 Rev. 2](../decisions/NC-007-rev2-object-model.md)",
+      "parsed": "partial (corpus)",
+      "bound": "not started",
+      "lowered": "partial (M7)",
+      "executable": "partial (M7)",
+      "conformant": "partial (M7)"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "Nullable value types",
+      "source": "Draft §8",
+      "parsed": "partial (corpus)",
+      "bound": "not started",
+      "lowered": "partial (M6)",
+      "executable": "partial (M6)",
+      "conformant": "partial (M6)"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "Generics (types, methods, constraints)",
+      "source": "Plan §3.3, §6; [NC-005](../decisions/NC-005-generic-specialization.md); [draft](../architecture/generics-v1-draft.md)",
+      "parsed": "partial (corpus)",
+      "bound": "not started",
+      "lowered": "partial (M9)",
+      "executable": "partial (M9)",
+      "conformant": "partial (M9)"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "Generic virtual methods",
+      "source": "Plan §6; [NC-005](../decisions/NC-005-generic-specialization.md); [draft](../architecture/generics-v1-draft.md), section 6",
+      "parsed": "not started",
+      "bound": "not started",
+      "lowered": "partial (M9)",
+      "executable": "partial (M9)",
+      "conformant": "partial (M9)"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "Delegates",
+      "source": "Plan §3.3, §4.2; [NC-004](../decisions/NC-004-native-types-and-abi.md)",
+      "parsed": "not started",
+      "bound": "not started",
+      "lowered": "partial (M7)",
+      "executable": "partial (M7)",
+      "conformant": "partial (M7)"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "Events",
+      "source": "Draft §8",
+      "parsed": "partial (corpus)",
+      "bound": "not started",
+      "lowered": "partial (M6: field-like events, instance and static)",
+      "executable": "partial (M6)",
+      "conformant": "partial (M6)"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "Lambdas and closures",
+      "source": "Plan §3.3",
+      "parsed": "partial (corpus)",
+      "bound": "not started",
+      "lowered": "partial (M7: lambdas, local functions, closures; async ones too)",
+      "executable": "partial (M7)",
+      "conformant": "partial (M7)"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "Iterators (`yield`)",
+      "source": "Plan §3.3; [enumerables draft](../architecture/enumerables-v1-draft.md), section 6; iterators of the non-generic `IEnumerable` and `IEnumerator` (TO-DO \"Native C#: Non-Generic Iterators\")",
+      "parsed": "not started",
+      "bound": "not started",
+      "lowered": "partial (M7)",
+      "executable": "partial (M7)",
+      "conformant": "partial (M7)"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "LINQ",
+      "source": "Plan §3.3",
+      "parsed": "not started",
+      "bound": "not started",
+      "lowered": "partial (M9: `Enumerable`'s operators over `IEnumerable<T>` in the core, and `OrderBy` (M5); not query syntax's sorting and grouping, nor `ToList`/`ToDictionary`)",
+      "executable": "partial (M9)",
+      "conformant": "partial (M9)"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "Expression trees",
+      "source": "Draft §2, §8",
+      "parsed": "not started",
+      "bound": "not started",
+      "lowered": "not started",
+      "executable": "not started",
+      "conformant": "not started"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "`async`/`await`",
+      "source": "Plan §3.3; draft §2, §8; [threads and async draft](../architecture/threads-and-async-v1-draft.md)",
+      "parsed": "not started",
+      "bound": "not started",
+      "lowered": "partial (TO-DO \"Async and Await\", \"Async and Await II\": methods, lambdas, `ValueTask`, `await using`, async iterators, `await foreach`; tasks counted)",
+      "executable": "partial",
+      "conformant": "partial"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "Exceptions (`throw`, `catch`, `finally`, `throw;`)",
+      "source": "Plan §3.3, §7; [NC-006](../decisions/NC-006-native-exceptions.md)",
+      "parsed": "not started",
+      "bound": "not started",
+      "lowered": "partial (M6)",
+      "executable": "partial (M6)",
+      "conformant": "partial (M6)"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "Exception filters (`when`)",
+      "source": "Plan §7; [NC-006](../decisions/NC-006-native-exceptions.md)",
+      "parsed": "not started",
+      "bound": "not started",
+      "lowered": "partial (M6)",
+      "executable": "partial (M6)",
+      "conformant": "partial (M6)"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "Pattern matching",
+      "source": "Plan §3.3",
+      "parsed": "partial (corpus)",
+      "bound": "not started",
+      "lowered": "partial (M6)",
+      "executable": "partial (M6)",
+      "conformant": "partial (M6)"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "Tuples",
+      "source": "Plan §3.3",
+      "parsed": "partial (corpus)",
+      "bound": "not started",
+      "lowered": "partial (M7)",
+      "executable": "partial (M7)",
+      "conformant": "partial (M7)"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "`Span<T>`",
+      "source": "Plan §3.3",
+      "parsed": "partial (corpus)",
+      "bound": "not started",
+      "lowered": "partial (M9)",
+      "executable": "partial (M9)",
+      "conformant": "partial (M9)"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "Extension members (C# 14)",
+      "source": "Plan §4.7, §9.3",
+      "parsed": "partial (corpus)",
+      "bound": "not started",
+      "lowered": "not started",
+      "executable": "not started",
+      "conformant": "not started"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "Attributes",
+      "source": "Plan §8.4; draft §8.1",
+      "parsed": "partial (corpus)",
+      "bound": "not started",
+      "lowered": "not started",
+      "executable": "not started",
+      "conformant": "not started"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "`dynamic`",
+      "source": "Plan §3.3; draft §2, §8",
+      "parsed": "not started",
+      "bound": "not started",
+      "lowered": "not started",
+      "executable": "not started",
+      "conformant": "not started"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "Reflection",
+      "source": "Plan §3.2, §3.3; draft §8",
+      "parsed": "not started",
+      "bound": "not started",
+      "lowered": "partial (M9: `typeof`, `GetType()`, `Type` equality and names; the program's assembly and its attributes, a known type's `GetFields`, `IsPrimitive`)",
+      "executable": "partial (M9)",
+      "conformant": "partial (M9)"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "`Reflection.Emit` and runtime code generation",
+      "source": "Draft §2, §8",
+      "parsed": "not started",
+      "bound": "not started",
+      "lowered": "not started",
+      "executable": "not started",
+      "conformant": "not started"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "Unsafe code",
+      "source": "Draft §6.2, §14",
+      "parsed": "not started",
+      "bound": "not started",
+      "lowered": "partial (M8: pointers, `fixed`, `stackalloc`, fixed-size buffers, `sizeof`, `Unsafe` over pointers; `Vector64`, `Vector128` and `Vector256`)",
+      "executable": "partial (M8)",
+      "conformant": "partial (M8)"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "Native interop (`extern` functions, explicit layout)",
+      "source": "Plan §5.2; draft §5.3",
+      "parsed": "not started",
+      "bound": "not started",
+      "lowered": "not started",
+      "executable": "not started",
+      "conformant": "not started"
+    },
+    {
+      "table": "C# Feature Areas",
+      "feature": "Threading and synchronization",
+      "source": "Plan §4.8, §8.4; draft §8; [threads and async draft](../architecture/threads-and-async-v1-draft.md)",
+      "parsed": "not started",
+      "bound": "not started",
+      "lowered": "partial (TO-DO \"Async and Await\": system threads, `[ThreadStatic]`, atomics, `Interlocked`, `Volatile`, `lock` and `Monitor`, the core's synchronization types, the thread pool and tasks; a shared counted reference replaced under a lock, Language Reference 12.4)",
+      "executable": "partial",
+      "conformant": "partial"
+    },
+    {
+      "table": "Native C# Extensions",
+      "feature": "`Object.Free(o)` and `o.Free()`",
+      "source": "Plan §4.7; [NC-002](../decisions/NC-002-explicit-destruction.md)",
+      "parsed": "not started",
+      "bound": "not started",
+      "lowered": "partial (M6)",
+      "executable": "partial (M6)",
+      "conformant": "not started"
+    },
+    {
+      "table": "Native C# Extensions",
+      "feature": "`using` on a native class without `IDisposable`",
+      "source": "Plan §4.7; [NC-002 amendment](../decisions/NC-002-amendment-using-frees.md)",
+      "parsed": "not started",
+      "bound": "not started",
+      "lowered": "partial (M7)",
+      "executable": "partial (M7)",
+      "conformant": "partial (M7)"
+    },
+    {
+      "table": "Native C# Extensions",
+      "feature": "Escape warning for `using` variables",
+      "source": "Plan §4.7; [NC-002 amendment](../decisions/NC-002-amendment-using-frees.md)",
+      "parsed": "not started",
+      "bound": "not started",
+      "lowered": "partial (TO-DO \"Native C#: The Escape Warning for using\": the frontend's warning `NC0004` for the escapes the amendment lists, followed through the variable's uses and the scope's locals it is copied to, silent where it cannot tell; `tests/NativeExecution`'s `using-escapes`)",
+      "executable": "partial (the same: a program with the warning builds and runs)",
+      "conformant": "not started"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-28",
+      "change": "Root `LICENSE` adopted by the user (answer (a) to TO-DO \"Release: Add Root LICENSE and Update README.md for Public End Users\"): moved `Documents\\License.txt` (MIT License with Compiled-Program Exception) to repository root `LICENSE` and updated `tests\\SelfHost\\layout.sh`, `layout-linux.sh`, and `layout-macos.sh` to lay out root `LICENSE` as `License.txt`."
+    },
+    {
+      "date": "2026-12-28",
+      "change": "Plan §16, item 21, amended by the user (TO-DO \"Release: Build Clean Public Export Script for `NativeCompilerPlatform` and Clean Up `Native.UI` References\", Q1(c) and Q2(b)): `DevTools` remains the internal working repository while the public open-source release is exported to a clean repository named `NativeCompilerPlatform` (without internal agent files or private commit history); `Native.UI` stays private for now and will be released shortly as its own clean public repository under the same license once ready, with broken local-path links removed from public user manuals."
+    },
+    {
+      "date": "2026-12-18",
+      "change": "Plan §16, item 14, aligned with the user's Target Linux, Target Win32, `win-arm64` preview, and pre-1.0 ABI decisions (`Documents\\DevTools-Project-Goals.md`, updated 2026-12-18): Linux (`linux-x64`, `linux-arm64`, glibc >= 2.31; `Documents\\architecture\\linux-target-v1-draft.md`) and Win32 (`win-x86`, 32-bit cross-compilation target hosted by the 64-bit compilers; `Documents\\architecture\\win32-target-v1-draft.md`) are implemented in `main`; `win-arm64` is labeled preview pending real ARM64 hardware verification; `musl` Linux and native 32-bit self-hosted compilers remain deferred; and Object ABI 1.0 / `.nlib` 1.0 freeze is reserved for `1.0` GA rather than blocking pre-`1.0` releases."
+    },
+    {
+      "date": "2026-12-17",
+      "change": "Goals and Plan §16, items 14 and 20, aligned with the user's later approvals (`Documents\\DevTools-Project-Goals.md`, updated 2026-12-17): item 14 records Windows (`win-x64`, `win-arm64`), macOS (`macos-arm64`, `macos-x64`, `macos-universal`), the shared platform library (`NativeCompiler.Platform.dll` / `libNativeCompiler.Platform.dylib`, approved 2026-12-04), and queued Linux (`linux-x64`, `linux-arm64`), with 32-bit x86 still deferred; item 20 records `Native.UI.Windows` v1/v2, `CodeEditor`, `FormDesigner`, and `NuiformGen` (approved 2026-12-09 to 2026-12-15, now in sibling repository `..\\Native.UI`), with cross-platform GUI (`Native.UI.Mac`, `Native.UI.Linux`) and a full IDE still deferred."
+    },
+    {
+      "date": "2026-11-30",
+      "change": "NC-006 amended by the user (answer (a) of 2026-11-29 to TO-DO \"Platform: An Access Violation as an Exception a Program Can Catch\", and answers (a) and (b) of 2026-11-30 to the two questions of [`architecture/access-violation-v1-draft.md`](../architecture/access-violation-v1-draft.md), section 11): an access violation in an image's own code is the module's failure exception, raised where it happened, under exact exception tables in every module, a `try` that may see one compiled as an asynchronous region, its `finally` running for a fault in its own routine; other faults stay fatal ([NC-006 amendment](NC-006-amendment-faults.md)). NC-006 is \"Approved, amended\". Built for C# by TO-DO \"Platform: \"Access Violation\" Part 1, Faults as the Platform's Exceptions\"."
+    },
+    {
+      "date": "2026-11-17",
+      "change": "NC-009's open points and NC-007 Rev. 2's debug registry brought up to date (from the audit's section 9.1): NC-009 lists §16, item 3 as decided (2026-11-08) and item 6 as met (2026-11-04), and no longer calls the dependency report missing; NC-007 Rev. 2's \"debug registry checks\" name the registry as NC-003.1's amendment makes it, a build with `--trace`. The records' statuses are unchanged."
+    },
+    {
+      "date": "2026-11-16",
+      "change": "Plan §16, item 2, revised by the user (answer (a) to TO-DO \"Modules: When the Object ABI Is Frozen\", from the audit's section 3.6): the object ABI ([`architecture/object-abi-v1-draft.md`](../architecture/object-abi-v1-draft.md)) is versioned, not frozen, each change a new version numbered as before, until the object model's part 4 and \"Across\" slices 6 to 9 have landed and M11's gates pass for Pascal too; the frozen version is numbered 1.0."
+    },
+    {
+      "date": "2026-11-16",
+      "change": "NC-003.1 amended by the user (answer (a) to TO-DO \"Platform: What --trace Catches\", from the audit's section 3.5): the debug allocation registry is a build with `--trace`, extended to check a class object before each field access, method call and interface call and to report a double free inside a region, in place of the C11 prototype's registry ([NC-003.1 amendment](NC-003.1-amendment-trace.md)). NC-003.1 is \"Approved, amended\"."
+    },
+    {
+      "date": "2026-11-16",
+      "change": "NC-010.3 confirmed by the user (answer (a) to TO-DO \"Platform: The Three Type Layers Across Languages\", from the audit's section 3.4): a crossing between languages is declared by mappings in the `.nlib`'s neutral declarations, each type keeping its identity there, with no conversion at run time where the runtime type is shared and the semantics agree, and a conversion function only where they differ. The record's status is unchanged."
+    },
+    {
+      "date": "2026-11-16",
+      "change": "NC-010.6 read by the user (answer (a) to TO-DO \"Runtime: Two Run-Time Libraries Above One Kernel\", from the audit's section 4.3; Plan §8A.6): one shared kernel and two run-time libraries above it by design, each in its own language, sharing generated data and ported algorithms from one source. The record's status is unchanged."
+    },
+    {
+      "date": "2026-11-09",
+      "change": "The user decided Plan §16, items 2 and 8, for separately linked images: the object ABI v1 ([`architecture/object-abi-v1-draft.md`](../architecture/object-abi-v1-draft.md)), approved and frozen with M11's gate passing (TO-DO \"Modules: An ABI Freeze Candidate (M11)\" and \"Modules: The DLL Gate (M11)\"). Its questions, each answered (a): the layouts the backend emits as v1, a change taking a new ABI version; one runtime and core image, `NativeCore.dll`, for a program that uses a native DLL; an interface map in each descriptor; one descriptor per generic instantiation in the process; the ABI version and the layout hash checked at a client's build and at its start; exceptions crossing an image's boundary as within one image, between C# and Pascal as well."
+    },
+    {
+      "date": "2026-11-09",
+      "change": "NC-004, its amendment and NC-007 Rev. 2: their open points on §16, items 2 and 8, point to the object ABI v1 as decided; the records' statuses are unchanged."
+    },
+    {
+      "date": "2026-10-30",
+      "change": "The user decided Plan §16, items 1, 10 and 20 to 24 (Plan §16; `DONE.md`): - item 1: Roslyn 5.9.0, commit `35d9211b`, the current stable release; - item 10: LLVM 23.1.4; - item 20: the RAD component framework, GUI and IDE are deferred; - item 21: the names (Native Compiler Platform, Native C#, Native Pascal) and the repository (DevTools); - item 22: one helper library compiled by both stages, with C# 14 extension members for `Free`; - item 23: the native build format is chosen at Stage 1; - item 24: `FreeAndNil` (the next entry)."
+    },
+    {
+      "date": "2026-10-30",
+      "change": "NC-002 amendment: generic `FreeAndNil<T>(ref T? instance) where T : class` adopted by the user. It clears the variable, then frees the object."
+    },
+    {
+      "date": "2026-10-30",
+      "change": "NC-002 amendment: `using` frees its native class resource, with the semantics of `try { … } finally { o.Free(); }` (the user's decision), by the lowering mechanism the user accepted the same day. It makes NC-002 \"Approved, amended\"."
+    },
+    {
+      "date": "2026-10-30",
+      "change": "NC-004 amendment recorded in a file of its own: the common object header that NC-007 Rev. 2 introduced, which makes NC-004 \"Approved, amended\"."
+    },
+    {
+      "date": "2026-10-30",
+      "change": "NC-008: the user confirmed that \"Agreed architectural direction\" (NC-008.19–.25) binds as a direction, with its details still to be approved."
+    },
+    {
+      "date": "2026-10-30",
+      "change": "Records NC-001, NC-002, NC-003, NC-003.1, NC-004, NC-005, NC-006, NC-007, NC-008, NC-009 and NC-010 reconstructed from the Plan (M0), with the index `README.md`. The original specification texts are not in the repository, so the Plan remains the authority."
+    },
+    {
+      "date": "2026-10-30",
+      "change": "Design documents live in `Documents\\` (the user's decision); the Plan's layout was corrected to match."
+    },
+    {
+      "date": "2026-10-14",
+      "change": "NC-010 approved (NC-010.1–.10), as the Plan's update of this date records."
+    },
+    {
+      "date": "2026-10-13",
+      "change": "The Plan, prepared on this date, consolidates the design session's decisions NC-001 to NC-009 and records their status. NC-001 to NC-006, NC-003.1, NC-007 Rev. 2 and NC-009 are approved and NC-007 Rev. 1 rejected. NC-008 is approved in part, and its other parts are an agreed direction or proposed. When each was decided is not recorded."
+    }
+  ]
+}

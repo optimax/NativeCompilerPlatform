@@ -1,0 +1,8 @@
+InlineValueDotCutInUnit.dpr(18,22) E2003: Undeclared identifier: 'Lost1'
+InlineValueDotCutInUnit.dpr(18,44) E2066: Missing operator or semicolon
+InlineValueDotCutInUnit.dpr(18,65) E2010: Incompatible types: 'Integer' and 'Char'
+InlineValueDotCutInUnit.dpr(19,9) E2010: Incompatible types: 'Integer' and 'Char'
+InlineValueDotCutInUnit.dpr(23,14) E2003: Undeclared identifier: 'Lost2'
+InlineValueDotCutInUnit.dpr(23,44) E2066: Missing operator or semicolon
+InlineValueDotCutInUnit.dpr(24,22) E2003: Undeclared identifier: 'Lost3'
+InlineValueDotCutInUnit.dpr(24,44) E2066: Missing operator or semicolon

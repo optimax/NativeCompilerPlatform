@@ -1,0 +1,6 @@
+VarSectionBeforeRoutine.dpr(13,1) E2029: Identifier expected but 'PROCEDURE' found
+VarSectionBeforeRoutine.dpr(13,21) E2029: ',' or ':' expected but ';' found
+VarSectionBeforeRoutine.dpr(14,11) E2070: Unknown directive: 'B'
+VarSectionBeforeRoutine.dpr(16,4) E2029: '.' expected but ';' found
+VarSectionBeforeRoutine.dpr(21,3) E2003: Undeclared identifier: 'B'
+VarSectionBeforeRoutine.dpr(22,8) E2010: Incompatible types: 'Integer' and 'Char'

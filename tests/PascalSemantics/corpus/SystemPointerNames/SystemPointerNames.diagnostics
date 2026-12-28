@@ -1,0 +1,4 @@
+SystemPointerNames.dpr(12,6) E2003: Undeclared identifier: 'PFileRec'
+SystemPointerNames.dpr(13,6) E2003: Undeclared identifier: 'PObject'
+SystemPointerNames.dpr(14,13) E2003: Undeclared identifier: 'PObject'
+SystemPointerNames.dpr(15,13) E2003: Undeclared identifier: 'PFileRec'

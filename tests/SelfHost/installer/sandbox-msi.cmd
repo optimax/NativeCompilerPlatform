@@ -26,8 +26,8 @@ findstr /i /c:"%FOLDER%\bin" "%RESULTS%\path-installed.txt" > nul
 if errorlevel 1 (set /a fails+=1 & >> "%RESULTS%\summary.txt" echo FAILED: path: %FOLDER%\bin is not on the system PATH) else (>> "%RESULTS%\summary.txt" echo ok: path: %FOLDER%\bin on the system PATH)
 rem ncs and npas by the system PATH as a new process gets it: the registry's value, its variables expanded.
 for /f "tokens=2,*" %%a in ('reg query "%ENVKEY%" /v Path ^| findstr /i "REG_"') do call set "MACHINEPATH=%%b"
-(set "PATH=!MACHINEPATH!" & where ncs npas) > "%RESULTS%\where.txt" 2>&1
-if errorlevel 1 (set /a fails+=1 & >> "%RESULTS%\summary.txt" echo FAILED: where: ncs or npas not found by the system PATH, see where.txt) else (>> "%RESULTS%\summary.txt" echo ok: where: ncs and npas found by the system PATH)
+(set "PATH=!MACHINEPATH!" & where ncs npas ncp) > "%RESULTS%\where.txt" 2>&1
+if errorlevel 1 (set /a fails+=1 & >> "%RESULTS%\summary.txt" echo FAILED: where: ncs, npas or ncp not found by the system PATH, see where.txt) else (>> "%RESULTS%\summary.txt" echo ok: where: ncs, npas and ncp found by the system PATH)
 call "%FOLDER%\check.cmd" "%RESULTS%\check" > "%RESULTS%\check.txt" 2>&1
 if errorlevel 1 (set /a fails+=1 & >> "%RESULTS%\summary.txt" echo FAILED: check: the installed check.cmd, see check\summary.txt) else (>> "%RESULTS%\summary.txt" echo ok: check: the installed check.cmd passes)
 start "" /wait msiexec /x "%MSI%" /qn /l*v "%RESULTS%\remove.log"

@@ -30,7 +30,7 @@ export NATIVE_COMPILER_CORE="$BUILD/no-core"
 fails=0
 checks=0
 
-for d in libNativeCore.so libNativeCompiler.Platform.so libLLVM.so; do
+for d in ncs npas ncp libNativeCore.so libNativeCompiler.Platform.so libLLVM.so; do
   checks=$((checks + 1))
   if [ -f "$HERE/bin/$d" ]; then
     echo "ok: shared-platform binary bin/$d present" >> "$RESULTS/summary.txt"
@@ -144,6 +144,23 @@ else
 fi
 
 checks=$((checks + 1))
+if "$HERE/bin/ncp" --version > "$RESULTS/ncp-version.txt" 2>&1 && grep -q "Native Compiler Platform" "$RESULTS/ncp-version.txt"; then
+  echo "ok: ncp --version" >> "$RESULTS/summary.txt"
+else
+  fails=$((fails + 1))
+  echo "FAILED: ncp --version, see ncp-version.txt" >> "$RESULTS/summary.txt"
+fi
+
+checks=$((checks + 1))
+if "$HERE/bin/ncp" "$BUILD/across/UsePas.cs" "$BUILD/across/PasLib.pas" -O2 -o "$BUILD/across/usepas-ncp" > "$RESULTS/ncp-mixed-build.txt" 2>&1 \
+   && [ "$("$BUILD/across/usepas-ncp")" = "ACROSS=42" ]; then
+  echo "ok: ncp mixed C# + Pascal build (ACROSS=42)" >> "$RESULTS/summary.txt"
+else
+  fails=$((fails + 1))
+  echo "FAILED: ncp mixed C# + Pascal build, see ncp-mixed-build.txt" >> "$RESULTS/summary.txt"
+fi
+
+checks=$((checks + 1))
 mkdir -p "$BUILD/refused"
 set +e
 "$HERE/bin/ncs" "$HERE/programs/words.cs" -d OTHER -o "$BUILD/refused/words" > "$RESULTS/refused-build.txt" 2>&1
@@ -157,7 +174,7 @@ else
 fi
 
 if [ "$fails" -eq 0 ]; then
-  verdict="PASS: all $checks checks of this Linux layout's ncs and npas passed"
+  verdict="PASS: all $checks checks of this Linux layout's ncs, npas and ncp passed"
 else
   verdict="FAIL: $fails of $checks checks failed"
 fi

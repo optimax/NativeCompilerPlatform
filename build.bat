@@ -8,11 +8,11 @@ rem   1. Fetches the pinned LLVM 23.1.4 toolchain if missing
 rem   2. Initializes required git submodules (upstream\roslyn, sparse upstream\runtime) if missing
 rem   3. Builds DevTools.slnx in Release (Stage 0)
 rem   4. Runs the Roslyn extraction audit if upstream\roslyn\artifacts\devtools\compiler-extracted is missing
-rem   5. Builds shared-platform native ncs.exe, NativeCore.dll, and NativeCompiler.Platform.dll (tests\SelfHost)
+rem   5. Builds shared-platform native ncs.exe, ncp.exe, NativeCore.dll, and NativeCompiler.Platform.dll (tests\SelfHost)
 rem   6. Builds matching shared-platform native npas.exe against SelfHost's platform DLLs (tests\PascalNative)
 rem   7. Stages the portable layout, builds the ZIP, symbols ZIP, and WiX 5.0.2 MSI (layout.sh),
 rem      stages the distributables into INSTALLERS_DIR (default: <repo>\installers), and publishes
-rem      them to PUBLISH_DIR (default: C:\Programs\Optimax\Installers\NativeCompiler; pass "none" to skip)
+rem      them to PUBLISH_DIR (default: X:\My Drive\Software\DevTools; pass "none" to skip)
 rem
 rem Prerequisites on a new Windows x64 machine:
 rem   - .NET 10+ SDK (dotnet on PATH)
@@ -38,7 +38,7 @@ if not "%~2"=="" (
 ) else if defined NCP_PUBLISH_DIR (
     set "PUBLISH_DIR=%NCP_PUBLISH_DIR%"
 ) else (
-    set "PUBLISH_DIR=C:\Programs\Optimax\Installers\NativeCompiler"
+    set "PUBLISH_DIR=X:\My Drive\Software\DevTools"
 )
 if /I not "%PUBLISH_DIR%"=="none" (
     for %%I in ("%PUBLISH_DIR%") do set "PUBLISH_DIR=%%~fI"
@@ -263,7 +263,7 @@ echo Usage: %~nx0 [INSTALLERS_DIR [PUBLISH_DIR]]
 echo.
 echo Builds all native Native Compiler Platform distribution artifacts, stages
 echo them in INSTALLERS_DIR ^(default: ^<repo^>\installers^), and publishes them
-echo to PUBLISH_DIR ^(default: C:\Programs\Optimax\Installers\NativeCompiler;
+echo to PUBLISH_DIR ^(default: X:\My Drive\Software\DevTools;
 echo pass "none" to skip publishing^):
 echo   - ncp-dist.msi         ^(WiX 5.0.2 installer^)
 echo   - ncp-dist.zip         ^(portable archive^)

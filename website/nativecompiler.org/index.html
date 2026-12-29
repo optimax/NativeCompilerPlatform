@@ -5,15 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Native Compiler Platform — Native C# 14 and Native Pascal Ahead-of-Time Compilers</title>
 <meta name="description" content="Free and open-source ahead-of-time compilers for C# 14 (ncs) and Delphi 13–dialect Object Pascal (npas) producing standalone native executables and shared libraries for Windows, macOS, and Linux — with no .NET runtime, garbage collector, JIT, or external Windows CRT.">
+<meta name="keywords" content="Native Compiler Platform, NCP, Native C#, ncs, Native Pascal, npas, ncp, C# 14 compiler, Delphi 13 compiler, Object Pascal compiler, ahead-of-time compiler, AOT compiler, LLVM 23, Roslyn, standalone native executable, zero .NET runtime, no garbage collector, no GC, zero CRT, Windows x64, Win32, win-x86, Windows ARM64, macOS Apple Silicon, macOS Intel, macOS Universal, Linux x64, Linux ARM64, C# Pascal interop, open source compiler, free compiler, MIT license">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://nativecompiler.org/">
 <meta name="color-scheme" content="light dark">
 <meta property="og:title" content="Native Compiler Platform (NCP)">
 <meta property="og:description" content="Free and open-source ahead-of-time Native C# 14 and Native Pascal compilers over one LLVM 23 platform for Windows, macOS, and Linux. Zero .NET runtime, zero GC, zero JIT.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://nativecompiler.org/">
 <meta property="og:site_name" content="Native Compiler Platform">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Native Compiler Platform (NCP)">
+<meta name="twitter:description" content="Free and open-source ahead-of-time Native C# 14 and Native Pascal compilers over one LLVM 23 platform for Windows, macOS, and Linux.">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="images/ncp.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
 
@@ -45,11 +51,11 @@
     <h1>Native Compiler Platform</h1>
     <p class="tagline">Compile C# 14 and Delphi 13 straight to native machine code</p>
     <p class="subtitle">A free and open-source ahead-of-time LLVM 23 compiler platform targeting Windows (x64, Win32 x86, ARM64), macOS (Apple Silicon, Intel, Universal), and Linux (x64, ARM64)</p>
-    <p class="lead">Native Compiler Platform is <strong>free and open source</strong>, pairing <strong>Native C#</strong> (<code>ncs</code>, built on Roslyn 5.9.0) and <strong>Native Pascal</strong> (<code>npas</code>, parsed by Aster) over one shared language-neutral platform. Produce standalone native executables and shared libraries with no .NET runtime, no garbage collector, no JIT, and no external Windows C runtime.</p>
+    <p class="lead">Native Compiler Platform is <strong>free and open source</strong>, pairing <strong>Native C#</strong> (<code>ncs</code>, built on Roslyn 5.9.0) and <strong>Native Pascal</strong> (<code>npas</code>, parsed by <a href="aster.html">Aster</a>) over one shared language-neutral platform. Produce standalone native executables and shared libraries with no .NET runtime, no garbage collector, no JIT, and no external Windows C runtime.</p>
     <p class="actions">
-      <a class="button primary" href="#download">Download 0.1 Preview</a>
-      <a class="button" href="https://github.com/optimax/NativeCompilerPlatform">View on GitHub</a>
-      <a class="button" href="https://forum.nativecompiler.org/">Discussion Forum</a>
+      <a class="button primary" href="#download"><svg class="btn-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 3a1 1 0 0 1 1 1v8.59l2.3-2.3a1 1 0 1 1 1.4 1.42l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.42l2.3 2.3V4a1 1 0 0 1 1-1ZM4 17a1 1 0 0 1 1 1v1h14v-1a1 1 0 1 1 2 0v2a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1Z"/></svg><span>Download 0.1 Preview</span></a>
+      <a class="button" href="https://github.com/optimax/NativeCompilerPlatform"><svg class="btn-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.3.1-2.72 0 0 .84-.28 2.75 1.05A9.36 9.36 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.42.2 2.46.1 2.72.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.25 10.25 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z"/></svg><span>View on GitHub</span></a>
+      <a class="button" href="https://forum.nativecompiler.org/"><svg class="btn-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M4 4a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2v3.2a.6.6 0 0 0 1 .44L11.2 16H15a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H4Zm15 4v6a4 4 0 0 1-4 4h-2.4l-1.1.92.5.08h4.5l3.2 2.64a.6.6 0 0 0 1-.44V18h.3a2 2 0 0 0 2-2v-6a2 2 0 0 0-2-2H19Z"/></svg><span>Discussion Forum</span></a>
     </p>
     <p class="meta"><span>Version 0.1 Technical Preview</span><span>Free &amp; Open Source: <a href="license.html">MIT License with Compiled-Program Exception</a></span><span>Self-hosted Stages 1/2/3</span></p>
   </div>
@@ -67,7 +73,7 @@
       </article>
       <article class="card">
         <h3>Native Pascal / Delphi 13 (<code>npas</code>)</h3>
-        <p>Parsed by Aster with Delphi 13 semantics plus approved extensions (multi-file partial units/classes/methods, <code>try..except..finally</code>, <code>case</code> on strings, exception filters), 67 Windows RTL/Winapi units, and 41 POSIX RTL units.</p>
+        <p>Parsed by <a href="aster.html">Aster</a> with Delphi 13 semantics plus approved extensions (multi-file partial units/classes/methods, <code>try..except..finally</code>, <code>case</code> on strings, exception filters), 67 Windows RTL/Winapi units, and 41 POSIX RTL units.</p>
       </article>
       <article class="card">
         <h3>Bidirectional Interop (<code>ncp</code>)</h3>
@@ -278,6 +284,7 @@ sudo installer -pkg ncp-dist-macos-arm64-*.pkg -target /</code></pre>
       <li><a href="https://github.com/optimax/NativeCompilerPlatform/blob/main/Documents/pascal/Native-Pascal-Getting-Started.md">Getting Started with Native Pascal</a> — hands-on tutorial for Delphi developers.</li>
       <li><a href="https://github.com/optimax/NativeCompilerPlatform/blob/main/Documents/NPAS-User-Manual.md">npas User Manual</a> — Delphi-compatible options, <code>.nlib</code> units, RTL, and C# interop.</li>
       <li><a href="https://github.com/optimax/NativeCompilerPlatform/blob/main/Documents/pascal/Native-Pascal-Language-Reference.md">Native Pascal Language Reference</a> — exact differences from Delphi 13, extensions, and partial classes.</li>
+      <li><a href="aster.html">Aster — Delphi 13 &amp; Object Pascal Parser</a> — what Aster is, how to use its C# syntax tree API, and what to download.</li>
       <li><a href="license.html">License</a> &amp; <a href="https://github.com/optimax/NativeCompilerPlatform/blob/main/THIRD-PARTY-NOTICES.md">Third-Party Notices</a> — MIT License with Compiled-Program Exception and full component notices (Roslyn, .NET Runtime, LLVM/lld, CORE-MATH, WiX).</li>
     </ul>
   </div>
@@ -290,17 +297,17 @@ sudo installer -pkg ncp-dist-macos-arm64-*.pkg -target /</code></pre>
       <article class="card">
         <h3>Discussion Forum</h3>
         <p>Ask questions, share benchmarks, discuss Native C# and Native Pascal design, and report early-adopter experiences on the official forum (powered by Optimax WASP).</p>
-        <p><a class="button primary" href="https://forum.nativecompiler.org/">Open the Forum</a></p>
+        <p><a class="button primary" href="https://forum.nativecompiler.org/"><svg class="btn-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M4 4a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2v3.2a.6.6 0 0 0 1 .44L11.2 16H15a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H4Zm15 4v6a4 4 0 0 1-4 4h-2.4l-1.1.92.5.08h4.5l3.2 2.64a.6.6 0 0 0 1-.44V18h.3a2 2 0 0 0 2-2v-6a2 2 0 0 0-2-2H19Z"/></svg><span>Open the Forum</span></a></p>
       </article>
       <article class="card">
         <h3>Source &amp; Bug Tracker</h3>
         <p>Browse the source code, submit minimal bug reproducers, or contribute pull requests on GitHub.</p>
-        <p><a class="button" href="https://github.com/optimax/NativeCompilerPlatform">NativeCompilerPlatform on GitHub</a></p>
+        <p><a class="button" href="https://github.com/optimax/NativeCompilerPlatform"><svg class="btn-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.3.1-2.72 0 0 .84-.28 2.75 1.05A9.36 9.36 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.42.2 2.46.1 2.72.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.25 10.25 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z"/></svg><span>NativeCompilerPlatform on GitHub</span></a></p>
       </article>
       <article class="card">
         <h3>Security Reports</h3>
         <p>Report compiler, runtime, or installer security vulnerabilities privately via GitHub Security Advisories.</p>
-        <p><a class="button" href="https://github.com/optimax/NativeCompilerPlatform/blob/main/SECURITY.md">Security Policy</a></p>
+        <p><a class="button" href="https://github.com/optimax/NativeCompilerPlatform/blob/main/SECURITY.md"><svg class="btn-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 2.25a.75.75 0 0 1 .33.08l7.5 3.6A1 1 0 0 1 20.4 6.8c-.2 6.08-2.85 11.41-8.04 14.86a.75.75 0 0 1-.82 0C6.35 18.21 3.7 12.88 3.5 6.8a1 1 0 0 1 .57-.87l7.5-3.6a.75.75 0 0 1 .43-.08Z"/></svg><span>Security Policy</span></a></p>
       </article>
     </div>
   </div>

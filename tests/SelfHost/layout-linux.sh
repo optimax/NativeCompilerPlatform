@@ -19,6 +19,7 @@ root=$(cd "$(dirname "$0")/../.." && pwd)
 out=""
 ncs=""
 npas=""
+ncp=""
 arch=""
 
 while [ $# -gt 0 ]; do
@@ -31,17 +32,19 @@ while [ $# -gt 0 ]; do
       if [ -z "$out" ]; then out=$1
       elif [ -z "$ncs" ]; then ncs=$1
       elif [ -z "$npas" ]; then npas=$1
-      else echo "usage: layout-linux.sh OUT [NCS [NPAS]] [--arch x64|arm64]" >&2; exit 2
+      elif [ -z "$ncp" ]; then ncp=$1
+      else echo "usage: layout-linux.sh OUT [NCS [NPAS [NCP]]] [--arch x64|arm64]" >&2; exit 2
       fi
       shift
       ;;
   esac
 done
 
-[ -n "$out" ] || { echo "usage: layout-linux.sh OUT [NCS [NPAS]] [--arch x64|arm64]" >&2; exit 2; }
+[ -n "$out" ] || { echo "usage: layout-linux.sh OUT [NCS [NPAS [NCP]]] [--arch x64|arm64]" >&2; exit 2; }
 ncs=${ncs:-$root/tests/SelfHost/bin/Release/net10.0/work/ncs}
 npas=${npas:-$root/tests/PascalNative/bin/Release/net10.0/work/npas}
 work=$(dirname "$ncs")
+ncp=${ncp:-$work/ncp}
 npas_work=$(dirname "$npas")
 
 if [ -z "$arch" ]; then
@@ -58,6 +61,7 @@ core_so=$work/libNativeCore.so
 platform_so=$work/libNativeCompiler.Platform.so
 ncs_debug=${ncs}.debug
 npas_debug=${npas}.debug
+ncp_debug=${ncp}.debug
 core_debug=${core_so}.debug
 platform_debug=${platform_so}.debug
 
@@ -82,7 +86,7 @@ llvm_so="$llvm_lib/libLLVM.so"
 
 units=$root/src/frontends/pascal/NativePascal.Helpers/Units
 
-for req in "$ncs" "$npas" "$core_so" "$platform_so" "$llvm_so"; do
+for req in "$ncs" "$npas" "$ncp" "$core_so" "$platform_so" "$llvm_so"; do
   [ -f "$req" ] || { echo "missing required Linux binary: $req" >&2; exit 1; }
 done
 if ! cmp -s "$core_so" "$npas_work/libNativeCore.so" || ! cmp -s "$platform_so" "$npas_work/libNativeCompiler.Platform.so"; then
@@ -104,7 +108,8 @@ mkdir -p "$out/bin/rtl" "$out/bin/runtime-pack" "$out/toolchains/LLVM-23.1.4/bin
 
 cp -L "$ncs" "$out/bin/ncs"
 cp -L "$npas" "$out/bin/npas"
-chmod +x "$out/bin/ncs" "$out/bin/npas"
+cp -L "$ncp" "$out/bin/ncp"
+chmod +x "$out/bin/ncs" "$out/bin/npas" "$out/bin/ncp"
 cp -L "$core_so" "$out/bin/libNativeCore.so"
 cp -L "$platform_so" "$out/bin/libNativeCompiler.Platform.so"
 cp -L "$llvm_so" "$out/bin/libLLVM.so"
@@ -137,12 +142,17 @@ core_deps=$(needed_of "$out/bin/libNativeCore.so")
 plat_deps=$(needed_of "$out/bin/libNativeCompiler.Platform.so")
 ncs_deps=$(needed_of "$out/bin/ncs")
 npas_deps=$(needed_of "$out/bin/npas")
+ncp_deps=$(needed_of "$out/bin/ncp")
 
 if echo "$core_deps" | grep -qi 'libLLVM'; then echo "unexpected libLLVM dependency in libNativeCore.so" >&2; exit 1; fi
 echo "$plat_deps" | grep -qi 'libNativeCore\.so' || { echo "libNativeCompiler.Platform.so missing libNativeCore.so" >&2; exit 1; }
 echo "$plat_deps" | grep -qi 'libLLVM' || { echo "libNativeCompiler.Platform.so missing libLLVM" >&2; exit 1; }
-for bin_name in ncs npas; do
-  deps=$([ "$bin_name" = "ncs" ] && printf '%s\n' "$ncs_deps" || printf '%s\n' "$npas_deps")
+for bin_name in ncs npas ncp; do
+  case "$bin_name" in
+    ncs) deps="$ncs_deps" ;;
+    npas) deps="$npas_deps" ;;
+    ncp) deps="$ncp_deps" ;;
+  esac
   echo "$deps" | grep -qi 'libNativeCompiler\.Platform\.so' || { echo "$bin_name missing libNativeCompiler.Platform.so" >&2; exit 1; }
   echo "$deps" | grep -qi 'libNativeCore\.so' || { echo "$bin_name missing libNativeCore.so" >&2; exit 1; }
   if echo "$deps" | grep -qi 'libLLVM'; then echo "$bin_name must not link libLLVM directly" >&2; exit 1; fi
@@ -183,7 +193,7 @@ tar -czf "$out-package/$name.tar.gz" -C "$parent" "$name"
 # 2. Split DWARF symbols archive (.debug sidecars kept out of the distribution packages)
 symbols_stage="$out-package/$name-symbols"
 mkdir -p "$symbols_stage"
-for dbg in "$ncs_debug" "$npas_debug" "$platform_debug" "$core_debug"; do
+for dbg in "$ncs_debug" "$npas_debug" "$ncp_debug" "$platform_debug" "$core_debug"; do
   [ -f "$dbg" ] && cp "$dbg" "$symbols_stage/"
 done
 printf '%s\n' "$version" > "$symbols_stage/version.txt"
@@ -200,6 +210,7 @@ if command -v dpkg-deb >/dev/null 2>&1; then
   cp -a "$out"/* "$deb_stage/usr/lib/optimax-ncp/"
   ln -s ../lib/optimax-ncp/bin/ncs "$deb_stage/usr/bin/ncs"
   ln -s ../lib/optimax-ncp/bin/npas "$deb_stage/usr/bin/npas"
+  ln -s ../lib/optimax-ncp/bin/ncp "$deb_stage/usr/bin/ncp"
   installed_kb=$(du -sk "$deb_stage/usr" | awk '{print $1}')
   cat > "$deb_stage/DEBIAN/control" <<EOF
 Package: optimax-ncp
@@ -210,9 +221,10 @@ Architecture: ${deb_arch}
 Installed-Size: ${installed_kb}
 Depends: libc6 (>= 2.31), libc6-dev, libstdc++6, libgcc-s1
 Maintainer: Optimax <support@optimax.dev>
-Description: Native Compiler Platform (ncs and npas) for Linux (${arch})
- Native C# (ncs) and Native Pascal (npas) ahead-of-time compilers with
- shared NativeCore runtime, LLVM 23.1.4 backend, and standard libraries.
+Description: Native Compiler Platform (ncs, npas, and ncp) for Linux (${arch})
+ Native C# (ncs), Native Pascal (npas), and unified mixed-language (ncp)
+ ahead-of-time compilers with shared NativeCore runtime, LLVM 23.1.4 backend,
+ and standard libraries.
 EOF
   chmod 0755 "$deb_stage/DEBIAN"
   chmod 0644 "$deb_stage/DEBIAN/control"
@@ -235,24 +247,27 @@ AutoReqProv: no
 Name: optimax-ncp
 Version: ${version}
 Release: 1
-Summary: Native Compiler Platform (ncs and npas) for Linux (${arch})
+Summary: Native Compiler Platform (ncs, npas, and ncp) for Linux (${arch})
 License: Proprietary
 Requires: glibc >= 2.31, glibc-devel, libstdc++, libgcc
 
 %description
-Native C# (ncs) and Native Pascal (npas) ahead-of-time compilers with
-shared NativeCore runtime, LLVM 23.1.4 backend, and standard libraries.
+Native C# (ncs), Native Pascal (npas), and unified mixed-language (ncp)
+ahead-of-time compilers with shared NativeCore runtime, LLVM 23.1.4 backend,
+and standard libraries.
 
 %install
 mkdir -p %{buildroot}/usr/lib/optimax-ncp %{buildroot}/usr/bin
 cp -a "${out}"/* %{buildroot}/usr/lib/optimax-ncp/
 ln -s ../lib/optimax-ncp/bin/ncs %{buildroot}/usr/bin/ncs
 ln -s ../lib/optimax-ncp/bin/npas %{buildroot}/usr/bin/npas
+ln -s ../lib/optimax-ncp/bin/ncp %{buildroot}/usr/bin/ncp
 
 %files
 /usr/lib/optimax-ncp
 /usr/bin/ncs
 /usr/bin/npas
+/usr/bin/ncp
 EOF
   rpmbuild --quiet --target "$rpm_arch" \
     --define "_topdir $rpm_top" \

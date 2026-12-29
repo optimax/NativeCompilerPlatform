@@ -79,6 +79,8 @@ npas Hello.dpr -o Hello.exe
 
 ```bash
 ncs --version
+npas --version
+ncp --version
 ncs hello.cs -o hello && ./hello
 ncs --platform macos-universal hello.cs -o hello-universal
 ```
@@ -90,6 +92,8 @@ Debian / Ubuntu (`.deb`):
 ```bash
 sudo dpkg -i ncp-dist-linux-x64-<version>.deb
 ncs --version
+npas --version
+ncp --version
 ```
 
 Fedora / RHEL / openSUSE (`.rpm`):
@@ -97,6 +101,8 @@ Fedora / RHEL / openSUSE (`.rpm`):
 ```bash
 sudo rpm -Uvh ncp-dist-linux-x64-<version>.rpm
 ncs --version
+npas --version
+ncp --version
 ```
 
 Relocatable archive (`.tar.gz`, no root required):

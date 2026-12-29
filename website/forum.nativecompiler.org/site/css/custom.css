@@ -10,9 +10,9 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --accent: #184476; --heading: #FFFFFF;
-    --background: #12171D; --surface: #1D252F; --text: #E5EAEF; --muted: #9FAAB8;
-    --border: #2C3643; --page: #12171D; --link: #9EC2E6; --link-hover: #FFFFFF;
+    --accent: #184476; --accent-text: #D8DEE6; --heading: #D4D8DD;
+    --background: #14191F; --surface: #1F2630; --text: #C8CDD3; --muted: #8E97A4;
+    --border: #2E3744; --page: #14191F; --link: #8BB6E0; --link-hover: #B5D2EE;
     --accent-deep: #225A98;
   }
 }
@@ -20,10 +20,12 @@
 body { font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif; }
 h1, h2.plain, h3, h4, h5, h6 { color: var(--heading); }
 main > h1 {
-  color: #FFFFFF; background: var(--accent);
+  color: var(--accent-text); background: var(--accent);
   padding: 0.55rem 0.9rem; margin: 0 0 0.75rem; border-radius: 6px;
 }
-main > h1 .tag { color: #FFFFFF; background: rgba(255, 255, 255, .18); }
+main > h1.ncp-home-intro-heading { font-size: 1.15rem; padding: 0.4rem 0.65rem; }
+section.category > h2 { font-size: 1.5rem; line-height: 1.25; padding: 0.55rem 0.9rem; color: var(--accent-text); }
+main > h1 .tag { color: var(--accent-text); background: rgba(255, 255, 255, .15); }
 a, nav.crumbs a { color: var(--link); }
 a:hover, nav.crumbs a:hover { color: var(--link-hover); }
 code, .body code { font-family: Consolas, "Cascadia Mono", Menlo, monospace; }
@@ -64,11 +66,46 @@ form.form > button:hover, form.form > .buttons > button:not(.secondary):hover, .
 button.primary:hover { background: var(--accent-deep); }
 button.secondary, form.form > .buttons > button.secondary { color: var(--heading); border-color: var(--accent); }
 @media (prefers-color-scheme: dark) {
-  button.secondary, form.form > .buttons > button.secondary { color: #FFFFFF; border-color: #DDE2E6; }
+  button.secondary, form.form > .buttons > button.secondary { color: #D4D8DD; border-color: #5A6676; }
 }
 
 form.form label > input, form.form label > select, form.form label > textarea, .inline-form input {
   color: var(--text); background: var(--page);
+}
+
+.ncp-pw-wrap { position: relative; display: flex; align-items: center; }
+.ncp-pw-wrap input {
+  width: 100%; box-sizing: border-box; font: inherit; font-weight: normal;
+  padding: 0.4rem 2.4rem 0.4rem 0.5rem; border: 1px solid var(--border); border-radius: 4px;
+  color: var(--text); background: var(--page);
+}
+.ncp-pw-wrap input::-ms-reveal, .ncp-pw-wrap input::-ms-clear { display: none; }
+.ncp-pw-toggle {
+  position: absolute; right: 0.25rem; top: 50%; transform: translateY(-50%);
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 1.9rem; height: 1.9rem; padding: 0; border: none; border-radius: 4px;
+  background: transparent; color: var(--muted); cursor: pointer;
+}
+.ncp-pw-toggle:hover, .ncp-pw-toggle:focus-visible { color: var(--heading); background: transparent; }
+
+.ncp-home-bar {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px;
+  margin: 0 0 1.15rem; padding: 14px 18px; background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+}
+.ncp-home-blurb { margin: 0; color: var(--muted); font-size: 0.95rem; flex: 1 1 320px; }
+.ncp-home-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.ncp-cta {
+  display: inline-flex; align-items: center; gap: 5px; padding: 8px 16px; border-radius: 8px;
+  border: 1px solid var(--accent); font-weight: 600; font-size: 0.93rem; text-decoration: none; line-height: 1.25;
+}
+.ncp-cta .ncp-btn-icon { flex: none; display: block; width: 16px; height: 16px; }
+.ncp-cta.primary { background: var(--accent); color: var(--accent-text); }
+.ncp-cta.primary:hover { background: var(--accent-deep); border-color: var(--accent-deep); color: var(--accent-text); }
+.ncp-cta.secondary { background: transparent; color: var(--heading); }
+.ncp-cta.secondary:hover { background: rgba(6, 35, 68, 0.08); color: var(--accent-deep); }
+@media (prefers-color-scheme: dark) {
+  .ncp-cta.secondary { border-color: #5A6676; color: #D4D8DD; }
+  .ncp-cta.secondary:hover { background: rgba(255, 255, 255, 0.08); border-color: #7A8798; color: #E2E6EC; }
 }
 
 footer.ncp {

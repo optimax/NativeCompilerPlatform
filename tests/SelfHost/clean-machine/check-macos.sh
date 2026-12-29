@@ -29,7 +29,7 @@ export NATIVE_COMPILER_CORE="$BUILD/no-core"
 fails=0
 checks=0
 
-for d in libNativeCore.dylib libNativeCompiler.Platform.dylib libLLVM.dylib; do
+for d in ncs npas ncp libNativeCore.dylib libNativeCompiler.Platform.dylib libLLVM.dylib; do
   checks=$((checks + 1))
   if [ -f "$HERE/bin/$d" ]; then
     echo "ok: shared-platform binary bin/$d present" >> "$RESULTS/summary.txt"
@@ -96,6 +96,47 @@ for p in "$HERE"/programs/pascal/*.dpr; do
 done
 
 checks=$((checks + 1))
+if "$HERE/bin/ncp" --version > "$RESULTS/ncp-version.txt" 2>&1 && grep -q "Native Compiler Platform" "$RESULTS/ncp-version.txt"; then
+  echo "ok: ncp --version" >> "$RESULTS/summary.txt"
+else
+  fails=$((fails + 1))
+  echo "FAILED: ncp --version, see ncp-version.txt" >> "$RESULTS/summary.txt"
+fi
+
+checks=$((checks + 1))
+mkdir -p "$BUILD/ncp-mixed"
+cat > "$BUILD/ncp-mixed/PasLib.pas" <<'EOF'
+unit PasLib;
+interface
+function AddAndScale(A, B: Integer): Integer;
+implementation
+function AddAndScale(A, B: Integer): Integer;
+begin
+  Result := (A + B) * 3;
+end;
+end.
+EOF
+cat > "$BUILD/ncp-mixed/UsePas.cs" <<'EOF'
+using System;
+class Program
+{
+    static int Main()
+    {
+        int r = PasLib.Unit.AddAndScale(5, 9);
+        Console.WriteLine("ACROSS=" + r);
+        return r == 42 ? 0 : 1;
+    }
+}
+EOF
+if "$HERE/bin/ncp" "$BUILD/ncp-mixed/UsePas.cs" "$BUILD/ncp-mixed/PasLib.pas" -O2 -o "$BUILD/ncp-mixed/usepas" > "$RESULTS/ncp-mixed-build.txt" 2>&1 \
+   && [ "$("$BUILD/ncp-mixed/usepas")" = "ACROSS=42" ]; then
+  echo "ok: ncp mixed C# + Pascal build (ACROSS=42)" >> "$RESULTS/summary.txt"
+else
+  fails=$((fails + 1))
+  echo "FAILED: ncp mixed C# + Pascal build, see ncp-mixed-build.txt" >> "$RESULTS/summary.txt"
+fi
+
+checks=$((checks + 1))
 mkdir -p "$BUILD/refused"
 set +e
 "$HERE/bin/ncs" "$HERE/programs/words.cs" -d OTHER -o "$BUILD/refused/words" > "$RESULTS/refused-build.txt" 2>&1
@@ -109,7 +150,7 @@ else
 fi
 
 if [ "$fails" -eq 0 ]; then
-  verdict="PASS: all $checks checks of this macOS layout's ncs and npas passed"
+  verdict="PASS: all $checks checks of this macOS layout's ncs, npas and ncp passed"
 else
   verdict="FAIL: $fails of $checks checks failed"
 fi

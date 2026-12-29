@@ -20,16 +20,18 @@
 set -euo pipefail
 
 root=$(cd "$(dirname "$0")/../.." && pwd)
-out=${1:?usage: layout-macos.sh OUT [NCS [NPAS]]}
+out=${1:?usage: layout-macos.sh OUT [NCS [NPAS [NCP]]]}
 ncs=${2:-$root/tests/SelfHost/bin/Release/net10.0/work/ncs}
 npas=${3:-$root/tests/PascalNative/bin/Release/net10.0/work/npas}
 work=$(dirname "$ncs")
+ncp=${4:-$work/ncp}
 npas_work=$(dirname "$npas")
 
 core_dylib=$work/libNativeCore.dylib
 platform_dylib=$work/libNativeCompiler.Platform.dylib
 ncs_dsym=${ncs}.dSYM
 npas_dsym=${npas}.dSYM
+ncp_dsym=${ncp}.dSYM
 core_dsym=${core_dylib}.dSYM
 platform_dsym=${platform_dylib}.dSYM
 
@@ -47,7 +49,7 @@ llvm_dylib="$llvm_lib/libLLVM.dylib"
 
 units=$root/src/frontends/pascal/NativePascal.Helpers/Units
 
-for req in "$ncs" "$npas" "$core_dylib" "$platform_dylib" "$llvm_dylib"; do
+for req in "$ncs" "$npas" "$ncp" "$core_dylib" "$platform_dylib" "$llvm_dylib"; do
   [ -f "$req" ] || { echo "missing required macOS binary: $req" >&2; exit 1; }
 done
 if ! cmp -s "$core_dylib" "$npas_work/libNativeCore.dylib" || ! cmp -s "$platform_dylib" "$npas_work/libNativeCompiler.Platform.dylib"; then
@@ -69,7 +71,8 @@ mkdir -p "$out/bin/rtl" "$out/bin/runtime-pack" "$out/toolchains/LLVM-23.1.4/bin
 
 cp "$ncs" "$out/bin/ncs"
 cp "$npas" "$out/bin/npas"
-chmod +x "$out/bin/ncs" "$out/bin/npas"
+cp "$ncp" "$out/bin/ncp"
+chmod +x "$out/bin/ncs" "$out/bin/npas" "$out/bin/ncp"
 cp "$core_dylib" "$out/bin/libNativeCore.dylib"
 cp "$platform_dylib" "$out/bin/libNativeCompiler.Platform.dylib"
 cp "$llvm_dylib" "$out/bin/libLLVM.dylib"
@@ -100,12 +103,17 @@ core_deps=$(dylibs_of "$out/bin/libNativeCore.dylib")
 plat_deps=$(dylibs_of "$out/bin/libNativeCompiler.Platform.dylib")
 ncs_deps=$(dylibs_of "$out/bin/ncs")
 npas_deps=$(dylibs_of "$out/bin/npas")
+ncp_deps=$(dylibs_of "$out/bin/ncp")
 
 if echo "$core_deps" | grep -qi 'libLLVM'; then echo "unexpected libLLVM dependency in libNativeCore.dylib" >&2; exit 1; fi
 echo "$plat_deps" | grep -qi 'libNativeCore\.dylib' || { echo "libNativeCompiler.Platform.dylib missing libNativeCore.dylib" >&2; exit 1; }
 echo "$plat_deps" | grep -qi 'libLLVM' || { echo "libNativeCompiler.Platform.dylib missing libLLVM" >&2; exit 1; }
-for bin_name in ncs npas; do
-  deps=$([ "$bin_name" = "ncs" ] && printf '%s\n' "$ncs_deps" || printf '%s\n' "$npas_deps")
+for bin_name in ncs npas ncp; do
+  case "$bin_name" in
+    ncs) deps="$ncs_deps" ;;
+    npas) deps="$npas_deps" ;;
+    ncp) deps="$ncp_deps" ;;
+  esac
   echo "$deps" | grep -qi 'libNativeCompiler\.Platform\.dylib' || { echo "$bin_name missing libNativeCompiler.Platform.dylib" >&2; exit 1; }
   echo "$deps" | grep -qi 'libNativeCore\.dylib' || { echo "$bin_name missing libNativeCore.dylib" >&2; exit 1; }
   if echo "$deps" | grep -qi 'libLLVM'; then echo "$bin_name must not link libLLVM directly" >&2; exit 1; fi
@@ -118,7 +126,7 @@ if [ "$(uname -s)" = "Darwin" ] && [ -n "${NCP_APPLE_SIGN_IDENTITY:-}" ]; then
     codesign --verify --strict "$1"
   }
   for macho in "$out/bin/libLLVM.dylib" "$out/bin/libNativeCore.dylib" "$out/bin/libNativeCompiler.Platform.dylib" \
-      "$out/bin/ncs" "$out/bin/npas" "$out/toolchains/LLVM-23.1.4/lib/libLLVM.dylib" \
+      "$out/bin/ncs" "$out/bin/npas" "$out/bin/ncp" "$out/toolchains/LLVM-23.1.4/lib/libLLVM.dylib" \
       "$out/toolchains/LLVM-23.1.4/bin/ld64.lld" "$out/toolchains/LLVM-23.1.4/bin/llvm-lipo" \
       "$out/toolchains/LLVM-23.1.4/bin/dsymutil" "$out/toolchains/LLVM-23.1.4/bin/llvm-objdump"; do
     sign_macho "$macho"
@@ -144,7 +152,7 @@ tar -czf "$out-package/$name.tar.gz" -C "$parent" "$name"
 # Symbols archive (.dSYM bundles kept out of the distribution tarball and .pkg installer).
 symbols_stage="$out-package/$name-symbols"
 mkdir -p "$symbols_stage"
-for dsym in "$ncs_dsym" "$npas_dsym" "$platform_dsym" "$core_dsym"; do
+for dsym in "$ncs_dsym" "$npas_dsym" "$ncp_dsym" "$platform_dsym" "$core_dsym"; do
   [ -d "$dsym" ] && cp -r "$dsym" "$symbols_stage/"
 done
 printf '%s\n' "$version" > "$symbols_stage/version.txt"

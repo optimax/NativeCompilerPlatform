@@ -103,13 +103,15 @@ public static class PlatformTool
         }
         if (line.Version)
         {
-            Console.WriteLine(Tool.Version(name, displayName));
+            if (!line.NoBanner) Console.WriteLine(Tool.Version(name, displayName));
             return 0;
         }
         if (line.ShowNlib is { } shown)
             return Tool.ShowNlib(shown, name, (reader, output) =>
             {
-                foreach (var language in languages) language.Tool.View(reader, output);
+                foreach (var language in languages)
+                    if (language.Tool is IExternalBuildTool external) external.ViewNlib(shown, reader, output);
+                    else language.Tool.View(reader, output);
             });
         foreach (var language in languages)
             if (language.Tool.Command(line) is { } exit) return exit;
@@ -246,7 +248,7 @@ public static class PlatformTool
             catch (Exception e) when (e is IOException or UnauthorizedAccessException) { }
         }
 
-        Console.WriteLine(Tool.Version(name, displayName));
+        if (!line.NoBanner) Console.WriteLine(Tool.Version(name, displayName));
         var libraryEntries = classified.Where(c => !ReferenceEquals(c.Language, targetEntry.Language)).ToList();
         var tempDir = Path.Combine(Path.GetTempPath(), "ncp-" + Guid.NewGuid().ToString("N"));
         Directory.CreateDirectory(tempDir);

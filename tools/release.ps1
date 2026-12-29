@@ -67,7 +67,7 @@ elseif (-not [IO.Path]::IsPathRooted($InstallersDir)) { $InstallersDir = Join-Pa
 
 if ($PublishDir -eq '') {
     if ($env:NCP_PUBLISH_DIR) { $PublishDir = $env:NCP_PUBLISH_DIR }
-    else { $PublishDir = 'C:\Programs\Optimax\Installers\NativeCompiler' }
+    else { $PublishDir = 'X:\My Drive\Software\DevTools' }
 }
 if ($PublishDir -ine 'none' -and -not [IO.Path]::IsPathRooted($PublishDir)) {
     $PublishDir = Join-Path $root $PublishDir
@@ -274,7 +274,7 @@ if ($needMac) {
         # is the host arm64 dylib; layout-macos.sh substitutes LLVM-23.1.4-x64 and check.sh verifies live under Rosetta 2.
         $remoteLines += @(
             'echo "=== [macos-x64] Building & packaging ==="',
-            'dotnet run -c Release --no-build --project tests/SelfHost -- --platform macos-x64 || test -f "$HOME/DevTools/tests/SelfHost/bin/Release/net10.0/work/ncs"',
+            'dotnet run -c Release --no-build --project tests/SelfHost -- --platform macos-x64 || (test -f "$HOME/DevTools/tests/SelfHost/bin/Release/net10.0/work/ncs" && test -f "$HOME/DevTools/tests/SelfHost/bin/Release/net10.0/work/ncp")',
             'dotnet run -c Release --no-build --project tests/PascalNative -- --platform macos-x64 --platform-dir "$PDIR" || test -f "$HOME/DevTools/tests/PascalNative/bin/Release/net10.0/work/npas"',
             "NATIVE_COMPILER_LLVM=`"`$HOME/DevTools/toolchains/LLVM-23.1.4-x64`" NCP_VERSION='$Version' bash tests/SelfHost/layout-macos.sh `"`$HOME/DevTools/artifacts/ncp-dist-macos-x64`""
         )
@@ -323,8 +323,10 @@ $hashLines = foreach ($f in $allInstallers) {
 $sumsPath = Join-Path $InstallersDir 'SHA256SUMS.txt'
 [IO.File]::WriteAllText($sumsPath, ($hashLines -join "`n") + "`n", (New-Object System.Text.UTF8Encoding($false)))
 
+$sha256sum = Join-Path $env:ProgramFiles 'Git\usr\bin\sha256sum.exe'
 Invoke-Checked "Verifying SHA256SUMS.txt in $InstallersDir..." {
-    & $bash -c "set -e; cd `$(cygpath -u '$InstallersDir'); sha256sum -c SHA256SUMS.txt"
+    Push-Location $InstallersDir
+    try { & $sha256sum -c SHA256SUMS.txt } finally { Pop-Location }
 }
 
 if ($PublishDir -ine 'none' -and ($PublishDir.TrimEnd('\') -ine $InstallersDir.TrimEnd('\'))) {
@@ -335,7 +337,8 @@ if ($PublishDir -ine 'none' -and ($PublishDir.TrimEnd('\') -ine $InstallersDir.T
     }
     Copy-Item $sumsPath (Join-Path $PublishDir 'SHA256SUMS.txt') -Force
     Invoke-Checked "Verifying SHA256SUMS.txt in $PublishDir..." {
-        & $bash -c "set -e; cd `$(cygpath -u '$PublishDir'); sha256sum -c SHA256SUMS.txt"
+        Push-Location $PublishDir
+        try { & $sha256sum -c SHA256SUMS.txt } finally { Pop-Location }
     }
 }
 

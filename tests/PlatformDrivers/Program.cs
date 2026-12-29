@@ -5459,5 +5459,112 @@ if (OperatingSystem.IsWindows())
     }
 }
 
+// ---------------------------------------------------------------------------
+// NativeNcp thin sibling-process dispatcher checks (Option A)
+// ---------------------------------------------------------------------------
+{
+    var sibWork = Directory.CreateDirectory(Path.Combine(work, "native-ncp")).FullName;
+    var sibBin = Directory.CreateDirectory(Path.Combine(sibWork, "bin")).FullName;
+    var stage0NcsDir = Path.Combine(root.FullName, "src", "frontends", "csharp", "NativeCSharp.Compiler", "bin", config, "net10.0");
+    var stage0NpasDir = Path.Combine(root.FullName, "src", "frontends", "pascal", "NativePascal.Compiler", "bin", config, "net10.0");
+    static void CopyTree(string from, string to)
+    {
+        foreach (var file in Directory.EnumerateFiles(from, "*", SearchOption.AllDirectories))
+        {
+            var dst = Path.Combine(to, Path.GetRelativePath(from, file));
+            Directory.CreateDirectory(Path.GetDirectoryName(dst)!);
+            File.Copy(file, dst, overwrite: true);
+        }
+    }
+    CopyTree(stage0NcsDir, sibBin);
+    CopyTree(stage0NpasDir, sibBin);
+
+    (int Exit, string Output, string Error) RunNativeNcp(params string[] args)
+    {
+        var (output, error) = (Console.Out, Console.Error);
+        var (captured, failedOut) = (new StringWriter(), new StringWriter());
+        Console.SetOut(captured);
+        Console.SetError(failedOut);
+        try { return (NativeNcp.Run(args, sibBin), captured.ToString(), failedOut.ToString()); }
+        finally
+        {
+            Console.SetOut(output);
+            Console.SetError(error);
+        }
+    }
+
+    var nVer = RunNativeNcp("--version");
+    Check(nVer.Exit == 0 && nVer.Output.Trim() == Tool.Version("ncp", "Native Compiler Platform") && nVer.Error.Length == 0,
+        $"NativeNcp --version matches ncp --version: exit {nVer.Exit}, out '{nVer.Output.Trim()}'");
+    var nHelp = RunNativeNcp("--help");
+    var sHelp = RunNcp("--help");
+    Check(nHelp.Exit == 0 && nHelp.Output == sHelp.Output,
+        $"NativeNcp --help matches Stage 0 ncp --help identically: exit {nHelp.Exit}");
+
+    // Mixed C# program + Pascal unit via NativeNcp sibling dispatch.
+    var mixCsExe = Path.Combine(sibWork, "MixCs.exe");
+    var mixCs = RunNativeNcp(csAppSrc, geoSrc, "--rtl", npasRtl, "--core", coreNlib, "-O2", "-o", mixCsExe);
+    var ncpBanner = Tool.Version("ncp", "Native Compiler Platform");
+    int b1 = mixCs.Output.IndexOf(ncpBanner, StringComparison.Ordinal);
+    int b2 = b1 >= 0 ? mixCs.Output.IndexOf(ncpBanner, b1 + ncpBanner.Length, StringComparison.Ordinal) : -1;
+    Check(mixCs.Exit == 0 && File.Exists(mixCsExe) && b1 == 0 && b2 < 0
+        && !mixCs.Output.Contains("Native C# Compiler", StringComparison.Ordinal)
+        && !mixCs.Output.Contains("Native Pascal Compiler", StringComparison.Ordinal),
+        $"NativeNcp mixed C# + Pascal prints single ncp banner and builds exe: exit {mixCs.Exit}, out '{mixCs.Output.Trim()}'");
+    if (mixCs.Exit == 0 && File.Exists(mixCsExe))
+    {
+        var run = RunExe(mixCsExe);
+        Check(run.Exit == 7 && run.Output == expectedCsOutput,
+            $"NativeNcp mixed C# + Pascal output and exit code: exit {run.Exit}, out '{run.Output}'");
+    }
+
+    // Mixed Pascal program + C# library + positional GeoUnit.nlib via NativeNcp.
+    var mixPasExe = Path.Combine(sibWork, "MixPas.exe");
+    var mixPas = RunNativeNcp(pasAppSrc, calcSrc, geoNlib, "--rtl", npasRtl, "--core", coreNlib, "-O2", "-o", mixPasExe);
+    Check(mixPas.Exit == 0 && File.Exists(mixPasExe),
+        $"NativeNcp mixed Pascal + C# library builds exe: exit {mixPas.Exit}, out '{mixPas.Output.Trim()}'");
+    if (mixPas.Exit == 0 && File.Exists(mixPasExe))
+    {
+        var run = RunExe(mixPasExe);
+        Check(run.Exit == 9 && run.Output == expectedPasOutput,
+            $"NativeNcp mixed Pascal + C# library output and exit code: exit {run.Exit}, out '{run.Output}'");
+    }
+
+    // Multi-unit Pascal dependency ordering via npas --classify-sources.
+    var ordDir = Directory.CreateDirectory(Path.Combine(sibWork, "ord")).FullName;
+    var baseU = Path.Combine(ordDir, "BaseUnit.pas");
+    var topU = Path.Combine(ordDir, "TopUnit.pas");
+    var csM = Path.Combine(ordDir, "OrdMain.cs");
+    File.WriteAllText(baseU, "unit BaseUnit; interface function BaseVal: Integer; implementation function BaseVal: Integer; begin Result := 11; end; end.");
+    File.WriteAllText(topU, "unit TopUnit; interface uses BaseUnit; function Combined(X: Integer): Integer; implementation function Combined(X: Integer): Integer; begin Result := BaseVal + X; end; end.");
+    File.WriteAllText(csM, "using System; using TopUnit; static class Program { static int Main() { Console.WriteLine(\"combined=\" + Unit.Combined(31)); return 0; } }");
+    var ordBuilt = RunNativeNcp(topU, baseU, csM, "--rtl", npasRtl, "--core", coreNlib, "-O2");
+    var ordExe = Path.Combine(ordDir, "OrdMain.exe");
+    Check(ordBuilt.Exit == 0 && File.Exists(ordExe),
+        $"NativeNcp orders dependent Pascal units via npas --classify-sources: exit {ordBuilt.Exit}, out '{ordBuilt.Output.Trim()}'");
+    if (ordBuilt.Exit == 0 && File.Exists(ordExe))
+    {
+        var run = RunExe(ordExe);
+        Check(run.Exit == 0 && run.Output == "combined=42\n", $"NativeNcp multi-unit output: exit {run.Exit}, out '{run.Output}'");
+    }
+
+    // Positional .nlib-only link runs in-process without spawning siblings; --show-nlib prints both views.
+    var nlibExe = Path.Combine(sibWork, "PosNlib.exe");
+    var nlibLink = RunNativeNcp(coreMathNlib, coreNlib, systemNlib, geoNlib, csAppNlib, "-O2", "-o", nlibExe);
+    Check(nlibLink.Exit == 0 && File.Exists(nlibExe),
+        $"NativeNcp positional .nlib-only link succeeds: exit {nlibLink.Exit}, out '{nlibLink.Output.Trim()}'");
+    var showCsN = RunNativeNcp("--show-nlib", csAppNlib);
+    var showPasN = RunNativeNcp("--show-nlib", geoNlib);
+    Check(showCsN.Exit == 0 && showCsN.Output.Contains("native-csharp", StringComparison.Ordinal) && showCsN.Output.Contains("a program", StringComparison.Ordinal),
+        $"NativeNcp --show-nlib shows C# program .nlib: exit {showCsN.Exit}");
+    Check(showPasN.Exit == 0 && showPasN.Output.Contains("native-pascal", StringComparison.Ordinal) && showPasN.Output.Contains("unit GeoUnit", StringComparison.Ordinal),
+        $"NativeNcp --show-nlib shows Pascal unit .nlib: exit {showPasN.Exit}");
+
+    // Refusals: duplicate entry points and unknown extension.
+    var dupEntry = RunNativeNcp(pasAppSrc, csAppSrc, geoNlib, "--rtl", npasRtl, "--core", coreNlib, "-o", Path.Combine(sibWork, "Dup.exe"));
+    Check(dupEntry.Exit == 1 && dupEntry.Output.Contains("NCP1005", StringComparison.Ordinal) && dupEntry.Output.Contains("more than one entry point", StringComparison.Ordinal),
+        $"NativeNcp refuses duplicate entry points with NCP1005: exit {dupEntry.Exit}, out '{dupEntry.Output.Trim()}'");
+}
+
 Console.WriteLine($"PlatformDrivers: {passed} passed, {failed} failed.");
 return failed == 0 ? 0 : 1;

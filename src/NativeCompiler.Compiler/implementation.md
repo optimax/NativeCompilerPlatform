@@ -17,6 +17,12 @@
 - **Unsupported mixed targets:** `--emit-nlib`, `--target library`, and language-specific emit options (`--emit-module`) are refused on mixed-language sources with `NCP1011`.
 - **Runtime folder forwarding:** `--rtl` (as module `NativePascal`) and `--core`'s folder are forwarded between language steps via `IMixedLanguageTool.CrossLanguageLibraryFolders` so mixed builds resolve RTL and core `.nlib` dependencies automatically.
 
+## Native Distribution Architecture (Option A, approved 2026-12-29)
+
+- **Thin native dispatcher (`NativeNcp.cs`):** native `ncp` (built by `tests\SelfHost` alongside thin `ncs` against the shared `NativeCompiler.Platform` and `NativeCore` libraries) links neither Roslyn nor Aster and imports neither `LLVM-C` nor any C runtime. It reuses `PlatformTool.Main` for CLI parsing, `--help`, `--version`, `.nlib`-only linking, and mixed-source orchestration, while implementing `IExternalBuildTool` (`src\core\NativeCompiler.Platform\Tool.cs`) to dispatch C# and Pascal compilation steps to sibling `ncs` and `npas` binaries beside `ncp` (passing internal `--no-banner` so the `ncp` identification banner prints once).
+- **Exact Pascal queries without linking Aster:** `PascalSiblingTool` invokes sibling `npas --classify-sources` (using Aster for exact `program`/`library`/`unit` classification and topological `uses` ordering under `-D`/`-I`) and `npas --show-nlib-view` (for Pascal's generated C#-to-Pascal view during `--show-nlib`).
+- **`NativeCore.nlib` compiler-identity preservation:** because sibling `ncs` executes all C# steps, `NativeCoreLibrary.CompilerIdentity` matches `bin\NativeCore.nlib`, `bin\CoreMath.nlib`, and `bin\win-x86\NativeCore.nlib` untouched on clean machines (`NC0003` stays strict) without duplicating frontends (~6.6 MB native `ncp.exe` vs ~130 MB monolithic).
+
 ## Build
 
-`dotnet build DevTools.slnx -c Release` builds `ncp.exe` and runs `ncp.exe --build-rtl --rtl "$(OutDir)rtl"` incrementally so `rtl\*.nlib` sit beside `ncp.exe`.
+`dotnet build DevTools.slnx -c Release` builds Stage 0 `ncp.exe` and copies `rtl\*.nlib` from `NativePascal.Compiler`. `tests\SelfHost` compiles thin native `ncp` (`NativeNcp.cs` + synthetic `ncp-entry.g.cs`) for all six host targets (`win-x64`, `win-arm64`, `linux-x64`, `linux-arm64`, `macos-arm64`, `macos-x64`), checks import isolation and Stage 2/3 reproducibility, and `layout.sh`, `layout-linux.sh`, and `layout-macos.sh` package `ncp` into `bin/` (with `/usr/bin/ncp` symlinks in `.deb`/`.rpm` and symbols in `-symbols.*`).

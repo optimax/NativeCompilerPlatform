@@ -147,8 +147,8 @@ public sealed class PascalTool : ILanguageTool, IMixedLanguageTool
     // --reference's libraries whose files do not end in .nlib, which the platform leaves to the language (the driver draft's
     // question 3, the user's answer): npas's --reference takes any file as a unit's .nlib, as it did before.
     readonly List<LibraryReference> references = new List<LibraryReference>();
-    string? outputFolder, rtl, sharedCore;
-    bool rtlSources, buildRtl, pastUnitErrors;
+    string? outputFolder, rtl, sharedCore, showNlibView;
+    bool rtlSources, buildRtl, pastUnitErrors, classifySources;
     // What Prepare read for the build's frontend: the modules the libraries are from, by their full paths.
     Dictionary<string, string> moduleNames = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
 
@@ -180,6 +180,9 @@ public sealed class PascalTool : ILanguageTool, IMixedLanguageTool
             // Past a used unit's errors, its F2063 reported, where dcc64 stops (TO-DO-PAS "Native Pascal: A Switch to Compile On
             // Past a Used Unit's Errors"): tools\VclCompile's report of every unit's errors.
             case "--past-unit-errors": pastUnitErrors = true; return true;
+            // Internal queries used by the thin native ncp dispatcher (sibling-process mode).
+            case "--classify-sources": classifySources = true; return true;
+            case "--show-nlib-view": showNlibView = value(); return true;
             // Delphi's form, the value joined to the option: -Uunits;lib, -Iinclude, -Rres, -DDEBUG, -Ebin.
             case ['-', 'D', _, ..]: defines.AddRange(Tool.Split(argument[2..])); return true;
             case ['-', 'U', _, ..]: unitPaths.AddRange(Folders(argument[2..])); return true;
@@ -199,6 +202,27 @@ public sealed class PascalTool : ILanguageTool, IMixedLanguageTool
     {
         commandLine.Defines.AddRange(defines);
         commandLine.Libraries.AddRange(references);
+        if (classifySources)
+        {
+            var classified = ClassifySources(commandLine.Sources, commandLine.Defines);
+            Console.WriteLine("role=" + classified.Role);
+            if (classified.Conflict is { } conflict) Console.WriteLine("conflict=" + conflict);
+            foreach (var src in classified.OrderedSources) Console.WriteLine("source=" + src);
+            return 0;
+        }
+        if (showNlibView is not null)
+        {
+            try
+            {
+                using var reader = NlibReader.Open(showNlibView);
+                View(reader, Console.Out);
+                return 0;
+            }
+            catch (Exception e) when (e is NlibException or IOException or UnauthorizedAccessException or InvalidDataException)
+            {
+                return Tool.Error(this, e.Message);
+            }
+        }
         return buildRtl ? Npas.BuildRuntimeLibrary(rtl, [.. Tool.LibraryFolders(commandLine, this).Select(f => f.Path)], commandLine.PlatformTarget ?? TargetDescription.HostDefault) : null;
     }
 

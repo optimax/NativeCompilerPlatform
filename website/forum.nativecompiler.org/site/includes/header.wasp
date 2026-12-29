@@ -1,5 +1,5 @@
 <header class="site ncp-top" data-path="<%= request.path %>">
-  <style>header.ncp-top nav .ncp-nav-icon{flex:none;display:block;width:16px;height:16px}header.ncp-top nav a,header.ncp-top nav button.link{display:inline-flex;align-items:center;gap:4px}</style>
+  <style>header.ncp-top nav .ncp-nav-icon{flex:none;display:block;width:16px;height:16px}header.ncp-top nav a,header.ncp-top nav button.link{display:inline-flex;align-items:center;gap:4px}.ncp-pw-wrap{position:relative;display:flex;align-items:center}.ncp-pw-wrap input{width:100%;box-sizing:border-box;font:inherit;font-weight:normal;padding:.4rem 2.4rem .4rem .5rem;border:1px solid var(--border);border-radius:4px;color:var(--text);background:var(--page)}.ncp-pw-wrap input::-ms-reveal,.ncp-pw-wrap input::-ms-clear{display:none}.ncp-pw-toggle{position:absolute;right:.25rem;top:50%;transform:translateY(-50%);display:inline-flex;align-items:center;justify-content:center;width:1.9rem;height:1.9rem;padding:0;border:none;border-radius:4px;background:transparent;color:var(--muted);cursor:pointer}.ncp-pw-toggle:hover,.ncp-pw-toggle:focus-visible{color:var(--heading);background:transparent}.ncp-home-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;margin:0 0 1.15rem;padding:14px 18px;background:var(--surface);border:1px solid var(--border);border-radius:10px}.ncp-home-blurb{margin:0;color:var(--muted);font-size:.95rem;flex:1 1 320px}.ncp-home-actions{display:flex;flex-wrap:wrap;gap:10px}.ncp-cta{display:inline-flex;align-items:center;gap:5px;padding:8px 16px;border-radius:8px;border:1px solid var(--accent);font-weight:600;font-size:.93rem;text-decoration:none;line-height:1.25}.ncp-cta .ncp-btn-icon{flex:none;display:block;width:16px;height:16px}.ncp-cta.primary{background:var(--accent);color:var(--accent-text)}.ncp-cta.primary:hover{background:var(--accent-deep);border-color:var(--accent-deep);color:var(--accent-text)}.ncp-cta.secondary{background:transparent;color:var(--heading)}.ncp-cta.secondary:hover{background:rgba(6,35,68,.08);color:var(--accent-deep)}main>h1.ncp-home-intro-heading{font-size:1.15rem;padding:.4rem .65rem}section.category>h2{font-size:1.5rem;line-height:1.25;padding:.55rem .9rem;color:var(--accent-text)}@media(prefers-color-scheme:dark){:root{--accent:#184476;--accent-text:#D8DEE6;--heading:#D4D8DD;--background:#14191F;--surface:#1F2630;--text:#C8CDD3;--muted:#8E97A4;--border:#2E3744;--page:#14191F;--link:#8BB6E0;--link-hover:#B5D2EE}main>h1,section.category>h2{color:#D8DEE6}.ncp-cta.secondary,button.secondary,form.form>.buttons>button.secondary{border-color:#5A6676;color:#D4D8DD}.ncp-cta.secondary:hover{background:rgba(255,255,255,.08);border-color:#7A8798;color:#E2E6EC}}</style>
   <div class="ncp-top-row">
     <a class="ncp-brand" href="https://nativecompiler.org/">
       <picture>
@@ -8,9 +8,10 @@
       </picture>
     </a>
     <nav aria-label="Forum navigation">
-      <a class="ncp-home-link" href="https://nativecompiler.org/" title="Native Compiler Platform Home">
+<% var onForumHome = request.path == "/" || request.path == "" || request.path == "/index"; %>
+      <a class="ncp-home-link" href="<%= onForumHome ? "https://nativecompiler.org/" : "/" %>" title="<%= onForumHome ? "Native Compiler Platform Home" : "Native Compiler Platform Forum Home" %>">
         <svg class="ncp-nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M11.47 2.72a.75.75 0 0 1 1.06 0l8.72 8.22a.75.75 0 0 1-.51 1.31H19v7.75a1 1 0 0 1-1 1h-4v-6h-4v6H6a1 1 0 0 1-1-1v-7.75H3.26a.75.75 0 0 1-.51-1.31l8.72-8.22Z"/></svg>
-        <span>NCP Home</span>
+        <span><%= onForumHome ? "NCP Home" : "Forum Home" %></span>
       </a>
       <a href="/search">
         <svg class="ncp-nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M10.5 3a7.5 7.5 0 1 0 4.55 13.46l4.24 4.25a1 1 0 0 0 1.42-1.42l-4.25-4.24A7.5 7.5 0 0 0 10.5 3Zm-4.5 7.5a4.5 4.5 0 1 1 9 0 4.5 4.5 0 0 1-9 0Z"/></svg>
@@ -38,10 +39,6 @@
         <span><%= site.t("nav.signUp") %></span>
       </a>
 <% } else { %>
-      <a href="/members">
-        <svg class="ncp-nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M9 5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Zm7 1.5a3 3 0 1 0 0 6 3 3 0 0 0 0-6ZM2.5 18.5c0-2.76 2.91-4.5 6.5-4.5s6.5 1.74 6.5 4.5V20a1 1 0 0 1-1 1h-11a1 1 0 0 1-1-1v-1.5Zm14-4.2c2.77.27 5 1.78 5 4.2V20a1 1 0 0 1-1 1h-3.2a2.5 2.5 0 0 0 .2-1v-1.5c0-1.69-.55-3.13-1.45-4.2h.45Z"/></svg>
-        <span><%= site.t("nav.members") %></span>
-      </a>
       <a href="/messages">
         <svg class="ncp-nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M4 5a2 2 0 0 0-2 2v.4l10 6.25L22 7.4V7a2 2 0 0 0-2-2H4Zm18 4.76-9.47 5.92a1 1 0 0 1-1.06 0L2 9.76V17a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9.76Z"/></svg>
         <span><%= site.unread == 0 ? site.t("nav.messages") : site.f("nav.messagesNew", { count: site.unread }) %></span>

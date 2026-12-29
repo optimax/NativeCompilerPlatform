@@ -6,4 +6,4 @@
     <p><%= site.t("forum.poweredBy") %></p>
   </div>
 </footer>
-<script type="module" src="/js/ncp.js"></script>
+<script type="module" src="/js/ncp.js?v=2"></script>

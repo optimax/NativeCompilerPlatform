@@ -33,7 +33,7 @@ set "NATIVE_COMPILER_CORE=%BUILD%\no-core"
 if exist "%ProgramFiles%\dotnet\dotnet.exe" (>> "%RESULTS%\machine.txt" echo .NET: %ProgramFiles%\dotnet\dotnet.exe is there) else (>> "%RESULTS%\machine.txt" echo .NET: none in %ProgramFiles%\dotnet)
 set fails=0
 set checks=0
-for %%d in (NativeCore.dll NativeCompiler.Platform.dll LLVM-C.dll shared\NativeCore.dll shared\NativeCore.nlib) do (
+for %%d in (ncs.exe npas.exe ncp.exe NativeCore.dll NativeCompiler.Platform.dll LLVM-C.dll shared\NativeCore.dll shared\NativeCore.nlib) do (
   set /a checks+=1
   if exist "%HERE%bin\%%d" (
     >> "%RESULTS%\summary.txt" echo ok: binary bin\%%d present
@@ -140,6 +140,66 @@ if exist "%HERE%bin\win-x86\NativeCore.nlib" (
   )
 )
 set /a checks+=1
+"%HERE%bin\ncp.exe" --version > "%RESULTS%\ncp-version.txt" 2>&1
+if errorlevel 1 (
+  set /a fails+=1
+  >> "%RESULTS%\summary.txt" echo FAILED: ncp --version failed, see ncp-version.txt
+) else (
+  findstr /c:"Native Compiler Platform" "%RESULTS%\ncp-version.txt" > nul
+  if errorlevel 1 (
+    set /a fails+=1
+    >> "%RESULTS%\summary.txt" echo FAILED: ncp --version output unexpected, see ncp-version.txt
+  ) else (
+    >> "%RESULTS%\summary.txt" echo ok: ncp --version
+  )
+)
+mkdir "%BUILD%\ncp-mixed"
+> "%BUILD%\ncp-mixed\PasLib.pas" (
+  echo unit PasLib;
+  echo interface
+  echo function AddAndScale(A, B: Integer^): Integer;
+  echo implementation
+  echo function AddAndScale(A, B: Integer^): Integer;
+  echo begin
+  echo   Result := (A + B^) * 3;
+  echo end;
+  echo end.
+)
+> "%BUILD%\ncp-mixed\UsePas.cs" (
+  echo using System;
+  echo class Program {
+  echo     static int Main(^) {
+  echo         int r = PasLib.Unit.AddAndScale(5, 9^);
+  echo         Console.WriteLine("ACROSS=" + r^);
+  echo         return r == 42 ? 0 : 1;
+  echo     }
+  echo }
+)
+for %%o in (O0 O2) do (
+  set /a checks+=1
+  set "name=ncp-mixed-%%o"
+  mkdir "%BUILD%\!name!"
+  "%HERE%bin\ncp.exe" "%BUILD%\ncp-mixed\UsePas.cs" "%BUILD%\ncp-mixed\PasLib.pas" -%%o -o "%BUILD%\!name!\UsePas.exe" > "%RESULTS%\!name!-build.txt" 2>&1
+  if errorlevel 1 (
+    set /a fails+=1
+    >> "%RESULTS%\summary.txt" echo FAILED: !name!: ncp mixed C# + Pascal failed, see !name!-build.txt
+  ) else (
+    "%BUILD%\!name!\UsePas.exe" > "%RESULTS%\!name!.txt" 2>&1
+    if errorlevel 1 (
+      set /a fails+=1
+      >> "%RESULTS%\summary.txt" echo FAILED: !name!: mixed exe exited non-zero, see !name!.txt
+    ) else (
+      findstr /c:"ACROSS=42" "%RESULTS%\!name!.txt" > nul
+      if errorlevel 1 (
+        set /a fails+=1
+        >> "%RESULTS%\summary.txt" echo FAILED: !name!: unexpected output, see !name!.txt
+      ) else (
+        >> "%RESULTS%\summary.txt" echo ok: !name! (C# + Pascal via ncp^)
+      )
+    )
+  )
+)
+set /a checks+=1
 mkdir "%BUILD%\refused"
 "%HERE%bin\ncs.exe" "%HERE%programs\words.cs" -d OTHER -o "%BUILD%\refused\words.exe" > "%RESULTS%\refused-build.txt" 2>&1
 if errorlevel 1 (
@@ -154,7 +214,7 @@ if errorlevel 1 (
   set /a fails+=1
   >> "%RESULTS%\summary.txt" echo FAILED: refused: ncs built for other symbols without the core's source
 )
-if %fails%==0 (set "verdict=PASS: the %checks% checks of this layout's ncs and npas agree with the CLR and the refusal") else (set "verdict=FAIL: %fails% of %checks% checks failed or disagree")
+if %fails%==0 (set "verdict=PASS: the %checks% checks of this layout's ncs, npas and ncp agree with the CLR and the refusal") else (set "verdict=FAIL: %fails% of %checks% checks failed or disagree")
 >> "%RESULTS%\summary.txt" echo !verdict!
 > "%RESULTS%\result.txt" echo !verdict!
 type "%RESULTS%\summary.txt"

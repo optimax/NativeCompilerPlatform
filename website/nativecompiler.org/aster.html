@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aster — Full-Fidelity Delphi 13 &amp; Object Pascal Parser — Native Compiler Platform</title>
+<meta name="description" content="Aster is a free, open-source, zero-dependency Delphi 13 and Object Pascal parser written in C#. Full-fidelity immutable syntax trees, built-in preprocessor, error recovery, and Roslyn-style APIs.">
+<meta name="keywords" content="Aster, Delphi parser, Object Pascal parser, Delphi 13 parser, Pascal AST, Pascal syntax tree, NativePascal.Parser, NativePascal.Aster, C# Pascal parser, Native Compiler Platform, npas, open source MIT">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://nativecompiler.org/aster.html">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="Aster — Delphi 13 &amp; Object Pascal Parser">
+<meta property="og:description" content="Standalone, full-fidelity, zero-dependency Delphi 13 and Object Pascal syntax parser in C# with built-in preprocessing and Roslyn-style immutable trees.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nativecompiler.org/aster.html">
+<meta property="og:site_name" content="Native Compiler Platform">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Aster — Delphi 13 &amp; Object Pascal Parser">
+<meta name="twitter:description" content="Standalone, full-fidelity, zero-dependency Delphi 13 and Object Pascal syntax parser in C#.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="images/ncp.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=8">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="./">
+      <picture>
+        <source srcset="images/ncp-wordmark-dark.svg?v=3" media="(prefers-color-scheme: dark)">
+        <img src="images/ncp-wordmark.svg?v=3" alt="Native Compiler Platform" width="1010" height="330">
+      </picture>
+    </a>
+    <nav aria-label="Sections">
+      <a href="./#languages"><svg class="nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M14.66 4.05a1 1 0 0 1 .79 1.17l-2.9 14a1 1 0 0 1-1.96-.4l2.9-14a1 1 0 0 1 1.17-.77ZM8.7 6.3a1 1 0 0 1 0 1.4L4.42 12l4.3 4.3a1 1 0 1 1-1.42 1.4l-5-5a1 1 0 0 1 0-1.4l5-5a1 1 0 0 1 1.42 0Zm6.6 0a1 1 0 0 1 1.4 0l5 5a1 1 0 0 1 0 1.4l-5 5a1 1 0 1 1-1.4-1.4L19.58 12l-4.3-4.3a1 1 0 0 1 0-1.4Z"/></svg><span>Languages</span></a>
+      <a href="./#download"><svg class="nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 3a1 1 0 0 1 1 1v8.59l2.3-2.3a1 1 0 1 1 1.4 1.42l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.42l2.3 2.3V4a1 1 0 0 1 1-1ZM4 17a1 1 0 0 1 1 1v1h14v-1a1 1 0 1 1 2 0v2a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1Z"/></svg><span>Download</span></a>
+      <a href="./#targets"><svg class="nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 2.5a7.5 7.5 0 1 0 0 15 7.5 7.5 0 0 0 0-15Zm0 2.5a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0 2.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5Z"/></svg><span>Targets</span></a>
+      <a href="./#documents"><svg class="nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8.41a2 2 0 0 0-.59-1.41l-4.41-4.41A2 2 0 0 0 13.59 2H6Zm7 2.5V8a1 1 0 0 0 1 1h3.5L13 4.5ZM8 12a1 1 0 0 1 1-1h6a1 1 0 1 1 0 2H9a1 1 0 0 1-1-1Zm0 4a1 1 0 0 1 1-1h4a1 1 0 1 1 0 2H9a1 1 0 0 1-1-1Z"/></svg><span>Documents</span></a>
+      <a href="https://forum.nativecompiler.org/"><svg class="nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M4 4a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2v3.2a.6.6 0 0 0 1 .44L11.2 16H15a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H4Zm15 4v6a4 4 0 0 1-4 4h-2.4l-1.1.92.5.08h4.5l3.2 2.64a.6.6 0 0 0 1-.44V18h.3a2 2 0 0 0 2-2v-6a2 2 0 0 0-2-2H19Z"/></svg><span>Forum</span></a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap">
+    <p><span class="badge">Native Pascal Parser</span></p>
+    <h1>Aster</h1>
+    <p class="tagline">Full-fidelity Delphi 13 &amp; Object Pascal parser in&nbsp;C#</p>
+    <p class="subtitle">A standalone, zero-dependency syntax library powering Native Pascal (<code>npas</code>) — and ready to embed in formatters, linters, static analyzers, code generators, and IDEs.</p>
+    <p class="actions">
+      <a class="button primary" href="#get-aster"><svg class="btn-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 3a1 1 0 0 1 1 1v8.59l2.3-2.3a1 1 0 1 1 1.4 1.42l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.42l2.3 2.3V4a1 1 0 0 1 1-1ZM4 17a1 1 0 0 1 1 1v1h14v-1a1 1 0 1 1 2 0v2a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1Z"/></svg><span>What to Download</span></a>
+      <a class="button" href="https://github.com/optimax/NativeCompilerPlatform/tree/main/src/frontends/pascal/NativePascal.Parser"><svg class="btn-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.3.1-2.72 0 0 .84-.28 2.75 1.05A9.36 9.36 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.42.2 2.46.1 2.72.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.25 10.25 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z"/></svg><span>Browse Source on GitHub</span></a>
+      <a class="button" href="./">Back to Home</a>
+    </p>
+  </div>
+</section>
+
+<section id="what-is-aster" class="band">
+  <div class="wrap">
+    <h2>What Aster is</h2>
+    <p class="note">Aster (assembly <code>NativePascal.Parser</code>, namespace <code>NativePascal.Aster</code>) parses Delphi 13 and Native Pascal source files into immutable, full-fidelity syntax trees — playing the same role for Pascal that Roslyn&rsquo;s syntax layer plays for C#.</p>
+
+    <div class="cards three">
+      <article class="card">
+        <h3>Full-Fidelity Syntax Trees</h3>
+        <p>Every character of the input — whitespace, line endings, <code>//</code>, <code>{ }</code>, and <code>(* *)</code> comments, compiler directives, and skipped conditional blocks — is preserved as token trivia. Calling <code>tree.Root.ToFullString()</code> reproduces the original source byte-for-byte.</p>
+      </article>
+      <article class="card">
+        <h3>Complete Delphi 13 Grammar</h3>
+        <p>Parses <code>program</code>, <code>unit</code>, <code>library</code>, and <code>package</code> files with over 100 strongly typed syntax node classes: generics, anonymous methods, inline variables, multiline strings, attributes, helpers, <code>align</code>, <code>noreturn</code>, and Native Pascal extensions (<code>partial</code> units/classes/methods, <code>try..except..finally</code>, string <code>case</code>, exception filters).</p>
+      </article>
+      <article class="card">
+        <h3>Integrated Preprocessor</h3>
+        <p>Evaluates <code>{$IFDEF}</code>, <code>{$IFNDEF}</code>, <code>{$IF}</code>, <code>{$IFOPT}</code>, <code>{$ELSEIF}</code>, <code>{$ELSE}</code>, and <code>{$ENDIF}</code>/<code>{$IFEND}</code>, splices <code>{$I}</code>/<code>{$INCLUDE}</code> files with accurate per-file spans, tracks <code>{$R}</code> resources, and attaches active <code>CompilerSettings</code> (<code>{$R+}</code>, <code>{$Q-}</code>, <code>{$SCOPEDENUMS}</code>, <code>{$WARN}</code>, <code>{$RTTI}</code>) to every token.</p>
+      </article>
+      <article class="card">
+        <h3>Error Recovery &amp; Diagnostics</h3>
+        <p>Continues parsing past syntax errors to produce a complete tree even on incomplete or edited code, emitting familiar Delphi-style diagnostics (<code>file(line,col): error E2029: ...</code>) attached directly to the affected node, token, or trivia.</p>
+      </article>
+      <article class="card">
+        <h3>Zero Dependencies</h3>
+        <p><code>NativePascal.Parser</code> references nothing from the rest of the compiler platform — no LLVM, no HNIR, no NuGet packages, no reflection, and no <code>dynamic</code>. It runs on standard .NET 10 and also compiles natively with <code>ncs</code>.</p>
+      </article>
+      <article class="card">
+        <h3>Stack-Safe Tree API</h3>
+        <p>Built-in traversal helpers (<code>DescendantNodes&lt;T&gt;()</code>, <code>DescendantNodesAndSelf()</code>, <code>DescendantTokens()</code>, <code>GetDiagnostics()</code>) use explicit heap stacks rather than recursion, so deeply nested expressions never overflow the call stack.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="how-to-use">
+  <div class="wrap">
+    <h2>How to use Aster</h2>
+    <p class="note">You can use Aster either automatically through the Native Pascal compiler (<code>npas</code> / <code>ncp</code>), or directly as a standalone C# parser library in your own tools.</p>
+
+    <h3>1. Parsing a Pascal source file in C#</h3>
+    <p>Import <code>NativePascal.Aster</code>, <code>NativePascal.Aster.Syntax</code>, and <code>NativePascal.Aster.Text</code>, then call <code>SyntaxTree.Parse</code>:</p>
+<pre><code>using System;
+using NativePascal.Aster;
+using NativePascal.Aster.Syntax;
+using NativePascal.Aster.Text;
+
+var source = SourceEncoding.ReadText("MyUnit.pas");
+var options = new ParseOptions
+{
+    Defines = ["DEBUG"],
+    IncludePaths = ["include"],
+};
+
+SyntaxTree tree = SyntaxTree.Parse(SourceText.From(source, "MyUnit.pas"), options);
+
+// 1. Report any lexer, preprocessor, or parser diagnostics (DCC format)
+foreach (var diag in tree.GetDiagnostics())
+    Console.WriteLine(diag);
+
+// 2. Inspect declarations via strongly typed syntax nodes
+if (tree.Root is UnitSyntax unit)
+{
+    Console.WriteLine($"Unit: {unit.Name}");
+    foreach (var routine in unit.DescendantNodes&lt;RoutineDeclarationSyntax&gt;())
+        Console.WriteLine($"  Routine: {routine.Heading.Name}");
+}
+
+// 3. Round-trip back to exact source text (including comments &amp; directives)
+string roundTrip = tree.Root.ToFullString();</code></pre>
+
+    <h3>2. Parsing fragments (expressions, statements, or types)</h3>
+    <p>For editors, evaluators, and code generators that do not have a full unit file, Aster provides direct fragment entry points:</p>
+<pre><code>ExpressionSyntax expr = SyntaxTree.ParseExpression("Items[I].Value * 2 + 1");
+StatementSyntax stmt  = SyntaxTree.ParseStatement("if X &gt; 0 then Inc(Count);");
+TypeSyntax type       = SyntaxTree.ParseType("TDictionary&lt;string, TList&lt;Integer&gt;&gt;");</code></pre>
+
+    <h3>3. Key API entry points</h3>
+    <div class="table-wrap">
+      <table class="matrix">
+        <thead>
+          <tr><th>Type / Member</th><th>Namespace</th><th>Purpose</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>SyntaxTree.Parse(...)</code></td><td><code>NativePascal.Aster</code></td><td>Parse a <code>program</code>, <code>unit</code>, <code>library</code>, or <code>package</code> into a syntax tree and preprocessor state.</td></tr>
+          <tr><td><code>SyntaxTree.ParseExpression / ParseStatement / ParseType</code></td><td><code>NativePascal.Aster</code></td><td>Parse a standalone expression, statement, or type fragment.</td></tr>
+          <tr><td><code>ParseOptions</code></td><td><code>NativePascal.Aster</code></td><td>Configure <code>Defines</code>, <code>IncludePaths</code>, <code>PlatformSymbols</code>, custom <code>ReadFile</code> loader, and <code>IConditionalEnvironment</code>.</td></tr>
+          <tr><td><code>SourceText</code> &amp; <code>SourceEncoding</code></td><td><code>NativePascal.Aster.Text</code></td><td>UTF-16 offsets (<code>TextSpan</code>), line/column mapping (<code>LinePosition</code>), and Delphi-compatible UTF-8 / ANSI file reading.</td></tr>
+          <tr><td><code>SyntaxNode</code> &amp; <code>SyntaxToken</code></td><td><code>NativePascal.Aster.Syntax</code></td><td>Immutable tree nodes, parent pointers, leading/trailing trivia, per-token <code>CompilerSettings</code>, <code>DescendantNodes&lt;T&gt;()</code>, and <code>ToFullString()</code>.</td></tr>
+          <tr><td><code>AsterDiagnostic</code></td><td><code>NativePascal.Aster</code></td><td>Diagnostics with severity (<code>Hint</code>, <code>Warning</code>, <code>Error</code>, <code>Fatal</code>), code, message, and <code>file(line,col)</code> formatting.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>4. Using Aster inside <code>npas</code> and <code>ncp</code></h3>
+    <p>When compiling Pascal programs with <code>npas</code> or mixed C# + Pascal projects with <code>ncp</code>, Aster runs automatically as the frontend parser — no extra flags or setup needed:</p>
+<pre><code>npas Hello.dpr -DDEBUG -Iinclude -o Hello
+ncp App.cs HelperUnit.pas -o App</code></pre>
+  </div>
+</section>
+
+<section id="get-aster" class="band">
+  <div class="wrap">
+    <h2>What to download to use Aster</h2>
+    <p class="note">Choose the download that matches how you plan to use Aster — either as part of the Native Pascal compiler, or as a standalone C# library in your own codebase.</p>
+
+    <div class="cards two">
+      <article class="card">
+        <h3>To compile Pascal code (<code>npas</code> / <code>ncp</code>)</h3>
+        <p>Aster is already compiled into every standalone <strong>Native Compiler Platform 0.1 Preview</strong> package. Download the installer or archive for your OS (Windows, macOS, or Linux) — no .NET runtime, LLVM setup, or separate parser download is needed.</p>
+        <p><a class="button primary" href="./#download">Download NCP 0.1 Preview</a></p>
+      </article>
+
+      <article class="card">
+        <h3>To embed Aster in your own C# / .NET tool</h3>
+        <p>Download or clone the public <code>NativeCompilerPlatform</code> repository (MIT License) and add a project reference directly to <code>NativePascal.Parser.csproj</code>. Only the <strong>.NET 10 SDK</strong> is required — you do <em>not</em> need LLVM, Roslyn, or any third-party NuGet packages to build Aster.</p>
+<pre><code>git clone --depth 1 https://github.com/optimax/NativeCompilerPlatform.git
+dotnet add MyTool.csproj reference NativeCompilerPlatform/src/frontends/pascal/NativePascal.Parser/NativePascal.Parser.csproj</code></pre>
+        <p>Prefer a standalone native tool with no .NET runtime? Compile your tool together with the <code>.cs</code> files under <code>src/frontends/pascal/NativePascal.Parser/</code> using <code>ncs</code>.</p>
+        <p><a class="button" href="https://github.com/optimax/NativeCompilerPlatform/tree/main/src/frontends/pascal/NativePascal.Parser">View <code>NativePascal.Parser</code> on GitHub</a></p>
+      </article>
+    </div>
+
+    <div class="notice">
+      <p><strong>Package note (0.1 Preview):</strong> Aster is currently distributed as source inside <code>optimax/NativeCompilerPlatform</code> (project <code>src/frontends/pascal/NativePascal.Parser/NativePascal.Parser.csproj</code>) and bundled inside <code>npas</code>. A standalone NuGet package is not yet published in the <code>0.1</code> preview.</p>
+    </div>
+
+    <p><a class="button" href="./">Back to home page</a></p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>&copy; 2026 Optimax Technologies Inc. Aster and the Native Compiler Platform are free and open-source software licensed under the <a href="license.html">MIT License with Compiled-Program Exception</a>.</p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -56,9 +56,9 @@ using (var db = await Database.open(database)) {
         throw new Error($"Forum database '{database}' has no category: run ../base/setup/setup.wlg first.");
     }
     var category = categories[0];
-    if (category["name"] == "General") {
-        await administration.changeCategory(db, category["id"], "Native Compiler Platform", category["sort_order"]);
-        writeLn("Renamed category General to Native Compiler Platform.");
+    if (category["name"] == "General" || category["name"] == "Native Compiler Platform") {
+        await administration.changeCategory(db, category["id"], "Native Compiler Platform Forum", category["sort_order"]);
+        writeLn("Renamed main category to Native Compiler Platform Forum.");
     }
 
     var names = (await db.query("SELECT name FROM boards")).map(row => row["name"]);

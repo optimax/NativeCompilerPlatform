@@ -58,6 +58,11 @@ var coreImageName = isMachO ? "libNativeCore.dylib" : isElf ? "libNativeCore.so"
 var platformImageName = isMachO ? "libNativeCompiler.Platform.dylib" : isElf ? "libNativeCompiler.Platform.so" : "NativeCompiler.Platform.dll";
 var ncsFileName = isPosix ? "ncs" : "ncs.exe";
 var ncs = Path.Combine(work, ncsFileName);
+var ncpFileName = isPosix ? "ncp" : "ncp.exe";
+var ncp = Path.Combine(work, ncpFileName);
+var ncpSourcePath = Path.Combine(root, "src", "NativeCompiler.Compiler", "NativeNcp.cs");
+var ncpEntryPath = Path.Combine(work, "ncp-entry.g.cs");
+const string NcpEntrySource = "namespace NativeCompiler.Compiler;\npublic static class Ncp { public static int Main(string[] args) => NativeNcp.Run(args); }\n";
 var compilerIcon = Path.Combine(root, "Graphics", "NCP.res");
 var stage2 = args.Contains("--stage2");
 var stageTimes = args.Contains("--stage-times");
@@ -285,10 +290,51 @@ if (sharedPlatform)
             Check(split.Succeeded, $"Split ELF debug symbols for {ncsFileName}" + (split.Succeeded ? "" : $": {split.Output}"));
         }
     }
+    if (!reuse || !File.Exists(ncp))
+    {
+        var clock = Stopwatch.StartNew();
+        var timings = new List<(string Stage, TimeSpan Time)>();
+        var ncpDoc = new SourceDocument(ncpSourcePath, File.ReadAllText(ncpSourcePath));
+        File.WriteAllText(ncpEntryPath, NcpEntrySource);
+        var ncpEntryDoc = new SourceDocument(ncpEntryPath, NcpEntrySource);
+        var ncpBuilt = Driver.BuildExecutable(new CSharpFrontend { References = [.. references], NoWarn = [.. noWarn], Nullable = "enable", SharedCore = platformDir },
+            new SourceModule("ncp", [ncpDoc, ncpEntryDoc]), ncp,
+            new DriverOptions
+            {
+                SharedCore = platformDir,
+                Libraries = [platformNlib],
+                Win32Res = isPosix ? [] : [compilerIcon],
+                Timings = timings,
+                Defines = [.. defines],
+                InitializeOnFirstUse = true,
+                Optimize = optimize,
+                Trace = trace,
+                Map = map,
+                Debug = debug,
+                TargetDescription = targetPlatform,
+                MacOsSdk = macOsSdk,
+                LinuxSysroot = linuxSysroot,
+            });
+        Console.WriteLine($"{ncpFileName} (client) build: {clock.Elapsed.TotalSeconds:0} s: " + string.Join(", ", timings.Select(t => $"{t.Stage} {t.Time.TotalSeconds:0} s")));
+        if (!ncpBuilt.Succeeded)
+        {
+            var errors = ncpBuilt.Messages.Where(m => m.Contains(": error ", StringComparison.Ordinal)).ToList();
+            Console.WriteLine($"FAIL: the native build of {ncpFileName} failed, {errors.Count} errors");
+            foreach (var e in errors.Take(40)) Console.WriteLine("  " + (e.Length > 300 ? e[..300] + "…" : e));
+            modular?.Wait();
+            return 1;
+        }
+        Console.WriteLine($"  {ncpFileName} (client): {SizeText(ncp)}");
+        if (isElf && debug)
+        {
+            var split = NativeCompiler.Linker.Linker.SplitElfDebugSymbols(ncp);
+            Check(split.Succeeded, $"Split ELF debug symbols for {ncpFileName}" + (split.Succeeded ? "" : $": {split.Output}"));
+        }
+    }
     CopySharedPlatformFiles(platformDir, work, debug, targetPlatform.Format);
     if (debug)
     {
-        foreach (var image in new[] { coreImageName, platformImageName, ncsFileName })
+        foreach (var image in new[] { coreImageName, platformImageName, ncsFileName, ncpFileName })
         {
             var symPath = isMachO ? Path.Combine(work, image) + ".dSYM"
                 : isElf ? Path.Combine(work, image) + ".debug"
@@ -305,15 +351,20 @@ if (sharedPlatform)
         var coreInfo = InspectElf(Path.Combine(work, coreImageName));
         var platInfo = InspectElf(Path.Combine(work, platformImageName));
         var ncsInfo = InspectElf(ncs);
+        var ncpInfo = InspectElf(ncp);
         Check(coreInfo.Contains(expectedMachine, StringComparison.Ordinal), $"{coreImageName} is ELF {expectedMachine}");
         Check(platInfo.Contains(expectedMachine, StringComparison.Ordinal), $"{platformImageName} is ELF {expectedMachine}");
         Check(ncsInfo.Contains(expectedMachine, StringComparison.Ordinal), $"{ncsFileName} is ELF {expectedMachine}");
+        Check(ncpInfo.Contains(expectedMachine, StringComparison.Ordinal), $"{ncpFileName} is ELF {expectedMachine}");
         Check(!coreInfo.Contains("libLLVM", StringComparison.OrdinalIgnoreCase), $"{coreImageName} does not link libLLVM");
         Check(platInfo.Contains(coreImageName, StringComparison.OrdinalIgnoreCase) && platInfo.Contains("libLLVM", StringComparison.OrdinalIgnoreCase),
             $"{platformImageName} links {coreImageName} and libLLVM");
         Check(ncsInfo.Contains(platformImageName, StringComparison.OrdinalIgnoreCase) && ncsInfo.Contains(coreImageName, StringComparison.OrdinalIgnoreCase)
             && !ncsInfo.Contains("libLLVM", StringComparison.OrdinalIgnoreCase),
             $"thin {ncsFileName} links {platformImageName} and {coreImageName} without libLLVM");
+        Check(ncpInfo.Contains(platformImageName, StringComparison.OrdinalIgnoreCase) && ncpInfo.Contains(coreImageName, StringComparison.OrdinalIgnoreCase)
+            && !ncpInfo.Contains("libLLVM", StringComparison.OrdinalIgnoreCase),
+            $"thin {ncpFileName} links {platformImageName} and {coreImageName} without libLLVM");
         foreach (var helper in new[] { "NativeCSharp.Helpers.dll", "NativeCompiler.Helpers.dll" })
             File.Copy(Path.Combine(AppContext.BaseDirectory, helper), Path.Combine(work, helper), overwrite: true);
         var crossPack = Directory.CreateDirectory(Path.Combine(work, CSharpFrontend.RuntimePackFolder)).FullName;
@@ -322,7 +373,7 @@ if (sharedPlatform)
         var archSuffix = targetPlatform.Arch == TargetArch.Arm64 ? "linux-arm64" : "linux-x64";
         var crossLlvmSo = Path.Combine(Path.GetDirectoryName(Toolchain.LlvmRoot)!, $"LLVM-{Toolchain.LlvmVersion}-{archSuffix}", "lib", "libLLVM.so");
         if (File.Exists(crossLlvmSo)) File.Copy(crossLlvmSo, Path.Combine(work, "libLLVM.so"), overwrite: true);
-        Console.WriteLine(failed ? "FAIL" : $"PASS: Stage 0 cross-built shared-platform Linux ({targetPlatform.Platform}) {coreImageName}, {platformImageName}, and thin {ncsFileName} (native execution skipped on non-Linux host)");
+        Console.WriteLine(failed ? "FAIL" : $"PASS: Stage 0 cross-built shared-platform Linux ({targetPlatform.Platform}) {coreImageName}, {platformImageName}, thin {ncsFileName}, and thin {ncpFileName} (native execution skipped on non-Linux host)");
         return failed ? 1 : 0;
     }
     if (isMachO && !OperatingSystem.IsMacOS())
@@ -332,13 +383,17 @@ if (sharedPlatform)
         var coreDeps = Run(objdumpExe, ["--macho", "--dylibs-used", Path.Combine(work, coreImageName)], work).Output;
         var platDeps = Run(objdumpExe, ["--macho", "--dylibs-used", Path.Combine(work, platformImageName)], work).Output;
         var ncsDeps = Run(objdumpExe, ["--macho", "--dylibs-used", ncs], work).Output;
+        var ncpDeps = Run(objdumpExe, ["--macho", "--dylibs-used", ncp], work).Output;
         Check(!coreDeps.Contains("libLLVM", StringComparison.OrdinalIgnoreCase), $"{coreImageName} does not link libLLVM");
         Check(platDeps.Contains(coreImageName, StringComparison.OrdinalIgnoreCase) && platDeps.Contains("libLLVM", StringComparison.OrdinalIgnoreCase),
             $"{platformImageName} links {coreImageName} and libLLVM");
         Check(ncsDeps.Contains(platformImageName, StringComparison.OrdinalIgnoreCase) && ncsDeps.Contains(coreImageName, StringComparison.OrdinalIgnoreCase)
             && !ncsDeps.Contains("libLLVM", StringComparison.OrdinalIgnoreCase),
             $"thin {ncsFileName} links {platformImageName} and {coreImageName} without libLLVM");
-        Console.WriteLine(failed ? "FAIL" : $"PASS: Stage 0 cross-built shared-platform macOS ({targetPlatform.Platform}) {coreImageName}, {platformImageName}, and thin {ncsFileName} (native execution skipped on Windows host)");
+        Check(ncpDeps.Contains(platformImageName, StringComparison.OrdinalIgnoreCase) && ncpDeps.Contains(coreImageName, StringComparison.OrdinalIgnoreCase)
+            && !ncpDeps.Contains("libLLVM", StringComparison.OrdinalIgnoreCase),
+            $"thin {ncpFileName} links {platformImageName} and {coreImageName} without libLLVM");
+        Console.WriteLine(failed ? "FAIL" : $"PASS: Stage 0 cross-built shared-platform macOS ({targetPlatform.Platform}) {coreImageName}, {platformImageName}, thin {ncsFileName}, and thin {ncpFileName} (native execution skipped on Windows host)");
         return failed ? 1 : 0;
     }
     var isCrossWinArm64 = !isPosix && targetPlatform.Arch == TargetArch.Arm64
@@ -356,25 +411,30 @@ if (sharedPlatform)
         var (coreHdr, coreImports) = InspectPe(Path.Combine(work, coreImageName));
         var (platHdr, platImports) = InspectPe(Path.Combine(work, platformImageName));
         var (ncsHdr, ncsImports) = InspectPe(ncs);
+        var (ncpHdr, ncpImports) = InspectPe(ncp);
         Check(coreHdr.Contains("IMAGE_FILE_MACHINE_ARM64 (0xAA64)", StringComparison.Ordinal) && coreHdr.Contains("RuntimeFunction", StringComparison.Ordinal),
             $"{coreImageName} is PE32+ ARM64 (0xAA64) with unwind data");
         Check(platHdr.Contains("IMAGE_FILE_MACHINE_ARM64 (0xAA64)", StringComparison.Ordinal) && platHdr.Contains("RuntimeFunction", StringComparison.Ordinal),
             $"{platformImageName} is PE32+ ARM64 (0xAA64) with unwind data");
         Check(ncsHdr.Contains("IMAGE_FILE_MACHINE_ARM64 (0xAA64)", StringComparison.Ordinal) && ncsHdr.Contains("RuntimeFunction", StringComparison.Ordinal),
             $"{ncsFileName} is PE32+ ARM64 (0xAA64) with unwind data");
+        Check(ncpHdr.Contains("IMAGE_FILE_MACHINE_ARM64 (0xAA64)", StringComparison.Ordinal) && ncpHdr.Contains("RuntimeFunction", StringComparison.Ordinal),
+            $"{ncpFileName} is PE32+ ARM64 (0xAA64) with unwind data");
         Check(coreImports.Count > 0 && !coreImports.Contains("llvm-c.dll"),
             $"{coreImageName} imports {string.Join(", ", coreImports)} (no llvm-c.dll)");
         Check(platImports.Contains("nativecore.dll") && platImports.Contains("llvm-c.dll"),
             $"{platformImageName} imports {string.Join(", ", platImports)}");
         Check(ncsImports.Contains("nativecompiler.platform.dll") && ncsImports.Contains("nativecore.dll") && !ncsImports.Contains("llvm-c.dll"),
             $"thin {ncsFileName} imports {string.Join(", ", ncsImports)} (no llvm-c.dll)");
+        Check(ncpImports.Contains("nativecompiler.platform.dll") && ncpImports.Contains("nativecore.dll") && !ncpImports.Contains("llvm-c.dll"),
+            $"thin {ncpFileName} imports {string.Join(", ", ncpImports)} (no llvm-c.dll)");
         // Stage metadata beside the cross-built ncs.exe so layout.sh --platform win-arm64 finds it without dropping host x64 LLVM-C.dll there.
         foreach (var helper in new[] { "NativeCSharp.Helpers.dll", "NativeCompiler.Helpers.dll" })
             File.Copy(Path.Combine(AppContext.BaseDirectory, helper), Path.Combine(work, helper), overwrite: true);
         var crossPack = Directory.CreateDirectory(Path.Combine(work, CSharpFrontend.RuntimePackFolder)).FullName;
         foreach (var file in Directory.GetFiles(Path.Combine(AppContext.BaseDirectory, CSharpFrontend.RuntimePackFolder)))
             File.Copy(file, Path.Combine(crossPack, Path.GetFileName(file)), overwrite: true);
-        Console.WriteLine(failed ? "FAIL" : $"PASS: Stage 0 cross-built shared-platform Windows ARM64 ({targetPlatform.Platform}) {coreImageName}, {platformImageName}, and thin {ncsFileName} (native execution skipped on non-ARM64 host)");
+        Console.WriteLine(failed ? "FAIL" : $"PASS: Stage 0 cross-built shared-platform Windows ARM64 ({targetPlatform.Platform}) {coreImageName}, {platformImageName}, thin {ncsFileName}, and thin {ncpFileName} (native execution skipped on non-ARM64 host)");
         return failed ? 1 : 0;
     }
 }
@@ -477,11 +537,12 @@ if (stage2)
             {
                 SameImage(Path.Combine(stage2Folder, "platform", coreImageName), Path.Combine(stage3Folder, "platform", coreImageName), $"Stage 2's and Stage 3's {coreImageName}");
                 SameImage(Path.Combine(stage2Folder, "platform", platformImageName), Path.Combine(stage3Folder, "platform", platformImageName), $"Stage 2's and Stage 3's {platformImageName}");
+                SameImage(Path.Combine(stage2Folder, ncpFileName), Path.Combine(stage3Folder, ncpFileName), $"Stage 2's and Stage 3's {ncpFileName}");
             }
             SameImage(stage2Ncs, stage3Ncs, "Stage 2's and Stage 3's");
             if (debug)
             {
-                string[] images = sharedPlatform ? [coreImageName, platformImageName, ncsFileName] : [ncsFileName];
+                string[] images = sharedPlatform ? [coreImageName, platformImageName, ncsFileName, ncpFileName] : [ncsFileName];
                 foreach (var image in images)
                 {
                     if (isMachO)
@@ -560,6 +621,14 @@ void StageCore(string compiler, string name, bool sharedPlatformClient, bool run
             Check(ncsDeps.Contains(platformImageName, StringComparison.OrdinalIgnoreCase) && ncsDeps.Contains(coreImageName, StringComparison.OrdinalIgnoreCase)
                 && !ncsDeps.Contains("libLLVM", StringComparison.OrdinalIgnoreCase),
                 $"{name}'s {ncsFileName} links {platformImageName} and {coreImageName} without libLLVM");
+            var ncpBin = Path.Combine(dir, ncpFileName);
+            if (File.Exists(ncpBin))
+            {
+                var ncpDeps = Run(readobjExe, ["--needed-libs", ncpBin], work).Output;
+                Check(ncpDeps.Contains(platformImageName, StringComparison.OrdinalIgnoreCase) && ncpDeps.Contains(coreImageName, StringComparison.OrdinalIgnoreCase)
+                    && !ncpDeps.Contains("libLLVM", StringComparison.OrdinalIgnoreCase),
+                    $"{name}'s {ncpFileName} links {platformImageName} and {coreImageName} without libLLVM");
+            }
         }
         else
         {
@@ -582,6 +651,14 @@ void StageCore(string compiler, string name, bool sharedPlatformClient, bool run
             Check(ncsDeps.Contains(platformImageName, StringComparison.OrdinalIgnoreCase) && ncsDeps.Contains(coreImageName, StringComparison.OrdinalIgnoreCase)
                 && !ncsDeps.Contains("libLLVM", StringComparison.OrdinalIgnoreCase),
                 $"{name}'s {ncsFileName} links {platformImageName} and {coreImageName} without libLLVM");
+            var ncpBin = Path.Combine(dir, ncpFileName);
+            if (File.Exists(ncpBin))
+            {
+                var ncpDeps = Run(objdumpExe, ["--macho", "--dylibs-used", ncpBin], work).Output;
+                Check(ncpDeps.Contains(platformImageName, StringComparison.OrdinalIgnoreCase) && ncpDeps.Contains(coreImageName, StringComparison.OrdinalIgnoreCase)
+                    && !ncpDeps.Contains("libLLVM", StringComparison.OrdinalIgnoreCase),
+                    $"{name}'s {ncpFileName} links {platformImageName} and {coreImageName} without libLLVM");
+            }
         }
         else
         {
@@ -611,6 +688,14 @@ void StageCore(string compiler, string name, bool sharedPlatformClient, bool run
             Check(libraries.Contains("nativecompiler.platform.dll") && libraries.Contains("nativecore.dll")
                 && libraries.All(l => l is "nativecompiler.platform.dll" or "nativecore.dll" or "kernel32.dll" or "ntdll.dll" or "icu.dll" or "advapi32.dll" or "user32.dll" or "ole32.dll"),
                 $"{name}'s ncs.exe imports " + string.Join(", ", libraries));
+            var ncpBin = Path.Combine(dir, ncpFileName);
+            if (File.Exists(ncpBin))
+            {
+                var ncpImports = ImportsOf(ncpBin);
+                Check(ncpImports.Contains("nativecompiler.platform.dll") && ncpImports.Contains("nativecore.dll")
+                    && ncpImports.All(l => l is "nativecompiler.platform.dll" or "nativecore.dll" or "kernel32.dll" or "ntdll.dll" or "icu.dll" or "advapi32.dll" or "user32.dll" or "ole32.dll"),
+                    $"{name}'s ncp.exe imports " + string.Join(", ", ncpImports));
+            }
         }
         else
             Check(libraries.Count > 0 && libraries.All(l => l is "kernel32.dll" or "ntdll.dll" or "icu.dll" or "advapi32.dll" or "user32.dll" or "ole32.dll" or "llvm-c.dll"),
@@ -622,6 +707,21 @@ void StageCore(string compiler, string name, bool sharedPlatformClient, bool run
         && Regex.IsMatch(verLines[0], $@"^ncs {Regex.Escape(Tool.PlatformVersion)} \(\d{{4}}\.\d{{1,2}}\.\d{{1,2}}\.\d{{1,4}}(-[0-9a-f]{{7}})?\) Native C# Compiler$")
         && verLines[1].StartsWith("(Native Compiler Platform: HNIR format ", StringComparison.Ordinal) && verLines[1].EndsWith(')'),
         $"{name} --version exits {verExit}: {string.Join(" | ", verLines)}");
+    var stageNcp = Path.Combine(Path.GetDirectoryName(compiler)!, ncpFileName);
+    if (sharedPlatformClient && File.Exists(stageNcp))
+    {
+        var (ncpVerExit, ncpVerOut, ncpVerErr, _) = Run(stageNcp, ["--version"], work);
+        var ncpVerLines = ncpVerOut.Replace("\r\n", "\n").TrimEnd('\n').Split('\n');
+        Check(ncpVerExit == 0 && ncpVerErr.Length == 0 && ncpVerLines.Length == 2
+            && Regex.IsMatch(ncpVerLines[0], $@"^ncp {Regex.Escape(Tool.PlatformVersion)} \(\d{{4}}\.\d{{1,2}}\.\d{{1,2}}\.\d{{1,4}}(-[0-9a-f]{{7}})?\) Native Compiler Platform$")
+            && ncpVerLines[1].StartsWith("(Native Compiler Platform: HNIR format ", StringComparison.Ordinal) && ncpVerLines[1].EndsWith(')'),
+            $"{name} ncp --version exits {ncpVerExit}: {string.Join(" | ", ncpVerLines)}");
+        var (ncpHelpExit, ncpHelpOut, ncpHelpErr, _) = Run(stageNcp, ["--help"], work);
+        Check(ncpHelpExit == 0 && ncpHelpErr.Length == 0
+            && ncpHelpOut.Contains("Native C# options:", StringComparison.Ordinal)
+            && ncpHelpOut.Contains("Native Pascal options:", StringComparison.Ordinal),
+            $"{name} ncp --help exits {ncpHelpExit}");
+    }
     var programFolder = Directory.CreateDirectory(Path.Combine(work, "program")).FullName;
     File.WriteAllText(Path.Combine(programFolder, "program.cs"), TestProgram);
     var progFileName = isPosix ? "program" : "program.exe";
@@ -764,7 +864,32 @@ bool SharedNativeBuild(string compiler, string stageFolder, string platformListi
     var platformDir = Directory.CreateDirectory(Path.Combine(stageFolder, "platform")).FullName;
     if (!BuildPlatformImages(compiler, platformDir, platformListing, what)) return false;
     var ok = NativeBuild(compiler, Path.Combine(stageFolder, ncsFileName), ncsListing, what, platformDir);
+    if (ok) ok = BuildNativeNcp(compiler, platformDir, Path.Combine(stageFolder, ncpFileName), what);
     if (ok) CopySharedPlatformFiles(platformDir, stageFolder, debug, targetPlatform.Format);
+    return ok;
+}
+
+bool BuildNativeNcp(string compiler, string platformDir, string ncpExe, string what)
+{
+    var platformNlib = Path.Combine(platformDir, Path.ChangeExtension(platformImageName, ".nlib"));
+    File.WriteAllText(ncpEntryPath, NcpEntrySource);
+    var rsp = Path.Combine(platformDir, "ncp.rsp");
+    var lines = ResponseLines();
+    lines.AddRange(["--nullable", "enable", "--shared-core", platformDir, "-l", platformNlib, "-o", ncpExe, "-O0", debug ? "-g" : "--no-debug"]);
+    if (platformName is not null) lines.AddRange(["--platform", platformName]);
+    if (macOsSdk is not null) lines.AddRange(["--macos-sdk", macOsSdk]);
+    if (linuxSysroot is not null) lines.AddRange(["--linux-sysroot", linuxSysroot]);
+    if (map) lines.Add("--map");
+    if (!isPosix) lines.AddRange(["--win32res", compilerIcon]);
+    lines.Add(ncpSourcePath);
+    lines.Add(ncpEntryPath);
+    File.WriteAllLines(rsp, lines);
+    var clock = Stopwatch.StartNew();
+    var run = Run(compiler, ["@" + rsp], work, hours: 12, memoryLimit: memoryLimit);
+    var timings = run.Output.Split('\n').FirstOrDefault(l => l.StartsWith("ncs: ", StringComparison.Ordinal))?.Trim() ?? "";
+    var ok = run.Exit == 0 && File.Exists(ncpExe);
+    Check(ok, $"{what}: {ncpFileName} in {clock.Elapsed.TotalSeconds:0} s, {Megabytes(run.Peak)} at its peak; {timings}"
+        + (ok ? "" : $": exit {run.Exit}: {Last(run.Output + run.Error)}"));
     return ok;
 }
 

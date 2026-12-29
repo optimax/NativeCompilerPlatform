@@ -23,7 +23,8 @@ param(
     [string]$WebLingoForumDir = 'D:\PROJECTS\WebLingo\Examples.wasp\WebLingoForum',
     [string]$InstallersDir = '',
     [switch]$SkipSite,
-    [switch]$SkipForum
+    [switch]$SkipForum,
+    [switch]$SkipDistributionCheck
 )
 
 $ErrorActionPreference = 'Stop'
@@ -51,6 +52,16 @@ if (-not $SkipSite) {
     if ($InstallersDir -ne '') {
         if (-not (Test-Path $InstallersDir)) {
             throw "InstallersDir not found: $InstallersDir"
+        }
+        if (-not $SkipDistributionCheck) {
+            $checkScript = Join-Path (Split-Path $scriptDir -Parent) 'tools\Checks\check-distributions.ps1'
+            if (-not (Test-Path $checkScript)) {
+                throw "Pre-deployment distribution check script not found: $checkScript"
+            }
+            & $checkScript -InstallersDir $InstallersDir
+            if ($LASTEXITCODE -ne 0) {
+                throw "Pre-deployment distribution check failed (exit $LASTEXITCODE). Fix distributions or pass -SkipDistributionCheck to override."
+            }
         }
         $dlDir = Join-Path $SiteTarget 'downloads'
         New-Item -ItemType Directory -Force $dlDir | Out-Null

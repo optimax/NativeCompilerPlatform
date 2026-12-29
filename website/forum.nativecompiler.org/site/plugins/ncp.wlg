@@ -1,12 +1,5 @@
-// Native Compiler Platform plugin: adds links back to nativecompiler.org, downloads, and GitHub.
-
-const home = "https://nativecompiler.org/";
-const github = "https://github.com/optimax/NativeCompilerPlatform";
+// Native Compiler Platform plugin (kept as hook entry point; Download and GitHub links live on the forum home page).
 
 export const hooks = {
-    "nav.links": (links, values) => [
-        ...links,
-        ["Download", home + "#download"],
-        ["GitHub", github]
-    ]
+    "nav.links": (links, values) => links
 };

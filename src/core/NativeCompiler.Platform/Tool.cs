@@ -104,6 +104,8 @@ public sealed class ToolCommandLine
     public bool Version { get; set; }
     /// <summary>--show-nlib's library: it is printed, and nothing built.</summary>
     public string? ShowNlib { get; set; }
+    /// <summary>Internal flag (--no-banner): suppress the compiler identification banner when invoked by a parent driver such as ncp.</summary>
+    public bool NoBanner { get; set; }
     /// <summary>What is wrong with the command line, which is printed with exit code 2.</summary>
     public string? Wrong { get; set; }
 }
@@ -196,6 +198,19 @@ public interface ILanguageTool
     ILanguageFrontend Frontend();
     /// <summary>Writes the language's view of a .nlib for --show-nlib, after the platform's listing; nothing where the library has none of this language.</summary>
     void View(NlibReader reader, TextWriter output);
+}
+
+/// <summary>
+/// Optional interface for an ILanguageTool that runs builds out-of-process (for example, native ncp dispatching to sibling
+/// ncs/npas binaries) rather than returning an in-process ILanguageFrontend. No member has a default body.
+/// </summary>
+public interface IExternalBuildTool
+{
+    /// <summary>Runs the build for the validated command line, printing the banner only when printBanner is true.</summary>
+    int ExecuteBuild(ToolCommandLine line, string toolName, string? displayName, bool printBanner);
+
+    /// <summary>Writes the language's view of the .nlib at path for --show-nlib, after the platform's listing.</summary>
+    void ViewNlib(string path, NlibReader reader, TextWriter output);
 }
 
 public static class Tool
@@ -478,6 +493,7 @@ public static class Tool
                         if (!int.TryParse(Value(), out var times) || times < 1) throw new ArgumentException("--repeat takes a number of builds, 1 or more");
                         line.Repeat = times;
                         break;
+                    case "--no-banner": line.NoBanner = true; break;
                     default:
                         bool taken = false;
                         foreach (var lang in languages)
@@ -660,6 +676,8 @@ public static class Tool
                 return Error(name, $"--win32res file not found: '{resFile}'");
         if (line.Win32Manifest is { } manifestOpt && !manifestOpt.Equals("default", StringComparison.OrdinalIgnoreCase) && !File.Exists(manifestOpt))
             return Error(name, $"--win32-manifest file not found: '{manifestOpt}'");
+        if (language is IExternalBuildTool external)
+            return external.ExecuteBuild(line, name, displayName ?? language.DisplayName, printBanner && !line.NoBanner);
         var defaultBase = fromLibraries ? line.Libraries[0].Path : line.Sources[0];
         var defaultExt = platformTarget.Format switch
         {
@@ -706,7 +724,7 @@ public static class Tool
         var libraries = LibrarySet.Read(line.Libraries.Select(l => (l.Path, l.Module)), null, LibraryFolders(line, language, fromLibraries),
             target: platformTarget.IsUniversal ? null : platformTarget.Platform, pointerSize: platformTarget.PointerSize);
         var build = new ToolBuild(line, target, line.EmitNlib ?? output, new SourceModule(Path.GetFileNameWithoutExtension(line.EmitNlib ?? output), read), libraries);
-        if (printBanner) Console.WriteLine(Version(name, displayName ?? language.DisplayName));
+        if (printBanner && !line.NoBanner) Console.WriteLine(Version(name, displayName ?? language.DisplayName));
         if (!fromLibraries && language.Prepare(build) is { } refused) return refused;
 
         // Each stage in a region of its own unless told not to (TO-DO "Self-Hosting: Regions by Default", by the user's answer

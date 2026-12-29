@@ -168,7 +168,7 @@ Use Windows' built-in `tar` from PowerShell or `cmd` (Git Bash's `tar` handles W
 **macOS installer (`.pkg`) or relocatable tarball (`.tar.gz`):**
 
 ```bash
-# Installer package (installs /usr/local/ncp and /etc/paths.d/ncp)
+# Installer package (installs /usr/local/lib/optimax-ncp and /etc/paths.d/optimax-ncp)
 sudo installer -pkg ncp-dist-macos-arm64.pkg -target /
 
 # Or relocatable tarball (no root required)
@@ -180,7 +180,7 @@ npas --version
 **Linux package (`.deb` / `.rpm`) or relocatable tarball (`.tar.gz`):**
 
 ```bash
-# Debian / Ubuntu package (installs /usr/lib/optimax-ncp and /usr/bin/{ncs,npas})
+# Debian / Ubuntu package (installs /usr/lib/optimax-ncp and /usr/bin/{ncs,npas,ncp})
 sudo apt install ./ncp-dist-linux-x64.deb
 
 # Fedora / RHEL / openSUSE package

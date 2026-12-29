@@ -1,0 +1,6 @@
+<% session readonly; %>
+<% param request; param response; %>
+<% layout "/layouts/main.wasp", { title: "Page not found" }; %>
+<% response.status = 404; %>
+<h1>Page not found</h1>
+<p class="notice">This page is not available.</p>

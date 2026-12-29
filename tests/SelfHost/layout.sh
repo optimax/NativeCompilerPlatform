@@ -43,12 +43,14 @@ if [ "${1:-}" = "--platform" ]; then
   platform=${2:?--platform requires win-x64 or win-arm64}
   shift 2
 fi
-out=${1:?usage: layout.sh [--platform win-x64|win-arm64] OUT [NCS [NPAS]]}
+out=${1:?usage: layout.sh [--platform win-x64|win-arm64] OUT [NCS [NPAS [NCP]]]}
 ncs=${2:-$root/tests/SelfHost/bin/Release/net10.0/work/ncs.exe}
 npas=${3:-$root/tests/PascalNative/bin/Release/net10.0/work/npas.exe}
+work=$(dirname "$ncs")
+ncp=${4:-$work/ncp.exe}
 ncs_pdb=${ncs%.exe}.pdb
 npas_pdb=${npas%.exe}.pdb
-work=$(dirname "$ncs")
+ncp_pdb=${ncp%.exe}.pdb
 npas_work=$(dirname "$npas")
 core_dll=$work/NativeCore.dll
 core_pdb=$work/NativeCore.pdb
@@ -110,6 +112,8 @@ tar=/c/Windows/System32/tar.exe
 [ -f "$platform_pdb" ] || { echo "no $platform_pdb beside $ncs: run tests/SelfHost with debug information"; exit 1; }
 [ -f "$npas" ] || { echo "no native npas at $npas: run tests/PascalNative first"; exit 1; }
 [ -f "$npas_pdb" ] || { echo "no $npas_pdb beside $npas: run tests/PascalNative with debug information"; exit 1; }
+[ -f "$ncp" ] || { echo "no native ncp at $ncp: run tests/SelfHost first"; exit 1; }
+[ -f "$ncp_pdb" ] || { echo "no $ncp_pdb beside $ncp: run tests/SelfHost with debug information"; exit 1; }
 [ -f "$npas_work/NativeCore.dll" ] || { echo "no NativeCore.dll beside $npas: run tests/PascalNative (shared-platform default)"; exit 1; }
 [ -f "$npas_work/NativeCompiler.Platform.dll" ] || { echo "no NativeCompiler.Platform.dll beside $npas: run tests/PascalNative (shared-platform default)"; exit 1; }
 if ! cmp -s "$core_dll" "$npas_work/NativeCore.dll" || ! cmp -s "$platform_dll" "$npas_work/NativeCompiler.Platform.dll"; then
@@ -135,6 +139,7 @@ rm -rf "$out" "$out-results" "$out-package"
 mkdir -p "$out/bin/rtl" "$out/bin/runtime-pack" "$out/toolchains/LLVM-23.1.4/bin" "$out-results" "$out-package"
 cp "$ncs" "$out/bin/ncs.exe"
 cp "$npas" "$out/bin/npas.exe"
+cp "$ncp" "$out/bin/ncp.exe"
 cp "$core_dll" "$out/bin/NativeCore.dll"
 cp "$platform_dll" "$out/bin/NativeCompiler.Platform.dll"
 cp "$work/NativeCSharp.Helpers.dll" "$work/NativeCompiler.Helpers.dll" "$out/bin/"
@@ -152,7 +157,7 @@ check_machine() {
     echo "$1 does not have expected PE machine $expected_machine (for $platform)"; exit 1;
   }
 }
-for bin_check in "$out/bin/ncs.exe" "$out/bin/npas.exe" "$out/bin/NativeCore.dll" "$out/bin/NativeCompiler.Platform.dll" \
+for bin_check in "$out/bin/ncs.exe" "$out/bin/npas.exe" "$out/bin/ncp.exe" "$out/bin/NativeCore.dll" "$out/bin/NativeCompiler.Platform.dll" \
     "$out/bin/LLVM-C.dll" "$out/toolchains/LLVM-23.1.4/bin/LLVM-C.dll" "$out/toolchains/LLVM-23.1.4/bin/lld-link.exe" \
     "$out/toolchains/LLVM-23.1.4/bin/llvm-dlltool.exe"; do
   check_machine "$bin_check"
@@ -164,11 +169,16 @@ core_imports=$(imports_of "$out/bin/NativeCore.dll")
 plat_imports=$(imports_of "$out/bin/NativeCompiler.Platform.dll")
 ncs_imports=$(imports_of "$out/bin/ncs.exe")
 npas_imports=$(imports_of "$out/bin/npas.exe")
+ncp_imports=$(imports_of "$out/bin/ncp.exe")
 if echo "$core_imports" | grep -qx 'llvm-c\.dll'; then echo "unexpected LLVM-C.dll import in NativeCore.dll"; exit 1; fi
 echo "$plat_imports" | grep -qx 'nativecore\.dll' || { echo "NativeCompiler.Platform.dll does not import NativeCore.dll"; exit 1; }
 echo "$plat_imports" | grep -qx 'llvm-c\.dll' || { echo "NativeCompiler.Platform.dll does not import LLVM-C.dll"; exit 1; }
-for bin_name in ncs.exe npas.exe; do
-  bin_imports=$([ "$bin_name" = "ncs.exe" ] && printf '%s\n' "$ncs_imports" || printf '%s\n' "$npas_imports")
+for bin_name in ncs.exe npas.exe ncp.exe; do
+  case "$bin_name" in
+    ncs.exe) bin_imports="$ncs_imports" ;;
+    npas.exe) bin_imports="$npas_imports" ;;
+    ncp.exe) bin_imports="$ncp_imports" ;;
+  esac
   echo "$bin_imports" | grep -qx 'nativecompiler\.platform\.dll' || { echo "$bin_name does not import NativeCompiler.Platform.dll"; exit 1; }
   echo "$bin_imports" | grep -qx 'nativecore\.dll' || { echo "$bin_name does not import NativeCore.dll"; exit 1; }
   if echo "$bin_imports" | grep -qx 'llvm-c\.dll'; then echo "$bin_name must not import LLVM-C.dll directly"; exit 1; fi
@@ -183,7 +193,7 @@ sign_pe() {
   win_file=$(cygpath -w "$1")
   eval "MSYS_NO_PATHCONV=1 \"\$st\" sign $NCP_SIGNTOOL_ARGUMENTS \"\$win_file\""
 }
-for pe in "$out/bin/NativeCore.dll" "$out/bin/NativeCompiler.Platform.dll" "$out/bin/ncs.exe" "$out/bin/npas.exe"; do
+for pe in "$out/bin/NativeCore.dll" "$out/bin/NativeCompiler.Platform.dll" "$out/bin/ncs.exe" "$out/bin/npas.exe" "$out/bin/ncp.exe"; do
   sign_pe "$pe"
 done
 # The core and the correctly rounded math library it calls first, so that bin\CoreMath.nlib is there when the run-time
@@ -256,6 +266,7 @@ symbols_stage="$out-package/$name-symbols"
 mkdir -p "$symbols_stage"
 cp "$ncs_pdb" "$symbols_stage/ncs.pdb"
 cp "$npas_pdb" "$symbols_stage/npas.pdb"
+cp "$ncp_pdb" "$symbols_stage/ncp.pdb"
 cp "$platform_pdb" "$symbols_stage/NativeCompiler.Platform.pdb"
 cp "$core_pdb" "$symbols_stage/NativeCore.pdb"
 printf '%s\n' "$version" > "$symbols_stage/version.txt"

@@ -2,57 +2,70 @@
 
 :root {
   color-scheme: light dark;
-  --accent: #1F5E7A; --accent-text: #FFFFFF; --background: #FFFFFF; --surface: #FFFFFF;
+  --accent: #062344; --accent-text: #FFFFFF; --heading: #062344;
+  --background: #FFFFFF; --surface: #FFFFFF;
   --text: #1B2430; --muted: #55606E; --border: #DAE2EA;
-  --page: #FFFFFF; --link: #1C556E; --link-hover: #1F5E7A; --accent-deep: #17475D;
+  --page: #FFFFFF; --link: #062344; --link-hover: #14467D; --accent-deep: #0F3561;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --accent: #2B7B9E;
+    --accent: #184476; --heading: #FFFFFF;
     --background: #12171D; --surface: #1D252F; --text: #E5EAEF; --muted: #9FAAB8;
-    --border: #2C3643; --page: #12171D; --link: #7EC3E0; --link-hover: #B2DEF0;
-    --accent-deep: #226380;
+    --border: #2C3643; --page: #12171D; --link: #9EC2E6; --link-hover: #FFFFFF;
+    --accent-deep: #225A98;
   }
 }
 
 body { font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif; }
+h1, h2.plain, h3, h4, h5, h6 { color: var(--heading); }
+main > h1 {
+  color: #FFFFFF; background: var(--accent);
+  padding: 0.55rem 0.9rem; margin: 0 0 0.75rem; border-radius: 6px;
+}
+main > h1 .tag { color: #FFFFFF; background: rgba(255, 255, 255, .18); }
 a, nav.crumbs a { color: var(--link); }
 a:hover, nav.crumbs a:hover { color: var(--link-hover); }
 code, .body code { font-family: Consolas, "Cascadia Mono", Menlo, monospace; }
 
-header.site .bar, header.site nav.menu .links, main, footer.ncp .wrap {
-  max-width: 1100px; padding-left: 24px; padding-right: 24px;
-}
+main, footer.ncp .wrap { max-width: 1100px; padding-left: 24px; padding-right: 24px; }
 main { padding-top: 1rem; }
 
-header.site {
-  background: var(--page); color: var(--text); border-bottom: 1px solid var(--border);
-  --accent-text: var(--text);
+/* Match nativecompiler.org's masthead dimensions and navigation. */
+header.ncp-top {
+  --accent-text: var(--heading);
+  position: sticky; top: 0; z-index: 10; background: var(--page); color: var(--accent-text);
+  border-bottom: 1px solid #DAE2EA; font-size: 17px; line-height: 1.48;
 }
-header.site .bar { min-height: 68px; }
-header.site .name { display: inline-flex; align-items: center; gap: 12px; font-size: 0; }
-header.site .name::before {
-  content: ""; width: 268px; height: 44px; border-radius: 6px;
-  background: #FFFFFF url("/images/ncp-wordmark.svg") center / auto 32px no-repeat;
+@media (prefers-color-scheme: dark) {
+  header.ncp-top { --accent-text: var(--heading); border-color: #2C3643; }
 }
-header.site .name::after { content: "Forum"; font-size: 1.3rem; font-weight: 600; color: var(--text); }
-header.site .description { opacity: 1; color: var(--muted); font-size: 0.95rem; }
-header.site nav.menu { background: var(--page); border-top: 0; }
-header.site nav a, header.site nav button.link { opacity: 1; }
-header.site nav a[href^="/members/member"] {
-  background: transparent; box-shadow: inset 0 0 0 1px var(--border);
+header.ncp-top .ncp-top-row {
+  max-width: 1100px; margin: 0 auto; padding: 0 24px; min-height: 76px;
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px;
 }
-header.site nav a[href^="/members/member"]:hover {
-  background: color-mix(in srgb, var(--text) 8%, transparent);
+header.ncp-top .ncp-brand { display: inline-flex; text-decoration: none; }
+header.ncp-top .ncp-brand img { display: block; height: 60px; width: auto; }
+header.ncp-top nav { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; max-width: 100%; }
+header.ncp-top nav .ncp-nav-icon { flex: none; display: block; width: 16px; height: 16px; }
+header.ncp-top nav a, header.ncp-top nav button.link {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 0; border-radius: 0; font: inherit; font-weight: 500; opacity: 1; overflow-wrap: anywhere;
 }
+header.ncp-top nav :is(a, button.link)::before { content: none; }
+header.ncp-top nav :is(a, button.link):hover { color: var(--link-hover); background: transparent; }
+header.ncp-top nav a[href^="/members/member"] { background: transparent; box-shadow: none; }
+header.ncp-top nav a[href^="/members/member"]:hover { background: transparent; }
 
 form.form > button, form.form > .buttons > button, .button, button.primary, button.secondary {
   border-radius: 8px; font-weight: 600;
 }
 form.form > button:hover, form.form > .buttons > button:not(.secondary):hover, .button:hover,
 button.primary:hover { background: var(--accent-deep); }
-button.secondary, form.form > .buttons > button.secondary { color: var(--link); border-color: var(--link); }
+button.secondary, form.form > .buttons > button.secondary { color: var(--heading); border-color: var(--accent); }
+@media (prefers-color-scheme: dark) {
+  button.secondary, form.form > .buttons > button.secondary { color: #FFFFFF; border-color: #DDE2E6; }
+}
 
 form.form label > input, form.form label > select, form.form label > textarea, .inline-form input {
   color: var(--text); background: var(--page);
@@ -74,11 +87,11 @@ section.category table.list td.what, section.category table.list td.last { width
   .problems { color: #F3C1C1; background: #3A1F22; border-color: #6B2C31; }
 }
 
+@media (max-width: 640px) {
+  header.ncp-top { position: static; font-size: 16px; }
+  header.ncp-top .ncp-top-row { padding-top: 10px; padding-bottom: 10px; }
+}
+
 @media (max-width: 40rem) {
-  header.site .bar, header.site nav.menu .links, main, footer.ncp .wrap {
-    padding-left: 0.5rem; padding-right: 0.5rem;
-  }
-  header.site .bar { min-height: 0; }
-  header.site .name::before { width: 210px; height: 36px; background-size: auto 24px; }
-  header.site .description { display: none; }
+  main, footer.ncp .wrap { padding-left: 0.5rem; padding-right: 0.5rem; }
 }

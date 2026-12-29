@@ -27,6 +27,9 @@
 
     <MediaTemplate EmbedCab="yes" />
 
+    <Icon Id="ProductIcon" SourceFile="$(var.ProductIcon)" />
+    <Property Id="ARPPRODUCTICON" Value="ProductIcon" />
+
     <StandardDirectory Id="ProgramFiles64Folder">
       <Directory Id="OptimaxFolder" Name="Optimax">
         <Directory Id="INSTALLFOLDER" Name="$(var.ProductName)" />

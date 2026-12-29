@@ -9,6 +9,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <AssemblyName>ncs</AssemblyName>
     <RootNamespace>NativeCSharp.Compiler</RootNamespace>
+    <ApplicationIcon>../../../../Graphics/NCP.ico</ApplicationIcon>
   </PropertyGroup>
   <ItemGroup>
     <!-- Published trimmed (tools/RoslynDependencyAudit/run-compiler-audit.sh), ILLink keeps HNIR whole: the frontend walks

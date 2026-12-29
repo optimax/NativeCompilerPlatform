@@ -6,7 +6,6 @@ const github = "https://github.com/optimax/NativeCompilerPlatform";
 export const hooks = {
     "nav.links": (links, values) => [
         ...links,
-        ["NCP Home", home],
         ["Download", home + "#download"],
         ["GitHub", github]
     ]

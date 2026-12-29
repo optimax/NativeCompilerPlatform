@@ -11,6 +11,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <AssemblyName>ncp</AssemblyName>
     <RootNamespace>NativeCompiler.Compiler</RootNamespace>
+    <ApplicationIcon>../../Graphics/NCP.ico</ApplicationIcon>
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="..\core\NativeCompiler.Platform\NativeCompiler.Platform.csproj" />

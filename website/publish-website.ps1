@@ -55,7 +55,7 @@ if (-not $SkipSite) {
         $dlDir = Join-Path $SiteTarget 'downloads'
         New-Item -ItemType Directory -Force $dlDir | Out-Null
         $pkgs = Get-ChildItem -Path $InstallersDir -File | Where-Object {
-            $_.Name -like 'ncp-dist-*' -or $_.Name -eq 'SHA256SUMS.txt'
+            $_.Name -like 'ncp-dist*' -or $_.Name -eq 'SHA256SUMS.txt'
         }
         foreach ($f in $pkgs) {
             Copy-Item -Force $f.FullName (Join-Path $dlDir $f.Name)

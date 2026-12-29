@@ -12,11 +12,13 @@ forum.nativecompiler.org\
     wasp.config     base, SQL Server database, uploads, logs, Brevo SMTP
     web.config      IIS ASP.NET Core Module -> C:\Program Files\WebLingo\wasp.exe
     css\custom.css  nativecompiler.org light/dark palette and header/footer
+    includes\header.wasp  website-style masthead and forum navigation
     includes\footer.wasp
     js\ncp.js       markdown-editor dark/light theme sync
     plugins\        index.wlg, ncp.wlg (links back to nativecompiler.org + GitHub)
     texts\custom.wlg
-    images\ncp-wordmark.svg, ncp.svg
+    images\ncp-wordmark.svg, ncp-wordmark-dark.svg, ncp.svg
+    favicon.ico     approved NCP icon (from Graphics\NCP.ico)
   setup\            database.wlg, ncp.wlg, mail.wlg, weblingo.config
   data\             uploads and logs (preserved across deploys)
   secrets\          forum-database.txt and smtp.txt (preserved across deploys)

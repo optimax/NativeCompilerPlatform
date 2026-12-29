@@ -44,6 +44,7 @@ if (!args.Contains("--reuse") || !File.Exists(npas))
     // The projects' <Nullable>enable</Nullable>, C#'s option, the frontend's.
     var built = Driver.BuildExecutable(new CSharpFrontend { Nullable = "enable" }, new SourceModule("npas", [.. documents]), npas, new DriverOptions
     {
+        Win32Res = [Path.Combine(root, "Graphics", "NCP.res")],
         Timings = timings,
         // C#'s order: a type is initialized when it is first used, as the CLR initializes npas's.
         InitializeOnFirstUse = true,
@@ -365,6 +366,7 @@ static int RunSharedPlatform(string root, string work, string[] args)
             {
                 SharedCore = platformDir,
                 Libraries = [platformNlib],
+                Win32Res = isPosix ? [] : [Path.Combine(root, "Graphics", "NCP.res")],
                 Defines = [.. defines],
                 InitializeOnFirstUse = true,
                 StackSize = Driver.StackSize,

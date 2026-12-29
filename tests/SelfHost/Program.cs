@@ -58,6 +58,7 @@ var coreImageName = isMachO ? "libNativeCore.dylib" : isElf ? "libNativeCore.so"
 var platformImageName = isMachO ? "libNativeCompiler.Platform.dylib" : isElf ? "libNativeCompiler.Platform.so" : "NativeCompiler.Platform.dll";
 var ncsFileName = isPosix ? "ncs" : "ncs.exe";
 var ncs = Path.Combine(work, ncsFileName);
+var compilerIcon = Path.Combine(root, "Graphics", "NCP.res");
 var stage2 = args.Contains("--stage2");
 var stageTimes = args.Contains("--stage-times");
 // Shared-platform (NativeCore.dll + NativeCompiler.Platform.dll + thin ncs.exe) is the default since Question 13(b)
@@ -253,6 +254,7 @@ if (sharedPlatform)
             {
                 SharedCore = platformDir,
                 Libraries = [platformNlib],
+                Win32Res = isPosix ? [] : [compilerIcon],
                 Timings = timings,
                 Defines = [.. defines],
                 InitializeOnFirstUse = true,
@@ -386,6 +388,7 @@ else
             new SourceModule("ncs", documents), ncs,
             new DriverOptions
             {
+                Win32Res = isPosix ? [] : [compilerIcon],
                 Timings = timings,
                 Defines = [.. defines],
                 // Roslyn's static initializers rely on C#'s order: a type is initialized when it is first used.
@@ -952,6 +955,7 @@ string ModuleResponse(int m, string executable, string listing, List<string> wri
         if (macOsSdk is not null) lines.AddRange(["--macos-sdk", macOsSdk]);
         if (linuxSysroot is not null) lines.AddRange(["--linux-sysroot", linuxSysroot]);
         if (map) lines.Add("--map");
+        if (!isPosix) lines.AddRange(["--win32res", compilerIcon]);
         foreach (var (path, set) in resources) lines.AddRange(["--resource", path + "," + set.BaseName]);
         foreach (var joined in written) lines.AddRange(["--module", joined]);
     }

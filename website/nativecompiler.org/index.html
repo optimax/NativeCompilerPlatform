@@ -4,29 +4,35 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Native Compiler Platform — Native C# 14 and Native Pascal Ahead-of-Time Compilers</title>
-<meta name="description" content="Compile C# 14 (ncs) and Delphi 13–dialect Object Pascal (npas) straight to standalone native executables and shared libraries for Windows, macOS, and Linux — with no .NET runtime, garbage collector, JIT, or external Windows CRT.">
+<meta name="description" content="Free and open-source ahead-of-time compilers for C# 14 (ncs) and Delphi 13–dialect Object Pascal (npas) producing standalone native executables and shared libraries for Windows, macOS, and Linux — with no .NET runtime, garbage collector, JIT, or external Windows CRT.">
 <meta name="color-scheme" content="light dark">
 <meta property="og:title" content="Native Compiler Platform (NCP)">
-<meta property="og:description" content="Ahead-of-time Native C# 14 and Native Pascal compilers over one LLVM 23 platform for Windows, macOS, and Linux. Zero .NET runtime, zero GC, zero JIT.">
+<meta property="og:description" content="Free and open-source ahead-of-time Native C# 14 and Native Pascal compilers over one LLVM 23 platform for Windows, macOS, and Linux. Zero .NET runtime, zero GC, zero JIT.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://nativecompiler.org/">
 <meta property="og:site_name" content="Native Compiler Platform">
+<link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="images/ncp.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 
 <header class="top">
   <div class="wrap top-row">
-    <a class="brand" href="./"><img src="images/ncp-wordmark.svg" alt="Native Compiler Platform" width="256" height="32"></a>
+    <a class="brand" href="./">
+      <picture>
+        <source srcset="images/ncp-wordmark-dark.svg?v=3" media="(prefers-color-scheme: dark)">
+        <img src="images/ncp-wordmark.svg?v=3" alt="Native Compiler Platform" width="1010" height="330">
+      </picture>
+    </a>
     <nav aria-label="Sections">
-      <a href="#download">Download</a>
-      <a href="#languages">Languages</a>
-      <a href="#targets">Targets</a>
-      <a href="#install">Install</a>
-      <a href="#documents">Documents</a>
-      <a href="#support">Community</a>
-      <a href="https://forum.nativecompiler.org/">Forum</a>
+      <a href="#languages"><svg class="nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M14.66 4.05a1 1 0 0 1 .79 1.17l-2.9 14a1 1 0 0 1-1.96-.4l2.9-14a1 1 0 0 1 1.17-.77ZM8.7 6.3a1 1 0 0 1 0 1.4L4.42 12l4.3 4.3a1 1 0 1 1-1.42 1.4l-5-5a1 1 0 0 1 0-1.4l5-5a1 1 0 0 1 1.42 0Zm6.6 0a1 1 0 0 1 1.4 0l5 5a1 1 0 0 1 0 1.4l-5 5a1 1 0 1 1-1.4-1.4L19.58 12l-4.3-4.3a1 1 0 0 1 0-1.4Z"/></svg><span>Languages</span></a>
+      <a href="#download"><svg class="nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 3a1 1 0 0 1 1 1v8.59l2.3-2.3a1 1 0 1 1 1.4 1.42l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.42l2.3 2.3V4a1 1 0 0 1 1-1ZM4 17a1 1 0 0 1 1 1v1h14v-1a1 1 0 1 1 2 0v2a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1Z"/></svg><span>Download</span></a>
+      <a href="#targets"><svg class="nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 2.5a7.5 7.5 0 1 0 0 15 7.5 7.5 0 0 0 0-15Zm0 2.5a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0 2.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5Z"/></svg><span>Targets</span></a>
+      <a href="#install"><svg class="nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M4 4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H4Zm2.3 4.3a1 1 0 0 1 1.4 0l3 3a1 1 0 0 1 0 1.4l-3 3a1 1 0 0 1-1.4-1.4L8.58 12 6.3 9.7a1 1 0 0 1 0-1.4ZM12 14a1 1 0 1 0 0 2h5a1 1 0 1 0 0-2h-5Z"/></svg><span>Install</span></a>
+      <a href="#documents"><svg class="nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8.41a2 2 0 0 0-.59-1.41l-4.41-4.41A2 2 0 0 0 13.59 2H6Zm7 2.5V8a1 1 0 0 0 1 1h3.5L13 4.5ZM8 12a1 1 0 0 1 1-1h6a1 1 0 1 1 0 2H9a1 1 0 0 1-1-1Zm0 4a1 1 0 0 1 1-1h4a1 1 0 1 1 0 2H9a1 1 0 0 1-1-1Z"/></svg><span>Documents</span></a>
+      <a href="#support"><svg class="nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M9 5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Zm7 1.5a3 3 0 1 0 0 6 3 3 0 0 0 0-6ZM2.5 18.5c0-2.76 2.91-4.5 6.5-4.5s6.5 1.74 6.5 4.5V20a1 1 0 0 1-1 1h-11a1 1 0 0 1-1-1v-1.5Zm14-4.2c2.77.27 5 1.78 5 4.2V20a1 1 0 0 1-1 1h-3.2a2.5 2.5 0 0 0 .2-1v-1.5c0-1.69-.55-3.13-1.45-4.2h.45Z"/></svg><span>Community</span></a>
+      <a href="https://forum.nativecompiler.org/"><svg class="nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M4 4a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2v3.2a.6.6 0 0 0 1 .44L11.2 16H15a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H4Zm15 4v6a4 4 0 0 1-4 4h-2.4l-1.1.92.5.08h4.5l3.2 2.64a.6.6 0 0 0 1-.44V18h.3a2 2 0 0 0 2-2v-6a2 2 0 0 0-2-2H19Z"/></svg><span>Forum</span></a>
     </nav>
   </div>
 </header>
@@ -36,118 +42,22 @@
 <section class="hero">
   <div class="wrap">
     <p><span class="badge">0.1 Technical Preview</span></p>
-    <h1>Compile C# 14 and Delphi 13 straight to native machine code</h1>
-    <p class="subtitle">One ahead-of-time LLVM 23 compiler platform for Windows, macOS, and Linux</p>
-    <p class="lead">Native Compiler Platform pairs <strong>Native C#</strong> (<code>ncs</code>, built on Roslyn 5.9.0) and <strong>Native Pascal</strong> (<code>npas</code>, parsed by Aster) over one shared language-neutral platform. Produce standalone native executables and shared libraries with no .NET runtime, no garbage collector, no JIT, and no external Windows C runtime.</p>
+    <h1>Native Compiler Platform</h1>
+    <p class="tagline">Compile C# 14 and Delphi 13 straight to native machine code</p>
+    <p class="subtitle">A free and open-source ahead-of-time LLVM 23 compiler platform targeting Windows (x64, Win32 x86, ARM64), macOS (Apple Silicon, Intel, Universal), and Linux (x64, ARM64)</p>
+    <p class="lead">Native Compiler Platform is <strong>free and open source</strong>, pairing <strong>Native C#</strong> (<code>ncs</code>, built on Roslyn 5.9.0) and <strong>Native Pascal</strong> (<code>npas</code>, parsed by Aster) over one shared language-neutral platform. Produce standalone native executables and shared libraries with no .NET runtime, no garbage collector, no JIT, and no external Windows C runtime.</p>
     <p class="actions">
       <a class="button primary" href="#download">Download 0.1 Preview</a>
       <a class="button" href="https://github.com/optimax/NativeCompilerPlatform">View on GitHub</a>
       <a class="button" href="https://forum.nativecompiler.org/">Discussion Forum</a>
     </p>
-    <p class="meta">Version 0.1 Technical Preview &middot; Open Source under the <a href="license.html">MIT License with Compiled-Program Exception</a> &middot; Self-hosted Stages 1/2/3</p>
+    <p class="meta"><span>Version 0.1 Technical Preview</span><span>Free &amp; Open Source: <a href="license.html">MIT License with Compiled-Program Exception</a></span><span>Self-hosted Stages 1/2/3</span></p>
   </div>
 </section>
 
-<section id="download" class="band">
+<section id="languages" class="band">
   <div class="wrap">
-    <h2>Download Native Compiler Platform 0.1 Preview</h2>
-    <p>Every standalone package bundles self-hosted native <code>ncs</code>, <code>npas</code>, and <code>ncp</code> compilers, the shared <code>NativeCompiler.Platform</code> library, <code>NativeCore</code>, <code>CoreMath</code>, the precompiled Native Pascal RTL, LLVM 23.1.4 link/codegen tools, and full license notices. No .NET runtime, Visual C++ Build Tools, or Delphi installation is required.</p>
-
-    <div class="notice">
-      <p><strong>0.1 Preview notices:</strong> Object ABI (v9), HNIR (format 44), and <code>.nlib</code> (format 7.0) are intentionally <strong>not frozen</strong> until <code>1.0</code> GA — rebuild <code>.nlib</code> libraries when upgrading between <code>0.x</code> previews. <code>0.1</code> installers ship unsigned on Windows (SmartScreen: <em>More info &rarr; Run anyway</em>) and ad-hoc signed on macOS (clear quarantine with <code>xattr -dr com.apple.quarantine</code>). Verify downloads against <a href="downloads/SHA256SUMS.txt">SHA256SUMS.txt</a>.</p>
-    </div>
-
-    <!-- DOWNLOAD-CARDS-START -->
-    <div class="cards three">
-      <article class="card download">
-        <h3>Windows x64 <span class="badge">+ Win32</span></h3>
-        <p class="recommended">Recommended for Windows (includes prebuilt <code>win-x86</code> cross-target core &amp; RTL)</p>
-        <div class="btn-row">
-          <a class="button primary" href="downloads/ncp-dist-win-x64.msi">MSI Installer</a>
-          <a class="button" href="downloads/ncp-dist-win-x64.zip">ZIP Archive</a>
-        </div>
-        <dl>
-          <dt>Targets</dt><dd><code>win-x64</code>, <code>win-x86</code> (WOW64), cross-compile all targets</dd>
-          <dt>Checksums</dt><dd><a href="downloads/SHA256SUMS.txt">SHA256SUMS.txt</a></dd>
-        </dl>
-      </article>
-
-      <article class="card download">
-        <h3>Windows ARM64 <span class="badge">Preview</span></h3>
-        <p class="recommended">Cross-compiled and PE32+ verified (awaiting physical ARM64 hardware test)</p>
-        <div class="btn-row">
-          <a class="button" href="downloads/ncp-dist-win-arm64.msi">MSI Installer</a>
-          <a class="button" href="downloads/ncp-dist-win-arm64.zip">ZIP Archive</a>
-        </div>
-        <dl>
-          <dt>Targets</dt><dd><code>win-arm64</code> (preview)</dd>
-          <dt>Checksums</dt><dd><a href="downloads/SHA256SUMS.txt">SHA256SUMS.txt</a></dd>
-        </dl>
-      </article>
-
-      <article class="card download">
-        <h3>macOS Apple Silicon</h3>
-        <p class="recommended">macOS 14+ on M1/M2/M3/M4 (builds <code>macos-arm64</code>, <code>macos-x64</code>, <code>macos-universal</code>)</p>
-        <div class="btn-row">
-          <a class="button primary" href="downloads/ncp-dist-macos-arm64.pkg">PKG Installer</a>
-          <a class="button" href="downloads/ncp-dist-macos-arm64.tar.gz">TAR.GZ</a>
-        </div>
-        <dl>
-          <dt>Signing</dt><dd>Ad-hoc signed in 0.1 (<a href="#install">Gatekeeper note</a>)</dd>
-          <dt>Checksums</dt><dd><a href="downloads/SHA256SUMS.txt">SHA256SUMS.txt</a></dd>
-        </dl>
-      </article>
-
-      <article class="card download">
-        <h3>macOS Intel</h3>
-        <p class="recommended">macOS 14+ on x86_64 Intel Macs (verified under Rosetta 2)</p>
-        <div class="btn-row">
-          <a class="button" href="downloads/ncp-dist-macos-x64.pkg">PKG Installer</a>
-          <a class="button" href="downloads/ncp-dist-macos-x64.tar.gz">TAR.GZ</a>
-        </div>
-        <dl>
-          <dt>Signing</dt><dd>Ad-hoc signed in 0.1 (<a href="#install">Gatekeeper note</a>)</dd>
-          <dt>Checksums</dt><dd><a href="downloads/SHA256SUMS.txt">SHA256SUMS.txt</a></dd>
-        </dl>
-      </article>
-
-      <article class="card download">
-        <h3>Linux x64</h3>
-        <p class="recommended">GNU/Linux x86_64 (glibc &ge; 2.31; Debian, Ubuntu, Fedora, RHEL)</p>
-        <div class="btn-row">
-          <a class="button primary" href="downloads/ncp-dist-linux-x64.deb">.deb</a>
-          <a class="button" href="downloads/ncp-dist-linux-x64.rpm">.rpm</a>
-          <a class="button" href="downloads/ncp-dist-linux-x64.tar.gz">.tar.gz</a>
-        </div>
-        <dl>
-          <dt>Note</dt><dd><code>musl</code> Linux is not yet supported</dd>
-          <dt>Checksums</dt><dd><a href="downloads/SHA256SUMS.txt">SHA256SUMS.txt</a></dd>
-        </dl>
-      </article>
-
-      <article class="card download">
-        <h3>Linux ARM64</h3>
-        <p class="recommended">GNU/Linux aarch64 (glibc &ge; 2.31; servers, SBCs, ARM64 VMs)</p>
-        <div class="btn-row">
-          <a class="button" href="downloads/ncp-dist-linux-arm64.deb">.deb</a>
-          <a class="button" href="downloads/ncp-dist-linux-arm64.rpm">.rpm</a>
-          <a class="button" href="downloads/ncp-dist-linux-arm64.tar.gz">.tar.gz</a>
-        </div>
-        <dl>
-          <dt>Note</dt><dd><code>musl</code> Linux is not yet supported</dd>
-          <dt>Checksums</dt><dd><a href="downloads/SHA256SUMS.txt">SHA256SUMS.txt</a></dd>
-        </dl>
-      </article>
-    </div>
-    <!-- DOWNLOAD-CARDS-END -->
-
-    <p class="note">Debug symbol archives (<code>-symbols.zip</code> / <code>-symbols.tar.gz</code>) and full checksums are published alongside each release in <a href="downloads/SHA256SUMS.txt">downloads/SHA256SUMS.txt</a> and on <a href="https://github.com/optimax/NativeCompilerPlatform/releases">GitHub Releases</a>.</p>
-  </div>
-</section>
-
-<section id="languages">
-  <div class="wrap">
-    <h2>Two languages, one native platform</h2>
+    <h2>Two languages (for now), one native platform</h2>
     <p class="note">Both frontends lower to the same language-neutral IR (HNIR), compile-time generic specializer, explicit lifetime lowering (LNIR), and LLVM 23 backend.</p>
 
     <div class="cards three">
@@ -212,24 +122,129 @@ end.</code></pre>
   </div>
 </section>
 
+<section id="download">
+  <div class="wrap">
+    <h2>Download Native Compiler Platform 0.1 Preview</h2>
+    <p>Choose one of the <strong>6 free and open-source host installers</strong> below to compile for all <strong>8 supported targets</strong> — including <strong>Win32 (<code>win-x86</code>)</strong> pre-bundled in the Windows x64 package and <strong>macOS Universal (<code>macos-universal</code>)</strong> in both macOS packages. Every standalone package bundles self-hosted native <code>ncs</code>, <code>npas</code>, and <code>ncp</code> compilers, the shared <code>NativeCompiler.Platform</code> library, <code>NativeCore</code>, <code>CoreMath</code>, the precompiled Native Pascal RTL, LLVM 23.1.4 link/codegen tools, and full license notices. No .NET runtime, Visual C++ Build Tools, or Delphi installation is required.</p>
+
+    <div class="notice">
+      <p><strong>0.1 Preview notices:</strong> Object ABI (v9), HNIR (format 44), and <code>.nlib</code> (format 7.0) are intentionally <strong>not frozen</strong> until <code>1.0</code> GA — rebuild <code>.nlib</code> libraries when upgrading between <code>0.x</code> previews. <code>0.1</code> installers ship unsigned on Windows (SmartScreen: <em>More info &rarr; Run anyway</em>) and ad-hoc signed on macOS (clear quarantine with <code>xattr -dr com.apple.quarantine</code>). Verify downloads against <a href="downloads/SHA256SUMS.txt">SHA256SUMS.txt</a>.</p>
+    </div>
+
+    <!-- DOWNLOAD-CARDS-START -->
+    <div class="cards three">
+      <article class="card download">
+        <h3>Windows x64 <span class="badge">+ Win32</span></h3>
+        <p class="recommended">Recommended for Windows — builds 64-bit <code>win-x64</code> and 32-bit Win32 (<code>win-x86</code>) out of the box</p>
+        <div class="btn-row">
+          <a class="button primary" href="downloads/ncp-dist.msi">MSI Installer</a>
+          <a class="button" href="downloads/ncp-dist.zip">ZIP Archive</a>
+        </div>
+        <dl>
+          <dt>Targets</dt><dd><code>win-x64</code>, <code>win-x86</code> (Win32 32-bit, WOW64 verified), plus cross-compile all targets</dd>
+          <dt>Checksums</dt><dd><a href="downloads/SHA256SUMS.txt">SHA256SUMS.txt</a></dd>
+        </dl>
+      </article>
+
+      <article class="card download">
+        <h3>Windows ARM64 <span class="badge">Preview</span></h3>
+        <p class="recommended">Cross-compiled and PE32+ verified (awaiting physical ARM64 hardware test)</p>
+        <div class="btn-row">
+          <a class="button" href="downloads/ncp-dist-win-arm64.msi">MSI Installer</a>
+          <a class="button" href="downloads/ncp-dist-win-arm64.zip">ZIP Archive</a>
+        </div>
+        <dl>
+          <dt>Targets</dt><dd><code>win-arm64</code> (preview), plus cross-compile with staged sysroots</dd>
+          <dt>Checksums</dt><dd><a href="downloads/SHA256SUMS.txt">SHA256SUMS.txt</a></dd>
+        </dl>
+      </article>
+
+      <article class="card download">
+        <h3>macOS Apple Silicon <span class="badge">+ Universal</span></h3>
+        <p class="recommended">macOS 14+ on M1/M2/M3/M4 — builds native Apple Silicon, Intel, and Universal fat binaries</p>
+        <div class="btn-row">
+          <a class="button primary" href="downloads/ncp-dist-macos-arm64.pkg">PKG Installer</a>
+          <a class="button" href="downloads/ncp-dist-macos-arm64.tar.gz">TAR.GZ</a>
+        </div>
+        <dl>
+          <dt>Targets</dt><dd><code>macos-arm64</code>, <code>macos-x64</code>, <code>macos-universal</code> (fat Mach-O)</dd>
+          <dt>Signing</dt><dd>Ad-hoc signed in 0.1 (<a href="#install">Gatekeeper note</a>)</dd>
+          <dt>Checksums</dt><dd><a href="downloads/SHA256SUMS.txt">SHA256SUMS.txt</a></dd>
+        </dl>
+      </article>
+
+      <article class="card download">
+        <h3>macOS Intel <span class="badge">+ Universal</span></h3>
+        <p class="recommended">macOS 14+ on x86_64 Intel Macs (verified under Rosetta 2)</p>
+        <div class="btn-row">
+          <a class="button" href="downloads/ncp-dist-macos-x64.pkg">PKG Installer</a>
+          <a class="button" href="downloads/ncp-dist-macos-x64.tar.gz">TAR.GZ</a>
+        </div>
+        <dl>
+          <dt>Targets</dt><dd><code>macos-x64</code>, <code>macos-arm64</code>, <code>macos-universal</code> (fat Mach-O)</dd>
+          <dt>Signing</dt><dd>Ad-hoc signed in 0.1 (<a href="#install">Gatekeeper note</a>)</dd>
+          <dt>Checksums</dt><dd><a href="downloads/SHA256SUMS.txt">SHA256SUMS.txt</a></dd>
+        </dl>
+      </article>
+
+      <article class="card download">
+        <h3>Linux x64</h3>
+        <p class="recommended">GNU/Linux x86_64 (glibc &ge; 2.31; Debian, Ubuntu, Fedora, RHEL)</p>
+        <div class="btn-row">
+          <a class="button primary" href="downloads/ncp-dist-linux-x64.deb">.deb</a>
+          <a class="button" href="downloads/ncp-dist-linux-x64.rpm">.rpm</a>
+          <a class="button" href="downloads/ncp-dist-linux-x64.tar.gz">.tar.gz</a>
+        </div>
+        <dl>
+          <dt>Targets</dt><dd><code>linux-x64</code> (plus cross-compile <code>linux-arm64</code> with sysroot)</dd>
+          <dt>Note</dt><dd><code>musl</code> Linux is not yet supported</dd>
+          <dt>Checksums</dt><dd><a href="downloads/SHA256SUMS.txt">SHA256SUMS.txt</a></dd>
+        </dl>
+      </article>
+
+      <article class="card download">
+        <h3>Linux ARM64</h3>
+        <p class="recommended">GNU/Linux aarch64 (glibc &ge; 2.31; servers, SBCs, ARM64 VMs)</p>
+        <div class="btn-row">
+          <a class="button" href="downloads/ncp-dist-linux-arm64.deb">.deb</a>
+          <a class="button" href="downloads/ncp-dist-linux-arm64.rpm">.rpm</a>
+          <a class="button" href="downloads/ncp-dist-linux-arm64.tar.gz">.tar.gz</a>
+        </div>
+        <dl>
+          <dt>Targets</dt><dd><code>linux-arm64</code> (<code>qemu-aarch64</code> verified)</dd>
+          <dt>Note</dt><dd><code>musl</code> Linux is not yet supported</dd>
+          <dt>Checksums</dt><dd><a href="downloads/SHA256SUMS.txt">SHA256SUMS.txt</a></dd>
+        </dl>
+      </article>
+    </div>
+    <!-- DOWNLOAD-CARDS-END -->
+
+    <div class="notice">
+      <p><strong>Building for Win32 (<code>win-x86</code>) or macOS Universal (<code>macos-universal</code>)?</strong> Neither requires a separate installer — install <strong>Windows x64</strong> and pass <code>--platform win-x86</code> (uses the pre-bundled Win32 <code>NativeCore</code> and Pascal RTL), or install either <strong>macOS</strong> package and pass <code>--platform macos-universal</code> to produce a single fat <code>arm64</code> + <code>x86_64</code> binary. See the full <a href="#targets">8-target matrix below</a>.</p>
+    </div>
+
+    <p class="note">Debug symbol archives (<code>-symbols.zip</code> / <code>-symbols.tar.gz</code>) and full checksums are published alongside each release in <a href="downloads/SHA256SUMS.txt">downloads/SHA256SUMS.txt</a> and on <a href="https://github.com/optimax/NativeCompilerPlatform/releases">GitHub Releases</a>.</p>
+  </div>
+</section>
+
 <section id="targets" class="band">
   <div class="wrap">
-    <h2>Supported targets</h2>
+    <h2>Supported targets (8 platforms)</h2>
     <p class="note">Select any target with <code>--platform &lt;name&gt;</code> on <code>ncs</code>, <code>npas</code>, or <code>ncp</code>.</p>
     <div class="table-wrap">
       <table class="matrix">
         <thead>
-          <tr><th>Target</th><th>Format &amp; Exception Model</th><th>Debug Info</th><th>Status</th></tr>
+          <tr><th>Platform</th><th><code>--platform</code></th><th>Format &amp; Exception Model</th><th>Debug Info</th><th>Host Package / Status</th></tr>
         </thead>
         <tbody>
-          <tr><td><code>win-x64</code></td><td>PE32+ x86-64 / Windows SEH / <code>lld-link</code></td><td>CodeView PDB + Natvis</td><td>Supported (self-hosted)</td></tr>
-          <tr><td><code>win-x86</code></td><td>PE32 x86 (SSE2) / zero-CRT <code>FS:[0]</code> SEH / <code>lld-link</code></td><td>CodeView PDB + Natvis</td><td>Supported (cross-target, WOW64 verified)</td></tr>
-          <tr><td><code>win-arm64</code></td><td>PE32+ ARM64 / Windows SEH / <code>lld-link</code></td><td>CodeView PDB + Natvis</td><td><strong>Preview</strong> (binary-verified; awaiting hardware test)</td></tr>
-          <tr><td><code>macos-arm64</code></td><td>Mach-O arm64 / Itanium DWARF EH / <code>ld64.lld</code></td><td>DWARF / <code>.dSYM</code></td><td>Supported (self-hosted)</td></tr>
-          <tr><td><code>macos-x64</code></td><td>Mach-O x86_64 / Itanium DWARF EH / <code>ld64.lld</code></td><td>DWARF / <code>.dSYM</code></td><td>Supported (Rosetta 2 verified)</td></tr>
-          <tr><td><code>macos-universal</code></td><td>Fat Mach-O (<code>arm64</code> + <code>x86_64</code> via <code>llvm-lipo</code>)</td><td>DWARF / <code>.dSYM</code></td><td>Supported</td></tr>
-          <tr><td><code>linux-x64</code></td><td>ELF64 PIE &amp; <code>.so</code> (glibc &ge; 2.31) / Itanium EH / <code>ld.lld</code></td><td>Embedded &amp; split DWARF v4</td><td>Supported (self-hosted)</td></tr>
-          <tr><td><code>linux-arm64</code></td><td>ELF64 PIE &amp; <code>.so</code> (glibc &ge; 2.31) / Itanium EH / <code>ld.lld</code></td><td>Embedded &amp; split DWARF v4</td><td>Supported (<code>qemu-aarch64</code> verified)</td></tr>
+          <tr><td><strong>Windows 64-bit (x64)</strong></td><td><code>win-x64</code></td><td>PE32+ x86-64 / Windows SEH / <code>lld-link</code></td><td>CodeView PDB + Natvis</td><td>Windows x64 installer — Supported (self-hosted)</td></tr>
+          <tr><td><strong>Windows 32-bit (Win32)</strong></td><td><code>win-x86</code></td><td>PE32 x86 (SSE2) / zero-CRT <code>FS:[0]</code> SEH / <code>lld-link</code></td><td>CodeView PDB + Natvis</td><td>Bundled in Windows x64 installer (<code>--platform win-x86</code>) — Supported (WOW64 verified)</td></tr>
+          <tr><td><strong>Windows ARM64</strong></td><td><code>win-arm64</code></td><td>PE32+ ARM64 / Windows SEH / <code>lld-link</code></td><td>CodeView PDB + Natvis</td><td>Windows ARM64 installer — <strong>Preview</strong> (binary-verified; awaiting hardware test)</td></tr>
+          <tr><td><strong>macOS Apple Silicon</strong></td><td><code>macos-arm64</code></td><td>Mach-O arm64 / Itanium DWARF EH / <code>ld64.lld</code></td><td>DWARF / <code>.dSYM</code></td><td>macOS Apple Silicon installer — Supported (self-hosted)</td></tr>
+          <tr><td><strong>macOS Intel (x64)</strong></td><td><code>macos-x64</code></td><td>Mach-O x86_64 / Itanium DWARF EH / <code>ld64.lld</code></td><td>DWARF / <code>.dSYM</code></td><td>macOS Intel installer — Supported (Rosetta 2 verified)</td></tr>
+          <tr><td><strong>macOS Universal (Fat)</strong></td><td><code>macos-universal</code></td><td>Fat Mach-O (<code>arm64</code> + <code>x86_64</code> via <code>llvm-lipo</code>)</td><td>DWARF / <code>.dSYM</code></td><td>Built by macOS installers (<code>--platform macos-universal</code>) — Supported</td></tr>
+          <tr><td><strong>Linux x64</strong></td><td><code>linux-x64</code></td><td>ELF64 PIE &amp; <code>.so</code> (glibc &ge; 2.31) / Itanium EH / <code>ld.lld</code></td><td>Embedded &amp; split DWARF v4</td><td>Linux x64 package — Supported (self-hosted)</td></tr>
+          <tr><td><strong>Linux ARM64</strong></td><td><code>linux-arm64</code></td><td>ELF64 PIE &amp; <code>.so</code> (glibc &ge; 2.31) / Itanium EH / <code>ld.lld</code></td><td>Embedded &amp; split DWARF v4</td><td>Linux ARM64 package — Supported (<code>qemu-aarch64</code> verified)</td></tr>
         </tbody>
       </table>
     </div>

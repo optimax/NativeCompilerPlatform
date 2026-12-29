@@ -8,6 +8,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <AssemblyName>npas</AssemblyName>
     <RootNamespace>NativePascal.Compiler</RootNamespace>
+    <ApplicationIcon>../../../../Graphics/NCP.ico</ApplicationIcon>
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="..\..\..\core\NativeCompiler.Platform\NativeCompiler.Platform.csproj" />

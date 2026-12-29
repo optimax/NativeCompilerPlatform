@@ -13,7 +13,8 @@
     <InstallerPlatform Condition="'$(InstallerPlatform)' == ''">x64</InstallerPlatform>
     <!-- The license page shows License.txt of the layout, made into RTF in each build (MakeLicenseRtf below). -->
     <LicenseRtf>$(MSBuildProjectDirectory)\obj\License.rtf</LicenseRtf>
-    <DefineConstants>LayoutFolder=$(LayoutFolder);ProductVersion=$(ProductVersion);LicenseRtf=$(LicenseRtf)</DefineConstants>
+    <ProductIcon>$(MSBuildProjectDirectory)\..\..\..\Graphics\NCP.ico</ProductIcon>
+    <DefineConstants>LayoutFolder=$(LayoutFolder);ProductVersion=$(ProductVersion);LicenseRtf=$(LicenseRtf);ProductIcon=$(ProductIcon)</DefineConstants>
     <!-- ICE61 warns that the package replaces an installed build of its own version: it does on purpose, so that an MSI
          built again of the same commit replaces the one installed instead of going beside it (Package.wxs, MajorUpgrade). -->
     <SuppressIces>ICE61</SuppressIces>

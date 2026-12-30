@@ -6,6 +6,9 @@
     <TargetFramework>net10.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
+    <!-- Optimized code from the first call: unoptimized frames are larger, so whether statements nested 1,000 deep fit the 1 MB
+         stack depended on how soon the JIT's background thread replaced them, too late where the harness has one processor. -->
+    <TieredCompilation>false</TieredCompilation>
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="..\..\src\frontends\pascal\NativePascal.Parser\NativePascal.Parser.csproj" />

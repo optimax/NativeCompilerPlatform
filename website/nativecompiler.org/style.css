@@ -57,7 +57,7 @@ body {
 a { color: var(--link); }
 a:hover { color: var(--link-hover); }
 
-code, pre {
+code, pre, samp {
   font-family: Consolas, "Cascadia Mono", Menlo, monospace;
 }
 code { font-size: .9em; }
@@ -71,7 +71,33 @@ pre {
   font-size: .88rem;
   line-height: 1.45;
 }
-pre code { font-size: inherit; }
+pre code, pre samp { font-size: inherit; }
+.code-label {
+  margin: 0 0 .35em;
+  font-size: .78rem;
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+pre.output {
+  margin-bottom: 0;
+  border-left: 3px solid var(--brand);
+  background: var(--band);
+}
+.tok-kw { color: #0033B3; font-weight: 600; }
+.tok-ty { color: #16687A; }
+.tok-fn { color: #795E26; }
+.tok-str { color: #A31515; }
+.tok-num { color: #08744B; }
+@media (prefers-color-scheme: dark) {
+  pre.output { border-left-color: var(--link); }
+  .tok-kw { color: #569CD6; }
+  .tok-ty { color: #4EC9B0; }
+  .tok-fn { color: #DCDCAA; }
+  .tok-str { color: #CE9178; }
+  .tok-num { color: #B5CEA8; }
+}
 
 h1, h2, h3, h4 { line-height: 1.25; margin: 0 0 .6em; color: var(--heading); }
 h1 { font-size: 2.4rem; font-weight: 700; letter-spacing: -.015em; }
@@ -160,8 +186,60 @@ section { padding: 52px 0; scroll-margin-top: 68px; }
   padding: 22px 24px;
   box-shadow: var(--shadow);
 }
+.card[id] { scroll-margin-top: 92px; }
 .card p:last-child { margin-bottom: 0; }
 .card h3 { color: var(--heading); }
+
+.proof-shot {
+  margin: 24px 0;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--card);
+  box-shadow: var(--shadow);
+}
+.proof-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+.proof-shot figcaption {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: .92rem;
+  text-align: center;
+}
+
+.pipeline-diagram {
+  margin: 18px 0;
+  padding: 16px 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--code-bg);
+  overflow-x: auto;
+}
+.pipeline-diagram svg { display: block; width: 100%; height: auto; }
+.pipeline-diagram .node-box { fill: var(--card); stroke: var(--line); stroke-width: 1.5; }
+.pipeline-diagram .node-hnir { fill: var(--badge-bg); stroke: var(--brand); stroke-width: 2; }
+.pipeline-diagram .node-output { fill: var(--brand); stroke: var(--brand); stroke-width: 1.5; }
+.pipeline-diagram .node-title { fill: var(--heading); font-size: 14px; font-weight: 700; }
+.pipeline-diagram .node-hnir-title { fill: var(--badge-text); font-size: 16px; font-weight: 700; }
+.pipeline-diagram .node-sub { fill: var(--muted); font-size: 11.5px; font-weight: 500; }
+.pipeline-diagram .node-out-title { fill: #FFFFFF; font-size: 14px; font-weight: 700; }
+.pipeline-diagram .node-out-sub { fill: rgba(255, 255, 255, .82); font-size: 11.5px; font-weight: 500; }
+.pipeline-diagram .edge { fill: none; stroke: var(--muted); stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.pipeline-diagram .arrow-head { fill: var(--muted); }
+.pipeline-diagram .bracket { fill: none; stroke: var(--muted); stroke-width: 1.6; stroke-dasharray: 5 4; stroke-linecap: round; }
+.pipeline-diagram .bracket-label { fill: var(--muted); font-size: 11.5px; font-weight: 600; }
+@media (prefers-color-scheme: dark) {
+  .pipeline-diagram .node-hnir { stroke: var(--link); }
+  .pipeline-diagram .node-out-title { fill: #E2E6EC; }
+  .pipeline-diagram .node-out-sub { fill: #B8C7D9; }
+}
+@media (max-width: 640px) {
+  .pipeline-diagram svg { min-width: 640px; }
+}
 
 .download h3 { margin-bottom: .25em; }
 .recommended { color: var(--muted); font-size: .93rem; margin-bottom: .9em; }

@@ -12,4 +12,8 @@
     <ProjectReference Include="..\..\src\frontends\csharp\NativeCSharp.Frontend\NativeCSharp.Frontend.csproj" />
     <ProjectReference Include="..\..\src\core\NativeCompiler.Platform\NativeCompiler.Platform.csproj" />
   </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\..\tests\ProcessorLimit.cs" Link="ProcessorLimit.cs" />
+  </ItemGroup>
+
 </Project>

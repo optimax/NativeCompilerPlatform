@@ -1,0 +1,2 @@
+syntax.c(4,13): error NCC1102: an expression expected but ';' found
+syntax.c(5,18): error NCC1101: ';' expected after an expression

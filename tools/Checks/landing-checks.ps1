@@ -6,11 +6,11 @@
 # The order the scripts run them in. "build" is DevTools.slnx in Release, which every other check needs. "Tier" is what main-checks.ps1 runs
 # itself; the rest are the suites a task runs (worktree-checks.ps1 runs them too, but for PlatformDrivers).
 $LandingTier = 'NativeExecution', 'ParserGap', 'SelfHost', 'PascalNative'
-$LandingSuites = 'IRVerifier', 'FrontendContract', 'RuntimeOwnership', 'Exceptions', 'Helpers', 'Generics', 'Modules',
+$LandingSuites = 'CaesarParser', 'CExecution', 'CNative', 'IRVerifier', 'FrontendContract', 'RuntimeOwnership', 'Exceptions', 'Helpers', 'Generics', 'Modules',
     'PascalParser', 'PascalSemantics', 'PascalExecution', 'PlatformDrivers'
-$LandingPlatform = 'FrontendContract', 'RuntimeOwnership', 'Exceptions', 'Generics', 'Modules', 'PascalExecution', 'PlatformDrivers'
+$LandingPlatform = 'CExecution', 'CNative', 'FrontendContract', 'RuntimeOwnership', 'Exceptions', 'Generics', 'Modules', 'PascalExecution', 'PlatformDrivers'
 $LandingPascal = 'PascalNative', 'FrontendContract', 'PascalSemantics', 'PascalExecution', 'PlatformDrivers'
-$LandingCsharp = $LandingTier + 'FrontendContract', 'Modules', 'PlatformDrivers'
+$LandingCsharp = $LandingTier + 'CNative', 'FrontendContract', 'Modules', 'PlatformDrivers'
 
 $LandingRules = @(
     # Documents, the website and what only packages: no build, no check (AGENTS.md, section 7).
@@ -26,18 +26,24 @@ $LandingRules = @(
     @{ Match = '^src/frontends/csharp/NativeCSharp\.Helpers/'; Checks = @('build') + $LandingCsharp + 'Helpers' }
     @{ Match = '^src/frontends/csharp/'; Checks = @('build') + $LandingCsharp }
     # The core and the math library: in every C# program, in npas, and what Pascal's run-time library copies or calls.
-    @{ Match = '^runtime/'; Checks = @('build') + $LandingCsharp + 'PascalSemantics', 'PascalExecution' }
+    @{ Match = '^runtime/'; Checks = @('build') + $LandingCsharp + 'PascalSemantics', 'PascalExecution', 'CExecution' }
     # Pascal: nothing of it is in ncs or in a C# program.
     @{ Match = '^src/frontends/pascal/NativePascal\.Parser/'; Checks = @('build', 'PascalParser') + $LandingPascal }
     @{ Match = '^src/frontends/pascal/'; Checks = @('build') + $LandingPascal }
+    # C: nothing of the other languages references it.
+    @{ Match = '^src/frontends/c/NativeC\.Parser/'; Checks = 'build', 'CaesarParser', 'CExecution', 'CNative' }
+    @{ Match = '^src/frontends/c/'; Checks = 'build', 'CExecution', 'CNative' }
     # ncp: SelfHost builds its native launcher.
     @{ Match = '^src/NativeCompiler\.Compiler/'; Checks = 'build', 'SelfHost', 'FrontendContract', 'PlatformDrivers' }
     # The checks themselves, and what several of them share.
     @{ Match = '^tests/NativeExecution/ExceptionsSeen\.cs$'; Checks = 'build', 'NativeExecution', 'PascalExecution' }
     @{ Match = '^tests/(ParserNative|Parser)/'; Checks = 'build', 'ParserGap' }
-    @{ Match = '^tests/(NativeExecution|SelfHost|PascalNative|IRVerifier|FrontendContract|RuntimeOwnership|Exceptions|Helpers|Generics|Modules|PascalParser|PascalSemantics|PascalExecution|PlatformDrivers)/'; Checks = 'build', '$1' }
+    @{ Match = '^tests/(NativeExecution|SelfHost|PascalNative|IRVerifier|FrontendContract|RuntimeOwnership|Exceptions|Helpers|Generics|Modules|PascalParser|PascalSemantics|PascalExecution|PlatformDrivers|CaesarParser|CExecution|CNative)/'; Checks = 'build', '$1' }
+    # How much of the machine the harnesses take, not what they check.
+    @{ Match = '^tests/(ProcessorLimit\.cs|Directory\.Build\.props)$'; Checks = , 'build' }
     @{ Match = '^tests/Binder(Native)?/'; Checks = , 'build' }
     @{ Match = '^tools/RoslynDependencyAudit/reports/'; Checks = @() }
+    @{ Match = '^tools/FrontendGapReport/(?!(ExtractedParser|RuntimeLibrary|CompilerSources)\.cs$)'; Checks = 'build', 'ParserGap' }
     @{ Match = '^tools/(FrontendGapReport|RoslynDependencyAudit)/'; Checks = 'build', 'ParserGap', 'SelfHost' }
     @{ Match = '^tools/Checks/parser-gap\.sh$'; Checks = 'build', 'ParserGap' }
     @{ Match = '^tools/Checks/'; Checks = @() }

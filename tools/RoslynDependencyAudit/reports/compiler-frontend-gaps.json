@@ -2,7 +2,7 @@
   "modules": [
     {
       "module": "ncs",
-      "files": 2230,
+      "files": 2231,
       "namespaceStubs": 5,
       "csharpErrors": 0,
       "refusals": 0,
@@ -15,15 +15,15 @@
           "stage": "join",
           "errors": 0,
           "crash": null,
-          "functions": 80151,
-          "seconds": 0.5,
+          "functions": 80316,
+          "seconds": 0.6,
           "objectBytes": null
         },
         {
           "stage": "prune",
           "errors": 0,
           "crash": null,
-          "functions": 65955,
+          "functions": 66067,
           "seconds": 0.5,
           "objectBytes": null
         },
@@ -31,41 +31,41 @@
           "stage": "verify",
           "errors": 0,
           "crash": null,
-          "functions": 65955,
-          "seconds": 0.7,
+          "functions": 66067,
+          "seconds": 0.8,
           "objectBytes": null
         },
         {
           "stage": "specialize",
           "errors": 0,
           "crash": null,
-          "functions": 317927,
-          "seconds": 3.8,
+          "functions": 318978,
+          "seconds": 4.5,
           "objectBytes": null
         },
         {
           "stage": "verify specialized",
           "errors": 0,
           "crash": null,
-          "functions": 317927,
-          "seconds": 1,
+          "functions": 318978,
+          "seconds": 1.2,
           "objectBytes": null
         },
         {
           "stage": "lifetime lowering",
           "errors": 0,
           "crash": null,
-          "functions": 317927,
-          "seconds": 8.8,
+          "functions": 318978,
+          "seconds": 9.4,
           "objectBytes": null
         },
         {
           "stage": "backend",
           "errors": 0,
           "crash": null,
-          "functions": 317927,
-          "seconds": 108.4,
-          "objectBytes": 420192815
+          "functions": 318978,
+          "seconds": 128.8,
+          "objectBytes": 421440602
         }
       ]
     }
@@ -82,11 +82,11 @@
     },
     {
       "member": "nint.Zero",
-      "uses": 420
+      "uses": 432
     },
     {
       "member": "System.Linq.Enumerable.Select",
-      "uses": 317
+      "uses": 319
     },
     {
       "member": "System.Collections.Generic.KeyValuePair\u003CTKey, TValue\u003E.Value",
@@ -98,15 +98,15 @@
     },
     {
       "member": "System.Nullable\u003CT\u003E.Value",
-      "uses": 171
+      "uses": 174
     },
     {
       "member": "System.StringComparison.Ordinal",
-      "uses": 166
+      "uses": 167
     },
     {
       "member": "System.Linq.Enumerable.Any",
-      "uses": 143
+      "uses": 144
     },
     {
       "member": "System.Linq.Enumerable.Where",
@@ -185,12 +185,16 @@
       "uses": 45
     },
     {
-      "member": "System.Linq.Enumerable.ToArray",
+      "member": "object..ctor",
       "uses": 45
     },
     {
-      "member": "object..ctor",
-      "uses": 45
+      "member": "System.Linq.Enumerable.ToArray",
+      "uses": 44
+    },
+    {
+      "member": "System.Collections.Generic.CollectionExtensions.GetValueOrDefault",
+      "uses": 42
     },
     {
       "member": "System.Linq.Enumerable.Skip",
@@ -199,10 +203,6 @@
     {
       "member": "System.Linq.Enumerable.Concat",
       "uses": 41
-    },
-    {
-      "member": "System.Collections.Generic.CollectionExtensions.GetValueOrDefault",
-      "uses": 40
     },
     {
       "member": "System.Linq.Enumerable.SelectMany",

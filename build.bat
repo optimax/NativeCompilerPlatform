@@ -193,6 +193,14 @@ for %%F in ("%STAGE_NAME%.msi" "%STAGE_NAME%.zip" "%STAGE_NAME%-symbols.zip") do
     )
 )
 
+echo.
+echo Running pre-deployment distribution check ^(win-x64: ncs, npas, ncp^)...
+powershell -NoProfile -ExecutionPolicy Bypass -File "%ROOT%\tools\Checks\check-distributions.ps1" -InstallersDir "%INSTALLERS_DIR%" -Platforms win-x64 -SkipChecksums
+if errorlevel 1 (
+    echo ERROR: pre-deployment distribution check failed; aborting publish. >&2
+    goto :fail
+)
+
 if /I not "%PUBLISH_DIR%"=="none" (
     if /I not "%PUBLISH_DIR%"=="%INSTALLERS_DIR%" (
         if not exist "%PUBLISH_DIR%" mkdir "%PUBLISH_DIR%"

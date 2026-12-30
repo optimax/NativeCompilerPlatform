@@ -1,0 +1,2 @@
+warnings.c(5,21): warning NCC1250: the initializer of 'char *' from 'const char *' drops a qualifier
+warnings.c(6,27): warning NCC1250: the initializer of 'unsigned char *' from 'char *', whose signs differ

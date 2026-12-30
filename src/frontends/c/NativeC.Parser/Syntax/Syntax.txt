@@ -1,0 +1,307 @@
+# Caesar's syntax nodes: C17's constructs (6.5 to 6.9), and the extensions the dialect takes (Documents\architecture\native-c-v1-draft.md,
+# section 2). tools\AsterSyntax\generate.py writes SyntaxNodes.Generated.cs and the node kinds of SyntaxKind.cs from it; its README
+# says how the file is written.
+
+abstract ExpressionSyntax : SyntaxNode -- An expression, or the braces of an initializer.
+abstract BlockItemSyntax : SyntaxNode -- What a block or a file holds: a declaration or a statement.
+abstract StatementSyntax : BlockItemSyntax -- A statement.
+abstract DeclarationSyntax : BlockItemSyntax -- A declaration.
+abstract SpecifierSyntax : SyntaxNode -- One of a declaration's specifiers or qualifiers: static, unsigned, const, a struct.
+abstract DeclaratorSyntax : SyntaxNode -- What a declaration declares: a name with the *, [] and () around it.
+abstract ParameterBaseSyntax : SyntaxNode -- A function's parameter.
+abstract DesignatorSyntax : SyntaxNode -- What an initializer's element initializes: .name or [index].
+
+# Files and declarations
+
+node TranslationUnitSyntax : SyntaxNode -- A source file with what it includes.
+  list Members BlockItemSyntax
+  token EndOfFile
+node FunctionDefinitionSyntax : DeclarationSyntax -- A function with its body.
+  list Specifiers SpecifierSyntax
+  node Declarator DeclaratorSyntax
+  list ParameterDeclarations VariableDeclarationSyntax -- the declarations of an old-style definition's parameters
+  node Body BlockSyntax
+node VariableDeclarationSyntax : DeclarationSyntax -- Objects, functions, typedef names, or a struct, union or enum alone.
+  list Specifiers SpecifierSyntax
+  seplist Declarators InitDeclaratorSyntax
+  token Semicolon
+node StaticAssertSyntax : DeclarationSyntax -- _Static_assert(condition, "message");
+  token Keyword
+  token OpenParen
+  node Condition ExpressionSyntax
+  token? Comma
+  node? Message ExpressionSyntax
+  token CloseParen
+  token Semicolon
+node EmptyDeclarationSyntax : DeclarationSyntax -- A semicolon outside functions or in a struct.
+  token Semicolon
+node InitDeclaratorSyntax : SyntaxNode -- A declarator and its initializer.
+  node Declarator DeclaratorSyntax
+  token? EqualsToken
+  node? Initializer ExpressionSyntax
+
+# Specifiers
+
+node KeywordSpecifierSyntax : SpecifierSyntax -- A storage class, a type's word, a qualifier, inline, _Noreturn, or a calling convention.
+  token Keyword
+node TypeNameSpecifierSyntax : SpecifierSyntax -- A typedef name.
+  token Identifier
+node StructSpecifierSyntax : SpecifierSyntax -- struct or union, its tag, its members.
+  token Keyword
+  list Attributes SpecifierSyntax
+  token? Identifier
+  token? OpenBrace
+  list Members DeclarationSyntax
+  token? CloseBrace
+node FieldDeclarationSyntax : DeclarationSyntax -- A struct's or a union's members of one type.
+  list Specifiers SpecifierSyntax
+  seplist Declarators FieldDeclaratorSyntax
+  token Semicolon
+node FieldDeclaratorSyntax : SyntaxNode -- A member, a bit-field with its width.
+  node? Declarator DeclaratorSyntax
+  token? Colon
+  node? Width ExpressionSyntax
+node EnumSpecifierSyntax : SpecifierSyntax -- enum, its tag, its constants.
+  token Keyword
+  token? Identifier
+  token? OpenBrace
+  seplist Enumerators EnumeratorSyntax
+  token? CloseBrace
+node EnumeratorSyntax : SyntaxNode -- NAME or NAME = value.
+  token Identifier
+  token? EqualsToken
+  node? Value ExpressionSyntax
+node AtomicSpecifierSyntax : SpecifierSyntax -- _Atomic(type).
+  token Keyword
+  token OpenParen
+  node Type TypeNameSyntax
+  token CloseParen
+node AlignasSpecifierSyntax : SpecifierSyntax -- _Alignas(type) or _Alignas(expression).
+  token Keyword
+  token OpenParen
+  node? Type TypeNameSyntax
+  node? Expression ExpressionSyntax
+  token CloseParen
+node AttributeSpecifierSyntax : SpecifierSyntax -- [[attributes]], __declspec(...) or __attribute__((...)), its tokens as they are.
+  token Start
+  tokens Tokens
+  token End
+
+# Declarators
+
+node NameDeclaratorSyntax : DeclaratorSyntax -- The name declared, or, in a type's name and an unnamed parameter, nothing.
+  token? Identifier
+node PointerDeclaratorSyntax : DeclaratorSyntax -- * qualifiers declarator.
+  token Asterisk
+  list Qualifiers SpecifierSyntax
+  node Declarator DeclaratorSyntax
+node ParenthesizedDeclaratorSyntax : DeclaratorSyntax -- (declarator), with a calling convention before it or none.
+  token OpenParen
+  list Conventions SpecifierSyntax
+  node Declarator DeclaratorSyntax
+  token CloseParen
+node ArrayDeclaratorSyntax : DeclaratorSyntax -- declarator[size], in a parameter with static and qualifiers.
+  node Declarator DeclaratorSyntax
+  token OpenBracket
+  list Qualifiers SpecifierSyntax
+  node? Size ExpressionSyntax
+  token? Asterisk
+  token CloseBracket
+node FunctionDeclaratorSyntax : DeclaratorSyntax -- declarator(parameters).
+  node Declarator DeclaratorSyntax
+  token OpenParen
+  seplist Parameters ParameterBaseSyntax
+  token? Ellipsis
+  token CloseParen
+node AttributedDeclaratorSyntax : DeclaratorSyntax -- declarator __attribute__((...)).
+  node Declarator DeclaratorSyntax
+  node Attribute AttributeSpecifierSyntax
+node ParameterSyntax : ParameterBaseSyntax -- A parameter with its type.
+  list Specifiers SpecifierSyntax
+  node Declarator DeclaratorSyntax
+node IdentifierParameterSyntax : ParameterBaseSyntax -- A name in an old-style definition's list.
+  token Identifier
+node TypeNameSyntax : SyntaxNode -- A type in a cast, sizeof and the like: int *[3].
+  list Specifiers SpecifierSyntax
+  node Declarator DeclaratorSyntax
+
+# Initializers
+
+node InitializerListSyntax : ExpressionSyntax -- { elements }.
+  token OpenBrace
+  seplist Elements InitializerElementSyntax
+  token CloseBrace
+node InitializerElementSyntax : SyntaxNode -- A value, with designators or none: .x[2] = 5.
+  list Designators DesignatorSyntax
+  token? EqualsToken
+  node Value ExpressionSyntax
+node MemberDesignatorSyntax : DesignatorSyntax -- .name.
+  token Dot
+  token Identifier
+node IndexDesignatorSyntax : DesignatorSyntax -- [index].
+  token OpenBracket
+  node Index ExpressionSyntax
+  token CloseBracket
+
+# Expressions
+
+node NameExpressionSyntax : ExpressionSyntax -- An identifier.
+  token Identifier
+node LiteralExpressionSyntax : ExpressionSyntax -- A number or a character constant.
+  token Literal
+node StringExpressionSyntax : ExpressionSyntax -- One string literal, or adjacent ones that make one.
+  tokens Literals
+node ParenthesizedExpressionSyntax : ExpressionSyntax -- (expression).
+  token OpenParen
+  node Expression ExpressionSyntax
+  token CloseParen
+node GenericSelectionSyntax : ExpressionSyntax -- _Generic(expression, type: value, default: value).
+  token Keyword
+  token OpenParen
+  node Expression ExpressionSyntax
+  token Comma
+  seplist Associations GenericAssociationSyntax
+  token CloseParen
+node GenericAssociationSyntax : SyntaxNode -- type: value, or default: value.
+  node? Type TypeNameSyntax
+  token? DefaultKeyword
+  token Colon
+  node Value ExpressionSyntax
+node IndexExpressionSyntax : ExpressionSyntax -- array[index].
+  node Expression ExpressionSyntax
+  token OpenBracket
+  node Index ExpressionSyntax
+  token CloseBracket
+node CallExpressionSyntax : ExpressionSyntax -- function(arguments).
+  node Expression ExpressionSyntax
+  token OpenParen
+  seplist Arguments ExpressionSyntax
+  token CloseParen
+node MemberExpressionSyntax : ExpressionSyntax -- value.member or pointer->member.
+  node Expression ExpressionSyntax
+  token OperatorToken
+  token Identifier
+node PostfixExpressionSyntax : ExpressionSyntax -- operand++ or operand--.
+  node Operand ExpressionSyntax
+  token OperatorToken
+node CompoundLiteralSyntax : ExpressionSyntax -- (type){ elements }.
+  token OpenParen
+  node Type TypeNameSyntax
+  token CloseParen
+  node Initializer InitializerListSyntax
+node PrefixExpressionSyntax : ExpressionSyntax -- ++ -- & * + - ~ ! before an operand.
+  token OperatorToken
+  node Operand ExpressionSyntax
+node SizeofExpressionSyntax : ExpressionSyntax -- sizeof operand.
+  token Keyword
+  node Operand ExpressionSyntax
+node SizeofTypeSyntax : ExpressionSyntax -- sizeof(type) or _Alignof(type).
+  token Keyword
+  token OpenParen
+  node Type TypeNameSyntax
+  token CloseParen
+node CastExpressionSyntax : ExpressionSyntax -- (type)operand.
+  token OpenParen
+  node Type TypeNameSyntax
+  token CloseParen
+  node Operand ExpressionSyntax
+node BinaryExpressionSyntax : ExpressionSyntax -- left operator right, the comma's too.
+  node Left ExpressionSyntax
+  token OperatorToken
+  node Right ExpressionSyntax
+node AssignmentExpressionSyntax : ExpressionSyntax -- left = right, and the compound assignments.
+  node Left ExpressionSyntax
+  token OperatorToken
+  node Right ExpressionSyntax
+node ConditionalExpressionSyntax : ExpressionSyntax -- condition ? value : value.
+  node Condition ExpressionSyntax
+  token Question
+  node WhenTrue ExpressionSyntax
+  token Colon
+  node WhenFalse ExpressionSyntax
+node VaArgExpressionSyntax : ExpressionSyntax -- __builtin_va_arg(list, type), which stdarg.h's va_arg is.
+  token Keyword
+  token OpenParen
+  node List ExpressionSyntax
+  token Comma
+  node Type TypeNameSyntax
+  token CloseParen
+node OffsetofExpressionSyntax : ExpressionSyntax -- __builtin_offsetof(type, member.member[index]), which stddef.h's offsetof is.
+  token Keyword
+  token OpenParen
+  node Type TypeNameSyntax
+  token Comma
+  token Identifier
+  list Designators DesignatorSyntax
+  token CloseParen
+
+# Statements
+
+node BlockSyntax : StatementSyntax -- { items }.
+  token OpenBrace
+  list Items BlockItemSyntax
+  token CloseBrace
+node ExpressionStatementSyntax : StatementSyntax -- expression; or a semicolon alone.
+  node? Expression ExpressionSyntax
+  token Semicolon
+node LabeledStatementSyntax : StatementSyntax -- name: statement.
+  token Identifier
+  token Colon
+  node Statement StatementSyntax
+node CaseStatementSyntax : StatementSyntax -- case value: statement.
+  token Keyword
+  node Value ExpressionSyntax
+  token Colon
+  node Statement StatementSyntax
+node DefaultStatementSyntax : StatementSyntax -- default: statement.
+  token Keyword
+  token Colon
+  node Statement StatementSyntax
+node IfStatementSyntax : StatementSyntax -- if (condition) statement else statement.
+  token Keyword
+  token OpenParen
+  node Condition ExpressionSyntax
+  token CloseParen
+  node Then StatementSyntax
+  token? ElseKeyword
+  node? Else StatementSyntax
+node SwitchStatementSyntax : StatementSyntax -- switch (value) statement.
+  token Keyword
+  token OpenParen
+  node Value ExpressionSyntax
+  token CloseParen
+  node Body StatementSyntax
+node WhileStatementSyntax : StatementSyntax -- while (condition) statement.
+  token Keyword
+  token OpenParen
+  node Condition ExpressionSyntax
+  token CloseParen
+  node Body StatementSyntax
+node DoStatementSyntax : StatementSyntax -- do statement while (condition);
+  token DoKeyword
+  node Body StatementSyntax
+  token WhileKeyword
+  token OpenParen
+  node Condition ExpressionSyntax
+  token CloseParen
+  token Semicolon
+node ForStatementSyntax : StatementSyntax -- for (initialization condition; step) statement; the initialization has its own semicolon.
+  token Keyword
+  token OpenParen
+  node Initialization BlockItemSyntax
+  node? Condition ExpressionSyntax
+  token Semicolon
+  node? Step ExpressionSyntax
+  token CloseParen
+  node Body StatementSyntax
+node GotoStatementSyntax : StatementSyntax -- goto name;
+  token Keyword
+  token Identifier
+  token Semicolon
+node JumpStatementSyntax : StatementSyntax -- break; or continue;
+  token Keyword
+  token Semicolon
+node ReturnStatementSyntax : StatementSyntax -- return; or return value;
+  token Keyword
+  node? Value ExpressionSyntax
+  token Semicolon

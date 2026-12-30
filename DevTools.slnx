@@ -14,6 +14,11 @@
     <Project Path="src/core/NativeCompiler.Platform/NativeCompiler.Platform.csproj" />
   </Folder>
   <Folder Name="/src/frontends/" />
+  <Folder Name="/src/frontends/c/">
+    <Project Path="src/frontends/c/NativeC.Compiler/NativeC.Compiler.csproj" />
+    <Project Path="src/frontends/c/NativeC.Frontend/NativeC.Frontend.csproj" />
+    <Project Path="src/frontends/c/NativeC.Parser/NativeC.Parser.csproj" />
+  </Folder>
   <Folder Name="/src/frontends/csharp/">
     <Project Path="src/frontends/csharp/NativeCSharp.Compiler/NativeCSharp.Compiler.csproj" />
     <Project Path="src/frontends/csharp/NativeCSharp.Frontend/NativeCSharp.Frontend.csproj" />
@@ -26,6 +31,9 @@
     <Project Path="src/frontends/pascal/NativePascal.Parser/NativePascal.Parser.csproj" />
   </Folder>
   <Folder Name="/tests/">
+    <Project Path="tests/CaesarParser/CaesarParser.csproj" />
+    <Project Path="tests/CExecution/CExecution.csproj" />
+    <Project Path="tests/CNative/CNative.csproj" />
     <Project Path="tests/BinderNative/BinderNative.csproj" />
     <Project Path="tests/Exceptions/Exceptions.csproj" />
     <Project Path="tests/FrontendContract/FrontendContract.csproj" />

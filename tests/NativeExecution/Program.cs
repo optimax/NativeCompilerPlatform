@@ -16,8 +16,8 @@ using Hn = NativeCompiler.Hnir;
 
 // Each program's checks are a named test (TO-DO "Modularize Native Execution Testing"): the statements below register them in source
 // order, and they run at the end, several at a time. The arguments select tests by name, a "*" matching any characters
-// ("decimal", "string-*", "*datetime*"); --list prints the tests' names, and --jobs N runs N at a time (the processor
-// count by default). --listings writes each program's HNIR and LNIR listings beside its executable, for diagnosis (TO-DO
+// ("decimal", "string-*", "*datetime*"); --list prints the tests' names, and --jobs N runs N at a time (by default as
+// many as ProcessorLimit leaves processors, 40% of the machine's). --listings writes each program's HNIR and LNIR listings beside its executable, for diagnosis (TO-DO
 // "Tooling: HNIR and LNIR as Text"): programs\<name>-O0.hnir, .specialized.hnir and .lnir. --shared-core <folder> builds
 // the programs against the native core's DLL in the folder (ncs --emit-core-dll) instead of joining the core (TO-DO
 // "Modules: The Core as a DLL"), the DLL copied beside them first: those of other symbols join a core of their own, the DLL
@@ -38,7 +38,7 @@ string? macOsSdk = null;
 string? macOsHost = null;
 string? winArm64Host = null;
 bool compileOnly = false;
-int jobs = Environment.ProcessorCount;
+int jobs = ProcessorLimit.Count;
 for (int i = 0; i < args.Length; i++)
 {
     if (args[i] == "--list") listOnly = true;
@@ -1696,6 +1696,32 @@ ExpectNative("using-frees", """
         }
     }
     """, 42, "using frees a native class without IDisposable, and frees after Dispose");
+// The same of a top-level `using var`, whose statement Roslyn wraps in a GlobalStatementSyntax (TO-DO "Native C#: Top-Level
+// `using var` Without `IDisposable` Fails With CS1674"): freed as the program's statements end, the last declared first. A
+// using declaration of a struct without Dispose is still C#'s error there.
+Test("using-top-level", () =>
+{
+    const string program = """
+        using System;
+        using var first = new Named("first");
+        using Named second = new("second"), third = new("third");
+        Console.WriteLine("work");
+        return 42;
+        sealed class Named(string name)
+        {
+            ~Named() => Console.WriteLine("freed " + name);
+        }
+        """;
+    foreach (var optimize in new[] { false, true })
+    {
+        var name = "using-top-level " + (optimize ? "-O2" : "-O0");
+        var native = RunNative("using-top-level", program, optimize, out var result);
+        Check(native == 42, $"{name}: native exit code {native?.ToString() ?? "(no executable)"}: " + string.Join(" | ", result.Messages));
+        Check(current.Value!.NativeOutput == "work\r\nfreed third\r\nfreed second\r\nfreed first\r\n", $"{name}: native printed [{current.Value.NativeOutput}]");
+    }
+    var refused = RunNative("using-top-level-struct", "using var s = new S();\nstruct S { public int A; }\n", false, out var refusal);
+    Check(refused is null && refusal.Messages.Any(m => m.Contains("CS1674")), "using-top-level: a struct without Dispose is refused with CS1674: " + string.Join(" | ", refusal.Messages));
+});
 
 // 9c2. The escape warning for using (NC-002 amendment; TO-DO "Native C#: The Escape Warning for using"): NC0004 at each
 //      use by which a using variable escapes its scope (returned, stored in a field, a static, a property, an element,

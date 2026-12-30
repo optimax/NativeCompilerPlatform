@@ -1,0 +1,18 @@
+declarations.c(2,18): error NCC1203: 'twice' is declared as 'float' and elsewhere as 'int'
+declarations.c(3,17): error NCC1203: 'f' is declared as 'int (char)' and elsewhere as 'int (int)'
+declarations.c(4,23): error NCC1203: the member 'a' is declared twice
+declarations.c(5,16): error NCC1206: 'whole' is of the incomplete type 'struct Missing'
+declarations.c(6,10): error NCC1212: an array's length is 1 or more, not 0
+declarations.c(7,1): error NCC1212: these words make no type
+declarations.c(8,1): error NCC1213: static assertion failed: five
+declarations.c(9,8): error NCC1212: the constant 'BIG' does not fit an int: 4294967296
+declarations.c(10,20): error NCC1203: 'T' is declared again, as an object of the type 'int' after a name of the type 'int'
+declarations.c(11,17): error NCC1212: a bit-field of 'int' has 1 to 32 bits, not 40
+declarations.c(12,23): error NCC1204: a static object's initializer is constant
+declarations.c(13,23): error NCC1208: too many initializers for 'int[2]'
+declarations.c(14,35): error NCC1202: 'struct Point' has no member 'z'
+declarations.c(15,33): error NCC1203: 'run' is defined twice
+declarations.c(16,88): error NCC1201: the assignment of 'struct <unnamed>' from 'struct <unnamed>'
+declarations.c(17,1): error NCC1205: complex numbers are not supported (__STDC_NO_COMPLEX__)
+declarations.c(18,1): error NCC1205: an alignment of 64 is not supported: 16 is the most
+declarations.c(19,47): error NCC1205: an array whose length is not constant is not supported (__STDC_NO_VLA__)

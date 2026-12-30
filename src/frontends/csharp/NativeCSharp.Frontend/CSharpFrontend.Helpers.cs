@@ -48,7 +48,9 @@ public sealed partial class CSharpFrontend
         var model = compilation.GetSemanticModel(tree);
         var node = tree.GetRoot().FindNode(d.Location.SourceSpan);
         // A using declaration's (`using var x = …;`) is the statement's child, where Roslyn reports it (TO-DO "Native C#: What the Manuals Found").
-        var declaration = node.AncestorsAndSelf().OfType<VariableDeclarationSyntax>().FirstOrDefault() ?? (node as LocalDeclarationStatementSyntax)?.Declaration;
+        // A top-level statement has the span of the GlobalStatementSyntax around it, which FindNode gives.
+        var statement = node is GlobalStatementSyntax global ? global.Statement : node;
+        var declaration = node.AncestorsAndSelf().OfType<VariableDeclarationSyntax>().FirstOrDefault() ?? (statement as LocalDeclarationStatementSyntax)?.Declaration;
         var type = declaration is not null ? model.GetTypeInfo(declaration.Type).Type
             : node.AncestorsAndSelf().OfType<UsingStatementSyntax>().FirstOrDefault()?.Expression is { } e ? model.GetTypeInfo(e).Type : null;
         return Lowering.IsProgramClass(type);

@@ -1,6 +1,6 @@
 # Native C — Design (v1 draft)
 
-**Status:** proposed, 2026-12-29. The user approved the goal, the names `nc` and **Caesar**, and that C gets a parser library of its own (TO-DO "Native C Compiler"). Everything else here is a proposal until the user answers the questions in `TO-DO.md`; section 10 lists what is assumed meanwhile.
+**Status:** proposed, 2026-12-29. The user approved the goal, the names `nc` and **Caesar**, and that C gets a parser library of its own (TO-DO "Native C Compiler"). The user also decided the dialect (section 2), whose C library it uses (section 7) and that the platform is extended for it (section 9). Everything else here is a proposal.
 
 Native C is the platform's third language: standard C compiled to native executables and DLLs by the same platform as Native C# and Native Pascal, for the same targets, without a C runtime, an SDK or another compiler.
 
@@ -17,6 +17,8 @@ Native C is the platform's third language: standard C compiled to native executa
 The assembly names follow Pascal's (`NativePascal.Parser` holds Aster); Caesar's namespace is `NativeC.Caesar`.
 
 # 2. The Dialect
+
+**Decided** (the user, 2026-12-29, TO-DO "Native C: The Dialect", answer (a)): C17, with what C23 adds that cannot break an older program.
 
 - **C17** (ISO/IEC 9899:2018), hosted. `__STDC_VERSION__` is `201710L`.
 - Of C23, what is cheap and unambiguous: binary literals and digit separators, `static_assert` without a message, empty initializers `{}`, `[[attributes]]` read and ignored. Keywords that C23 adds (`bool`, `true`, `nullptr`) stay identifiers, so that C17 programs that define them keep compiling.
@@ -61,7 +63,9 @@ What Aster's rules say holds for Caesar (`src\frontends\pascal\NativePascal.Pars
 
 # 7. The C Library
 
-The approved design gives each language a run-time library in its own language and idiom above the shared kernel (the root `implementation.md`, section 4). So Native C's is written in C and compiled by `nc`, over the system's own interface: `kernel32` on Windows, `libc`'s system calls on macOS and Linux, imported as the native core imports them. No program needs `ucrtbase.dll`, `msvcrt.dll` or a Visual C++ runtime. The math functions are CoreMath's, correctly rounded and shared with C# and Pascal.
+**Decided** (the user, 2026-12-29, TO-DO "Native C: The C Library", answer (c)): the project's own library comes first, and an option to link the system's instead (`ucrtbase.dll` on Windows, `libSystem` on macOS, `glibc` on Linux) is added later, as a part of its own (section 11).
+
+The approved design gives each language a run-time library in its own language and idiom above the shared kernel (the root `implementation.md`, section 4). So Native C's is written in C and compiled by `nc`, over the system's own interface: `kernel32` on Windows, `libc`'s system calls on macOS and Linux, imported as the native core imports them. Without that option no program needs `ucrtbase.dll`, `msvcrt.dll` or a Visual C++ runtime. The math functions are CoreMath's, correctly rounded and shared with C# and Pascal.
 
 Headers, by the order they are needed: the freestanding ones (`stddef.h`, `stdint.h`, `limits.h`, `float.h`, `stdarg.h`, `stdbool.h`, `stdalign.h`, `stdnoreturn.h`, `iso646.h`), then `string.h`, `ctype.h`, `stdlib.h`, `stdio.h`, `math.h`, `errno.h`, `assert.h`, `time.h`, `wchar.h`, `wctype.h`, `locale.h` (the "C" locale), `inttypes.h`, `fenv.h`, `signal.h`, `uchar.h`, `threads.h`, `stdatomic.h`, `tgmath.h`; `setjmp.h` with section 9's answer; not `complex.h`.
 
@@ -75,7 +79,7 @@ The platform's command line (`Tool`), so `-o`, `-O0`, `-O2`, `-g`, `--target`, `
 
 # 9. What Needs the Shared Platform
 
-None of these is needed for the first C programs. Each changes HNIR, the verifier and the backend, which C# and Pascal share, so each is a question to the user before it is built:
+**Decided** (the user, 2026-12-29, TO-DO "Platform: What C Needs That HNIR Does Not Have", answer (a)): the shared platform is extended for C, one thing at a time, each a task of its own, in the order of section 11's parts 11 to 14. Each changes HNIR, the verifier and the backend, which C# and Pascal share, and runs their full checks. Until its part is built, `nc` refuses each by name.
 
 | Gap | What C cannot do until then |
 |---|---|
@@ -87,11 +91,9 @@ None of these is needed for the first C programs. Each changes HNIR, the verifie
 | Constant addresses in `Global.Data` | nothing: only start-up time for large tables of pointers |
 | 80-bit `long double` | the x86-64 System V type; `long double` is `double` meanwhile, as on Windows and Apple Arm |
 
-# 10. Assumed Until Answered
+# 10. Answered
 
-1. The dialect is C17 (section 2).
-2. The C library is the project's own, written in C (section 7).
-3. Section 9's gaps stay refused by name; nothing in `src\core` changes.
+The questions this design began with are answered: the dialect (section 2), the library (section 7) and the platform's extensions (section 9).
 
 # 11. The Parts
 
@@ -106,3 +108,8 @@ Each lands in `main` as a task of its own, with its checks. Later ones need the 
 7. **The distributions**: `nc`, its headers and library in every package, on every host
 8. **The documents, the website and the forum**: a user manual, a language reference, getting started; a board for Native C
 9. **Libraries**: C DLLs, `.nlib`s, and C with C# and Pascal through `ncp`
+10. **The system's C library as an option** of `nc` (section 7), after the project's own
+11. **Volatile accesses, and atomics of 8 and 16 bits**, in the platform and in C
+12. **Variadic functions of other libraries**, called and exported
+13. **`setjmp` and `longjmp`**
+14. **Alignments above 16**

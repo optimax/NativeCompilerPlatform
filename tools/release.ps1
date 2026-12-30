@@ -329,6 +329,21 @@ Invoke-Checked "Verifying SHA256SUMS.txt in $InstallersDir..." {
     try { & $sha256sum -c SHA256SUMS.txt } finally { Pop-Location }
 }
 
+$checkDist = Join-Path $root 'tools\Checks\check-distributions.ps1'
+if (-not (Test-Path -LiteralPath $checkDist -PathType Leaf)) {
+    throw "Pre-deployment distribution check script not found: $checkDist"
+}
+if ($PublishDir -ine 'none') {
+    Invoke-Checked "Running pre-deployment distribution check (all 6 hosts) in $InstallersDir..." {
+        & powershell -NoProfile -ExecutionPolicy Bypass -File $checkDist -InstallersDir $InstallersDir -VerifyHashes
+    }
+} else {
+    $platformArg = $selected -join ','
+    Invoke-Checked "Running distribution check ($platformArg) in $InstallersDir..." {
+        & powershell -NoProfile -ExecutionPolicy Bypass -File $checkDist -InstallersDir $InstallersDir -Platforms $platformArg -VerifyHashes
+    }
+}
+
 if ($PublishDir -ine 'none' -and ($PublishDir.TrimEnd('\') -ine $InstallersDir.TrimEnd('\'))) {
     Say "Publishing $($allInstallers.Count) packages + SHA256SUMS.txt to $PublishDir..."
     New-Item -ItemType Directory -Force $PublishDir | Out-Null

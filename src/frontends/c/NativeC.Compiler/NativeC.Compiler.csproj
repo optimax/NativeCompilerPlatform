@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- nc, the Native C compiler's command line: C sources in, a native executable out, through the Native C frontend and the platform's
+       driver, as ncs and npas are for their languages. See implementation.md. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>nc</AssemblyName>
+    <RootNamespace>NativeC.Compiler</RootNamespace>
+    <ApplicationIcon>../../../../Graphics/NCP.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\core\NativeCompiler.Platform\NativeCompiler.Platform.csproj" />
+    <ProjectReference Include="..\NativeC.Frontend\NativeC.Frontend.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- The C library's headers and sources, beside nc in include\ and lib\. -->
+    <None Include="..\NativeC.Helpers\lib\*.c" Link="lib\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\NativeC.Helpers\include\**\*.h" Link="include\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

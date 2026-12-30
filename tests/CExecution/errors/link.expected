@@ -1,0 +1,2 @@
+link.c(4,25): error NCC1211: the object 'missing' is used and not defined
+link.c(4,35): error NCC1211: the function 'absent' is used and not defined

@@ -5,9 +5,9 @@ Publishes nativecompiler.org and forum.nativecompiler.org (WASP) to Web1 (O:\www
 .DESCRIPTION
 1. Syncs website\nativecompiler.org\ to -SiteTarget (default O:\www\nativecompiler.org), preserving
    existing files inside downloads\ unless -InstallersDir is provided.
-2. When -InstallersDir is provided (e.g., installers\ or C:\Programs\Optimax\Installers\NativeCompiler),
-   copies ncp-dist-* packages and SHA256SUMS.txt into <SiteTarget>\downloads\ and rewrites the
-   download cards in <SiteTarget>\index.html with exact filenames, sizes, and SHA-256 hashes.
+2. When -InstallersDir is provided (e.g., installers\ or X:\My Drive\Software\DevTools), always
+   runs tools\Checks\check-distributions.ps1 -VerifyHashes across all six host distributions before
+   copying any files, then copies ncp-dist* packages and SHA256SUMS.txt into <SiteTarget>\downloads\.
 3. Syncs website\forum.nativecompiler.org\ to -ForumTarget (default O:\www\forum.nativecompiler.org)
    and copies WebLingoForum from -WebLingoForumDir (default D:\PROJECTS\WebLingo\Examples.wasp\WebLingoForum)
    into <ForumTarget>\base\, replacing base\setup\weblingo.config with the forum's setup\weblingo.config
@@ -15,7 +15,7 @@ Publishes nativecompiler.org and forum.nativecompiler.org (WASP) to Web1 (O:\www
 
 .EXAMPLE
 .\website\publish-website.ps1
-.\website\publish-website.ps1 -InstallersDir C:\Programs\Optimax\Installers\NativeCompiler
+.\website\publish-website.ps1 -InstallersDir "X:\My Drive\Software\DevTools"
 #>
 param(
     [string]$SiteTarget = 'O:\www\nativecompiler.org',
@@ -23,8 +23,7 @@ param(
     [string]$WebLingoForumDir = 'D:\PROJECTS\WebLingo\Examples.wasp\WebLingoForum',
     [string]$InstallersDir = '',
     [switch]$SkipSite,
-    [switch]$SkipForum,
-    [switch]$SkipDistributionCheck
+    [switch]$SkipForum
 )
 
 $ErrorActionPreference = 'Stop'
@@ -46,23 +45,25 @@ function Copy-Tree([string]$Source, [string]$Destination, [string[]]$PreserveDir
 }
 
 if (-not $SkipSite) {
-    Write-Output "Publishing static site -> $SiteTarget"
-    Copy-Tree -Source $siteSrc -Destination $SiteTarget
-
     if ($InstallersDir -ne '') {
         if (-not (Test-Path $InstallersDir)) {
             throw "InstallersDir not found: $InstallersDir"
         }
-        if (-not $SkipDistributionCheck) {
-            $checkScript = Join-Path (Split-Path $scriptDir -Parent) 'tools\Checks\check-distributions.ps1'
-            if (-not (Test-Path $checkScript)) {
-                throw "Pre-deployment distribution check script not found: $checkScript"
-            }
-            & $checkScript -InstallersDir $InstallersDir
-            if ($LASTEXITCODE -ne 0) {
-                throw "Pre-deployment distribution check failed (exit $LASTEXITCODE). Fix distributions or pass -SkipDistributionCheck to override."
-            }
+        $checkScript = Join-Path (Split-Path $scriptDir -Parent) 'tools\Checks\check-distributions.ps1'
+        if (-not (Test-Path $checkScript)) {
+            throw "Pre-deployment distribution check script not found: $checkScript"
         }
+        Write-Output "Running mandatory pre-deployment distribution check on $InstallersDir..."
+        & powershell -NoProfile -ExecutionPolicy Bypass -File $checkScript -InstallersDir $InstallersDir -VerifyHashes
+        if ($LASTEXITCODE -ne 0) {
+            throw "Pre-deployment distribution check failed (exit $LASTEXITCODE). Deployment aborted."
+        }
+    }
+
+    Write-Output "Publishing static site -> $SiteTarget"
+    Copy-Tree -Source $siteSrc -Destination $SiteTarget
+
+    if ($InstallersDir -ne '') {
         $dlDir = Join-Path $SiteTarget 'downloads'
         New-Item -ItemType Directory -Force $dlDir | Out-Null
         $pkgs = Get-ChildItem -Path $InstallersDir -File | Where-Object {

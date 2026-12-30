@@ -6,6 +6,7 @@
 # to <Out>\checks.log. A worktree needs junctions for upstream\roslyn and upstream\runtime first (README.md). Run it from PowerShell.
 param([string]$Root = '', [string]$Out = '', [string]$Since = '', [switch]$All)
 . (Join-Path $PSScriptRoot 'landing-checks.ps1')
+. (Join-Path $PSScriptRoot 'limit-processors.ps1')
 if ($Root -eq '') { $Root = Join-Path $PSScriptRoot '..\..' }
 $Root = (Resolve-Path $Root).Path
 if ($Out -eq '') { $Out = Join-Path $Root 'artifacts\checks' }
@@ -15,6 +16,7 @@ $Out = (Resolve-Path $Out).Path
 New-Item -ItemType Directory -Force (Join-Path $Root 'artifacts\logs') | Out-Null
 $log = Join-Path $Out 'checks.log'
 Set-Content -Path $log -Value ''
+function Finish([int]$code) { Exit-ProcessorLimit; Say 'done'; exit $code }
 function Say($text) { $line = (Get-Date -Format 'HH:mm:ss') + ' ' + $text; Add-Content -Path $log -Value $line; Write-Output $line }
 # A harness that died leaves its log of the exceptions thrown and the tests begun and ended beside its executable (the root implementation.md's
 # trap "Process terminated."): moved beside the step's output, before the next run starts a log of its own, and named in the step's line.
@@ -30,13 +32,14 @@ if ($Since -eq '') { $Since = git merge-base main HEAD }
 $run = if ($All) { @('build') + $LandingTier + $LandingSuites } else { @(Get-LandingChecks (Get-LandingFiles $Since)) }
 if (-not $All) { Say "the changes since $Since could affect: $(if ($run.Count -eq 0) { 'nothing' } else { $run -join ', ' })" }
 if ($run -contains 'PlatformDrivers') { Say 'PlatformDrivers is not run here: run it by itself' }
-if ($run.Count -eq 0) { Say 'done'; exit 0 }
+if ($run.Count -eq 0) { Finish 0 }
+Say "everything runs on $(Enter-ProcessorLimit)"
 $t = [Diagnostics.Stopwatch]::StartNew()
 & dotnet build DevTools.slnx -c Release -v q -nologo *> (Join-Path $Out 'build.txt')
 $rc = $LASTEXITCODE
 Say ("build: exit $rc, $([int]$t.Elapsed.TotalSeconds) s; " + ((Select-String -Path (Join-Path $Out 'build.txt') -Pattern 'Warning\(s\)|Error\(s\)' | ForEach-Object { $_.Line.Trim() }) -join ' '))
-if ($rc -ne 0) { Say 'done'; exit 1 }
-foreach ($suite in 'IRVerifier', 'FrontendContract', 'RuntimeOwnership', 'Exceptions', 'Helpers', 'Generics', 'Modules') {
+if ($rc -ne 0) { Finish 1 }
+foreach ($suite in 'CaesarParser', 'CExecution', 'CNative', 'IRVerifier', 'FrontendContract', 'RuntimeOwnership', 'Exceptions', 'Helpers', 'Generics', 'Modules') {
     if ($run -notcontains $suite) { continue }
     $t.Restart()
     & dotnet run -c Release --no-build --project "tests\$suite" *> (Join-Path $Out "$suite.txt")
@@ -84,4 +87,4 @@ if ($run -contains 'PascalNative') {
     $m = Select-String -Path (Join-Path $Out 'PascalNative.txt') -Pattern '^(PASS|FAIL)' | Select-Object -Last 1
     Say ("PascalNative: exit $LASTEXITCODE, $([int]$t.Elapsed.TotalSeconds) s; " + $(if ($m) { $m.Line.Substring(0, [Math]::Min(220, $m.Line.Length)) } else { (Get-Content (Join-Path $Out 'PascalNative.txt') -Tail 2) -join ' ' }))
 }
-Say 'done'
+Finish 0

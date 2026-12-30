@@ -1,6 +1,6 @@
 # AsterSyntax
 
-TO-DO-PAS "Aster: The Syntax Tree": writes Aster's syntax node classes, `src\frontends\pascal\NativePascal.Parser\Syntax\SyntaxNodes.Generated.cs`, and the node kinds between the markers `// <nodes>` and `// </nodes>` of `SyntaxKind.cs`, from `Syntax\Syntax.txt`.
+TO-DO-PAS "Aster: The Syntax Tree": writes the syntax node classes of Aster, the Native Pascal parser, and in the same way those of Caesar, the Native C parser (`src\frontends\c\NativeC.Parser\Syntax`). Aster's are `src\frontends\pascal\NativePascal.Parser\Syntax\SyntaxNodes.Generated.cs`, and the node kinds between the markers `// <nodes>` and `// </nodes>` of `SyntaxKind.cs`, from `Syntax\Syntax.txt`.
 
 ```bash
 python tools/AsterSyntax/generate.py            # write them

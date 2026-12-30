@@ -9,20 +9,30 @@ The scripts that run main's checks and a landing line's full check (TO-DO "Tools
 
 Each script finds the checkout from its own location, runs `dotnet` in it, writes each step's output to a file of its own, and adds one line a step to a log: the time, the step, its exit code, its seconds and its verdict (the last line of the suite, or the `PASS:`/`FAIL:` line). A script stops where the build fails, and `main-checks.ps1` also where SelfHost fails. NativeExecution or PascalExecution that died (a fail-fast that names no exception: the root `implementation.md`'s trap "Process terminated.") leaves its log of the exceptions thrown and the tests begun and ended beside its executable, `exceptions-seen.log`; the script moves it beside the step's output as `<step>-exceptions-seen.log` (`ne-joined`, `ne-shared`, `mc-ne`, `PascalExecution`) and says so in the step's line. A step takes minutes, so run the scripts in the background and read the log.
 
+## limit-processors.ps1
+
+Keeps a PowerShell, and all it starts, within 40% of the machine's logical processors (the root `implementation.md`, section 3, "At most 40% of the processors"). `main-checks.ps1` and `worktree-checks.ps1` enter the limit before the build, log how many processors it leaves, and give the shell back what it had at their end. For a command of your own:
+
+```powershell
+. tools\Checks\limit-processors.ps1; Enter-ProcessorLimit
+dotnet build DevTools.slnx -c Release
+```
+
 ## landing-checks.ps1
 
 Which checks a change could affect (the user, 2026-12-29: "If a test could not possibly have been affected by a task, it should not be run"; `AGENTS.md`, section 7). It holds the table `$LandingRules`, which `main-checks.ps1` and `worktree-checks.ps1` read: a changed file takes the first rule its path matches, and a landing the checks of all its files. What the table says, and why:
 
 | Changed | Of main's tier | The task's own suites |
 |---|---|---|
-| `src\core` | all: the platform builds every compiler and every program | `FrontendContract`, `RuntimeOwnership`, `Exceptions`, `Generics`, `Modules`, `PascalExecution`, `PlatformDrivers`; also `IRVerifier` (HNIR), `PascalSemantics` (HNIR, the frontend contract, the modules), `Helpers` (the platform's helpers) |
-| `src\frontends\csharp`: the frontend and its helpers | all: it builds the core, `ncs` and, natively, `npas` | `FrontendContract`, `Modules`, `PlatformDrivers`; `Helpers` for the helpers |
+| `src\core` | all: the platform builds every compiler and every program | `CExecution`, `CNative`, `FrontendContract`, `RuntimeOwnership`, `Exceptions`, `Generics`, `Modules`, `PascalExecution`, `PlatformDrivers`; also `IRVerifier` (HNIR), `PascalSemantics` (HNIR, the frontend contract, the modules), `Helpers` (the platform's helpers) |
+| `src\frontends\csharp`: the frontend and its helpers | all: it builds the core, `ncs` and, natively, `npas` and `nc` | `CNative`, `FrontendContract`, `Modules`, `PlatformDrivers`; `Helpers` for the helpers |
 | `src\frontends\csharp\NativeCSharp.Compiler` | the gap reports and SelfHost, which read its source | `FrontendContract`, `PlatformDrivers` |
-| `runtime` | all: the core is in every C# program and in `npas` | the C# frontend's, `PascalSemantics` (which compares the Unicode tables), `PascalExecution` (whose math is CoreMath's) |
+| `runtime` | all: the core is in every C# program and in `npas` | the C# frontend's, `PascalSemantics` (which compares the Unicode tables), `PascalExecution` and `CExecution` (whose math is CoreMath's) |
 | `src\frontends\pascal` | PascalNative: nothing of Pascal is in `ncs` or in a C# program | `FrontendContract`, `PascalSemantics`, `PascalExecution`, `PlatformDrivers`; `PascalParser` for Aster |
+| `src\frontends\c` | nothing: no other language's project references C's | `CExecution`, `CNative`; `CaesarParser` for Caesar |
 | `src\NativeCompiler.Compiler` | SelfHost, which builds the native `ncp` | `FrontendContract`, `PlatformDrivers` |
 | `tests\<suite>` | that suite, where it is of the tier | that suite |
-| `tools\FrontendGapReport`, `tools\RoslynDependencyAudit` | the gap reports and SelfHost, which compile the extraction through them | |
+| `tools\RoslynDependencyAudit`, and the files of `tools\FrontendGapReport` that load the extraction | the gap reports and SelfHost, which compile the extraction through them; the gap reports alone for the rest of the tool | |
 | `Graphics\NCP.res` | SelfHost and PascalNative, which link it | |
 | other C# under `tools`, `DevTools.slnx` | the build | |
 | documents, the website, packaging scripts, `tools\Checks` | nothing; a script is verified by running it | |
@@ -46,7 +56,7 @@ The log is `artifacts\m10-measure\main\main-checks.log`; each step's output is b
 
 ## worktree-checks.ps1
 
-A landing line's or a task's full check, more than main's Stage 1 tier, of which it runs what the branch's changes could affect (`landing-checks.ps1`): the solution in Release, the suites `tests\IRVerifier`, `FrontendContract`, `RuntimeOwnership`, `Exceptions`, `Helpers`, `Generics` and `Modules`, NativeExecution joined, the core's DLL at -O2 by the checkout's own `ncs` (`--emit-core-dll`) and NativeExecution against it (`--shared-core`), `tests\PascalParser`, `PascalSemantics` and `PascalExecution`, `parser-gap.sh`, `tests\SelfHost` (Stage 1, shared-platform default), and `tests\PascalNative` (reusing `SelfHost`'s `work\platform` when built, else standalone). PascalNative's own checks run, not `tests\PascalExecution --compiler` through the native `npas`, which the Pascal line runs.
+A landing line's or a task's full check, more than main's Stage 1 tier, of which it runs what the branch's changes could affect (`landing-checks.ps1`): the solution in Release, the suites `tests\CaesarParser`, `CExecution`, `CNative`, `IRVerifier`, `FrontendContract`, `RuntimeOwnership`, `Exceptions`, `Helpers`, `Generics` and `Modules`, NativeExecution joined, the core's DLL at -O2 by the checkout's own `ncs` (`--emit-core-dll`) and NativeExecution against it (`--shared-core`), `tests\PascalParser`, `PascalSemantics` and `PascalExecution`, `parser-gap.sh`, `tests\SelfHost` (Stage 1, shared-platform default), and `tests\PascalNative` (reusing `SelfHost`'s `work\platform` when built, else standalone). PascalNative's own checks run, not `tests\PascalExecution --compiler` through the native `npas`, which the Pascal line runs.
 
 - `-Root`: the checkout, by default the one the script is in. A worktree's own copy checks the worktree; `main`'s copy checks any worktree it is given, one made before the scripts came too.
 - `-Out`: the folder of the log (`checks.log`) and the steps' outputs, by default `<Root>\artifacts\checks`.
@@ -70,9 +80,10 @@ Always use `remove-worktree.ps1` rather than `Remove-Item -Recurse`, `rm -rf`, E
 
 ## check-distributions.ps1
 
-Pre-deployment release gate that verifies all six host distributions (`win-x64`, `win-arm64`, `linux-x64`, `linux-arm64`, `macos-arm64`, `macos-x64`), all 20 installer/archive/symbol packages, `SHA256SUMS.txt` coverage, and that every distribution archive contains `ncs`, `npas`, `ncp`, `NativeCore`, `NativeCompiler.Platform`, and `License.txt` (plus the prebuilt `win-x86` core in `win-x64`). Called automatically by `website\publish-website.ps1` whenever `-InstallersDir` is provided (override with `-SkipDistributionCheck`).
+Mandatory pre-deployment release gate that verifies all six host distributions (`win-x64`, `win-arm64`, `linux-x64`, `linux-arm64`, `macos-arm64`, `macos-x64`), all 20 installer/archive/symbol packages, `SHA256SUMS.txt` coverage (and SHA-256 digests with `-VerifyHashes`), and that every distribution archive contains `ncs`, `npas`, `ncp`, `NativeCore`, `NativeCompiler.Platform`, and `License.txt` (plus the prebuilt `win-x86` core in `win-x64`). Pass `-Platforms <list>` (and `-SkipChecksums` when no `SHA256SUMS.txt` is generated) only for single-host staging flows; when `-Platforms` is omitted, all six distributions are required. Invoked automatically before deploying executables by `tools\release.ps1` (all six hosts + `-VerifyHashes` before publishing to `$PublishDir`, or `-Platforms $selected` when `-PublishDir none`), `build.bat` (`-Platforms win-x64 -SkipChecksums` before copying to `%PUBLISH_DIR%`), `website\publish-website.ps1` (all six hosts + `-VerifyHashes` before copying site or downloads to Web1), and `tools\publish-github-release.ps1` (all six hosts + `-VerifyHashes` before creating or uploading a GitHub Release).
 
 ```powershell
-& D:\PROJECTS\DevTools\tools\Checks\check-distributions.ps1 `
-  -InstallersDir D:\PROJECTS\DevTools\installers [-VerifyHashes]
+powershell -NoProfile -ExecutionPolicy Bypass -File `
+  D:\PROJECTS\DevTools\tools\Checks\check-distributions.ps1 `
+  -InstallersDir D:\PROJECTS\DevTools\installers -VerifyHashes
 ```

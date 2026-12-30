@@ -11,7 +11,7 @@ This document is the execution-ready global marketing campaign for the **Native 
 | Asset | Live URL / Location | Verified Status |
 |---|---|---|
 | **Main Website** | `https://nativecompiler.org/` | Live HTTPS (Cloudflare + IIS), static HTML/CSS/SVG, light/dark modes, 8-target matrix, 21/21 downloads HTTP 200 |
-| **Direct Downloads & Checksums** | `https://nativecompiler.org/downloads/SHA256SUMS.txt` | All 20 host packages + symbol archives (`0.1.5631` Windows, `0.1.5618` Linux/macOS) SHA-256 verified 20/20 |
+| **Direct Downloads & Checksums** | `https://nativecompiler.org/downloads/SHA256SUMS.txt` | All 20 host packages + symbol archives (`0.1.5666` across all 6 hosts, bundling `ncs`, `npas`, and `ncp`) SHA-256 verified 20/20 |
 | **Discussion Forum** | `https://forum.nativecompiler.org/` | Live WebLingo WASP forum, 6 NCP boards, Brevo-authenticated `forum@nativecompiler.org` mail confirmed working |
 | **Public Source Repository** | `https://github.com/optimax/NativeCompilerPlatform` | Public MIT repo, 3 upstream submodule gitlinks preserved, green GitHub Actions CI |
 | **GitHub Release (`v0.1.0-preview.1`)** | `https://github.com/optimax/NativeCompilerPlatform/releases/tag/v0.1.0-preview.1` | Published prerelease with `Documents/Release-Notes-0.1.md` and all 21 verified assets |
@@ -27,7 +27,7 @@ This document is the execution-ready global marketing campaign for the **Native 
 
 ### Five Engineering Proof Points That Earn Developer Attention
 
-1. **Zero-runtime, zero-CRT native output:** `llvm-readobj --coff-imports` on a Windows executable built by `ncs` or `npas` shows only `kernel32.dll` and `ntdll.dll` — no CLR, no CoreRT, no `vcruntime140.dll`, no `ucrtbase.dll`.
+1. **Zero-runtime, zero-CRT native output:** `llvm-readobj --coff-imports` on a Windows executable built by `ncs`, `npas`, or `ncp` shows only Windows OS DLLs (`kernel32.dll`, `ntdll.dll`, and built-in `icu.dll` when using globalization/formatting) — no CLR, no CoreRT, no `vcruntime140.dll`, no `ucrtbase.dll`.
 2. **Real self-hosting at compiler scale:** `ncs` compiles Roslyn 5.9.0 and itself through byte-identical **Stage 1 -> Stage 2 -> Stage 3** fixed points on Windows x64, macOS ARM64, and Linux x64, backed by 3,337+ C# checks and 2,880+ Pascal checks.
 3. **True cross-language native interop with zero marshaling:** `ncp` compiles mixed C# and Pascal files together, and `.nlib` / native DLLs share strings, arrays, classes, interfaces, generics, and exceptions bidirectionally across both languages.
 4. **Deterministic memory with safety diagnostics:** Class instances use explicit `Free` (and C# `using` calls `Dispose` + `Free`); strings, arrays, delegates, boxes, tasks, and Pascal interfaces are atomically reference-counted; `--trace` catches double frees and use-after-free bugs immediately.
@@ -59,7 +59,7 @@ Everything on the web, forum, and GitHub is already live. Complete these 4 high-
 
 1. **Seed 4 starter threads on `https://forum.nativecompiler.org/`** (exact copy in Section 6G below) so first-time visitors arriving on Day 0 see an active, welcoming forum instead of an empty board list.
 2. **Capture 3 crisp visual proof screenshots** (for Reddit, Dev.to, X/Bluesky, LinkedIn, and blog posts):
-   - **Screenshot A (Zero-CRT Proof):** Terminal running `ncs hello.cs -O2 -o hello.exe` followed by `llvm-readobj --coff-imports hello.exe` showing only `kernel32.dll` and `ntdll.dll`.
+   - **Screenshot A (Zero-CRT Proof):** Terminal running `ncs hello.cs -O2 -o hello.exe` followed by `llvm-readobj --coff-imports hello.exe` showing only Windows OS DLLs (`kernel32.dll`, `ntdll.dll`, `icu.dll`) and zero .NET or MSVC/UCRT dependencies.
    - **Screenshot B (VS 2026 Natvis Debugging):** Visual Studio 2026 stopped at a breakpoint inside Native C# (`DebugDemo.exe`) with Locals expanding native `string` and `int[]` via embedded `NativeCompiler.natvis`.
    - **Screenshot C (Mixed C# + Pascal Interop):** One terminal showing `ncp` compiling a C# file and a Pascal unit into one native executable and running it.
 3. **Record one 90-second unedited screen recording (MP4 / 1080p / crisp monospace font):**
@@ -113,8 +113,9 @@ x86, ARM64 preview), macOS (ARM64, x64, universal), and Linux (x64,
 ARM64, glibc >= 2.31).
 
 There is no .NET runtime, no CLR, no GC, no JIT, and no external Windows
-C runtime -- a Windows executable imports only kernel32.dll and
-ntdll.dll.
+C runtime -- a Windows executable imports only OS system DLLs
+(kernel32.dll, ntdll.dll, plus Windows' built-in icu.dll when formatting
+or globalization is used).
 
 Architecture:
 - ncs (Native C# 14): built directly from pinned Roslyn 5.9.0 source;
@@ -178,8 +179,8 @@ What `ncs` compiles:
 - Standalone native binaries across 8 targets: Windows (x64, Win32 x86,
   ARM64 preview), macOS (Apple Silicon, Intel, Universal), and Linux
   (x64, ARM64, glibc >= 2.31).
-- Zero CLR, zero GC, zero JIT, zero external Windows CRT (only
-  kernel32.dll + ntdll.dll).
+- Zero CLR, zero GC, zero JIT, zero external Windows CRT (only OS system
+  DLLs: kernel32.dll, ntdll.dll, and built-in icu.dll).
 - Visual Studio 2026 CodeView PDB + embedded NativeCompiler.natvis
   debugging (locals, native strings, arrays, static fields).
 - Self-hosted through byte-identical Stage 1 -> 2 -> 3 fixed points.

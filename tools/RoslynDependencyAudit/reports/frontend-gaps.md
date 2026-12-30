@@ -23,12 +23,12 @@ The module through the stages after the frontend, as the driver runs them (TO-DO
 
 | Module | Stage | Errors | Functions after | Seconds | Object bytes |
 |---|---|---|---|---|---|
-| Microsoft.CodeAnalysis+CSharp | join | 0 | 27534 | 0.2 |  |
-| Microsoft.CodeAnalysis+CSharp | verify | 0 | 27534 | 0.3 |  |
-| Microsoft.CodeAnalysis+CSharp | specialize | 0 | 42533 | 0.7 |  |
-| Microsoft.CodeAnalysis+CSharp | verify specialized | 0 | 42533 | 0.2 |  |
-| Microsoft.CodeAnalysis+CSharp | lifetime lowering | 0 | 42533 | 2.2 |  |
-| Microsoft.CodeAnalysis+CSharp | backend | 0 | 42533 | 11.0 | 55425651 |
+| Microsoft.CodeAnalysis+CSharp | join | 0 | 27542 | 0.3 |  |
+| Microsoft.CodeAnalysis+CSharp | verify | 0 | 27542 | 0.4 |  |
+| Microsoft.CodeAnalysis+CSharp | specialize | 0 | 42541 | 0.8 |  |
+| Microsoft.CodeAnalysis+CSharp | verify specialized | 0 | 42541 | 0.3 |  |
+| Microsoft.CodeAnalysis+CSharp | lifetime lowering | 0 | 42541 | 2.9 |  |
+| Microsoft.CodeAnalysis+CSharp | backend | 0 | 42541 | 13.9 | 55437426 |
 
 ### Stage errors by kind
 

@@ -4,7 +4,7 @@ What the Native C# frontend refuses in the compiler's own source, ncs's, with th
 
 | Module | Files | Namespace stubs | C# errors | Refusals | Frontend failures |
 |---|---|---|---|---|---|
-| ncs | 2230 | 5 | 0 | 0 | 0 |
+| ncs | 2231 | 5 | 0 | 0 | 0 |
 
 The extraction keeps `using` directives for namespaces whose every declaration it removed; empty declarations of those namespaces (the stubs) stand in for them, as the extraction's emptied files did in its own compile.
 
@@ -25,13 +25,13 @@ The module through the stages after the frontend, as the driver runs them (TO-DO
 
 | Module | Stage | Errors | Functions after | Seconds | Object bytes |
 |---|---|---|---|---|---|
-| ncs | join | 0 | 80151 | 0.5 |  |
-| ncs | prune | 0 | 65955 | 0.5 |  |
-| ncs | verify | 0 | 65955 | 0.7 |  |
-| ncs | specialize | 0 | 317927 | 3.8 |  |
-| ncs | verify specialized | 0 | 317927 | 1.0 |  |
-| ncs | lifetime lowering | 0 | 317927 | 8.8 |  |
-| ncs | backend | 0 | 317927 | 108.4 | 420192815 |
+| ncs | join | 0 | 80316 | 0.6 |  |
+| ncs | prune | 0 | 66067 | 0.5 |  |
+| ncs | verify | 0 | 66067 | 0.8 |  |
+| ncs | specialize | 0 | 318978 | 4.5 |  |
+| ncs | verify specialized | 0 | 318978 | 1.2 |  |
+| ncs | lifetime lowering | 0 | 318978 | 9.4 |  |
+| ncs | backend | 0 | 318978 | 128.8 | 421440602 |
 
 ### Stage errors by kind
 
@@ -46,11 +46,11 @@ None.
 | Uses | Type |
 |---|---|
 | 9477 | `System.Diagnostics.Debug` |
-| 1321 | `System.Linq.Enumerable` |
-| 421 | `nint` |
+| 1323 | `System.Linq.Enumerable` |
+| 433 | `nint` |
 | 389 | `System.Collections.Generic.KeyValuePair<TKey, TValue>` |
-| 344 | `System.Nullable<T>` |
-| 278 | `System.StringComparison` |
+| 347 | `System.Nullable<T>` |
+| 279 | `System.StringComparison` |
 | 179 | `int` |
 | 155 | `object` |
 | 109 | `System.AttributeTargets` |
@@ -64,8 +64,8 @@ None.
 | 60 | `System.Collections.Generic.IReadOnlyCollection<T>` |
 | 53 | `System.Reflection.TypeAttributes` |
 | 49 | `System.Collections.Generic.IReadOnlyList<T>` |
+| 48 | `System.Collections.Generic.CollectionExtensions` |
 | 47 | `System.Collections.Generic.IReadOnlyDictionary<TKey, TValue>` |
-| 46 | `System.Collections.Generic.CollectionExtensions` |
 | 45 | `System.MemoryExtensions` |
 | 43 | `System.Runtime.Intrinsics.Vector256` |
 | 43 | `ulong` |
@@ -91,13 +91,13 @@ None.
 | Uses | Member |
 |---|---|
 | 9449 | `System.Diagnostics.Debug.Assert` |
-| 420 | `nint.Zero` |
-| 317 | `System.Linq.Enumerable.Select` |
+| 432 | `nint.Zero` |
+| 319 | `System.Linq.Enumerable.Select` |
 | 184 | `System.Collections.Generic.KeyValuePair<TKey, TValue>.Value` |
 | 176 | `System.Collections.Generic.KeyValuePair<TKey, TValue>.Key` |
-| 171 | `System.Nullable<T>.Value` |
-| 166 | `System.StringComparison.Ordinal` |
-| 143 | `System.Linq.Enumerable.Any` |
+| 174 | `System.Nullable<T>.Value` |
+| 167 | `System.StringComparison.Ordinal` |
+| 144 | `System.Linq.Enumerable.Any` |
 | 142 | `System.Linq.Enumerable.Where` |
 | 112 | `System.StringComparison.OrdinalIgnoreCase` |
 | 111 | `System.Linq.Enumerable.FirstOrDefault` |
@@ -117,11 +117,11 @@ None.
 | 53 | `int.GetHashCode` |
 | 49 | `System.Collections.Generic.IReadOnlyList<T>.this[]` |
 | 45 | `System.Linq.Enumerable.OrderBy` |
-| 45 | `System.Linq.Enumerable.ToArray` |
 | 45 | `object..ctor` |
+| 44 | `System.Linq.Enumerable.ToArray` |
+| 42 | `System.Collections.Generic.CollectionExtensions.GetValueOrDefault` |
 | 42 | `System.Linq.Enumerable.Skip` |
 | 41 | `System.Linq.Enumerable.Concat` |
-| 40 | `System.Collections.Generic.CollectionExtensions.GetValueOrDefault` |
 | 38 | `System.Linq.Enumerable.SelectMany` |
 | 38 | `System.Linq.Enumerable.Single` |
 | 37 | `System.Reflection.MemberInfo.Name` |

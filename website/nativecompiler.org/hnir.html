@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HNIR — High-level Native Intermediate Representation — Native Compiler Platform</title>
+<meta name="description" content="HNIR (High-level Native Intermediate Representation) is the typed, verified, language-neutral IR that connects Native C# (ncs), Native Pascal (npas), and future frontends to the shared Native Compiler Platform and LLVM 23 backend.">
+<meta name="keywords" content="HNIR, High-level Native Intermediate Representation, LNIR, Low-level Native IR, NativeCompiler.HNIR, Native Compiler Platform, nlib, multi-language compiler IR, LLVM 23, C# Pascal interop, open source MIT">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://nativecompiler.org/hnir.html">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="HNIR — High-level Native Intermediate Representation">
+<meta property="og:description" content="The typed, verified, language-neutral IR connecting Native C#, Native Pascal, and future frontends to one shared LLVM 23 compiler platform.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nativecompiler.org/hnir.html">
+<meta property="og:site_name" content="Native Compiler Platform">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="HNIR — High-level Native Intermediate Representation">
+<meta name="twitter:description" content="Typed, language-neutral intermediate representation powering Native C#, Native Pascal, .nlib modules, and LLVM 23 codegen.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="images/ncp.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=14">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="./">
+      <picture>
+        <source srcset="images/ncp-wordmark-dark.svg?v=3" media="(prefers-color-scheme: dark)">
+        <img src="images/ncp-wordmark.svg?v=3" alt="Native Compiler Platform" width="1010" height="330">
+      </picture>
+    </a>
+    <nav aria-label="Sections">
+      <a href="./"><svg class="nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M11.35 3.24a1 1 0 0 1 1.3 0l8 7a1 1 0 1 1-1.3 1.52L19 11.45V19a2 2 0 0 1-2 2h-3a1 1 0 0 1-1-1v-4h-2v4a1 1 0 0 1-1 1H7a2 2 0 0 1-2-2v-7.55l-.35.31a1 1 0 1 1-1.3-1.52l8-7Z"/></svg><span>Home</span></a>
+      <a href="./#languages"><svg class="nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M14.66 4.05a1 1 0 0 1 .79 1.17l-2.9 14a1 1 0 0 1-1.96-.4l2.9-14a1 1 0 0 1 1.17-.77ZM8.7 6.3a1 1 0 0 1 0 1.4L4.42 12l4.3 4.3a1 1 0 1 1-1.42 1.4l-5-5a1 1 0 0 1 0-1.4l5-5a1 1 0 0 1 1.42 0Zm6.6 0a1 1 0 0 1 1.4 0l5 5a1 1 0 0 1 0 1.4l-5 5a1 1 0 1 1-1.4-1.4L19.58 12l-4.3-4.3a1 1 0 0 1 0-1.4Z"/></svg><span>Languages</span></a>
+      <a href="./#download"><svg class="nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 3a1 1 0 0 1 1 1v8.59l2.3-2.3a1 1 0 1 1 1.4 1.42l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.42l2.3 2.3V4a1 1 0 0 1 1-1ZM4 17a1 1 0 0 1 1 1v1h14v-1a1 1 0 1 1 2 0v2a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1Z"/></svg><span>Download</span></a>
+      <a href="./#targets"><svg class="nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 2.5a7.5 7.5 0 1 0 0 15 7.5 7.5 0 0 0 0-15Zm0 2.5a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0 2.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5Z"/></svg><span>Targets</span></a>
+      <a href="./#documents"><svg class="nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8.41a2 2 0 0 0-.59-1.41l-4.41-4.41A2 2 0 0 0 13.59 2H6Zm7 2.5V8a1 1 0 0 0 1 1h3.5L13 4.5ZM8 12a1 1 0 0 1 1-1h6a1 1 0 1 1 0 2H9a1 1 0 0 1-1-1Zm0 4a1 1 0 0 1 1-1h4a1 1 0 1 1 0 2H9a1 1 0 0 1-1-1Z"/></svg><span>Documents</span></a>
+      <a href="https://forum.nativecompiler.org/"><svg class="nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M4 4a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2v3.2a.6.6 0 0 0 1 .44L11.2 16H15a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H4Zm15 4v6a4 4 0 0 1-4 4h-2.4l-1.1.92.5.08h4.5l3.2 2.64a.6.6 0 0 0 1-.44V18h.3a2 2 0 0 0 2-2v-6a2 2 0 0 0-2-2H19Z"/></svg><span>Forum</span></a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap">
+    <p><span class="badge">Language-Neutral IR</span></p>
+    <h1>HNIR</h1>
+    <p class="tagline">High-level Native Intermediate Representation</p>
+    <p class="subtitle">The typed, verified, language-neutral contract connecting Native C#, Native Pascal, and future frontends to one shared LLVM 23 compiler platform.</p>
+    <p class="actions">
+      <a class="button primary" href="#inspect-hnir"><svg class="btn-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M14.66 4.05a1 1 0 0 1 .79 1.17l-2.9 14a1 1 0 0 1-1.96-.4l2.9-14a1 1 0 0 1 1.17-.77ZM8.7 6.3a1 1 0 0 1 0 1.4L4.42 12l4.3 4.3a1 1 0 1 1-1.42 1.4l-5-5a1 1 0 0 1 0-1.4l5-5a1 1 0 0 1 1.42 0Zm6.6 0a1 1 0 0 1 1.4 0l5 5a1 1 0 0 1 0 1.4l-5 5a1 1 0 1 1-1.4-1.4L19.58 12l-4.3-4.3a1 1 0 0 1 0-1.4Z"/></svg><span>Inspect HNIR</span></a>
+      <a class="button" href="https://github.com/optimax/NativeCompilerPlatform/tree/main/src/core/NativeCompiler.HNIR"><svg class="btn-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.3.1-2.72 0 0 .84-.28 2.75 1.05A9.36 9.36 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.42.2 2.46.1 2.72.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.25 10.25 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z"/></svg><span>Browse Source on GitHub</span></a>
+      <a class="button" href="./">Back to Home</a>
+    </p>
+  </div>
+</section>
+
+<section id="what-is-hnir" class="band">
+  <div class="wrap">
+    <h2>What HNIR is</h2>
+    <p class="note">HNIR (assembly <code>NativeCompiler.HNIR</code>, binary format v44 in <code>0.1</code> Preview) is the typed, structured intermediate representation that every language frontend produces and the shared Native Compiler Platform consumes.</p>
+
+    <figure class="pipeline-diagram">
+      <svg viewBox="0 0 988 172" role="img" aria-label="Compilation pipeline: Native C# (ncs, Roslyn) and Native Pascal (npas, Aster) lower to verified HNIR (.nlib), then through the shared Native Compiler Platform (Generics specializer, LNIR explicit lifetimes, LLVM 23 codegen and lld) to a Native Binary (exe, dll, so, dylib).">
+        <!-- Frontends -->
+        <rect class="node-box" x="6" y="12" width="156" height="56" rx="8"/>
+        <text class="node-title" x="84" y="36" text-anchor="middle">Native C#</text>
+        <text class="node-sub" x="84" y="54" text-anchor="middle">ncs &middot; Roslyn</text>
+
+        <rect class="node-box" x="6" y="96" width="156" height="56" rx="8"/>
+        <text class="node-title" x="84" y="120" text-anchor="middle">Native Pascal</text>
+        <text class="node-sub" x="84" y="138" text-anchor="middle">npas &middot; Aster</text>
+
+        <!-- Merge connectors into HNIR -->
+        <path class="edge" d="M 162 40 L 174 40 Q 182 40 182 48 L 182 74 Q 182 82 190 82 L 198 82"/>
+        <path class="edge" d="M 162 124 L 174 124 Q 182 124 182 116 L 182 90 Q 182 82 190 82 L 198 82"/>
+        <polygon class="arrow-head" points="197,77 205,82 197,87"/>
+
+        <!-- HNIR hub -->
+        <rect class="node-hnir" x="206" y="38" width="146" height="88" rx="10"/>
+        <text class="node-hnir-title" x="279" y="76" text-anchor="middle">HNIR</text>
+        <text class="node-sub" x="279" y="97" text-anchor="middle">verified &middot; .nlib</text>
+
+        <!-- HNIR -> Generics -->
+        <line class="edge" x1="352" y1="82" x2="378" y2="82"/>
+        <polygon class="arrow-head" points="377,77 385,82 377,87"/>
+
+        <!-- Generics -->
+        <rect class="node-box" x="386" y="50" width="118" height="64" rx="8"/>
+        <text class="node-title" x="445" y="78" text-anchor="middle">Generics</text>
+        <text class="node-sub" x="445" y="98" text-anchor="middle">specializer</text>
+
+        <!-- Generics -> LNIR -->
+        <line class="edge" x1="504" y1="82" x2="530" y2="82"/>
+        <polygon class="arrow-head" points="529,77 537,82 529,87"/>
+
+        <!-- LNIR -->
+        <rect class="node-box" x="538" y="50" width="128" height="64" rx="8"/>
+        <text class="node-title" x="602" y="78" text-anchor="middle">LNIR</text>
+        <text class="node-sub" x="602" y="98" text-anchor="middle">explicit lifetimes</text>
+
+        <!-- LNIR -> LLVM 23 -->
+        <line class="edge" x1="666" y1="82" x2="692" y2="82"/>
+        <polygon class="arrow-head" points="691,77 699,82 691,87"/>
+
+        <!-- LLVM 23 -->
+        <rect class="node-box" x="700" y="50" width="116" height="64" rx="8"/>
+        <text class="node-title" x="758" y="78" text-anchor="middle">LLVM 23</text>
+        <text class="node-sub" x="758" y="98" text-anchor="middle">codegen &middot; lld</text>
+
+        <!-- LLVM 23 -> Native Binary -->
+        <line class="edge" x1="816" y1="82" x2="842" y2="82"/>
+        <polygon class="arrow-head" points="841,77 849,82 841,87"/>
+
+        <!-- Native Binary -->
+        <rect class="node-output" x="850" y="46" width="132" height="72" rx="8"/>
+        <text class="node-out-title" x="916" y="78" text-anchor="middle">Native Binary</text>
+        <text class="node-out-sub" x="916" y="98" text-anchor="middle">exe &middot; dll &middot; so &middot; dylib</text>
+
+        <!-- Shared platform bracket -->
+        <path class="bracket" d="M 206 136 L 206 144 L 816 144 L 816 136"/>
+        <text class="bracket-label" x="511" y="162" text-anchor="middle">Shared Native Compiler Platform (language-neutral)</text>
+      </svg>
+    </figure>
+
+    <div class="cards three">
+      <article class="card">
+        <h3>Strict Frontend Isolation</h3>
+        <p><code>NativeCompiler.HNIR</code> has zero references to Roslyn, <a href="aster.html">Aster</a>, LLVM, or any source-language AST. Each frontend completes parsing, name binding, overload resolution, and implicit conversions before lowering into HNIR.</p>
+      </article>
+      <article class="card">
+        <h3>Canonical Runtime Type Model</h3>
+        <p>Types are expressed strictly in canonical runtime terms — primitives, native classes, inline structs, interfaces, reference-counted strings, arrays, delegates, pointers, and class handles — so source-language types never leak into the backend.</p>
+      </article>
+      <article class="card">
+        <h3>Structured Exceptions &amp; Capabilities</h3>
+        <p>C# <code>using</code>, Pascal <code>try..except..finally</code>, and exception filters lower into shared structured exception regions. Every module declares explicit platform capabilities checked before code generation begins.</p>
+      </article>
+      <article class="card">
+        <h3>Immutable Model &amp; Built-In Verifier</h3>
+        <p>HNIR modules, functions, statements, and expressions are immutable records validated by a dedicated verifier (<code>NCP0001</code>&ndash;<code>NCP0045</code>) both immediately after frontend lowering and again after generic specialization.</p>
+      </article>
+      <article class="card">
+        <h3>Precompiled <code>.nlib</code> Modules &amp; Interop</h3>
+        <p><code>.nlib</code> libraries (format 7.0) store verified binary HNIR alongside generic templates and per-language declaration views, letting Native C# and Native Pascal share classes, generics, interfaces, and exceptions in one binary with zero marshaling.</p>
+      </article>
+      <article class="card">
+        <h3>Source-Language Debug Provenance</h3>
+        <p>Functions and spans carry language IDs, document SHA-256 checksums, enums, and variable debug scopes so LLVM 23 emits accurate CodeView PDB + <code>NativeCompiler.natvis</code> on Windows and DWARF on macOS and Linux.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="pipeline-stages">
+  <div class="wrap">
+    <h2>From HNIR to native machine code</h2>
+    <p class="note">Once a frontend produces a verified HNIR module (or joins multiple <code>.nlib</code> modules across languages), every downstream stage is shared across all languages and all eight targets.</p>
+
+    <div class="table-wrap">
+      <table class="matrix">
+        <thead>
+          <tr><th>Stage</th><th>Assembly</th><th>What it does</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>1. HNIR Verification</strong></td><td><code>NativeCompiler.HNIR</code></td><td>Checks type soundness, explicit conversions, structured exception rules, interface/vtable completeness, and declared capabilities.</td></tr>
+          <tr><td><strong>2. Module Join &amp; Pruning</strong></td><td><code>NativeCompiler.Modules</code></td><td>Joins program HNIR with precompiled <code>.nlib</code> libraries (reconciling C# <code>System.Object</code> and Pascal <code>TObject</code> roots) and prunes unreachable functions and constant data.</td></tr>
+          <tr><td><strong>3. Generic Specialization</strong></td><td><code>NativeCompiler.Generics</code></td><td>Closes generic classes, structs, interfaces, and methods for the closed world and re-verifies the specialized HNIR module.</td></tr>
+          <tr><td><strong>4. Lifetime Lowering (LNIR)</strong></td><td><code>NativeCompiler.LNIR</code></td><td>Lowers HNIR into explicit retain/release reference counting, borrowed reads, last-use moves, cleanup regions, and exception-handling edges.</td></tr>
+          <tr><td><strong>5. Code Generation</strong></td><td><code>NativeCompiler.LLVM</code></td><td>Emits optimized LLVM 23 IR (including the zero-CRT runtime kernel, Windows SEH / Win32 <code>FS:[0]</code> SEH / Itanium EH, and CodeView/DWARF debug info).</td></tr>
+          <tr><td><strong>6. Native Linking</strong></td><td><code>NativeCompiler.Linker</code></td><td>Links standalone executables and shared libraries via <code>lld-link</code> (Windows), <code>ld64.lld</code> + <code>llvm-lipo</code> (macOS), or <code>ld.lld</code> (Linux).</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="inspect-hnir" class="band">
+  <div class="wrap">
+    <h2>Inspecting HNIR &amp; LNIR in your builds</h2>
+    <p class="note">Both <code>ncs</code> and <code>npas</code> (as well as <code>ncp</code>) can dump human-readable HNIR, post-specialization HNIR, and LNIR listings for any build — ideal for verifying optimizations, generic instantiations, or retain/release placement.</p>
+
+    <div class="cards two">
+      <article class="card">
+        <h3>Dump readable HNIR and LNIR</h3>
+        <p>Pass <code>--emit-hnir</code> and/or <code>--emit-lnir</code> alongside a normal build to write <code>.hnir</code>, <code>.specialized.hnir</code>, and <code>.lnir</code> text listings:</p>
+<pre><code><span class="tok-fn">ncs</span> hello.cs <span class="tok-kw">--emit-hnir</span> hello.hnir <span class="tok-kw">--emit-lnir</span> hello.lnir <span class="tok-kw">-o</span> hello
+<span class="tok-fn">npas</span> Hello.dpr <span class="tok-kw">--emit-hnir</span> Hello.hnir <span class="tok-kw">-o</span> Hello</code></pre>
+        <p>In self-hosting verification (<code>tests/SelfHost --stage2</code>), Stage 0, Stage 1, and Stage 2 compiler HNIR and specialized HNIR listings are compared byte-for-byte to prove deterministic fixed-point compilation.</p>
+      </article>
+
+      <article class="card">
+        <h3>Inspect precompiled <code>.nlib</code> modules</h3>
+        <p>Use <code>--show-nlib</code> to inspect a compiled <code>.nlib</code> library&rsquo;s format version, target ABI, dependencies, and exported surface, or read the full architecture specification on GitHub:</p>
+<pre><code><span class="tok-fn">ncs</span> <span class="tok-kw">--show-nlib</span> MyLibrary.nlib
+<span class="tok-fn">npas</span> <span class="tok-kw">--show-nlib</span> MyUnit.nlib</code></pre>
+        <p><a class="button" href="https://github.com/optimax/NativeCompilerPlatform/blob/main/Documents/architecture/frontend-contract-v1-draft.md">Frontend Contract &amp; HNIR Spec on GitHub</a></p>
+      </article>
+    </div>
+
+    <div class="notice">
+      <p><strong>Format notice (0.1 Preview):</strong> HNIR (binary format 44), Object ABI (v9), and <code>.nlib</code> (format 7.0) are intentionally <strong>not frozen</strong> until <code>1.0</code> GA so new language features and frontends (such as Native C) can evolve cleanly. Rebuild <code>.nlib</code> libraries when upgrading between <code>0.x</code> previews.</p>
+    </div>
+
+    <p><a class="button" href="./">Back to home page</a></p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>&copy; 2026 Optimax Technologies Inc. Native Compiler Platform is free and open-source software licensed under the <a href="license.html">MIT License with Compiled-Program Exception</a>.</p>
+  </div>
+</footer>
+
+</body>
+</html>

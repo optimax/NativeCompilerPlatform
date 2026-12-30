@@ -34,7 +34,7 @@ using NativePascal.Compiler;
 using NativePascal.Frontend;
 
 var patterns = new List<string>();
-int jobs = Environment.ProcessorCount;
+int jobs = ProcessorLimit.Count;
 string? compiler = null;
 string? platformName = null;
 for (int i = 0; i < args.Length; i++)

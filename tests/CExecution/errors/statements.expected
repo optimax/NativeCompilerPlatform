@@ -1,0 +1,15 @@
+statements.c(2,22): error NCC1209: 'nothing' returns no value
+statements.c(3,23): error NCC1209: 'something' returns 'int': a value is missing
+statements.c(7,5): error NCC1209: 'break' outside a loop or a switch
+statements.c(9,26): error NCC1209: the case 1 is there twice
+statements.c(9,47): error NCC1209: a switch has one 'default'
+statements.c(10,5): error NCC1209: 'case' outside a switch
+statements.c(11,9): error NCC1207: a condition is a number or a pointer, not 'struct P'
+statements.c(12,7): error NCC1202: 'struct P' has no member 'y'
+statements.c(13,5): error NCC1207: '+' does not apply to 'struct P' and 'int'
+statements.c(14,30): error NCC1201: the initializer of 'char *' from 'int *', an incompatible pointer
+statements.c(15,5): error NCC1207: 'int' is not a function
+statements.c(16,5): error NCC1210: 'something' takes 0 arguments, not 1
+statements.c(17,13): error NCC1201: the initializer of 'int' from an expression without a value
+statements.c(18,12): error NCC1207: '*' needs a pointer, not 'int'
+statements.c(8,10): error NCC1209: the label 'nowhere' is not in 'main'

@@ -1,0 +1,6 @@
+<Project>
+  <!-- Every harness keeps itself, and what it starts, within 40% of the machine's processors (ProcessorLimit.cs). -->
+  <ItemGroup Condition="'$(MSBuildProjectExtension)' == '.csproj'">
+    <Compile Include="$(MSBuildThisFileDirectory)ProcessorLimit.cs" Link="ProcessorLimit.cs" />
+  </ItemGroup>
+</Project>

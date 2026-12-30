@@ -9,12 +9,14 @@
 # Run it from PowerShell, not from Git's bash (README.md).
 param([switch]$Stage2, [switch]$Stage2Only, [switch]$SelfHostOnly, [switch]$All, [switch]$List, [string]$Since = '')
 . (Join-Path $PSScriptRoot 'landing-checks.ps1')
+. (Join-Path $PSScriptRoot 'limit-processors.ps1')
 $root = (Resolve-Path (Join-Path $PSScriptRoot '..\..')).Path
 $out = Join-Path $root 'artifacts\m10-measure\main'
 $bash = Join-Path $env:ProgramFiles 'Git\bin\bash.exe'
 New-Item -ItemType Directory -Force $out | Out-Null
 New-Item -ItemType Directory -Force (Join-Path $root 'artifacts\logs') | Out-Null
 $log = Join-Path $out $(if ($Stage2Only) { 'stage2.log' } else { 'main-checks.log' })
+function Finish([int]$code) { Exit-ProcessorLimit; Say 'done'; exit $code }
 function Say($text) { $line = (Get-Date -Format 'HH:mm:ss') + ' ' + $text; Add-Content -Path $log -Value $line; Write-Output $line }
 function Last($file, $pattern) { $m = Select-String -Path $file -Pattern $pattern | Select-Object -Last 1; if ($m) { $m.Line.Substring(0, [Math]::Min(220, $m.Line.Length)) } else { '' } }
 # A harness that died leaves its log of the exceptions thrown and the tests begun and ended beside its executable (the root implementation.md's
@@ -58,12 +60,13 @@ if (-not $Stage2Only -and -not $Stage2 -and $Since -ne '') {
     if ($changed.Count -gt 0) { $Stage2 = $true; Say "the compiler changed since ${Since}: $($changed.Count) files under src, so Stage 2 runs too" }
     else { Say "the compiler is unchanged since ${Since}: Stage 1 only" }
 }
-if ($run.Count -eq 0 -and -not $Stage2) { Say 'done'; exit 0 }
+if ($run.Count -eq 0 -and -not $Stage2) { Finish 0 }
+Say "everything runs on $(Enter-ProcessorLimit)"
 $t = [Diagnostics.Stopwatch]::StartNew()
 & dotnet build DevTools.slnx -c Release -v q -nologo *> (Join-Path $out 'mc-build.txt')
 $rc = $LASTEXITCODE
 Say ("build: exit $rc, $([int]$t.Elapsed.TotalSeconds) s; " + ((Select-String -Path (Join-Path $out 'mc-build.txt') -Pattern 'Warning\(s\)|Error\(s\)' | ForEach-Object { $_.Line.Trim() }) -join ' '))
-if ($rc -ne 0) { Say 'done'; exit 1 }
+if ($rc -ne 0) { Finish 1 }
 if ($run -contains 'NativeExecution') {
     $t.Restart()
     & "$root\tests\NativeExecution\bin\Release\net10.0\NativeExecution.exe" *> (Join-Path $out 'mc-ne.txt')
@@ -79,7 +82,7 @@ if ($run -contains 'SelfHost') {
     & dotnet run -c Release --no-build --project tests\SelfHost *> (Join-Path $out 'mc-selfhost.txt')
     $rc = $LASTEXITCODE
     Say ("SelfHost: exit $rc, $([int]$t.Elapsed.TotalSeconds) s; " + (Last (Join-Path $out 'mc-selfhost.txt') '^(PASS|FAIL)'))
-    if ($rc -ne 0) { Remove-Item $platformLast -ErrorAction SilentlyContinue; Say 'done'; exit 1 }
+    if ($rc -ne 0) { Remove-Item $platformLast -ErrorAction SilentlyContinue; Finish 1 }
     Set-Content -Path $platformLast -Value (git rev-parse HEAD)
 }
 if ($run -contains 'PascalNative') {
@@ -95,4 +98,4 @@ if ($Stage2 -or $Stage2Only) {
     Say ("SelfHost --stage2: exit $rc, $([int]$t.Elapsed.TotalSeconds) s; " + $result)
     Set-Content -Path (Join-Path $out 'stage2-last.txt') -Value ((Get-Date -Format 'yyyy-MM-dd HH:mm') + " exit $rc at $head; $result")
 }
-Say 'done'
+Finish 0

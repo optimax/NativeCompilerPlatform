@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Caesar, the Native C parser: C source to a full-fidelity syntax tree (Documents\architecture\native-c-v1-draft.md, section 3).
+       It references nothing of the platform, as Roslyn and Aster do not: the frontend, tools and checks use it. See implementation.md. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>NativeC.Caesar</RootNamespace>
+  </PropertyGroup>
+</Project>

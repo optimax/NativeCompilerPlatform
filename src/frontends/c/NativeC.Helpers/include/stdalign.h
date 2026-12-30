@@ -1,0 +1,10 @@
+#ifndef _NC_STDALIGN_H
+#define _NC_STDALIGN_H
+
+/* C17 7.15, alignment. */
+#define alignas _Alignas
+#define alignof _Alignof
+#define __alignas_is_defined 1
+#define __alignof_is_defined 1
+
+#endif

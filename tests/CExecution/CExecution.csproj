@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The checks of Native C programs: C sources built by the frontend and the driver at -O0 and -O2 and run, and the messages of wrong
+       ones; a console program that returns 1 if any check fails. See src\frontends\c\NativeC.Frontend\implementation.md. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\frontends\c\NativeC.Compiler\NativeC.Compiler.csproj" />
+    <Compile Include="..\PascalExecution\HiddenDesktop.cs" />
+  </ItemGroup>
+</Project>

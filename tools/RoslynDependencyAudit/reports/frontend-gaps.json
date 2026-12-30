@@ -15,49 +15,49 @@
           "stage": "join",
           "errors": 0,
           "crash": null,
-          "functions": 27534,
-          "seconds": 0.2,
+          "functions": 27542,
+          "seconds": 0.3,
           "objectBytes": null
         },
         {
           "stage": "verify",
           "errors": 0,
           "crash": null,
-          "functions": 27534,
-          "seconds": 0.3,
+          "functions": 27542,
+          "seconds": 0.4,
           "objectBytes": null
         },
         {
           "stage": "specialize",
           "errors": 0,
           "crash": null,
-          "functions": 42533,
-          "seconds": 0.7,
+          "functions": 42541,
+          "seconds": 0.8,
           "objectBytes": null
         },
         {
           "stage": "verify specialized",
           "errors": 0,
           "crash": null,
-          "functions": 42533,
-          "seconds": 0.2,
+          "functions": 42541,
+          "seconds": 0.3,
           "objectBytes": null
         },
         {
           "stage": "lifetime lowering",
           "errors": 0,
           "crash": null,
-          "functions": 42533,
-          "seconds": 2.2,
+          "functions": 42541,
+          "seconds": 2.9,
           "objectBytes": null
         },
         {
           "stage": "backend",
           "errors": 0,
           "crash": null,
-          "functions": 42533,
-          "seconds": 11,
-          "objectBytes": 55425651
+          "functions": 42541,
+          "seconds": 13.9,
+          "objectBytes": 55437426
         }
       ]
     }

@@ -1,0 +1,6 @@
+semantic.c(4,13): error NCC1201: the initializer of 'int' from 'char *' needs a cast
+semantic.c(5,5): error NCC1202: 'undeclared' is not declared
+semantic.c(6,14): error NCC1201: the initializer of 'int *' from 'int' needs a cast
+semantic.c(8,5): error NCC1207: a place of the type 'const int' cannot be assigned to
+semantic.c(9,5): error NCC1207: a value is not a place that can be assigned to
+semantic.c(10,12): error NCC1210: 'missing' takes 0 arguments, not 1

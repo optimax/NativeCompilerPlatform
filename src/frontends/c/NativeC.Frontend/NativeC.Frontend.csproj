@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The Native C frontend: Caesar's trees to HNIR through the frontend contract (Documents\architecture\native-c-v1-draft.md,
+       sections 4 to 6). It is the only project that knows both; see implementation.md. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>NativeC.Frontend</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\core\NativeCompiler.FrontendContract\NativeCompiler.FrontendContract.csproj" />
+    <ProjectReference Include="..\..\..\core\NativeCompiler.HNIR\NativeCompiler.HNIR.csproj" />
+    <ProjectReference Include="..\..\..\core\NativeCompiler.Modules\NativeCompiler.Modules.csproj" />
+    <ProjectReference Include="..\NativeC.Parser\NativeC.Parser.csproj" />
+  </ItemGroup>
+</Project>

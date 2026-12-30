@@ -9,17 +9,28 @@ packages, SHA256SUMS.txt covering every package, and that every distribution arc
 the three native compilers (ncs, npas, ncp), shared platform/core libraries, and License.txt.
 
 Pass -VerifyHashes to also recompute and check every SHA-256 hash in SHA256SUMS.txt.
+Pass -Platforms to check a specific subset (for single-host staging such as build.bat); when
+omitted, all six distributions are required.
+Pass -SkipChecksums only for single-host staging flows that do not generate SHA256SUMS.txt.
 
 .EXAMPLE
-.\tools\Checks\check-distributions.ps1 -InstallersDir installers
+.\tools\Checks\check-distributions.ps1 -InstallersDir installers -VerifyHashes
 .\tools\Checks\check-distributions.ps1 -InstallersDir O:\www\nativecompiler.org\downloads -VerifyHashes
+.\tools\Checks\check-distributions.ps1 -InstallersDir installers -Platforms win-x64 -SkipChecksums
 #>
 param(
     [string]$InstallersDir = '',
-    [switch]$VerifyHashes
+    [string[]]$Platforms = @(),
+    [switch]$VerifyHashes,
+    [switch]$SkipChecksums
 )
 
 $ErrorActionPreference = 'Stop'
+if ($SkipChecksums -and $VerifyHashes) {
+    Write-Output 'FAIL: -SkipChecksums cannot be combined with -VerifyHashes.'
+    exit 1
+}
+
 $root = (Resolve-Path (Join-Path $PSScriptRoot '..\..')).Path
 if ($InstallersDir -eq '') {
     $InstallersDir = Join-Path $root 'installers'
@@ -156,13 +167,32 @@ function Get-ArchiveRelativePaths([string]$ArchivePath) {
     return $set
 }
 
+$validPlatforms = @($distributions | ForEach-Object { $_.Name })
+$selectedNames = @()
+foreach ($entry in $Platforms) {
+    foreach ($part in ($entry -split ',')) {
+        $p = $part.Trim().ToLowerInvariant()
+        if ($p.Length -gt 0) {
+            if ($validPlatforms -notcontains $p) {
+                Write-Output "FAIL: unsupported platform '$p'. Expected one of: $($validPlatforms -join ', ')"
+                exit 1
+            }
+            if ($selectedNames -notcontains $p) { $selectedNames += $p }
+        }
+    }
+}
+if ($selectedNames.Count -eq 0) {
+    $selectedNames = $validPlatforms
+}
+$selectedDistributions = @($distributions | Where-Object { $selectedNames -contains $_.Name })
+
 $failures = New-Object 'System.Collections.Generic.List[string]'
 $distPresent = 0
 $expectedPackages = New-Object 'System.Collections.Generic.List[string]'
 
-Write-Output "Checking 6 Native Compiler Platform distributions in: $InstallersDir"
+Write-Output "Checking $($selectedDistributions.Count) Native Compiler Platform distribution(s) in: $InstallersDir"
 
-foreach ($dist in $distributions) {
+foreach ($dist in $selectedDistributions) {
     $name = $dist.Name
     $distOk = $true
     $missingPkgs = @()
@@ -203,65 +233,68 @@ foreach ($dist in $distributions) {
     }
 }
 
-if ($distPresent -ne $distributions.Count) {
-    $failures.Add("Expected $($distributions.Count) distributions, found $distPresent")
+if ($distPresent -ne $selectedDistributions.Count) {
+    $failures.Add("Expected $($selectedDistributions.Count) distribution(s), found $distPresent")
 }
 
-# Verify SHA256SUMS.txt exists and covers all 20 expected packages.
-$sumsPath = Join-Path $InstallersDir 'SHA256SUMS.txt'
-$sumMap = @{}
-if (-not (Test-Path -LiteralPath $sumsPath -PathType Leaf)) {
-    $failures.Add('Missing SHA256SUMS.txt')
-    Write-Output '  FAIL [SHA256SUMS.txt] missing'
-} else {
-    foreach ($line in (Get-Content -LiteralPath $sumsPath)) {
-        if ($line -match '^([0-9a-fA-F]{64})\s+(.+)$') {
-            $sumMap[$Matches[2].Trim()] = $Matches[1].ToLowerInvariant()
-        }
-    }
-    $missingSums = @()
-    foreach ($pkg in $expectedPackages) {
-        if (-not $sumMap.ContainsKey($pkg)) {
-            $missingSums += $pkg
-            $failures.Add("[SHA256SUMS.txt] missing checksum entry for $pkg")
-        }
-    }
-    if ($missingSums.Count -eq 0) {
-        Write-Output "  PASS [SHA256SUMS.txt] covers all $($expectedPackages.Count) packages"
+# Verify SHA256SUMS.txt exists and covers all expected packages unless -SkipChecksums is set.
+if (-not $SkipChecksums) {
+    $sumsPath = Join-Path $InstallersDir 'SHA256SUMS.txt'
+    $sumMap = @{}
+    if (-not (Test-Path -LiteralPath $sumsPath -PathType Leaf)) {
+        $failures.Add('Missing SHA256SUMS.txt')
+        Write-Output '  FAIL [SHA256SUMS.txt] missing'
     } else {
-        Write-Output "  FAIL [SHA256SUMS.txt] missing entries: $($missingSums -join ', ')"
-    }
-
-    if ($VerifyHashes -and $sumMap.Count -gt 0) {
-        $hashOk = 0
-        $hashBad = 0
-        foreach ($entry in ($sumMap.GetEnumerator() | Sort-Object Name)) {
-            $p = Join-Path $InstallersDir $entry.Key
-            if (-not (Test-Path -LiteralPath $p -PathType Leaf)) {
-                $failures.Add("[SHA256] file listed in SHA256SUMS.txt not found: $($entry.Key)")
-                $hashBad++
-                continue
-            }
-            $actual = (Get-FileHash -Algorithm SHA256 -LiteralPath $p).Hash.ToLowerInvariant()
-            if ($actual -eq $entry.Value) {
-                $hashOk++
-            } else {
-                $failures.Add("[SHA256] mismatch for $($entry.Key): expected $($entry.Value), actual $actual")
-                $hashBad++
+        foreach ($line in (Get-Content -LiteralPath $sumsPath)) {
+            if ($line -match '^([0-9a-fA-F]{64})\s+(.+)$') {
+                $sumMap[$Matches[2].Trim()] = $Matches[1].ToLowerInvariant()
             }
         }
-        if ($hashBad -eq 0) {
-            Write-Output "  PASS [SHA256] verified $hashOk/$($sumMap.Count) file hashes"
+        $missingSums = @()
+        foreach ($pkg in $expectedPackages) {
+            if (-not $sumMap.ContainsKey($pkg)) {
+                $missingSums += $pkg
+                $failures.Add("[SHA256SUMS.txt] missing checksum entry for $pkg")
+            }
+        }
+        if ($missingSums.Count -eq 0) {
+            Write-Output "  PASS [SHA256SUMS.txt] covers all $($expectedPackages.Count) expected package(s)"
         } else {
-            Write-Output "  FAIL [SHA256] $hashOk OK, $hashBad FAILED"
+            Write-Output "  FAIL [SHA256SUMS.txt] missing entries: $($missingSums -join ', ')"
+        }
+
+        if ($VerifyHashes -and $sumMap.Count -gt 0) {
+            $hashOk = 0
+            $hashBad = 0
+            foreach ($entry in ($sumMap.GetEnumerator() | Sort-Object Name)) {
+                $p = Join-Path $InstallersDir $entry.Key
+                if (-not (Test-Path -LiteralPath $p -PathType Leaf)) {
+                    $failures.Add("[SHA256] file listed in SHA256SUMS.txt not found: $($entry.Key)")
+                    $hashBad++
+                    continue
+                }
+                $actual = (Get-FileHash -Algorithm SHA256 -LiteralPath $p).Hash.ToLowerInvariant()
+                if ($actual -eq $entry.Value) {
+                    $hashOk++
+                } else {
+                    $failures.Add("[SHA256] mismatch for $($entry.Key): expected $($entry.Value), actual $actual")
+                    $hashBad++
+                }
+            }
+            if ($hashBad -eq 0) {
+                Write-Output "  PASS [SHA256] verified $hashOk/$($sumMap.Count) file hashes"
+            } else {
+                Write-Output "  FAIL [SHA256] $hashOk OK, $hashBad FAILED"
+            }
         }
     }
 }
 
 if ($failures.Count -gt 0) {
-    Write-Output "FAIL: pre-deployment distribution check failed ($($failures.Count) issue(s) across $distPresent/$($distributions.Count) distributions)."
+    Write-Output "FAIL: pre-deployment distribution check failed ($($failures.Count) issue(s) across $distPresent/$($selectedDistributions.Count) distribution(s))."
     exit 1
 }
 
-Write-Output "PASS: all $($distributions.Count) distributions ($($expectedPackages.Count) packages + SHA256SUMS.txt) contain ncs, npas, and ncp."
+$sumNote = if ($SkipChecksums) { 'checksums skipped' } else { '+ SHA256SUMS.txt' }
+Write-Output "PASS: all $($selectedDistributions.Count) distribution(s) ($($expectedPackages.Count) packages $sumNote) contain ncs, npas, and ncp."
 exit 0

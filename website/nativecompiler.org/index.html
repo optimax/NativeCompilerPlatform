@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Native Compiler Platform — Native C# 14 and Native Pascal Ahead-of-Time Compilers</title>
 <meta name="description" content="Free and open-source ahead-of-time compilers for C# 14 (ncs) and Delphi 13–dialect Object Pascal (npas) producing standalone native executables and shared libraries for Windows, macOS, and Linux — with no .NET runtime, garbage collector, JIT, or external Windows CRT.">
-<meta name="keywords" content="Native Compiler Platform, NCP, Native C#, ncs, Native Pascal, npas, ncp, C# 14 compiler, Delphi 13 compiler, Object Pascal compiler, ahead-of-time compiler, AOT compiler, LLVM 23, Roslyn, standalone native executable, zero .NET runtime, no garbage collector, no GC, zero CRT, Windows x64, Win32, win-x86, Windows ARM64, macOS Apple Silicon, macOS Intel, macOS Universal, Linux x64, Linux ARM64, C# Pascal interop, open source compiler, free compiler, MIT license">
+<meta name="keywords" content="Native Compiler Platform, NCP, Native C#, ncs, Native Pascal, npas, ncp, HNIR, High-level Native Intermediate Representation, LNIR, C# 14 compiler, Delphi 13 compiler, Object Pascal compiler, ahead-of-time compiler, AOT compiler, LLVM 23, Roslyn, standalone native executable, zero .NET runtime, no garbage collector, no GC, zero CRT, Windows x64, Win32, win-x86, Windows ARM64, macOS Apple Silicon, macOS Intel, macOS Universal, Linux x64, Linux ARM64, C# Pascal interop, open source compiler, free compiler, MIT license">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://nativecompiler.org/">
 <meta name="color-scheme" content="light dark">
@@ -14,12 +14,14 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://nativecompiler.org/">
 <meta property="og:site_name" content="Native Compiler Platform">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://nativecompiler.org/images/zero-crt-proof.png?v=2">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Native Compiler Platform (NCP)">
 <meta name="twitter:description" content="Free and open-source ahead-of-time Native C# 14 and Native Pascal compilers over one LLVM 23 platform for Windows, macOS, and Linux.">
+<meta name="twitter:image" content="https://nativecompiler.org/images/zero-crt-proof.png?v=2">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="images/ncp.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="stylesheet" href="style.css?v=14">
 </head>
 <body>
 
@@ -64,7 +66,7 @@
 <section id="languages" class="band">
   <div class="wrap">
     <h2>Two languages (for now), one native platform</h2>
-    <p class="note">Both frontends lower to the same language-neutral IR (HNIR), compile-time generic specializer, explicit lifetime lowering (LNIR), and LLVM 23 backend.</p>
+    <p class="note">Both frontends lower to the same language-neutral <a href="hnir.html">High-level Native Intermediate Representation (HNIR)</a>, compile-time generic specializer, Low-level Native IR (LNIR) explicit lifetime lowering, and LLVM 23 backend.</p>
 
     <div class="cards three">
       <article class="card">
@@ -96,35 +98,50 @@
     <div class="cards two">
       <article class="card">
         <h3>Native C# quick example</h3>
-<pre><code>using System;
+<pre><code><span class="tok-kw">using</span> System;
 
-using var timer = new Timer("work");
-Console.WriteLine($"Hello from Native C# ({Environment.OSVersion})!");
-
-sealed class Timer(string name)
+<span class="tok-kw">using</span> (<span class="tok-kw">var</span> timer = <span class="tok-kw">new</span> <span class="tok-ty">Timer</span>(<span class="tok-str">"work"</span>))
 {
-    ~Timer() =&gt; Console.WriteLine($"Freed {name}");
+    <span class="tok-kw">var</span> os = <span class="tok-ty">Environment</span>.OSVersion;
+    <span class="tok-ty">Console</span>.<span class="tok-fn">WriteLine</span>(
+        <span class="tok-str">$"Hello from Native C# (</span>{os}<span class="tok-str">)!"</span>);
+}
+
+<span class="tok-kw">sealed</span> <span class="tok-kw">class</span> <span class="tok-ty">Timer</span>(<span class="tok-kw">string</span> name)
+{
+    ~<span class="tok-ty">Timer</span>() =&gt;
+        <span class="tok-ty">Console</span>.<span class="tok-fn">WriteLine</span>(<span class="tok-str">$"Freed </span>{name}<span class="tok-str">"</span>);
 }</code></pre>
-<pre><code>ncs hello.cs -o hello &amp;&amp; ./hello</code></pre>
+<pre><code><span class="tok-fn">ncs</span> hello.cs <span class="tok-kw">-o</span> hello &amp;&amp; ./hello</code></pre>
+        <p class="code-label">Output</p>
+<pre class="output"><samp>Hello from Native C# (Unix 6.8.0.0)!
+Freed work</samp></pre>
       </article>
       <article class="card">
         <h3>Native Pascal quick example</h3>
-<pre><code>program Hello;
-uses System.SysUtils, System.Generics.Collections;
-var
-  Items: TList&lt;string&gt;;
-begin
-  Items := TList&lt;string&gt;.Create;
-  try
-    Items.Add('Hello from Native Pascal!');
-    WriteLn(Items[0]);
-  finally
-    Items.Free;
-  end;
-end.</code></pre>
-<pre><code>npas Hello.dpr -o Hello &amp;&amp; ./Hello</code></pre>
+<pre><code><span class="tok-kw">program</span> Hello;
+<span class="tok-kw">uses</span> System.SysUtils, System.Generics.Collections;
+<span class="tok-kw">var</span>
+  Items: <span class="tok-ty">TList</span>&lt;<span class="tok-kw">string</span>&gt;;
+<span class="tok-kw">begin</span>
+  Items := <span class="tok-ty">TList</span>&lt;<span class="tok-kw">string</span>&gt;.<span class="tok-fn">Create</span>;
+  <span class="tok-kw">try</span>
+    Items.<span class="tok-fn">Add</span>(<span class="tok-str">'Hello from Native Pascal!'</span>);
+    <span class="tok-fn">WriteLn</span>(Items[<span class="tok-num">0</span>]);
+  <span class="tok-kw">finally</span>
+    Items.<span class="tok-fn">Free</span>;
+  <span class="tok-kw">end</span>;
+<span class="tok-kw">end</span>.</code></pre>
+<pre><code><span class="tok-fn">npas</span> Hello.dpr <span class="tok-kw">-o</span> Hello &amp;&amp; ./Hello</code></pre>
+        <p class="code-label">Output</p>
+<pre class="output"><samp>Hello from Native Pascal!</samp></pre>
       </article>
     </div>
+
+    <figure class="proof-shot">
+      <img src="images/zero-crt-proof.png?v=2" alt="Windows PowerShell window running ncs hello.cs -O2 -o hello.exe, executing hello.exe, and running llvm-readobj --coff-imports showing only kernel32.dll, ntdll.dll, and icu.dll" width="966" height="553" loading="lazy">
+      <figcaption>Standalone Windows x64 executable built from <code>hello.cs</code> with <code>ncs -O2</code> (543 KB): imports only OS system DLLs (<code>kernel32.dll</code>, <code>ntdll.dll</code>, <code>icu.dll</code>) — zero .NET runtime, zero GC, zero MSVC/UCRT.</figcaption>
+    </figure>
   </div>
 </section>
 
@@ -134,7 +151,7 @@ end.</code></pre>
     <p>Choose one of the <strong>6 free and open-source host installers</strong> below to compile for all <strong>8 supported targets</strong> — including <strong>Win32 (<code>win-x86</code>)</strong> pre-bundled in the Windows x64 package and <strong>macOS Universal (<code>macos-universal</code>)</strong> in both macOS packages. Every standalone package bundles self-hosted native <code>ncs</code>, <code>npas</code>, and <code>ncp</code> compilers, the shared <code>NativeCompiler.Platform</code> library, <code>NativeCore</code>, <code>CoreMath</code>, the precompiled Native Pascal RTL, LLVM 23.1.4 link/codegen tools, and full license notices. No .NET runtime, Visual C++ Build Tools, or Delphi installation is required.</p>
 
     <div class="notice">
-      <p><strong>0.1 Preview notices:</strong> Object ABI (v9), HNIR (format 44), and <code>.nlib</code> (format 7.0) are intentionally <strong>not frozen</strong> until <code>1.0</code> GA — rebuild <code>.nlib</code> libraries when upgrading between <code>0.x</code> previews. <code>0.1</code> installers ship unsigned on Windows (SmartScreen: <em>More info &rarr; Run anyway</em>) and ad-hoc signed on macOS (clear quarantine with <code>xattr -dr com.apple.quarantine</code>). Verify downloads against <a href="downloads/SHA256SUMS.txt">SHA256SUMS.txt</a>.</p>
+      <p><strong>0.1 Preview notices:</strong> Object ABI (v9), <a href="hnir.html">HNIR</a> (format 44), and <code>.nlib</code> (format 7.0) are intentionally <strong>not frozen</strong> until <code>1.0</code> GA — rebuild <code>.nlib</code> libraries when upgrading between <code>0.x</code> previews. <code>0.1</code> installers ship unsigned on Windows (SmartScreen: <em>More info &rarr; Run anyway</em>) and ad-hoc signed on macOS (clear quarantine with <code>xattr -dr com.apple.quarantine</code>). Verify downloads against <a href="downloads/SHA256SUMS.txt">SHA256SUMS.txt</a>.</p>
     </div>
 
     <!-- DOWNLOAD-CARDS-START -->
@@ -285,6 +302,7 @@ sudo installer -pkg ncp-dist-macos-arm64-*.pkg -target /</code></pre>
       <li><a href="https://github.com/optimax/NativeCompilerPlatform/blob/main/Documents/NPAS-User-Manual.md">npas User Manual</a> — Delphi-compatible options, <code>.nlib</code> units, RTL, and C# interop.</li>
       <li><a href="https://github.com/optimax/NativeCompilerPlatform/blob/main/Documents/pascal/Native-Pascal-Language-Reference.md">Native Pascal Language Reference</a> — exact differences from Delphi 13, extensions, and partial classes.</li>
       <li><a href="aster.html">Aster — Delphi 13 &amp; Object Pascal Parser</a> — what Aster is, how to use its C# syntax tree API, and what to download.</li>
+      <li><a href="hnir.html">HNIR — High-level Native Intermediate Representation</a> — how frontends lower to language-neutral HNIR, the shared LNIR/LLVM 23 pipeline, and how to inspect it with <code>--emit-hnir</code>.</li>
       <li><a href="license.html">License</a> &amp; <a href="https://github.com/optimax/NativeCompilerPlatform/blob/main/THIRD-PARTY-NOTICES.md">Third-Party Notices</a> — MIT License with Compiled-Program Exception and full component notices (Roslyn, .NET Runtime, LLVM/lld, CORE-MATH, WiX).</li>
     </ul>
   </div>

@@ -1,13 +1,13 @@
 # Native Compiler Platform Forum
 
-`forum.nativecompiler.org` is built on WebLingo Forum (WASP), matching the deployment pattern of `forum.navsim.org`. This folder holds the Native Compiler Platform theme, plugins, texts, IIS/WASP configuration, and database setup scripts; `..\publish-website.ps1` copies WebLingo Forum from `D:\PROJECTS\WebLingo\Examples.wasp\WebLingoForum` into `base\` and deploys to Web1 (`G:\www\forum.nativecompiler.org`, mapped as `O:\www\forum.nativecompiler.org`) without touching `data\` or `secrets\`.
+`forum.nativecompiler.org` is built on WebLingo Forum (WASP), matching the deployment pattern of `forum.navsim.org`. This folder holds the Native Compiler Platform theme, plugins, texts, IIS/WASP configuration, and database setup scripts; `..\publish-website.ps1` copies WebLingo Forum Base from `D:\PROJECTS\WebLingo\Examples.wasp\WebLingoForum.Base` into `base\` and stages the forum in `Software\DevTools\forum.nativecompiler.org` on the publishing drive (Web1's `G:`, the drive that `OPTIMAX_PUBLISH_DRIVE` names on other machines). With `-Live` it then copies the staged forum to the live one (`G:\WWW\forum.nativecompiler.org`) without touching `data\` or `secrets\`.
 
 ## Layout on Web1 (`G:\WWW\forum.nativecompiler.org`)
 
 ```text
 forum.nativecompiler.org\
   README.md         this file
-  base\             WebLingo Forum (from WebLingo\Examples.wasp\WebLingoForum)
+  base\             WebLingo Forum Base (from WebLingo\Examples.wasp\WebLingoForum.Base)
   site\             IIS website root served by wasp.exe
     wasp.config     base, SQL Server database, uploads, logs, Brevo SMTP
     web.config      IIS ASP.NET Core Module -> C:\Program Files\WebLingo\wasp.exe

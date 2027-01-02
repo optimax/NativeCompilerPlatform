@@ -7,7 +7,7 @@ Runs tools\Checks\check-distributions.ps1 -VerifyHashes across all six host dist
 creating/updating the GitHub Release or uploading any asset. Never uploads unchecked executables.
 
 .EXAMPLE
-.\tools\publish-github-release.ps1 -Tag v0.1.0-preview.1 -InstallersDir "X:\My Drive\Software\DevTools" -Clobber
+.\tools\publish-github-release.ps1 -Tag v0.1.0-preview.1 -InstallersDir "$env:OPTIMAX_PUBLISH_DRIVE\Software\DevTools" -Clobber
 .\tools\publish-github-release.ps1 -Tag v0.1.0-preview.1 -InstallersDir installers -DryRun
 #>
 param(

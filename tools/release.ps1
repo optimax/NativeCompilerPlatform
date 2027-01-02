@@ -12,6 +12,10 @@ pinned commit across:
   - macOS ARM64 (synced via git archive to NATIVE_COMPILER_MACOS_HOST + layout-macos.sh + check.sh)
   - macOS x64 (synced via git archive to NATIVE_COMPILER_MACOS_HOST + layout-macos.sh + Rosetta 2 check.sh)
 
+Publishes to -PublishDir, else NCP_PUBLISH_DIR, else Software\DevTools on the publishing drive that the
+environment variable OPTIMAX_PUBLISH_DRIVE names (as O:), and stops before building where none is given.
+"none" skips publishing.
+
 Optional signing environment variables are forwarded automatically:
   - Windows: NCP_SIGNTOOL_ARGUMENTS, NCP_SIGNTOOL_PATH
   - macOS:   NCP_APPLE_SIGN_IDENTITY, NCP_APPLE_INSTALLER_IDENTITY, NCP_APPLE_NOTARY_PROFILE
@@ -67,7 +71,13 @@ elseif (-not [IO.Path]::IsPathRooted($InstallersDir)) { $InstallersDir = Join-Pa
 
 if ($PublishDir -eq '') {
     if ($env:NCP_PUBLISH_DIR) { $PublishDir = $env:NCP_PUBLISH_DIR }
-    else { $PublishDir = 'X:\My Drive\Software\DevTools' }
+    elseif (-not $env:OPTIMAX_PUBLISH_DRIVE) {
+        throw 'OPTIMAX_PUBLISH_DRIVE is not set, so there is no folder to publish to. Set it to the publishing drive''s letter (as O:), or pass -PublishDir none.'
+    }
+    elseif (-not (Test-Path -LiteralPath "$env:OPTIMAX_PUBLISH_DRIVE\")) {
+        throw "The publishing drive $env:OPTIMAX_PUBLISH_DRIVE (OPTIMAX_PUBLISH_DRIVE) is not available. Connect it, or pass -PublishDir none."
+    }
+    else { $PublishDir = "$env:OPTIMAX_PUBLISH_DRIVE\Software\DevTools" }
 }
 if ($PublishDir -ine 'none' -and -not [IO.Path]::IsPathRooted($PublishDir)) {
     $PublishDir = Join-Path $root $PublishDir

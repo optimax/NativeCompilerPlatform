@@ -12,7 +12,9 @@ rem   5. Builds shared-platform native ncs.exe, ncp.exe, NativeCore.dll, and Nat
 rem   6. Builds matching shared-platform native npas.exe against SelfHost's platform DLLs (tests\PascalNative)
 rem   7. Stages the portable layout, builds the ZIP, symbols ZIP, and WiX 5.0.2 MSI (layout.sh),
 rem      stages the distributables into INSTALLERS_DIR (default: <repo>\installers), and publishes
-rem      them to PUBLISH_DIR (default: X:\My Drive\Software\DevTools; pass "none" to skip)
+rem      them to PUBLISH_DIR (default: %OPTIMAX_PUBLISH_DRIVE%\Software\DevTools, the folder on
+rem      the publishing drive; pass "none" to skip). Without PUBLISH_DIR, NCP_PUBLISH_DIR and
+rem      OPTIMAX_PUBLISH_DRIVE the script stops before it builds anything.
 rem
 rem Prerequisites on a new Windows x64 machine:
 rem   - .NET 10+ SDK (dotnet on PATH)
@@ -37,8 +39,11 @@ if not "%~2"=="" (
     set "PUBLISH_DIR=%~2"
 ) else if defined NCP_PUBLISH_DIR (
     set "PUBLISH_DIR=%NCP_PUBLISH_DIR%"
+) else if defined OPTIMAX_PUBLISH_DRIVE (
+    if not exist "%OPTIMAX_PUBLISH_DRIVE%\" goto :no_publish_drive
+    set "PUBLISH_DIR=%OPTIMAX_PUBLISH_DRIVE%\Software\DevTools"
 ) else (
-    set "PUBLISH_DIR=X:\My Drive\Software\DevTools"
+    goto :publish_drive_not_set
 )
 if /I not "%PUBLISH_DIR%"=="none" (
     for %%I in ("%PUBLISH_DIR%") do set "PUBLISH_DIR=%%~fI"
@@ -235,6 +240,17 @@ exit /b 0
 popd
 exit /b 1
 
+:publish_drive_not_set
+echo ERROR: OPTIMAX_PUBLISH_DRIVE is not set, so there is no folder to publish to. >&2
+echo Set it to the publishing drive's letter, as O:, or pass "none" to skip publishing: >&2
+echo   %~nx0 "" none >&2
+exit /b 1
+
+:no_publish_drive
+echo ERROR: the publishing drive %OPTIMAX_PUBLISH_DRIVE% ^(OPTIMAX_PUBLISH_DRIVE^) is not available. >&2
+echo Connect it, or pass "none" to skip publishing: %~nx0 "" none >&2
+exit /b 1
+
 :run_bash_script
 "%GIT_BASH%" -c "s=$(cygpath -u \"$1\"); exec \"$s\"" _ "%~1"
 exit /b %ERRORLEVEL%
@@ -271,14 +287,15 @@ echo Usage: %~nx0 [INSTALLERS_DIR [PUBLISH_DIR]]
 echo.
 echo Builds all native Native Compiler Platform distribution artifacts, stages
 echo them in INSTALLERS_DIR ^(default: ^<repo^>\installers^), and publishes them
-echo to PUBLISH_DIR ^(default: X:\My Drive\Software\DevTools;
-echo pass "none" to skip publishing^):
+echo to PUBLISH_DIR ^(default: Software\DevTools on the publishing drive that
+echo OPTIMAX_PUBLISH_DRIVE names; pass "none" to skip publishing^):
 echo   - ncp-dist.msi         ^(WiX 5.0.2 installer^)
 echo   - ncp-dist.zip         ^(portable archive^)
 echo   - ncp-dist-symbols.zip ^(optional PDB symbols archive^)
 echo.
 echo Optional environment variables:
 echo   NATIVE_COMPILER_LLVM   Use an existing LLVM 23.1.4 directory instead of toolchains\
+echo   OPTIMAX_PUBLISH_DRIVE  The publishing drive's letter, as O:
 echo   NCP_PUBLISH_DIR        Override the final installer publish directory ^(or "none"^)
 echo   NCP_SIGNTOOL_ARGUMENTS Pass signing arguments to signtool when building the MSI
 exit /b 0

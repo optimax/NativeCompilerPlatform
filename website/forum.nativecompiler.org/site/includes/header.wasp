@@ -43,6 +43,10 @@
         <svg class="ncp-nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M4 5a2 2 0 0 0-2 2v.4l10 6.25L22 7.4V7a2 2 0 0 0-2-2H4Zm18 4.76-9.47 5.92a1 1 0 0 1-1.06 0L2 9.76V17a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9.76Z"/></svg>
         <span><%= site.unread == 0 ? site.t("nav.messages") : site.f("nav.messagesNew", { count: site.unread }) %></span>
       </a>
+      <a href="/drafts">
+        <svg class="ncp-nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M16.86 3.49a2.5 2.5 0 0 1 3.54 3.54L9.12 18.31a2 2 0 0 1-.88.5l-4.2 1.15a.75.75 0 0 1-.92-.92l1.15-4.2a2 2 0 0 1 .5-.88L16.86 3.49ZM4 20.25a.75.75 0 0 1 .75-.75h15.5a.75.75 0 0 1 0 1.5H4.75a.75.75 0 0 1-.75-.75Z"/></svg>
+        <span><%= site.drafts == 0 ? site.t("nav.drafts") : site.f("nav.draftsCount", { count: site.drafts }) %></span>
+      </a>
       <a href="/account/profile">
         <svg class="ncp-nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M4 4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H4Zm5 4a2.25 2.25 0 1 0 0 4.5A2.25 2.25 0 0 0 9 8Zm-3.5 7.5c0-1.5 1.57-2.5 3.5-2.5s3.5 1 3.5 2.5V16h-7v-.5ZM14.5 9a.75.75 0 0 0 0 1.5h4a.75.75 0 0 0 0-1.5h-4Zm0 3.5a.75.75 0 0 0 0 1.5h3a.75.75 0 0 0 0-1.5h-3Z"/></svg>
         <span><%= site.t("nav.profile") %></span>

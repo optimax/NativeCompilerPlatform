@@ -36,7 +36,7 @@ Complete every gate before publishing the first public announcement:
 
 1. **Fresh synchronized `0.1` installers:** Finish Stage 2 verification on ATLAS (`>= 339a130a7`) and run `tools\release.ps1` across all six hosts (`win-x64` + Win32 prebuilds, `win-arm64`, `linux-x64`, `linux-arm64`, `macos-arm64`, `macos-x64`) with `SHA256SUMS.txt`.
 2. **Publish clean `NativeCompilerPlatform` GitHub repo:** Run `tools\export-public.ps1 -InitGit -Verify`, push to `https://github.com/optimax/NativeCompilerPlatform`, enable GitHub Releases, GitHub Security Advisories, and Issues, and attach all six host packages + `SHA256SUMS.txt` to the `v0.1.0-preview.1` release.
-3. **Verify `https://nativecompiler.org` and `https://forum.nativecompiler.org` live on Web1:** Confirm HTTPS certificates, IIS bindings, populated `downloads/` + `SHA256SUMS.txt` (`website\publish-website.ps1 -InstallersDir ...`), working SQL Server `NcpForum` registration/posting, and Brevo verification email delivery.
+3. **Verify `https://nativecompiler.org` and `https://forum.nativecompiler.org` live on Web1:** Confirm HTTPS certificates, IIS bindings, populated `downloads/` + `SHA256SUMS.txt` (`website\publish-website.ps1 -Live -InstallersDir ...`), working SQL Server `NcpForum` registration/posting, and Brevo verification email delivery.
 4. **Seed the forum before Day 0:** Post four initial threads on `forum.nativecompiler.org`:
    - *Welcome to the Native Compiler Platform 0.1 Preview* (links to downloads, manuals, and GitHub)
    - *Show & Tell: What did you compile with `ncs` / `npas`?*

@@ -74,7 +74,7 @@ tools/fetch-toolchains.sh
 dotnet build DevTools.slnx -c Release
 ```
 
-`tools/fetch-toolchains.sh` downloads and SHA-256-verifies LLVM 23.1.4 into `toolchains/` (pass `--platform win-x64`, `--platform win-arm64`, `--platform linux-x64`, `--platform linux-arm64`, or `--platform macos-arm64` to fetch a specific platform's toolchain). Run `build.bat` (or `tools/release.ps1` for multi-platform builds with `SHA256SUMS.txt`) to package standalone `ncp-dist` distributions into `installers/`.
+`tools/fetch-toolchains.sh` downloads and SHA-256-verifies LLVM 23.1.4 into `toolchains/` (pass `--platform win-x64`, `--platform win-arm64`, `--platform linux-x64`, `--platform linux-arm64`, or `--platform macos-arm64` to fetch a specific platform's toolchain). Run `build.bat` (or `tools/release.ps1` for multi-platform builds with `SHA256SUMS.txt`) to package standalone `ncp-dist` distributions into `installers/`. Both then publish the packages to the maintainers' publishing drive and stop where there is none, so pass `none` to skip that: `build.bat "" none`, `tools/release.ps1 -PublishDir none`.
 
 ---
 

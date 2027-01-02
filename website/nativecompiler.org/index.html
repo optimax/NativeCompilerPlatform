@@ -21,7 +21,7 @@
 <meta name="twitter:image" content="https://nativecompiler.org/images/zero-crt-proof.png?v=2">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="images/ncp.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=14">
+<link rel="stylesheet" href="style.css?v=15">
 </head>
 <body>
 
@@ -139,8 +139,16 @@ Freed work</samp></pre>
     </div>
 
     <figure class="proof-shot">
-      <img src="images/zero-crt-proof.png?v=2" alt="Windows PowerShell window running ncs hello.cs -O2 -o hello.exe, executing hello.exe, and running llvm-readobj --coff-imports showing only kernel32.dll, ntdll.dll, and icu.dll" width="966" height="553" loading="lazy">
-      <figcaption>Standalone Windows x64 executable built from <code>hello.cs</code> with <code>ncs -O2</code> (543 KB): imports only OS system DLLs (<code>kernel32.dll</code>, <code>ntdll.dll</code>, <code>icu.dll</code>) — zero .NET runtime, zero GC, zero MSVC/UCRT.</figcaption>
+      <div class="proof-media">
+        <video id="demo-video" poster="images/zero-crt-proof.png?v=2" preload="none" playsinline controls width="1280" height="720">
+          <source src="media/ncp-launch-demo.mp4" type="video/mp4">
+        </video>
+        <button type="button" class="proof-play" id="demo-play" aria-label="Play 68-second live terminal demo">
+          <span class="proof-play-circle" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M8 5.14v14l11-7-11-7Z"/></svg></span>
+          <span class="proof-play-label">Watch live terminal demo (1:08)</span>
+        </button>
+      </div>
+      <figcaption>Click the screenshot to play a live 68-second Windows PowerShell capture compiling and running Native C# (<code>ncs</code>), Native Pascal (<code>npas</code>), and mixed C#/Pascal (<code>ncp</code>) — zero .NET runtime, zero GC, zero MSVC/UCRT.</figcaption>
     </figure>
   </div>
 </section>
@@ -339,6 +347,20 @@ sudo installer -pkg ncp-dist-macos-arm64-*.pkg -target /</code></pre>
     <p>Companion native GUI framework (<code>Native.UI</code>) is planned for its own public open-source release under the same license.</p>
   </div>
 </footer>
+
+<script>
+(function () {
+  var v = document.getElementById('demo-video');
+  var b = document.getElementById('demo-play');
+  if (!v || !b) return;
+  b.addEventListener('click', function () {
+    b.hidden = true;
+    v.play();
+  });
+  v.addEventListener('play', function () { b.hidden = true; });
+  v.addEventListener('ended', function () { b.hidden = false; });
+})();
+</script>
 
 </body>
 </html>

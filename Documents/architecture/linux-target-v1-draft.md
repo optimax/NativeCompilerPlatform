@@ -157,7 +157,7 @@ Refactor cleanly into shared POSIX logic plus small OS-specific helpers (`Target
 
 - **Shared-platform layout on Linux:** Thin native `bin/ncs`, `bin/npas`, and `bin/ncp` executables sharing `bin/libNativeCore.so` and `bin/libNativeCompiler.Platform.so` (with only `libNativeCompiler.Platform.so` importing `libLLVM.so`), plus `bin/ld.lld`, `bin/runtime-pack/`, `bin/rtl/`, `bin/CoreMath.nlib`, `bin/NativeCore.nlib`, `License.txt`, and `THIRD-PARTY-NOTICES.md`.
 - **Self-hosting gates (`tests\SelfHost`, `tests\PascalNative`):** Stage 1 builds `libNativeCore.so`, `libNativeCompiler.Platform.so`, `ncs`, `npas`, and `ncp` targeting `linux-x64` / `linux-arm64`; Stage 2 rebuilds `ncs` natively on Linux and compares Stage 2 == Stage 3 binaries byte-for-byte.
-- **Packaging (`tests\SelfHost\layout-linux.sh`):** Produces `installers\ncp-dist-linux-<arch>.tar.gz` and `installers\ncp-dist-linux-<arch>-symbols.tar.gz` (plus optional `.deb`/`.rpm` if chosen in Section 10 Q4), with a clean-machine `check.sh` smoke test (`ncs`, `npas`, `ncp`, `--trace`, shared `.so`, cross-language `Across`) and publication to `C:\Programs\Optimax\Installers\NativeCompiler`.
+- **Packaging (`tests\SelfHost\layout-linux.sh`):** Produces `installers\ncp-dist-linux-<arch>.tar.gz` and `installers\ncp-dist-linux-<arch>-symbols.tar.gz` (plus optional `.deb`/`.rpm` if chosen in Section 10 Q4), with a clean-machine `check.sh` smoke test (`ncs`, `npas`, `ncp`, `--trace`, shared `.so`, cross-language `Across`) and publication to `%OPTIMAX_PUBLISH_DRIVE%\Software\DevTools`.
 
 ------
 
